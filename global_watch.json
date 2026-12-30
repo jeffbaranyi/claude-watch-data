@@ -28,7 +28,7 @@
   "as_of": ""
  },
  {
-  "description": "Blizzard Warning from NWS Reno NV: Greater Lake Tahoe Area; Mono. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "description": "Blizzard Warning from NWS Reno NV: Mono; Greater Lake Tahoe Area. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=38.9481&lon=-119.9683",
   "latitude": 38.9481,
   "longitude": -119.9683,
@@ -36,7 +36,7 @@
   "priority": "High",
   "title": "Blizzard Warning",
   "place": "NWS Reno NV",
-  "details": "Greater Lake Tahoe Area; Mono",
+  "details": "Mono; Greater Lake Tahoe Area",
   "starts": "",
   "ends": "2027-01-02T12:00:00Z",
   "as_of": ""
@@ -224,7 +224,7 @@
   "as_of": "2026-12-30T17:42:00Z"
  },
  {
-  "description": "Missile and drone attack, utility cuts, Kyiv, Ukraine. Russian attacks across Ukraine killed at least 8 people and injured at least 56 over the past day, local authorities said. In Kyiv four people were injured and water was disrupted in many areas. A ceasefire is scheduled from 21:01 UTC on December 30 to 21:01 UTC on January 1. As of 2026-12-30 11:35 UTC.",
+  "description": "Missile and drone attack, utility cuts, Kyiv, Ukraine. Russian attacks across Ukraine killed at least 8 people and injured at least 56 over the past day, local authorities said. In Kyiv four people were injured and water was disrupted in many areas. A two-day ceasefire then began at 21:01 UTC on December 30. As of 2026-12-30 11:35 UTC.",
   "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/",
   "latitude": 50.4547,
   "longitude": 30.5238,
@@ -232,7 +232,7 @@
   "priority": "High",
   "title": "Missile and drone attack, utility cuts",
   "place": "Kyiv, Ukraine",
-  "details": "Russian attacks across Ukraine killed at least 8 people and injured at least 56 over the past day, local authorities said. In Kyiv four people were injured and water was disrupted in many areas. A ceasefire is scheduled from 21:01 UTC on December 30 to 21:01 UTC on January 1.",
+  "details": "Russian attacks across Ukraine killed at least 8 people and injured at least 56 over the past day, local authorities said. In Kyiv four people were injured and water was disrupted in many areas. A two-day ceasefire then began at 21:01 UTC on December 30.",
   "starts": "",
   "ends": "",
   "as_of": "2026-12-30T11:35:00Z"
@@ -252,18 +252,18 @@
   "as_of": "2026-12-30T11:29:00Z"
  },
  {
-  "description": "Protest road blockades, Beirut, Lebanon. Hezbollah supporters blocked major roads overnight and again on Wednesday morning, including the Ring Road and streets in Hamra. The airport road was open. Organizers say the protests will escalate. As of 2026-12-30.",
-  "url": "https://www.thenationalnews.com/news/mena/2026/12/30/hezbollah-riots-block-roads-in-beirut-ahead-of-new-year-celebrations/",
+  "description": "Protest road blockades, Beirut, Lebanon. Hezbollah supporters blocked the Ring Road, Beshara al-Khoury and Salim Salam streets on Wednesday. L’Orient Today reported that several roads later reopened. Airport access was open. Current road status is not confirmed. As of 2026-12-30 11:17 UTC.",
+  "url": "https://today.lorientlejour.com/article/1559200/several-roads-blocked-by-hezbollah-supporters-in-beirut-this-morning-then-reopened.html",
   "latitude": 33.8933,
   "longitude": 35.5016,
   "category": "Protest",
   "priority": "High",
   "title": "Protest road blockades",
   "place": "Beirut, Lebanon",
-  "details": "Hezbollah supporters blocked major roads overnight and again on Wednesday morning, including the Ring Road and streets in Hamra. The airport road was open. Organizers say the protests will escalate.",
+  "details": "Hezbollah supporters blocked the Ring Road, Beshara al-Khoury and Salim Salam streets on Wednesday. L’Orient Today reported that several roads later reopened. Airport access was open. Current road status is not confirmed.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30"
+  "as_of": "2026-12-30T11:17:00Z"
  },
  {
   "description": "Airstrike on port city, Mocha, Yemen. The Houthi-run health ministry said a Saudi strike killed 37 people and wounded 12, with rescue teams still searching. A Saudi-backed official said armed Houthis were the target. Reuters could not verify the figures. As of 2026-12-29 20:40 UTC.",
@@ -280,7 +280,7 @@
   "as_of": "2026-12-29T20:40:00Z"
  },
  {
-  "description": "Flight and airspace limits after US strikes, Havana, Cuba. Some flights have returned since the US strikes on Monday. American Airlines does not plan to resume Havana flights until January 2, and US airlines remain barred from eastern Cuba airspace until 19:00 UTC on January 1. European regulators advise avoiding Cuban airspace until January 4. As of 2026-12-30.",
+  "description": "Flight and airspace limits after US strikes, Havana, Cuba. Some flights have returned since the US strikes on Monday. American Airlines does not plan to resume Havana flights until January 2, and US airlines remain barred from eastern Cuba airspace until 19:00 UTC on January 1. European regulators advise avoiding Cuban airspace until January 4. As of 2026-12-30 18:54 UTC.",
   "url": "https://www.timeslive.co.za/news/world/2026-12-30-flights-resume-to-havana-after-us-military-strikes/",
   "latitude": 23.133,
   "longitude": -82.383,
@@ -291,7 +291,7 @@
   "details": "Some flights have returned since the US strikes on Monday. American Airlines does not plan to resume Havana flights until January 2, and US airlines remain barred from eastern Cuba airspace until 19:00 UTC on January 1. European regulators advise avoiding Cuban airspace until January 4.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30"
+  "as_of": "2026-12-30T18:54:00Z"
  },
  {
   "description": "Volcano evacuations and curfew, Canlaon City, Negros, Philippines. Kanlaon Volcano is at Alert Level 3, a high level of unrest, and people within 6 km of the crater were told to leave. Civil defense counted 5,344 people evacuated as of December 27. Canlaon City has also ordered a nightly curfew. As of 2026-12-29 03:18 UTC.",
@@ -336,6 +336,76 @@
   "as_of": "2026-12-30T13:00:00Z"
  },
  {
+  "description": "Evacuation orders for flooding, Carmel River area, Monterey County, CA. Monterey County ordered evacuations Wednesday morning in Carmel River zones D031, D049, D057A, D057B, D057C, D065, D066A and D066B. The marker is the town, not the zones. As of 2026-12-30 17:55 UTC.",
+  "url": "https://www.ksbw.com/article/december-29-winter-storm-evacuation-orders-in-santa-cruz-county-tens-of-thousand-without-power/74815048",
+  "latitude": 36.5061,
+  "longitude": -121.7659,
+  "category": "Evacuation",
+  "priority": "High",
+  "title": "Evacuation orders for flooding",
+  "place": "Carmel River area, Monterey County, CA",
+  "details": "Monterey County ordered evacuations Wednesday morning in Carmel River zones D031, D049, D057A, D057B, D057C, D065, D066A and D066B. The marker is the town, not the zones.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-30T17:55:00Z"
+ },
+ {
+  "description": "Evacuation orders for flooding, Bolsa Knolls, Monterey County, CA. Monterey County ordered evacuations Wednesday morning in Bolsa Knolls zone C045-C. The marker is nearby Salinas. As of 2026-12-30 17:55 UTC.",
+  "url": "https://www.ksbw.com/article/december-29-winter-storm-evacuation-orders-in-santa-cruz-county-tens-of-thousand-without-power/74815048",
+  "latitude": 36.6777,
+  "longitude": -121.6555,
+  "category": "Evacuation",
+  "priority": "High",
+  "title": "Evacuation orders for flooding",
+  "place": "Bolsa Knolls, Monterey County, CA",
+  "details": "Monterey County ordered evacuations Wednesday morning in Bolsa Knolls zone C045-C. The marker is nearby Salinas.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-30T17:55:00Z"
+ },
+ {
+  "description": "Evacuation orders for flooding, Pajaro, CA. Monterey County ordered evacuations Wednesday morning in Pajaro zones B003-B and B004-B. As of 2026-12-30 17:55 UTC.",
+  "url": "https://www.ksbw.com/article/december-29-winter-storm-evacuation-orders-in-santa-cruz-county-tens-of-thousand-without-power/74815048",
+  "latitude": 36.9041,
+  "longitude": -121.7486,
+  "category": "Evacuation",
+  "priority": "High",
+  "title": "Evacuation orders for flooding",
+  "place": "Pajaro, CA",
+  "details": "Monterey County ordered evacuations Wednesday morning in Pajaro zones B003-B and B004-B.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-30T17:55:00Z"
+ },
+ {
+  "description": "Tanker hit by projectile at refinery, Jazan, Saudi Arabia. UK Maritime Trade Operations said an unidentified projectile struck a tanker at the Aramco refinery in Jazan early Wednesday. The crew was safe and no environmental impact was reported. No one was named as responsible. As of 2026-12-30.",
+  "url": "https://thenationalnews.com/news/mena/2026/12/30/tanker-at-aramco-refinery-struck-by-projectile-ukmto-says",
+  "latitude": 16.8892,
+  "longitude": 42.5511,
+  "category": "Conflict",
+  "priority": "High",
+  "title": "Tanker hit by projectile at refinery",
+  "place": "Jazan, Saudi Arabia",
+  "details": "UK Maritime Trade Operations said an unidentified projectile struck a tanker at the Aramco refinery in Jazan early Wednesday. The crew was safe and no environmental impact was reported. No one was named as responsible.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-30"
+ },
+ {
+  "description": "Airstrike on a vehicle, Al Dalea province, Yemen. A health ministry spokesman said a Saudi airstrike killed 12 people in a vehicle in Al Dalea province on Wednesday, Reuters reported. Saudi Arabia had not commented. The exact location was not given, so the marker is the provincial capital. As of 2026-12-30 14:15 UTC.",
+  "url": "https://www.brecorder.com/news/40456036/saudi-airstrike-kills-12-people-in-yemen-health-ministry-says",
+  "latitude": 13.6957,
+  "longitude": 44.7314,
+  "category": "Conflict",
+  "priority": "High",
+  "title": "Airstrike on a vehicle",
+  "place": "Al Dalea province, Yemen",
+  "details": "A health ministry spokesman said a Saudi airstrike killed 12 people in a vehicle in Al Dalea province on Wednesday, Reuters reported. Saudi Arabia had not commented. The exact location was not given, so the marker is the provincial capital.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-30T14:15:00Z"
+ },
+ {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2026-12-30 05:28 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2026/12/30/05/28/43-f1c2195a259cbdadf2aa532a2d026a8d.xml",
   "latitude": -17.4679,
@@ -364,7 +434,7 @@
   "as_of": "2026-12-30T04:04:18Z"
  },
  {
-  "description": "Landslide warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Caldas (Samaná, Victoria), Cauca (Argelia, Guapi, López De Micay, Piamonte, Piendamó - Tunía, Santa Rosa, Timbiquí), Nariño (Barbacoas, El Charco, Los Andes, Magüí, Ricaurte, San Andrés De Tumaco, Santa Bárbara), Putumayo (Mocoa, Puerto …. Extreme on the international warning scale. As of 2026-12-30 16:00 UTC.",
+  "description": "Landslide warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Caldas (Samaná, Victoria), Cauca (Argelia, Guapi, López De Micay, Piamonte, Piendamó - Tunía, Santa Rosa, Timbiquí), Nariño (Barbacoas, El Charco, Los Andes, Magüí, Ricaurte, San Andrés De Tumaco, Santa Bárbara), Putumayo (Mocoa, Puerto …. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 20:30 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/30/16/00/02-59bcbb2bb8d3b3405d16d67e30dc66f4.xml",
   "latitude": 3.6114,
   "longitude": -77.0859,
@@ -372,13 +442,13 @@
   "priority": "High",
   "title": "Landslide warning",
   "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Caldas (Samaná, Victoria), Cauca (Argelia, Guapi, López De Micay, Piamonte, Piendamó - Tunía, Santa Rosa, Timbiquí), Nariño (Barbacoas, El Charco, Los Andes, Magüí, Ricaurte, San Andrés De Tumaco, Santa Bárbara), Putumayo (Mocoa, Puerto …. Extreme on the international warning scale.",
+  "details": "Caldas (Samaná, Victoria), Cauca (Argelia, Guapi, López De Micay, Piamonte, Piendamó - Tunía, Santa Rosa, Timbiquí), Nariño (Barbacoas, El Charco, Los Andes, Magüí, Ricaurte, San Andrés De Tumaco, Santa Bárbara), Putumayo (Mocoa, Puerto …. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-30T16:00:00Z",
   "ends": "2026-12-31T16:00:00Z",
-  "as_of": "2026-12-30T16:00:02Z"
+  "as_of": "2026-12-30T20:30:02Z"
  },
  {
-  "description": "Forest fire warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Antioquia (Abejorral, Amagá, Anzá, Apartadó, Belmira, Caldas, Caramanta, Carepa, Caucasia, Chigorodó, Cáceres, Dabeiba, Ebéjico, El Bagre, Fredonia, Frontino, Heliconia, Jericó, La Pintada, Medellín, Montebello, Murindó, Mutatá, Nechí …. Extreme on the international warning scale. As of 2026-12-30 16:00 UTC.",
+  "description": "Forest fire warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Antioquia (Abejorral, Amagá, Anzá, Apartadó, Belmira, Caldas, Caramanta, Carepa, Caucasia, Chigorodó, Cáceres, Dabeiba, Ebéjico, El Bagre, Fredonia, Frontino, Heliconia, Jericó, La Pintada, Medellín, Montebello, Murindó, Mutatá, Nechí …. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 20:30 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/30/16/00/02-d87f0bc07913fdea0f2ea2557960822f.xml",
   "latitude": 4.2624,
   "longitude": -69.5214,
@@ -386,10 +456,10 @@
   "priority": "High",
   "title": "Forest fire warning",
   "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Antioquia (Abejorral, Amagá, Anzá, Apartadó, Belmira, Caldas, Caramanta, Carepa, Caucasia, Chigorodó, Cáceres, Dabeiba, Ebéjico, El Bagre, Fredonia, Frontino, Heliconia, Jericó, La Pintada, Medellín, Montebello, Murindó, Mutatá, Nechí …. Extreme on the international warning scale.",
+  "details": "Antioquia (Abejorral, Amagá, Anzá, Apartadó, Belmira, Caldas, Caramanta, Carepa, Caucasia, Chigorodó, Cáceres, Dabeiba, Ebéjico, El Bagre, Fredonia, Frontino, Heliconia, Jericó, La Pintada, Medellín, Montebello, Murindó, Mutatá, Nechí …. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-30T16:00:00Z",
   "ends": "2026-12-31T16:00:00Z",
-  "as_of": "2026-12-30T16:00:02Z"
+  "as_of": "2026-12-30T20:30:02Z"
  },
  {
   "description": "Flash flood probability watch, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Patía Medio, Río Telembí. Extreme on the international warning scale. As of 2026-12-30 20:20 UTC.",
@@ -602,7 +672,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Wilmington NC: Florence, SC; Marion, SC; Bladen, NC; Cumberland, NC; and 2 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Wilmington NC: Florence, SC; Marion, SC; Bladen, NC; Cumberland, NC; and 2 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
   "latitude": 34.6096,
   "longitude": -79.0428,
@@ -655,6 +725,20 @@
   "details": "Jones, NC; Pitt, NC; Greene, NC; Lenoir, NC; and 1 more area",
   "starts": "",
   "ends": "",
+  "as_of": ""
+ },
+ {
+  "description": "Winter Storm Warning from NWS Reno NV: Greater Reno-Carson City-Minden Area; Lassen-Eastern Plumas-Eastern Sierra Counties; Surprise Valley California; Northern Washoe County. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.4660&lon=-120.5471",
+  "latitude": 40.466,
+  "longitude": -120.5471,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS Reno NV",
+  "details": "Greater Reno-Carson City-Minden Area; Lassen-Eastern Plumas-Eastern Sierra Counties; Surprise Valley California; Northern Washoe County",
+  "starts": "",
+  "ends": "2027-01-02T12:00:00Z",
   "as_of": ""
  },
  {
@@ -725,20 +809,6 @@
   "details": "Esmeralda and Central Nye County; White Mountains of Inyo County; Sheep Range; Spring Mountains-Red Rock Canyon",
   "starts": "",
   "ends": "2027-01-03T00:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "Winter Storm Warning from NWS Reno NV: Lassen-Eastern Plumas-Eastern Sierra Counties; Surprise Valley California; Northern Washoe County; Greater Reno-Carson City-Minden Area. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.4660&lon=-120.5471",
-  "latitude": 40.466,
-  "longitude": -120.5471,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Reno NV",
-  "details": "Lassen-Eastern Plumas-Eastern Sierra Counties; Surprise Valley California; Northern Washoe County; Greater Reno-Carson City-Minden Area",
-  "starts": "",
-  "ends": "2027-01-02T12:00:00Z",
   "as_of": ""
  },
  {
@@ -826,7 +896,7 @@
   "as_of": ""
  },
  {
-  "description": "Ground delay program, San Francisco, San Francisco International Airport (SFO). Arriving flights delayed 1 hour and 40 minutes on average, up to 4 hours and 2 minutes. Reason: wind. As of 2026-12-30 21:25 UTC.",
+  "description": "Ground delay program, San Francisco, San Francisco International Airport (SFO). Arriving flights delayed 1 hour and 40 minutes on average, up to 4 hours and 2 minutes. Reason: wind. As of 2026-12-30 22:26 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 37.6196,
   "longitude": -122.3656,
@@ -837,10 +907,10 @@
   "details": "Arriving flights delayed 1 hour and 40 minutes on average, up to 4 hours and 2 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T21:25:09Z"
+  "as_of": "2026-12-30T22:26:38Z"
  },
  {
-  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 48 minutes on average, up to 7 hours and 8 minutes. Reason: wind. As of 2026-12-30 21:25 UTC.",
+  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 48 minutes on average, up to 7 hours and 8 minutes. Reason: wind. As of 2026-12-30 22:26 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 36.0719,
   "longitude": -115.1634,
@@ -851,7 +921,7 @@
   "details": "Arriving flights delayed 48 minutes on average, up to 7 hours and 8 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T21:25:09Z"
+  "as_of": "2026-12-30T22:26:38Z"
  },
  {
   "description": "Planned protest over US strikes on Cuba, Sacramento, CA. Announced by organizers for 16th and J Streets. Crowd size and road impacts are not known. As of 2026-12-28.",
@@ -1050,22 +1120,22 @@
   "as_of": "2026-12-30T15:20:43Z"
  },
  {
-  "description": "easyJet cabin crew strike, Lisbon, Portugal. The strike affects easyJet flights to and from Portugal through January 3. The airline canceled 280 of about 710 flights in advance. As of 2026-12-30 09:40 UTC.",
-  "url": "https://ftnnews.com/travel-news/aviation/easyjet-portugal-strike-disrupts-flights-until-january-3/",
+  "description": "easyJet cabin crew strike, Lisbon, Portugal. The strike affects easyJet flights to and from Portugal through January 3. The airline canceled 280 flights in advance and expects to operate about 61% of its schedule. As of 2026-12-30.",
+  "url": "https://www.theportugalnews.com/news/2026-12-30/easyjet-cancels-280-flights-in-portugal-during-new-year-strike/1138023",
   "latitude": 38.7251,
   "longitude": -9.1498,
   "category": "Labor",
   "priority": "Medium",
   "title": "easyJet cabin crew strike",
   "place": "Lisbon, Portugal",
-  "details": "The strike affects easyJet flights to and from Portugal through January 3. The airline canceled 280 of about 710 flights in advance.",
+  "details": "The strike affects easyJet flights to and from Portugal through January 3. The airline canceled 280 flights in advance and expects to operate about 61% of its schedule.",
   "starts": "2026-12-30T00:00:00Z",
   "ends": "2027-01-03T23:59:00Z",
-  "as_of": "2026-12-30T09:40:45Z"
+  "as_of": "2026-12-30"
  },
  {
-  "description": "Freight train derailment, Mechanicville, NY. About six railcars left the tracks around 1:45 p.m. near the North Central Avenue overpass. No injuries or dangerous spills were reported. Police asked people to avoid the scene. As of 2026-12-30 20:19 UTC.",
-  "url": "https://www.b95.com/news/capital-region/breaking-train-derails-in-mechanicville-railcars-overturned/",
+  "description": "Freight train derailment, Mechanicville, NY. About six railcars left the tracks around 1:45 p.m. near the North Central Avenue overpass. No injuries or dangerous spills were reported. Police asked people to avoid the scene. As of 2026-12-30 22:14 UTC.",
+  "url": "https://cbs6albany.com/news/local/train-derails-in-mechanicville",
   "latitude": 42.9029,
   "longitude": -73.6873,
   "category": "Infrastructure",
@@ -1075,7 +1145,7 @@
   "details": "About six railcars left the tracks around 1:45 p.m. near the North Central Avenue overpass. No injuries or dangerous spills were reported. Police asked people to avoid the scene.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T20:19:00Z"
+  "as_of": "2026-12-30T22:14:00Z"
  },
  {
   "description": "Thunderstorms, Argentina, Servicio Meteorologico Nacional. Issued as “Tormentas”. Severe on the international warning scale. 73 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 21:49 UTC.",
@@ -1134,18 +1204,18 @@
   "as_of": "2026-12-30T21:36:00Z"
  },
  {
-  "description": "Severe thunderstorms, Argentina, Servicio Meteorologico Nacional. SALTA: GRAL JOSE DE S. MARTIN - RIVADAVIA.; SALTA: GRAL JOSE DE S. MARTIN. Issued as “TORMENTAS SEVERAS”. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 22:14 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/ar-smn-es/2026/12/30/22/14/00-76681b88e5b88b560e8c9a0d534a72c1.xml",
-  "latitude": -23.3637,
-  "longitude": -63.0438,
+  "description": "Severe thunderstorms, Argentina, Servicio Meteorologico Nacional. SALTA: GRAL JOSE DE S. MARTIN - RIVADAVIA.; SALTA: GRAL JOSE DE S. MARTIN. Issued as “TORMENTAS SEVERAS”. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 22:34 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/ar-smn-es/2026/12/30/22/34/00-d4f045466e71d9d7501fb4ac16041fc0.xml",
+  "latitude": -23.3701,
+  "longitude": -63.0395,
   "category": "Storm",
   "priority": "Medium",
   "title": "Severe thunderstorms",
   "place": "Argentina, Servicio Meteorologico Nacional",
-  "details": "SALTA: GRAL JOSE DE S. MARTIN - RIVADAVIA.; SALTA: GRAL JOSE DE S. MARTIN. Issued as “TORMENTAS SEVERAS”. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "SALTA: GRAL JOSE DE S. MARTIN - RIVADAVIA.; SALTA: GRAL JOSE DE S. MARTIN. Issued as “TORMENTAS SEVERAS”. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-30T21:48:00Z",
   "ends": "2026-12-30T23:48:00Z",
-  "as_of": "2026-12-30T22:14:00Z"
+  "as_of": "2026-12-30T22:34:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Pilbara, Gascoyne and North Interior Districts. Severe on the international warning scale. As of 2026-12-30 05:28 UTC.",
@@ -1344,7 +1414,7 @@
   "as_of": "2026-12-30T08:11:39Z"
  },
  {
-  "description": "Landslide warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Cauca (Balboa, Corinto, El Tambo, Miranda, Patía), Chocó (Nóvita), Huila (Neiva, Rivera), Nariño (Cumbal, Cumbitara, El Rosario, Francisco Pizarro, La Llanada, Mallama, Roberto Payán, Samaniego, Santacruz), Putumayo (San Francisco …. Severe on the international warning scale. As of 2026-12-30 16:00 UTC.",
+  "description": "Landslide warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Cauca (Balboa, Corinto, El Tambo, Miranda, Patía), Chocó (Nóvita), Huila (Neiva, Rivera), Nariño (Cumbal, Cumbitara, El Rosario, Francisco Pizarro, La Llanada, Mallama, Roberto Payán, Samaniego, Santacruz), Putumayo (San Francisco …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 20:30 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/30/16/00/02-1fc202f559b65c5644fb6e3629dfbfc.xml",
   "latitude": 2.5345,
   "longitude": -77.0052,
@@ -1352,13 +1422,13 @@
   "priority": "Medium",
   "title": "Landslide warning",
   "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Cauca (Balboa, Corinto, El Tambo, Miranda, Patía), Chocó (Nóvita), Huila (Neiva, Rivera), Nariño (Cumbal, Cumbitara, El Rosario, Francisco Pizarro, La Llanada, Mallama, Roberto Payán, Samaniego, Santacruz), Putumayo (San Francisco …. Severe on the international warning scale.",
+  "details": "Cauca (Balboa, Corinto, El Tambo, Miranda, Patía), Chocó (Nóvita), Huila (Neiva, Rivera), Nariño (Cumbal, Cumbitara, El Rosario, Francisco Pizarro, La Llanada, Mallama, Roberto Payán, Samaniego, Santacruz), Putumayo (San Francisco …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-30T16:00:00Z",
   "ends": "2026-12-31T16:00:00Z",
-  "as_of": "2026-12-30T16:00:02Z"
+  "as_of": "2026-12-30T20:30:02Z"
  },
  {
-  "description": "Forest fire warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Antioquia (Armenia, Bello, Betulia, Buriticá, Caicedo, Ciudad Bolívar, Concordia, Giraldo, Hispania, Ituango, Liborina, Peque, Pueblorrico, Remedios, Sabanalarga, San Andrés De Cuerquía, San José De La Montaña, Segovia, Támesis, Zaragoza) …. Severe on the international warning scale. As of 2026-12-30 16:00 UTC.",
+  "description": "Forest fire warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Antioquia (Armenia, Bello, Betulia, Buriticá, Caicedo, Ciudad Bolívar, Concordia, Giraldo, Hispania, Ituango, Liborina, Peque, Pueblorrico, Remedios, Sabanalarga, San Andrés De Cuerquía, San José De La Montaña, Segovia, Támesis, Zaragoza) …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 20:30 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/30/16/00/02-77faffb7b676da80a9c88bbdc9c1dfe4.xml",
   "latitude": 3.3194,
   "longitude": -68.4572,
@@ -1366,10 +1436,10 @@
   "priority": "Medium",
   "title": "Forest fire warning",
   "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Antioquia (Armenia, Bello, Betulia, Buriticá, Caicedo, Ciudad Bolívar, Concordia, Giraldo, Hispania, Ituango, Liborina, Peque, Pueblorrico, Remedios, Sabanalarga, San Andrés De Cuerquía, San José De La Montaña, Segovia, Támesis, Zaragoza) …. Severe on the international warning scale.",
+  "details": "Antioquia (Armenia, Bello, Betulia, Buriticá, Caicedo, Ciudad Bolívar, Concordia, Giraldo, Hispania, Ituango, Liborina, Peque, Pueblorrico, Remedios, Sabanalarga, San Andrés De Cuerquía, San José De La Montaña, Segovia, Támesis, Zaragoza) …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-30T16:00:00Z",
   "ends": "2026-12-31T16:00:00Z",
-  "as_of": "2026-12-30T16:00:02Z"
+  "as_of": "2026-12-30T20:30:02Z"
  },
  {
   "description": "Severe weather warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Pacific southern. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 16:30 UTC.",
@@ -1750,6 +1820,20 @@
   "as_of": "2026-12-30T14:28:23Z"
  },
  {
+  "description": "Moderate rains, Saudi Arabia, National Center for Meteorology. Jazan region - Jazan : The entire governorate. Severe on the international warning scale. As of 2026-12-30 18:38 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/sa-ncm-en/2026/12/30/18/38/31-65e98dbf3601e27b9ab5c493d6d596d1.xml",
+  "latitude": 16.9113,
+  "longitude": 42.5951,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Moderate rains",
+  "place": "Saudi Arabia, National Center for Meteorology",
+  "details": "Jazan region - Jazan : The entire governorate. Severe on the international warning scale.",
+  "starts": "2026-12-31T03:00:00Z",
+  "ends": "2026-12-31T11:00:00Z",
+  "as_of": "2026-12-30T18:38:31Z"
+ },
+ {
   "description": "Severe wind on mountains warning, Slovakia, Slovenský hydrometeorologický ústav. Liptovský Mikuláš; Brezno; Poprad; Banská Bystrica; Žilina; Martin; Námestovo; Ružomberok; Dolný Kubín; Turčianske Teplice. Severe on the international warning scale. 10 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 11:02 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/sk-shmu-sk/2026/12/30/11/02/22-612f5d9019070b00925f64c5511f4298.xml",
   "latitude": 49.0527,
@@ -1790,6 +1874,48 @@
   "starts": "2027-01-01T20:00:00Z",
   "ends": "2027-01-02T10:59:00Z",
   "as_of": "2026-12-30T12:48:02Z"
+ },
+ {
+  "description": "Gale, U.S. Pacific waters from California to Washington. NWS San Francisco CA, NWS Eureka CA, NWS Seattle WA and NWS Portland OR has issued a GL warning for December 30, 2026 16:55:00 UTC through December 31, 2026 13:30:00 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 22:18 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=84060f8f-47bd-42ea-a8cc-ebfc20ab4add",
+  "latitude": 43.6055,
+  "longitude": -123.8416,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Gale",
+  "place": "U.S. Pacific waters from California to Washington",
+  "details": "NWS San Francisco CA, NWS Eureka CA, NWS Seattle WA and NWS Portland OR has issued a GL warning for December 30, 2026 16:55:00 UTC through December 31, 2026 13:30:00 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-26T08:59:59Z",
+  "ends": "2026-12-31T13:29:59Z",
+  "as_of": "2026-12-30T22:18:57Z"
+ },
+ {
+  "description": "Volcanic activity, Popocatepetl, Mexico. Volcanic activity has been reported for Popocatepetl in Mexico, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 21:47:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 21:50 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8128b1fb-e55b-4aec-bf59-607d175586a3",
+  "latitude": 19.023,
+  "longitude": -98.622,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Popocatepetl, Mexico",
+  "details": "Volcanic activity has been reported for Popocatepetl in Mexico, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 21:47:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-25T10:25:59Z",
+  "ends": "2027-01-04T21:50:02Z",
+  "as_of": "2026-12-30T21:50:16Z"
+ },
+ {
+  "description": "Volcanic activity, Reventador, Ecuador. Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 21:27:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 21:34 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=957ad764-796d-4a28-8b77-caeb5a20a81f",
+  "latitude": -0.077,
+  "longitude": -77.656,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Reventador, Ecuador",
+  "details": "Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 21:27:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-29T10:09:59Z",
+  "ends": "2027-01-04T21:34:29Z",
+  "as_of": "2026-12-30T21:34:51Z"
  },
  {
   "description": "Volcanic activity, Dukono, Indonesia. Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 21:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 21:25 UTC.",
@@ -1972,34 +2098,6 @@
   "starts": "2026-12-24T10:00:31Z",
   "ends": "2026-12-31T11:59:59Z",
   "as_of": "2026-12-30T16:21:29Z"
- },
- {
-  "description": "Volcanic activity, Popocatepetl, Mexico. Volcanic activity has been reported for Popocatepetl in Mexico, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 15:51:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 16:21 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8128b1fb-e55b-4aec-bf59-607d175586a3",
-  "latitude": 19.023,
-  "longitude": -98.622,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Popocatepetl, Mexico",
-  "details": "Volcanic activity has been reported for Popocatepetl in Mexico, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 15:51:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-25T10:25:59Z",
-  "ends": "2027-01-04T16:09:27Z",
-  "as_of": "2026-12-30T16:21:24Z"
- },
- {
-  "description": "Volcanic activity, Reventador, Ecuador. Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 15:38:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 15:45 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=957ad764-796d-4a28-8b77-caeb5a20a81f",
-  "latitude": -0.077,
-  "longitude": -77.656,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Reventador, Ecuador",
-  "details": "Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 15:38:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-29T10:09:59Z",
-  "ends": "2027-01-04T15:44:52Z",
-  "as_of": "2026-12-30T15:45:25Z"
  },
  {
   "description": "Heat Wave, Northern Brazil. Brazil National Institute of Meteorology has issued a Heat Wave warning for December 30, 2026 03:00:00 UTC through January 05, 2027 02:59:00 UTC. Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-30 15:42 UTC.",
@@ -2350,20 +2448,6 @@
   "starts": "2026-08-25T20:54:30Z",
   "ends": "",
   "as_of": "2026-12-17T20:39:47Z"
- },
- {
-  "description": "Drought, Northern South America. Drought warnings and increased risk are reported in parts of northern South America by the Climate Prediction Center. Reports indicate that persistent rainfall deficits over the past 30 and 90 days have sustained abnormal dryness and drought across much of … Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-16 22:23 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=733238c8-12c3-47ab-a91c-a54b8657f8d5",
-  "latitude": 10.8418,
-  "longitude": -72.2965,
-  "category": "Drought",
-  "priority": "Medium",
-  "title": "Drought",
-  "place": "Northern South America",
-  "details": "Drought warnings and increased risk are reported in parts of northern South America by the Climate Prediction Center. Reports indicate that persistent rainfall deficits over the past 30 and 90 days have sustained abnormal dryness and drought across much of … Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area.",
-  "starts": "2026-07-08T22:59:52Z",
-  "ends": "",
-  "as_of": "2026-12-16T22:23:27Z"
  },
  {
   "description": "Middle East respiratory syndrome (MERS), China. On 18 December 2026, the National Disease Control and Prevention Administration of China notified the World Health Organization (WHO) of three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, in Urumqi … World Health Organization outbreak notice. The marker sits on the capital, Beijing. As of 2026-12-20 16:32 UTC.",

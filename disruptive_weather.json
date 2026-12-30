@@ -54,7 +54,7 @@
   "longitude": -110.5055
  },
  {
-  "description": "Flood Warning from NWS Wilmington NC: Florence, SC; Marion, SC; Bladen, NC; Cumberland, NC; and 2 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Wilmington NC: Florence, SC; Marion, SC; Bladen, NC; Cumberland, NC; and 2 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
   "latitude": 34.6096,
   "longitude": -79.0428
@@ -76,6 +76,12 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=35.3710&lon=-77.4330",
   "latitude": 35.371,
   "longitude": -77.433
+ },
+ {
+  "description": "Winter Storm Warning from NWS Reno NV: Greater Reno-Carson City-Minden Area; Lassen-Eastern Plumas-Eastern Sierra Counties; Surprise Valley California; Northern Washoe County. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.4660&lon=-120.5471",
+  "latitude": 40.466,
+  "longitude": -120.5471
  },
  {
   "description": "Winter Storm Warning from NWS Eureka CA: Northwestern and Central Trinity; Northeastern Trinity; Southern Trinity; Northeastern Interior Mendocino. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
@@ -108,16 +114,16 @@
   "longitude": -116.9511
  },
  {
-  "description": "Winter Storm Warning from NWS Reno NV: Lassen-Eastern Plumas-Eastern Sierra Counties; Surprise Valley California; Northern Washoe County; Greater Reno-Carson City-Minden Area. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.4660&lon=-120.5471",
-  "latitude": 40.466,
-  "longitude": -120.5471
- },
- {
   "description": "Blizzard Warning from NWS Sacramento CA: Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50; Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=38.7350&lon=-120.2142",
   "latitude": 38.735,
   "longitude": -120.2142
+ },
+ {
+  "description": "Blizzard Warning from NWS Reno NV: Mono; Greater Lake Tahoe Area. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=38.9481&lon=-119.9683",
+  "latitude": 38.9481,
+  "longitude": -119.9683
  },
  {
   "description": "Winter Storm Warning from NWS Caribou ME: Central Washington; Coastal Washington. In effect now, until 2026-12-30 19:00 (UTC-05:00).",
@@ -142,12 +148,6 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=48.5329&lon=-118.6987",
   "latitude": 48.5329,
   "longitude": -118.6987
- },
- {
-  "description": "Blizzard Warning from NWS Reno NV: Greater Lake Tahoe Area; Mono. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=38.9481&lon=-119.9683",
-  "latitude": 38.9481,
-  "longitude": -119.9683
  },
  {
   "description": "High Wind Warning from NWS San Diego CA: Apple and Lucerne Valleys. In effect now, until 2026-12-31 13:00 (UTC-08:00).",
