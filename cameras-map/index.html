@@ -3,6 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Traffic camera map</title>
 <meta name="description" content="A map of state traffic cameras and electronic highway signs across the United States. Tap a camera to see its current picture, or a sign to read its message.">
+<link rel="stylesheet" href="https://js.arcgis.com/5.2.13/esri/themes/light/main.css">
 <script type="module" src="https://js.arcgis.com/5.2.13/"></script>
 <style>
 :root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#0d1c24)}
@@ -15,7 +16,12 @@ calcite-flow{height:100%;min-height:0}
 #view{position:absolute;inset:0}
 #zoom{background:var(--calcite-color-foreground-1,Canvas);position:absolute;bottom:32px;right:12px;display:grid;border:1px solid var(--calcite-color-border-2,#8886)}
 #note{position:absolute;inset:16px 16px auto;margin:0;padding:10px 14px;background:var(--calcite-color-foreground-1,Canvas);width:fit-content}
-#credit{position:absolute;right:0;bottom:0;margin:0;padding:2px 8px;font-size:13px;background:var(--calcite-color-foreground-1,Canvas)}
+.esri-view .esri-attribution{position:absolute;inset:auto 0 0;display:flex;gap:8px;padding:2px 8px;font-size:12px;line-height:18px;background:#fff;color:#151515}
+@media(prefers-color-scheme:dark){.esri-view .esri-attribution{background:#2b2b2b;color:#fff}}
+.esri-attribution::before{content:'Borders: US Census Bureau.';flex:none}
+.esri-attribution__sources{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;cursor:pointer}
+.esri-view .esri-attribution.all{display:block;max-height:100%;overflow:auto;z-index:1}.esri-attribution.all .esri-attribution__sources{white-space:normal;padding:0}.esri-attribution.all .esri-attribution__powered-by{padding:0}
+.esri-attribution__powered-by{flex:none}.esri-attribution a{color:inherit}
 #tools{padding:12px;display:grid;gap:10px;border-bottom:1px solid var(--calcite-color-border-3,#8884)}
 #kinds{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}#kinds calcite-chip{flex:none;cursor:pointer}
 #kinds calcite-chip.off{opacity:.5;text-decoration:line-through}
@@ -31,7 +37,7 @@ figure{margin:0 0 14px}figure img,figure video{display:block;width:100%;height:a
 figure img[hidden]{display:none}figcaption{padding:10px 12px;background:var(--calcite-color-foreground-3,#8882)}figcaption:empty{display:none}
 .sign{margin:0 0 14px;padding:14px 12px;background:#14130f;color:#ffb52e;border-radius:4px;font:700 17px/1.4 ui-monospace,Menlo,Consolas,monospace;text-align:center;white-space:pre-line}
 .sign+.sign{margin-top:-6px}
-@media(max-width:700px){body{grid-template:44% minmax(0,1fr)/minmax(0,1fr)}#map{grid-row:1}#side{grid-row:2;border:0;border-top:1px solid var(--calcite-color-border-2,#8886)}#tools{padding:8px 12px;gap:8px}#key{font-size:13px;left:8px;bottom:28px;padding:6px 8px}#credit{font-size:11px}}
+@media(max-width:700px){body{grid-template:44% minmax(0,1fr)/minmax(0,1fr)}#map{grid-row:1}#side{grid-row:2;border:0;border-top:1px solid var(--calcite-color-border-2,#8886)}#tools{padding:8px 12px;gap:8px}#key{font-size:13px;left:8px;bottom:28px;padding:6px 8px}}
 </style>
 </head><body>
 <div id="side"><calcite-flow id="flow">
@@ -46,7 +52,6 @@ figure img[hidden]{display:none}figcaption{padding:10px 12px;background:var(--ca
 </calcite-flow-item></calcite-flow></div>
 <div id="map" role="region" aria-label="Map of traffic cameras and message signs"><div id="view"></div>
 <div id="zoom"><calcite-action id="in" icon="plus" text="Zoom in" scale="l"></calcite-action><calcite-action id="out" icon="minus" text="Zoom out" scale="l"></calcite-action><calcite-action id="home" icon="home" text="Show the whole country" scale="l"></calcite-action></div>
-<p id="credit">Powered by Esri. Borders: US Census Bureau<span id="usgs" hidden>. Roads: USGS</span></p>
 <div id="key" aria-label="Map key"><span id="keyP"><i class="p"></i><b style="font-weight:400"></b></span><span id="keyN"><i class="n"></i><b style="font-weight:400"></b></span></div>
 <p id="note">Loading the map…</p></div>
 <script type="module">
@@ -198,7 +203,7 @@ const makeMap=async({rows,open,spot,themed,mode,moved})=>{
  const home=new Extent({xmin:-125,ymin:24,xmax:-66.5,ymax:50,spatialReference:wgs});
  const view=new MapView({container:'view',map:new EsriMap({layers:[states,shades,counties,borders,roads,ring,pins]}),spatialReference:web,extent:home,
   constraints:{minScale:150000000,maxScale:9000,rotationEnabled:false,snapToZoom:false},ui:{components:[]},popupEnabled:false,background:{color:'#bfe3ee'}});
- roads.when(()=>{$('usgs').hidden=false},()=>{}); let level=()=>'';const none={color:[0,0,0,0],width:0};
+ let level=()=>'';const none={color:[0,0,0,0],width:0};
  const paint=()=>{const d=mode();view.background={color:d?'#0d1c24':'#bfe3ee'};roads.effect=d?'brightness(65%) saturate(60%)':null;
   states.graphics.forEach(g=>g.symbol={type:'simple-fill',color:d?'#1d323c':'#fbfbf2',outline:none});
   shades.graphics.forEach(g=>{const k=level(g.attributes.name);g.visible=!!k;g.symbol={type:'simple-fill',style:k==='part'?'backward-diagonal':'solid',color:k==='part'?(d?'#7d8d95':'#8a8f92'):(d?'#58666d':'#9aa1a5'),outline:none}});
@@ -229,6 +234,7 @@ const makeMap=async({rows,open,spot,themed,mode,moved})=>{
  view.on('pointer-move',async e=>{if(e.pointerType==='mouse')$('view').style.cursor=await hit(e)?'pointer':''});
  $('in').addEventListener('click',()=>go({scale:view.scale/2}));$('out').addEventListener('click',()=>go({scale:view.scale*2}));$('home').addEventListener('click',()=>go(home));
  await view.when();
+ $('view').addEventListener('click',e=>e.target.closest('.esri-attribution__sources')?.parentElement.classList.toggle('all'));
  U.watch(()=>view.stationary&&view.extent&&[view.extent.xmin,view.extent.ymax,view.scale].join(),v=>{if(v){$('key').classList.toggle('far',view.scale<2400000);group();moved()}});
  window.__view=view;window.__groups=()=>groups; // for debugging
  return{box:()=>view.extent,fit,state(n){const g=states.graphics.find(g=>g.attributes.name===n);if(g)go(g.geometry.extent.expand(1.3))},
