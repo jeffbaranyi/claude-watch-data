@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T20:53:36Z",
+ "updated": "2026-12-30T21:53:41Z",
  "cameras": {
   "Alabama": {
    "status": "read",
-   "rows": 619,
+   "rows": 620,
    "left_out": {}
   },
   "Arkansas": {
@@ -20,7 +20,7 @@
   },
   "Colorado": {
    "status": "read",
-   "rows": 1214,
+   "rows": 1216,
    "left_out": {
     "no usable coordinates": 1
    }
@@ -39,9 +39,9 @@
   },
   "Delaware": {
    "status": "read",
-   "rows": 376,
+   "rows": 377,
    "left_out": {
-    "off": 5
+    "off": 4
    }
   },
   "Georgia": {
@@ -63,9 +63,9 @@
   },
   "Maryland": {
    "status": "read",
-   "rows": 495,
+   "rows": 496,
    "left_out": {
-    "offline": 59
+    "offline": 58
    }
   },
   "Michigan": {
@@ -153,9 +153,9 @@
   },
   "Iowa": {
    "status": "read",
-   "rows": 1062,
+   "rows": 1063,
    "left_out": {
-    "no picture or video link": 10,
+    "no picture or video link": 9,
     "picture does not exist": 162
    }
   },
@@ -185,10 +185,8 @@
   },
   "Massachusetts": {
    "status": "read",
-   "rows": 310,
-   "left_out": {
-    "the state shows a placeholder picture": 2
-   }
+   "rows": 312,
+   "left_out": {}
   },
   "Alaska": {
    "status": "none",
@@ -292,17 +290,17 @@
   },
   "Colorado": {
    "status": "read",
-   "rows": 167,
+   "rows": 169,
    "left_out": {}
   },
   "Minnesota": {
    "status": "read",
-   "rows": 140,
+   "rows": 119,
    "left_out": {}
   },
   "New York": {
    "status": "read",
-   "rows": 415,
+   "rows": 412,
    "left_out": {}
   },
   "Delaware": {
@@ -312,7 +310,7 @@
   },
   "Illinois": {
    "status": "read",
-   "rows": 154,
+   "rows": 152,
    "left_out": {}
   },
   "Maryland": {
@@ -342,7 +340,7 @@
   },
   "North Dakota": {
    "status": "read",
-   "rows": 95,
+   "rows": 94,
    "left_out": {}
   },
   "New Mexico": {
@@ -365,7 +363,7 @@
   },
   "Virginia": {
    "status": "read",
-   "rows": 341,
+   "rows": 386,
    "left_out": {}
   },
   "West Virginia": {
@@ -375,7 +373,7 @@
   },
   "Iowa": {
    "status": "read",
-   "rows": 11,
+   "rows": 37,
    "left_out": {}
   },
   "Indiana": {
