@@ -1,0 +1,29 @@
+{
+ "tables": {
+  "global_watch": {
+   "updated": "2026-12-30T20:25:40Z",
+   "rows": 172,
+   "held": false
+  },
+  "disruptive_weather": {
+   "updated": "2026-12-30T20:24:39Z",
+   "rows": 28,
+   "held": false
+  },
+  "road_closures": {
+   "updated": "2026-12-30T20:27:37Z",
+   "rows": 145,
+   "held": false
+  },
+  "traffic_cameras": {
+   "updated": "2026-12-30T20:27:44Z",
+   "rows": 33853,
+   "held": false
+  },
+  "message_signs": {
+   "updated": "2026-12-30T20:27:44Z",
+   "rows": 4790,
+   "held": false
+  }
+ }
+}

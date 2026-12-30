@@ -1,0 +1,507 @@
+{
+ "updated": "2026-12-30T20:27:44Z",
+ "cameras": {
+  "Alabama": {
+   "status": "read",
+   "rows": 622,
+   "left_out": {}
+  },
+  "Arkansas": {
+   "status": "read",
+   "rows": 557,
+   "left_out": {}
+  },
+  "California": {
+   "status": "read",
+   "rows": 3459,
+   "left_out": {
+    "out of service": 185
+   }
+  },
+  "Colorado": {
+   "status": "read",
+   "rows": 1216,
+   "left_out": {
+    "no usable coordinates": 1
+   }
+  },
+  "Minnesota": {
+   "status": "read",
+   "rows": 1967,
+   "left_out": {}
+  },
+  "New York": {
+   "status": "read",
+   "rows": 2889,
+   "left_out": {
+    "no usable coordinates": 16
+   }
+  },
+  "Delaware": {
+   "status": "read",
+   "rows": 378,
+   "left_out": {
+    "off": 3
+   }
+  },
+  "Georgia": {
+   "status": "read",
+   "rows": 3938,
+   "left_out": {}
+  },
+  "Illinois": {
+   "status": "read",
+   "rows": 3878,
+   "left_out": {}
+  },
+  "Kentucky": {
+   "status": "read",
+   "rows": 246,
+   "left_out": {
+    "offline or another state": 10
+   }
+  },
+  "Maryland": {
+   "status": "read",
+   "rows": 496,
+   "left_out": {
+    "offline": 58
+   }
+  },
+  "Michigan": {
+   "status": "read",
+   "rows": 809,
+   "left_out": {
+    "no picture link": 2
+   }
+  },
+  "Missouri": {
+   "status": "read",
+   "rows": 1039,
+   "left_out": {
+    "no usable coordinates": 42
+   }
+  },
+  "Mississippi": {
+   "status": "read",
+   "rows": 1181,
+   "left_out": {
+    "no picture link": 36
+   }
+  },
+  "Montana": {
+   "status": "read",
+   "rows": 440,
+   "left_out": {
+    "no usable coordinates": 24
+   }
+  },
+  "South Dakota": {
+   "status": "read",
+   "rows": 166,
+   "left_out": {
+    "the state shows a placeholder picture": 7
+   }
+  },
+  "North Dakota": {
+   "status": "read",
+   "rows": 814,
+   "left_out": {}
+  },
+  "New Mexico": {
+   "status": "read",
+   "rows": 183,
+   "left_out": {}
+  },
+  "Oklahoma": {
+   "status": "read",
+   "rows": 505,
+   "left_out": {}
+  },
+  "Oregon": {
+   "status": "read",
+   "rows": 1157,
+   "left_out": {
+    "no usable coordinates": 18
+   }
+  },
+  "South Carolina": {
+   "status": "read",
+   "rows": 801,
+   "left_out": {}
+  },
+  "Virginia": {
+   "status": "read",
+   "rows": 1723,
+   "left_out": {
+    "no usable coordinates": 1
+   }
+  },
+  "Washington": {
+   "status": "read",
+   "rows": 1685,
+   "left_out": {
+    "no usable coordinates": 25
+   }
+  },
+  "Utah": {
+   "status": "read",
+   "rows": 446,
+   "left_out": {
+    "no current picture": 36
+   }
+  },
+  "Iowa": {
+   "status": "read",
+   "rows": 1072,
+   "left_out": {
+    "picture does not exist": 162
+   }
+  },
+  "Indiana": {
+   "status": "read",
+   "rows": 791,
+   "left_out": {}
+  },
+  "Kansas": {
+   "status": "read",
+   "rows": 550,
+   "left_out": {
+    "the state shows a placeholder picture": 2,
+    "no usable coordinates": 52
+   }
+  },
+  "Nebraska": {
+   "status": "read",
+   "rows": 919,
+   "left_out": {
+    "picture does not exist": 184
+   }
+  },
+  "Massachusetts": {
+   "status": "read",
+   "rows": 311,
+   "left_out": {
+    "the state shows a placeholder picture": 1
+   }
+  },
+  "Alaska": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "Arizona": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "Connecticut": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "Florida": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "Idaho": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "Louisiana": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "Maine": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "New Hampshire": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "Nevada": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "North Carolina": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "Ohio": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "Pennsylvania": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "Texas": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "Vermont": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "Wisconsin": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "Tennessee": {
+   "status": "none",
+   "note": "The list needs a developer key."
+  },
+  "New Jersey": {
+   "status": "none",
+   "note": "No open camera list found."
+  },
+  "Rhode Island": {
+   "status": "none",
+   "note": "No open camera list found."
+  },
+  "Hawaii": {
+   "status": "none",
+   "note": "The public camera service was returning errors when checked."
+  },
+  "West Virginia": {
+   "status": "none",
+   "note": "Pictures play only inside the state site, with no direct link."
+  },
+  "Wyoming": {
+   "status": "none",
+   "note": "Pictures are public, but the state publishes no open coordinates for them."
+  }
+ },
+ "signs": {
+  "Alabama": {
+   "status": "read",
+   "rows": 71,
+   "left_out": {
+    "no usable coordinates": 1
+   }
+  },
+  "California": {
+   "status": "read",
+   "rows": 1030,
+   "left_out": {
+    "no usable coordinates": 5
+   }
+  },
+  "Colorado": {
+   "status": "read",
+   "rows": 167,
+   "left_out": {}
+  },
+  "Minnesota": {
+   "status": "read",
+   "rows": 140,
+   "left_out": {}
+  },
+  "New York": {
+   "status": "read",
+   "rows": 406,
+   "left_out": {}
+  },
+  "Delaware": {
+   "status": "read",
+   "rows": 27,
+   "left_out": {}
+  },
+  "Illinois": {
+   "status": "read",
+   "rows": 154,
+   "left_out": {}
+  },
+  "Maryland": {
+   "status": "read",
+   "rows": 288,
+   "left_out": {}
+  },
+  "Michigan": {
+   "status": "read",
+   "rows": 564,
+   "left_out": {}
+  },
+  "Missouri": {
+   "status": "read",
+   "rows": 289,
+   "left_out": {}
+  },
+  "Mississippi": {
+   "status": "read",
+   "rows": 76,
+   "left_out": {}
+  },
+  "Montana": {
+   "status": "read",
+   "rows": 82,
+   "left_out": {}
+  },
+  "North Dakota": {
+   "status": "read",
+   "rows": 94,
+   "left_out": {}
+  },
+  "New Mexico": {
+   "status": "read",
+   "rows": 143,
+   "left_out": {}
+  },
+  "Oklahoma": {
+   "status": "read",
+   "rows": 156,
+   "left_out": {
+    "not for the public": 5,
+    "test message": 2
+   }
+  },
+  "Utah": {
+   "status": "read",
+   "rows": 90,
+   "left_out": {}
+  },
+  "Virginia": {
+   "status": "read",
+   "rows": 329,
+   "left_out": {}
+  },
+  "West Virginia": {
+   "status": "read",
+   "rows": 81,
+   "left_out": {}
+  },
+  "Iowa": {
+   "status": "read",
+   "rows": 11,
+   "left_out": {}
+  },
+  "Indiana": {
+   "status": "read",
+   "rows": 248,
+   "left_out": {}
+  },
+  "Kansas": {
+   "status": "read",
+   "rows": 149,
+   "left_out": {}
+  },
+  "Nebraska": {
+   "status": "read",
+   "rows": 6,
+   "left_out": {}
+  },
+  "Massachusetts": {
+   "status": "read",
+   "rows": 148,
+   "left_out": {
+    "test sign": 1
+   }
+  },
+  "Alaska": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "Arizona": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "Connecticut": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "Florida": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "Georgia": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "Louisiana": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "Maine": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "New Hampshire": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "Nevada": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "North Carolina": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "Ohio": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "Oregon": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "Pennsylvania": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "Texas": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "Vermont": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "Wisconsin": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "Tennessee": {
+   "status": "none",
+   "note": "Sign messages need a developer key."
+  },
+  "Idaho": {
+   "status": "none",
+   "note": "Locations are public, but messages need a developer key."
+  },
+  "South Carolina": {
+   "status": "none",
+   "note": "Eight locations are public, but not the messages."
+  },
+  "Kentucky": {
+   "status": "none",
+   "note": "The open list stopped updating in August 2025."
+  },
+  "Arkansas": {
+   "status": "none",
+   "note": "No open sign feed found."
+  },
+  "Hawaii": {
+   "status": "none",
+   "note": "No open sign feed found."
+  },
+  "New Jersey": {
+   "status": "none",
+   "note": "No open sign feed found."
+  },
+  "Rhode Island": {
+   "status": "none",
+   "note": "No open sign feed found."
+  },
+  "South Dakota": {
+   "status": "none",
+   "note": "No open sign feed found."
+  },
+  "Washington": {
+   "status": "none",
+   "note": "No open sign feed found."
+  },
+  "Wyoming": {
+   "status": "none",
+   "note": "No open sign feed found."
+  }
+ }
+}

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Global watch map</title>
+<meta name="claude:search" content="An interactive world map of events that could disrupt operations: severe weather warnings from national weather services, disasters, volcanoes, disease outbreaks, conflict, protests, evacuations, road and airport disruptions, fires, earthquakes, cyber incidents and large gatherings. People filter by category, search by place, and tap a marker or list entry for details, coordinates, report time and the source. Shading shows countries without a national weather warning feed. A list panel sits beside a map built with the ArcGIS Maps SDK for JavaScript and Calcite. Also: watch officer dashboard, GSOC map, common operating picture.">
+<link rel="stylesheet" href="calcite/main.css">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#0d1c24);--land:light-dark(#fbfbf2,#1d323c);--quiet:light-dark(#e3e2d6,#2f464f);--gap:light-dark(#8d8877,#7d929b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;display:grid;grid-template:minmax(0,1fr)/minmax(320px,390px) minmax(0,1fr);overflow:hidden;background:var(--calcite-color-foreground-1,Canvas);color:var(--calcite-color-text-1,CanvasText);font:16px/1.45 "Avenir Next",Avenir,"Helvetica Neue",Arial,sans-serif}
+#side{height:100%;min-height:0;display:grid;border-inline-end:1px solid var(--calcite-color-border-2,#8886)}
+calcite-flow{height:100%;min-height:0}
+#map{position:relative;height:100%;background:var(--sea)}
+#view{position:absolute;inset:0}
+#zoom{background:var(--calcite-color-foreground-1,Canvas);position:absolute;bottom:32px;right:12px;display:grid;border:1px solid var(--calcite-color-border-2,#8886)}
+#note{position:absolute;inset:16px 16px auto;margin:0;padding:10px 14px;background:var(--calcite-color-foreground-1,Canvas);width:fit-content}
+#key{position:absolute;left:12px;bottom:12px;max-width:min(300px,62%);max-height:calc(100% - 24px);overflow:auto;background:var(--calcite-color-foreground-1,Canvas);border:1px solid var(--calcite-color-border-2,#8886);font-size:14px}
+#key summary{padding:8px 12px;cursor:pointer;min-height:36px}#key ul{list-style:none;margin:0;padding:0 12px 10px;display:grid;gap:8px}#key li{display:grid;grid-template-columns:26px 1fr;gap:10px;align-items:start}
+#key i{height:18px;border:1px solid #8886;margin-top:2px}.k2{background:var(--land)}.k1{background:var(--quiet)}.k0{background:repeating-linear-gradient(45deg,var(--gap) 0 2px,var(--land) 2px 6px)}
+#credit{position:absolute;right:0;bottom:0;margin:0;padding:2px 8px;font-size:13px;background:var(--calcite-color-foreground-1,Canvas)}
+#tools{padding:12px;display:grid;gap:10px;border-bottom:1px solid var(--calcite-color-border-3,#8884)}
+#kinds{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}#kinds calcite-chip{flex:none;cursor:pointer}
+#kinds calcite-chip.off{opacity:.5;text-decoration:line-through}
+.pin{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--c);margin:4px}
+.pin svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+#kinds .pin{width:20px;height:20px;margin:0}#kinds .pin svg{width:13px;height:13px}
+#detail p{margin:0 0 14px}#body{padding:16px;overflow-wrap:anywhere}#none{padding:16px;margin:0}
+@media(max-width:700px){body{grid-template:44% minmax(0,1fr)/minmax(0,1fr)}#map{grid-row:1}#side{grid-row:2;border:0;border-top:1px solid var(--calcite-color-border-2,#8886)}#tools{padding:8px 12px;gap:8px}}
+</style>
+</head><body>
+<div id="side"><calcite-flow id="flow">
+<calcite-flow-item id="main" heading="Global watch" description="Loading the latest events…" selected>
+<div id="tools">
+<calcite-notice id="stale" kind="warning" icon="exclamation-mark-triangle" scale="s"><div slot="message" id="staleText"></div></calcite-notice>
+<calcite-input-text id="q" icon="search" clearable placeholder="Search a place or event" label-text="" aria-label="Search a place or event" scale="l"></calcite-input-text>
+<div id="kinds" role="group" aria-label="Show or hide categories"></div></div>
+<p id="none" hidden></p>
+<calcite-list id="list" label="Events" selection-mode="none"></calcite-list>
+</calcite-flow-item></calcite-flow></div>
+<div id="map" role="region" aria-label="Map of events"><div id="view"></div>
+<div id="zoom"><calcite-action id="in" icon="plus" text="Zoom in" scale="l"></calcite-action><calcite-action id="out" icon="minus" text="Zoom out" scale="l"></calcite-action><calcite-action id="home" icon="home" text="Show the whole world" scale="l"></calcite-action><calcite-action id="us" text="US" label="Show the United States" text-enabled scale="l"></calcite-action></div>
+<details id="key"><summary>Weather warning coverage</summary><ul><li><i class="k2"></i><span>National warnings listed now</span></li><li><i class="k1"></i><span>Has a warning feed, but nothing is listed. Either no warnings, or the feed is down.</span></li><li><i class="k0"></i><span>No national warning feed. Warnings there can be missing.</span></li></ul></details>
+<p id="credit">Powered by Esri. Borders: Natural Earth, US Census Bureau</p>
+<p id="note">Loading the map…</p></div>
+<link rel="modulepreload" href="vendor.js">
+<script type="module">
+// watch.csv and status.json are replaced every hour; this page only reads them.
+// Calcite's icons and texts come from this page's own calcite/ folder: the host blocks fetches to other sites.
+// vendor.js holds the ArcGIS Maps SDK for JavaScript 5.2.13 and Calcite 5.2.2, bundled from Esri's npm packages.
+import{config,EsriMap,MapView,GraphicsLayer,Graphic,Extent,watch,setLocale,setAssetPath,defineCustomElements}from'./vendor.js';
+setAssetPath(new URL('calcite/',document.baseURI).href);defineCustomElements();
+const $=i=>document.getElementById(i);
+const KINDS=Object.entries({ // category in watch.csv: colour, glyph path in a 24px box
+ Tornado:['#c4161c','M4 5h16M6 9h12M9 13h7M11 17h4M13 21h1'],
+ Tropical:['#a3157a','M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6M15 12c0-5-3-8-8-8M9 12c0 5 3 8 8 8'],
+ Protest:['#b3246b','M5 21V4h13l-3 4 3 4H5'],
+ Security:['#7a1f2b','M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z'],
+ Evacuation:['#c4161c','M4 12h15M13 6l6 6-6 6'],
+ 'Fire and hazmat':['#c2500a','M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 3-5 0 2 1 3 2 3 1-3 0-6 1-9z'],
+ Wildfire:['#c2500a','M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-2 1-4 3-5 0 2 1 3 2 3 1-3 0-6 1-9z'],
+ 'Air travel':['#5b3fa8','M12 3v18M12 9l9 5M12 9l-9 5M12 18l4 3M12 18l-4 3'],
+ Roads:['#444f57','M7 21L10 3M17 21L14 3M12 5v2M12 11v2M12 17v2'],
+ Power:['#8a6100','M13 3L6 13h6l-1 8 7-11h-6z'],
+ Cyber:['#3b4a9c','M4 5h16v11H4zM9 20h6M12 16v4'],
+ Crowds:['#8b3a8f','M8 5a3 3 0 1 0 0 6 3 3 0 0 0 0-6M3 20c0-4 2-6 5-6s5 2 5 6M16 7a2 2 0 1 0 0 4M16 14c3 0 5 2 5 6'],
+ Labor:['#7a5a00','M12 4v10M12 19v1'],Health:['#0b766e','M12 5v14M5 12h14'],Infrastructure:['#444f57','M4 20V9l8-5 8 5v11zM10 20v-6h4v6'],
+ Earthquake:['#6b4a2b','M3 12h4l2-7 4 14 3-9 2 2h3'],
+ '911 dispatch':['#c4161c','M12 4v10M12 19v1'],
+ Winter:['#1f5fbf','M12 3v18M4.2 7.5l15.6 9M19.8 7.5l-15.6 9'],
+ Cold:['#4b3fa8','M12 3v18M7 16l5 5 5-5'],
+ Heat:['#c2500a','M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8M12 2v2M12 20v2M2 12h2M20 12h2'],
+ Flood:['#0b766e','M3 9c3-3 6 3 9 0s6 3 9 0M3 16c3-3 6 3 9 0s6 3 9 0'],
+ Wind:['#6b4a2b','M3 9h11a3 3 0 1 0-3-3M3 14h15a3 3 0 1 1-3 3'],
+ Volcano:['#8f1d14','M3 20L9 9h6l6 11zM12 6V3M8 5l1 1M16 5l-1 1'],
+ Tsunami:['#0b4f9c','M3 18c3 0 4-3 4-6 0-5 4-8 9-7-3 1-4 4-2 6 2 3 5 1 7 0M3 21h18'],
+ Landslide:['#6b4a2b','M4 5l16 14H4zM15 6h2M18 10h2'],
+ Drought:['#8a6100','M3 8h18M8 8l2 5-3 7M16 8l-2 4 3 4-1 4M10 13l4-1'],
+ Coastal:['#0b5f8a','M3 17c3-3 6 3 9 0s6 3 9 0M12 13V4M12 4l5 6h-5'],
+ Fog:['#5a6670','M4 7h16M6 12h12M4 17h16'],
+ Conflict:['#7a1f2b','M12 5a7 7 0 1 0 0 14 7 7 0 0 0 0-14M12 2v6M12 16v6M2 12h6M16 12h6'],
+ Humanitarian:['#0b766e','M12 20C5 15 3 12 3 9a4 4 0 0 1 9-2 4 4 0 0 1 9 2c0 3-2 6-9 11z'],
+ Storm:['#444f57','M12 4v10M12 19v1']}).map(([k,v])=>[k,null,...v]);
+const el=(t,p={},...kids)=>{const e=document.createElement(t);for(const[k,v]of Object.entries(p))k in e&&!k.includes('-')?e[k]=v:e.setAttribute(k,v);e.append(...kids);return e};
+const pin=k=>{const t=document.createElement('template');t.innerHTML=`<span class="pin" style="--c:${k[2]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${k[3]}"/></svg></span>`;return t.content.firstChild};
+const fmt=d=>d.toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
+const csv=t=>{const out=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];
+ if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+ else if(c==='"')q=true;else if(c===','){r.push(f);f=''}else if(c==='\n'){r.push(f);out.push(r);r=[];f=''}else if(c!=='\r')f+=c}
+ if(f||r.length){r.push(f);out.push(r)}return out.slice(1)};
+const load=async(u,k)=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw Error(u);return r[k]()};
+const row=([d,url,la,lo,cat,pri,title,place,details,starts,ends,asof],id)=>{const D=x=>x?new Date(x):null,a=D(starts),e=D(ends);
+ const time=[a&&a>new Date()?`Starts ${fmt(a)}`:'',e?`Until ${fmt(e)}`:'',asof?`Reported ${asof.length>10?'as of '+fmt(D(asof)):new Date(asof+'T12:00').toLocaleDateString('en-US',{month:'short',day:'numeric'})}`:''].filter(Boolean).join('. ');
+ return{id,d,end:e,time,high:pri==='High',kind:KINDS.find(k=>k[0]===cat)||KINDS.at(-1),url:/^https:\/\//.test(url)?url:'',lat:+la,lon:+lo,title,office:place,areas:details}};
+const over=r=>r.end&&r.end<new Date();
+
+const start=async s0=>{
+ const s={off:[],q:'',sel:null,view:null,...s0};
+ window.claude?.hot?.snapshot?.(()=>s);
+ const mode=()=>{const d=matchMedia('(prefers-color-scheme:dark)').matches,t=document.documentElement.dataset.theme,dark=t?t==='dark':d;document.body.classList.toggle('calcite-mode-dark',dark);return dark};
+ mode();
+ const themed=[mode];const retheme=()=>themed.forEach(f=>f());
+ new MutationObserver(retheme).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+ matchMedia('(prefers-color-scheme:dark)').addEventListener('change',retheme);
+ let rows,st,map=null;
+ try{[rows,st]=await Promise.all([load('watch.csv','text').then(t=>csv(t).filter(r=>r.length===12).map(row).filter(r=>isFinite(r.lat)&&isFinite(r.lon))),load('status.json','json')])}
+ catch{$('main').setAttribute('description','The latest events could not be loaded. Reload the page to try again.');return}
+ const up=new Date(st.updated),age=()=>{const h=(Date.now()-up)/36e5;const out=[...(st.unavailable||[]),...(st.unplaced?[`${st.unplaced} foreign weather warnings with no usable location`]:[])];$('stale').toggleAttribute('open',h>=2||out.length>0);$('staleText').textContent=h>=2?`This data is ${Math.floor(h)} hours old. Check the original sources.`:`Missing from this update: ${out.join(', ')}.`};
+ age();setInterval(age,6e4);
+ const shown=()=>rows.filter(r=>!s.off.includes(r.kind[0])&&r.d.toLowerCase().includes(s.q.trim().toLowerCase()));
+ const close=()=>{$('detail')?.remove();$('main').selected=true;s.sel=null;map?.select(null)};
+ const open=(r,go)=>{$('detail')?.remove();s.sel=r.d;
+  const body=el('div',{id:'body'},el('p',{},r.areas||r.d));
+  if(r.high)body.prepend(el('p',{},el('strong',{},'High priority')));if(r.time)body.append(el('p',{},r.time));
+  if(over(r))body.append(el('p',{},'This end time has passed since the last update.'));
+  body.append(el('p',{},`${r.lat.toFixed(4)}, ${r.lon.toFixed(4)}`,el('br'),'Approximate point: a spot inside the warned area, or the town, airport or site named by the source.'));
+  if(r.url)body.append(el('calcite-button',{href:r.url,target:'_blank',rel:'noopener','icon-end':'launch',scale:'l'},'Open the source'));
+  const f=el('calcite-flow-item',{id:'detail',heading:r.title,description:r.office},body);
+  f.addEventListener('calciteFlowItemBack',e=>{e.preventDefault();close()});
+  $('main').selected=false;f.selected=true;$('flow').append(f);map?.select(r,go)};
+ const item=r=>{const p=pin(r.kind);p.slot='content-start';
+  const i=el('calcite-list-item',{label:r.title,description:[r.high?'High priority':'',r.office,r.areas,r.time,over(r)?'End time has passed.':''].filter(Boolean).join(' · '),value:String(r.id)},p);
+  i.addEventListener('calciteListItemSelect',()=>open(r,true));return i};
+ const panel=(heading,description,...kids)=>{$('detail')?.remove();s.sel=null;map?.select(null);
+  const f=el('calcite-flow-item',{id:'detail',heading,description},...kids);f.addEventListener('calciteFlowItemBack',e=>{e.preventDefault();close()});
+  $('main').selected=false;f.selected=true;$('flow').append(f)};
+ const group=v=>panel(`${v.length} events here`,'',el('calcite-list',{label:'Events here','selection-mode':'none'},...v.map(item)));
+ const land=(name,c)=>panel(name,'Weather warning coverage',el('div',{id:'body'},el('p',{},['No national weather warning feed is available for this area, so warnings there can be missing. Earthquakes, disaster alerts, outbreaks and confirmed news events are still tracked.','The national weather service shares its warnings, but none are listed right now. That can mean there are no warnings, or that the feed has stopped.','The national weather service has warnings listed now. Outside the United States the map shows only the severe and extreme ones.'][c]),el('p',{},`Checked ${fmt(up)}. Protests and other incidents come from news checks and are never complete for any country.`)));
+ const draw=()=>{const v=shown();map?.show(v);
+  $('main').setAttribute('description',`${v.length===rows.length?rows.length:`${v.length} of ${rows.length}`} events. Updated ${fmt(up)}.`);
+  $('none').hidden=v.length>0;$('none').textContent=rows.length?'Nothing matches. Clear the search or turn a category back on.':'No disruptive events are listed right now.';
+  $('list').replaceChildren(...v.map(item))};
+ $('kinds').replaceChildren(...KINDS.filter(k=>rows.some(r=>r.kind===k)).map(k=>{const p=pin(k);p.slot='image';
+  const n=rows.filter(r=>r.kind===k).length,c=el('calcite-chip',{value:k[0],label:`${k[0]}, ${n}`,scale:'l',role:'button',tabindex:'0'},p,`${k[0]} ${n}`);
+  const show=()=>{const off=s.off.includes(k[0]);c.classList.toggle('off',off);c.setAttribute('aria-pressed',!off)};show();
+  const flip=()=>{s.off=s.off.includes(k[0])?s.off.filter(x=>x!==k[0]):[...s.off,k[0]];show();draw()};
+  c.addEventListener('click',flip);c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}});return c}));
+ $('q').setAttribute('value',s.q);$('q').addEventListener('calciteInputTextInput',e=>{s.q=e.target.value;draw()});
+ draw();
+ const was=rows.find(r=>r.d===s.sel);if(was)open(was,false);
+ try{map=await makeMap(s,rows,open,themed,mode,group,land);map.show(shown());if(s.sel)map.select(rows.find(r=>r.d===s.sel),false);$('note').remove()}
+ catch(e){console.error(e);$('note').textContent='The map could not load in this browser. The list still works.'}
+};
+
+const makeMap=async(s,rows,open,themed,mode,group,land)=>{
+ config.assetsPath=new URL('assets',document.baseURI).href;setLocale('en');
+ const wgs={wkid:4326};
+ const world=new GraphicsLayer(),states=new GraphicsLayer(),borders=new GraphicsLayer(),counties=new GraphicsLayer({minScale:7000000}),ring=new GraphicsLayer(),pins=new GraphicsLayer();
+ const box=(xmin,ymin,xmax,ymax)=>new Extent({xmin,ymin,xmax,ymax,spatialReference:wgs}),home=box(-165,-50,179,72),us=box(-125,24,-66.5,50);
+ const view=new MapView({container:'view',map:new EsriMap({layers:[world,states,counties,borders,ring,pins]}),spatialReference:{wkid:102100},
+  ...(s.view?{center:s.view.c,scale:s.view.s}:{extent:home}),constraints:{minScale:420000000,maxScale:300000,rotationEnabled:false},
+  ui:{components:[]},popupEnabled:false,background:{color:'#bfe3ee'}});
+ const paint=()=>{const d=mode();view.background={color:d?'#0d1c24':'#bfe3ee'};
+  const fill={type:'simple-fill',color:d?'#1d323c':'#fbfbf2',outline:{color:[0,0,0,0],width:0}};
+  const edge={color:d?'#56707c':'#b58a63',width:.6},look=[{type:'simple-fill',style:'backward-diagonal',color:d?'#7d929b':'#8d8877',outline:edge},{type:'simple-fill',color:d?'#2f464f':'#e3e2d6',outline:edge},{type:'simple-fill',color:d?'#1d323c':'#fbfbf2',outline:edge}];
+  world.graphics.forEach(g=>g.symbol=g.attributes.base?{...look[2],outline:{color:[0,0,0,0],width:0}}:look[g.attributes.cover]);
+  states.graphics.forEach(g=>g.symbol=fill);borders.graphics.forEach(g=>g.symbol={type:'simple-line',color:d?'#56707c':'#b58a63',width:.8});counties.graphics.forEach(g=>g.symbol={type:'simple-line',color:d?'#2b444f':'#e2d5c4',width:.5})};
+ themed.push(paint);
+ const home50=new Set(['US','PR','GU','VI','AS','MP']); // drawn from the more detailed states file
+ Promise.all([load('countries.json','json'),load('coverage.json','json').catch(()=>null)]).then(([t,c])=>{for(const x of t){if(home50.has(x.cc))continue;
+  const cover=c?c.countries[x.cc]??0:2,geometry={type:'polygon',rings:x.rings,spatialReference:wgs},attributes={land:x.name,cover};
+  if(!cover)world.add(new Graphic({geometry,attributes:{...attributes,base:true}}));world.add(new Graphic({geometry,attributes}))}
+  if(!c)$('key').remove();paint()}).catch(()=>{});
+ load('states.json','json').then(t=>{states.addMany(t.map(s=>new Graphic({geometry:{type:'polygon',rings:s.rings,spatialReference:wgs}})));borders.addMany(t.map(s=>new Graphic({geometry:{type:'polyline',paths:s.rings,spatialReference:wgs}})));paint()}).catch(()=>{});
+ let asked=false;watch(()=>view.scale,c=>{if(asked||!c||c>7000000)return;asked=true;
+  load('counties.json','json').then(t=>{counties.add(new Graphic({geometry:{type:'polyline',paths:t,spatialReference:wgs}}));paint()}).catch(()=>{asked=false})},{initial:true});
+ const at=r=>({type:'point',longitude:r.lon,latitude:r.lat});
+ for(const r of rows){const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 28 28"><circle cx="14" cy="14" r="13" fill="${r.kind[2]}" stroke="#fff" stroke-width="2"/><path transform="translate(5.6 5.6) scale(.7)" d="${r.kind[3]}" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  r.g=new Graphic({geometry:at(r),attributes:{ids:[r.id]},symbol:{type:'picture-marker',url:'data:image/svg+xml;base64,'+btoa(svg),width:'21px',height:'21px'}});r.g.symbol.width=r.g.symbol.height=20}
+ // Markers closer than about a marker's width are drawn as one count, so nothing hides behind another marker.
+ const M=Math.PI/180,X=r=>r.lon*111319.49,Y=r=>Math.log(Math.tan((90+r.lat)*M/2))*6378137;let list=[],drawn=0;
+ const place=()=>{const res=view.resolution;if(!res)return;drawn=res;const gs=[];
+  for(const r of list){const x=X(r)/res,y=Y(r)/res,g=gs.find(g=>Math.hypot(g.x-x,g.y-y)<29);g?g.v.push(r):gs.push({x,y,v:[r]})}
+  pins.removeAll();for(const{v}of gs){if(v.length===1){pins.add(v[0].g);continue}
+   const n=String(v.length),hi=v.some(r=>r.high),svg=`<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14.5" fill="${hi?'#8f1d14':'#2c3e48'}" stroke="#fff" stroke-width="2"/><text x="16" y="21" font-family="Arial,sans-serif" font-size="${n.length>2?12:14}" font-weight="700" fill="#fff" text-anchor="middle">${n}</text></svg>`;
+   pins.add(new Graphic({geometry:at(v[0]),attributes:{ids:v.map(r=>r.id)},symbol:{type:'picture-marker',url:'data:image/svg+xml;base64,'+btoa(svg),width:'24px',height:'24px'}}))}};
+ watch(()=>view.stationary&&view.resolution,v=>{if(v&&Math.abs(v/drawn-1)>.02)place()});
+ view.on('click',async e=>{const h=(await view.hitTest(e,{include:[pins,world,states]})).results.map(x=>x.graphic),g=h.find(g=>g.layer===pins);
+  if(!g){const c=h.find(g=>g.attributes?.land);if(c)land(c.attributes.land,c.attributes.cover);else if(h.length)land('United States',2);return}
+  const v=g.attributes.ids.map(i=>rows.find(r=>r.id===i));if(v.length===1)return open(v[0],false);
+  group(v);const xs=v.map(r=>r.lon),ys=v.map(r=>r.lat),b=box(Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys));
+  if(b.width>.05||b.height>.05)go(b.expand(1.5))});
+ view.on('pointer-move',async e=>{if(e.pointerType!=='mouse')return;const h=await view.hitTest(e,{include:pins});$('view').style.cursor=h.results.length?'pointer':''});
+ const calm=()=>({animate:!matchMedia('(prefers-reduced-motion:reduce)').matches});
+ const go=(t)=>view.goTo(t,calm()).catch(()=>{});
+ $('in').addEventListener('click',()=>go({scale:view.scale/2}));$('out').addEventListener('click',()=>go({scale:view.scale*2}));$('home').addEventListener('click',()=>go(home));$('us').addEventListener('click',()=>go(us));
+ await view.when();
+ watch(()=>view.stationary&&[view.center?.longitude,view.center?.latitude,view.scale],v=>{if(v&&v[2])s.view={c:[v[0],v[1]],s:v[2]}});
+ window.__view=view; // for debugging
+ return{show(v){list=v;place()},
+  select(r,move){ring.removeAll();if(!r)return;ring.add(new Graphic({geometry:at(r),symbol:{type:'simple-marker',size:32,color:[0,0,0,0],outline:{color:'#d6127e',width:4}}}));
+   if(move)go({center:[r.lon,r.lat],scale:Math.min(view.scale,6000000)})}}};
+const hot=window.claude?.hot;hot?.ready?hot.ready(start):start(hot?.data??{});
+</script></body></html>
