@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T08:00:53Z",
+ "updated": "2026-12-31T08:53:42Z",
  "cameras": {
   "Alabama": {
    "status": "read",
-   "rows": 618,
+   "rows": 619,
    "left_out": {}
   },
   "Arkansas": {
@@ -20,7 +20,7 @@
   },
   "Colorado": {
    "status": "read",
-   "rows": 1215,
+   "rows": 1213,
    "left_out": {
     "no usable coordinates": 1
    }
@@ -39,9 +39,9 @@
   },
   "Delaware": {
    "status": "read",
-   "rows": 377,
+   "rows": 376,
    "left_out": {
-    "off": 4
+    "off": 5
    }
   },
   "Georgia": {
@@ -115,7 +115,7 @@
   },
   "Oklahoma": {
    "status": "read",
-   "rows": 505,
+   "rows": 506,
    "left_out": {}
   },
   "Oregon": {
@@ -127,7 +127,7 @@
   },
   "South Carolina": {
    "status": "read",
-   "rows": 802,
+   "rows": 801,
    "left_out": {}
   },
   "Virginia": {
@@ -161,32 +161,34 @@
   },
   "Indiana": {
    "status": "read",
-   "rows": 742,
+   "rows": 784,
    "left_out": {
-    "no picture or video link": 49
+    "no picture or video link": 7
    }
   },
   "Kansas": {
    "status": "read",
-   "rows": 536,
+   "rows": 535,
    "left_out": {
     "no picture or video link": 14,
-    "the state shows a placeholder picture": 2,
+    "the state shows a placeholder picture": 3,
     "no usable coordinates": 52
    }
   },
   "Nebraska": {
    "status": "read",
-   "rows": 910,
+   "rows": 913,
    "left_out": {
-    "no picture or video link": 7,
-    "picture does not exist": 186
+    "no picture or video link": 5,
+    "picture does not exist": 185
    }
   },
   "Massachusetts": {
    "status": "read",
-   "rows": 312,
-   "left_out": {}
+   "rows": 311,
+   "left_out": {
+    "the state shows a placeholder picture": 1
+   }
   },
   "Alaska": {
    "status": "none",
@@ -290,7 +292,7 @@
   },
   "Colorado": {
    "status": "read",
-   "rows": 158,
+   "rows": 156,
    "left_out": {}
   },
   "Minnesota": {
@@ -300,7 +302,7 @@
   },
   "New York": {
    "status": "read",
-   "rows": 379,
+   "rows": 378,
    "left_out": {}
   },
   "Delaware": {
@@ -310,7 +312,7 @@
   },
   "Illinois": {
    "status": "read",
-   "rows": 151,
+   "rows": 153,
    "left_out": {}
   },
   "Maryland": {
@@ -335,7 +337,7 @@
   },
   "Montana": {
    "status": "read",
-   "rows": 82,
+   "rows": 83,
    "left_out": {}
   },
   "North Dakota": {

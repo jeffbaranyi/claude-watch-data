@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T08:01:48Z",
- "rows": 109,
+ "updated": "2026-12-31T08:53:35Z",
+ "rows": 108,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 174,
+   "records_read": 172,
    "left_out": {
     "long-term": 1
    },
@@ -21,7 +21,7 @@
    "status": "partial",
    "note": "Planned road work only. The state publishes no open feed of weather, flood or crash closures, so those are missing here.",
    "closures": 0,
-   "records_read": 2741,
+   "records_read": 2739,
    "left_out": {
     "long-term": 71,
     "future": 21
@@ -42,7 +42,7 @@
    "status": "full",
    "note": "",
    "closures": 22,
-   "records_read": 5184,
+   "records_read": 5196,
    "left_out": {
     "long-term": 4
    },
@@ -52,7 +52,7 @@
    "status": "full",
    "note": "",
    "closures": 9,
-   "records_read": 276,
+   "records_read": 275,
    "left_out": {
     "future": 1,
     "long-term": 2
@@ -62,7 +62,7 @@
   "Connecticut": {
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every Connecticut closure.",
-   "closures": 1,
+   "closures": 0,
    "records_read": 116,
    "left_out": {
     "long-term": 9,
@@ -92,10 +92,11 @@
    "status": "full",
    "note": "",
    "closures": 5,
-   "records_read": 55,
+   "records_read": 53,
    "left_out": {
     "long-term": 17,
-    "future": 5
+    "future": 5,
+    "ended": 1
    },
    "unplaced": []
   },
@@ -134,7 +135,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 349,
+   "records_read": 350,
    "left_out": {
     "long-term": 19
    },
@@ -156,7 +157,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 112,
+   "records_read": 111,
    "left_out": {
     "long-term": 14,
     "future": 2
@@ -197,7 +198,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 90,
+   "records_read": 85,
    "left_out": {
     "long-term": 2
    },
@@ -217,7 +218,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 104,
+   "records_read": 103,
    "left_out": {
     "long-term": 17,
     "future": 3
@@ -228,7 +229,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 589,
+   "records_read": 613,
    "left_out": {
     "long-term": 5
    },
@@ -259,7 +260,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 32,
+   "records_read": 33,
    "left_out": {
     "long-term": 3
    },
@@ -320,7 +321,7 @@
    "status": "full",
    "note": "",
    "closures": 4,
-   "records_read": 1072,
+   "records_read": 1069,
    "left_out": {
     "long-term": 20,
     "future": 13,
@@ -395,7 +396,7 @@
    "status": "full",
    "note": "",
    "closures": 4,
-   "records_read": 68,
+   "records_read": 69,
    "left_out": {
     "long-term": 16,
     "ended": 1
@@ -426,7 +427,7 @@
    "status": "full",
    "note": "",
    "closures": 25,
-   "records_read": 139,
+   "records_read": 135,
    "left_out": {
     "long-term": 21
    },
@@ -436,7 +437,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 85,
+   "records_read": 83,
    "left_out": {
     "long-term": 2
    },
@@ -467,7 +468,7 @@
    "status": "full",
    "note": "",
    "closures": 9,
-   "records_read": 129,
+   "records_read": 142,
    "left_out": {},
    "unplaced": []
   }

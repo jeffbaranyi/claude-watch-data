@@ -42,7 +42,7 @@
   "as_of": ""
  },
  {
-  "description": "Flash Flood Warning from NWS San Francisco CA: Monterey, CA. In effect now, until 2026-12-30 23:45 (UTC-08:00).",
+  "description": "Flash Flood Warning from NWS San Francisco CA: Monterey, CA. In effect now, until 2026-12-31 09:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.2529&lon=-121.7054",
   "latitude": 36.2529,
   "longitude": -121.7054,
@@ -52,7 +52,7 @@
   "place": "NWS San Francisco CA",
   "details": "Monterey, CA",
   "starts": "",
-  "ends": "2026-12-31T07:45:00Z",
+  "ends": "2026-12-31T17:00:00Z",
   "as_of": ""
  },
  {
@@ -168,18 +168,18 @@
   "as_of": "2026-12-30T13:00:00Z"
  },
  {
-  "description": "Evacuation warning for a burn scar area, Altadena, CA. The warning covers areas near the Eaton Fire burn scar because of possible debris flows. It runs from 6 p.m. Wednesday to 8 a.m. on January 2. As of 2026-12-30 15:50 UTC.",
-  "url": "https://foxweather.com/weather-news/atmospheric-river-bombards-california-dangerous-flash-flooding-blizzard-conditions",
+  "description": "Evacuation warning for a burn scar area, Altadena, CA. The warning covers foothill zones near the Eaton Fire burn scar, not all of Altadena, from 6 p.m. Wednesday. The debris-flow forecast and orders for especially vulnerable properties run through 8 a.m. on January 2. As of 2026-12-29 21:14 UTC.",
+  "url": "https://pasadenanow.com/main/sheriffs-department-announces-eaton-fire-area-evacuation-warning-for-altadena-foothills-starting-wednesday-at-6-p-m",
   "latitude": 34.1897,
   "longitude": -118.1312,
   "category": "Evacuation",
   "priority": "High",
   "title": "Evacuation warning for a burn scar area",
   "place": "Altadena, CA",
-  "details": "The warning covers areas near the Eaton Fire burn scar because of possible debris flows. It runs from 6 p.m. Wednesday to 8 a.m. on January 2.",
+  "details": "The warning covers foothill zones near the Eaton Fire burn scar, not all of Altadena, from 6 p.m. Wednesday. The debris-flow forecast and orders for especially vulnerable properties run through 8 a.m. on January 2.",
   "starts": "2026-12-31T02:00:00Z",
   "ends": "",
-  "as_of": "2026-12-30T15:50:00Z"
+  "as_of": "2026-12-29T21:14:00Z"
  },
  {
   "description": "State of emergency over cyberattacks, Wyoming (statewide, shown at Cheyenne). The governor declared an emergency on December 28. The state said Wednesday evening that containment is complete and services are returning in phases. The Governor’s Office website, some health services and several Secretary of State systems were still affected. As of 2026-12-31 00:45 UTC.",
@@ -434,22 +434,22 @@
   "as_of": "2026-12-31T05:46:00Z"
  },
  {
-  "description": "Drone strike on a hotel, Gedaref, Sudan. Al Jazeera said a drone hit a hotel in Gedaref and killed one of its camera operators. The report did not say who was responsible. As of 2026-12-31.",
-  "url": "https://www.arabnews.com/media/al-jazeera-says-cameraman-al-tayeb-hassan-killed-in-sudan-hotel-strike-3018362",
+  "description": "Drone strike on a hotel, Gedaref, Sudan. Three people were killed, including an Al Jazeera camera operator, and 18 injured at the Al Rabwa Hotel. The Sudan Doctors Network blamed the paramilitary Rapid Support Forces. As of 2026-12-31.",
+  "url": "https://www.radiotamazuj.org/en/news/article/al-jazeera-cameraman-among-three-killed-in-rsf-drone-strike-in-gedaref",
   "latitude": 14.0349,
   "longitude": 35.3834,
   "category": "Conflict",
   "priority": "High",
   "title": "Drone strike on a hotel",
   "place": "Gedaref, Sudan",
-  "details": "Al Jazeera said a drone hit a hotel in Gedaref and killed one of its camera operators. The report did not say who was responsible.",
+  "details": "Three people were killed, including an Al Jazeera camera operator, and 18 injured at the Al Rabwa Hotel. The Sudan Doctors Network blamed the paramilitary Rapid Support Forces.",
   "starts": "",
   "ends": "",
   "as_of": "2026-12-31"
  },
  {
-  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2026-12-30 20:48 UTC.",
-  "url": "https://morganhilltimes.com/evacuation-order-issued-for-uvas-road-campgrounds/",
+  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2026-12-31 07:30 UTC.",
+  "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 37.1305,
   "longitude": -121.6544,
   "category": "Evacuation",
@@ -459,10 +459,10 @@
   "details": "Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T20:48:00Z"
+  "as_of": "2026-12-31T07:30:00Z"
  },
  {
-  "description": "Oil storage fire and evacuation, Kurten, Brazos County, TX (shown at Bryan). Explosions on Wednesday set 10 to 12 crude oil tanks on fire. Late Wednesday officials said the fire was contained, with some still burning on site. The City of Kurten remained under evacuation. Highway 21 has reopened. Three minor injuries were reported. The marker is Bryan, southwest of the site. As of 2026-12-31 05:28 UTC.",
+  "description": "Oil storage fire and evacuation, Kurten, Brazos County, TX (shown at Bryan). Explosions on Wednesday set 10 to 12 crude oil tanks on fire. Late Wednesday officials said those tanks were out, with some fire remaining on site. The City of Kurten remained under evacuation. Highway 21 has reopened. Three minor injuries were reported. The marker is Bryan, southwest of the site. As of 2026-12-31 05:28 UTC.",
   "url": "https://fox4news.com/news/brazos-county-fire-evacuation-orders-issued-due-hazardous-materials-fire",
   "latitude": 30.6744,
   "longitude": -96.37,
@@ -470,7 +470,7 @@
   "priority": "High",
   "title": "Oil storage fire and evacuation",
   "place": "Kurten, Brazos County, TX (shown at Bryan)",
-  "details": "Explosions on Wednesday set 10 to 12 crude oil tanks on fire. Late Wednesday officials said the fire was contained, with some still burning on site. The City of Kurten remained under evacuation. Highway 21 has reopened. Three minor injuries were reported. The marker is Bryan, southwest of the site.",
+  "details": "Explosions on Wednesday set 10 to 12 crude oil tanks on fire. Late Wednesday officials said those tanks were out, with some fire remaining on site. The City of Kurten remained under evacuation. Highway 21 has reopened. Three minor injuries were reported. The marker is Bryan, southwest of the site.",
   "starts": "",
   "ends": "",
   "as_of": "2026-12-31T05:28:00Z"
@@ -504,18 +504,46 @@
   "as_of": "2026-12-30T22:09:00Z"
  },
  {
-  "description": "Tankers on fire, reported by Iran, Strait of Hormuz (shown at Khasab, Oman). Iranian forces said six oil tankers caught fire in and near the strait within 24 hours. No independent confirmation of that count was found. UK Maritime Trade Operations separately reported a tanker hit by a projectile there, with the crew safe. As of 2026-12-30 16:22 UTC.",
-  "url": "https://www.thehawk.in/news/world/middle-east/iran-says-six-violating-oil-tankers-ablaze-in-hormuz-strait",
+  "description": "Ships on fire, reported by Iran, Strait of Hormuz (shown at Khasab, Oman). Iran’s army said 13 ships hit naval mines east of the strait over two nights, and seven of them caught fire late Wednesday into Thursday. The report has not been independently verified. Experts cited in it believe Iran is attacking ships with drones and missiles. As of 2026-12-31 08:12 UTC.",
+  "url": "https://arabnews.pk/middle-east/iran-says-13-ships-hit-mines-near-hormuz-over-past-two-nights-3011559",
   "latitude": 26.1799,
   "longitude": 56.2477,
   "category": "Conflict",
   "priority": "High",
-  "title": "Tankers on fire, reported by Iran",
+  "title": "Ships on fire, reported by Iran",
   "place": "Strait of Hormuz (shown at Khasab, Oman)",
-  "details": "Iranian forces said six oil tankers caught fire in and near the strait within 24 hours. No independent confirmation of that count was found. UK Maritime Trade Operations separately reported a tanker hit by a projectile there, with the crew safe.",
+  "details": "Iran’s army said 13 ships hit naval mines east of the strait over two nights, and seven of them caught fire late Wednesday into Thursday. The report has not been independently verified. Experts cited in it believe Iran is attacking ships with drones and missiles.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T16:22:00Z"
+  "as_of": "2026-12-31T08:12:00Z"
+ },
+ {
+  "description": "Missile strike on a neighborhood, Taiz, Yemen. The Taiz governorate said a missile killed at least one person and wounded 52 on Wednesday, and blamed the Houthis, who have not claimed it. As of 2026-12-30 21:55 UTC.",
+  "url": "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-dozens-wounded-houthi-missile-attack-taiz-local",
+  "latitude": 13.5795,
+  "longitude": 44.0209,
+  "category": "Conflict",
+  "priority": "High",
+  "title": "Missile strike on a neighborhood",
+  "place": "Taiz, Yemen",
+  "details": "The Taiz governorate said a missile killed at least one person and wounded 52 on Wednesday, and blamed the Houthis, who have not claimed it.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-30T21:55:00Z"
+ },
+ {
+  "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2026-12-31 07:30 UTC.",
+  "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
+  "latitude": 35.18,
+  "longitude": -120.7318,
+  "category": "Evacuation",
+  "priority": "High",
+  "title": "Evacuation order for flooding",
+  "place": "Avila Beach, CA",
+  "details": "San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-31T07:30:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2026-12-31 05:50 UTC.",
@@ -658,7 +686,7 @@
   "as_of": "2026-12-18T19:31:57Z"
  },
  {
-  "description": "Flood Warning from NWS Tallahassee FL: Jackson, FL; Gadsden, FL; Leon, FL; Jefferson, FL; and 12 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Tallahassee FL: Jackson, FL; Jefferson, FL; Madison, FL; Taylor, FL; and 10 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-83.8589",
   "latitude": 30.2835,
   "longitude": -83.8589,
@@ -666,21 +694,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Tallahassee FL",
-  "details": "Jackson, FL; Gadsden, FL; Leon, FL; Jefferson, FL; and 12 more areas",
-  "starts": "",
-  "ends": "",
-  "as_of": ""
- },
- {
-  "description": "Flood Warning from NWS Jacksonville FL: Appling, GA; Tattnall, GA; Toombs, GA; Wayne, GA; and 11 more areas. In effect now in some areas, later in others, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=30.4521&lon=-82.0355",
-  "latitude": 30.4521,
-  "longitude": -82.0355,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Jacksonville FL",
-  "details": "Appling, GA; Tattnall, GA; Toombs, GA; Wayne, GA; and 11 more areas",
+  "details": "Jackson, FL; Jefferson, FL; Madison, FL; Taylor, FL; and 10 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -728,7 +742,21 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Antelope Valley; Northern Ventura County Mountains; Eastern San Gabriel Mountains; Santa Susana Mountains; and 4 more areas. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
+  "description": "Flood Warning from NWS Jacksonville FL: Pierce, GA; Ware, GA; Brantley, GA; Columbia, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=30.4521&lon=-82.0355",
+  "latitude": 30.4521,
+  "longitude": -82.0355,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood Warning",
+  "place": "NWS Jacksonville FL",
+  "details": "Pierce, GA; Ware, GA; Brantley, GA; Columbia, FL; and 7 more areas",
+  "starts": "",
+  "ends": "",
+  "as_of": ""
+ },
+ {
+  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains; Antelope Valley; Santa Susana Mountains; and 4 more areas. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.4617&lon=-118.2964",
   "latitude": 34.4617,
   "longitude": -118.2964,
@@ -736,7 +764,7 @@
   "priority": "Medium",
   "title": "High Wind Warning",
   "place": "NWS Los Angeles/Oxnard CA",
-  "details": "Antelope Valley; Northern Ventura County Mountains; Eastern San Gabriel Mountains; Santa Susana Mountains; and 4 more areas",
+  "details": "Northern Ventura County Mountains; Eastern San Gabriel Mountains; Antelope Valley; Santa Susana Mountains; and 4 more areas",
   "starts": "",
   "ends": "2027-01-01T00:00:00Z",
   "as_of": ""
@@ -756,7 +784,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains East; Yellowstone National Park; Wind River Mountains West; and 2 more areas. In effect now, until 2026-12-31 23:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains East; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2026-12-31 23:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055,
@@ -764,7 +792,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Riverton WY",
-  "details": "Jackson Hole; Wind River Mountains East; Yellowstone National Park; Wind River Mountains West; and 2 more areas",
+  "details": "Jackson Hole; Wind River Mountains East; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas",
   "starts": "",
   "ends": "2027-01-01T06:00:00Z",
   "as_of": ""
@@ -826,7 +854,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Wilmington NC: Florence, SC; Marion, SC; Pender, NC; Robeson, NC. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Wilmington NC: Robeson, NC; Pender, NC; Florence, SC; Marion, SC. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
   "latitude": 34.6096,
   "longitude": -79.0428,
@@ -834,7 +862,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Wilmington NC",
-  "details": "Florence, SC; Marion, SC; Pender, NC; Robeson, NC",
+  "details": "Robeson, NC; Pender, NC; Florence, SC; Marion, SC",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -1048,6 +1076,20 @@
   "starts": "",
   "ends": "",
   "as_of": "2026-12-31T04:19:00Z"
+ },
+ {
+  "description": "Stormwarning, Austria, Zentralanstalt für Meteorologie und Geodynamik. Zell am See; Innsbruck (Land); Schwaz; Sankt Johann im Pongau; Imst; Landeck; Bludenz; Reutte; Kitzbühel; Tamsweg; Kufstein; Bregenz; Feldkirch; Dornbirn; Innsbruck (Stadt). Severe on the international warning scale. 15 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 06:57 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/at-zamg-en/2026/12/31/06/57/57-53c8966be3952056ab984bd28e96b518.xml",
+  "latitude": 47.2971,
+  "longitude": 12.6538,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Stormwarning",
+  "place": "Austria, Zentralanstalt für Meteorologie und Geodynamik",
+  "details": "Zell am See; Innsbruck (Land); Schwaz; Sankt Johann im Pongau; Imst; Landeck; Bludenz; Reutte; Kitzbühel; Tamsweg; Kufstein; Bregenz; Feldkirch; Dornbirn; Innsbruck (Stadt). Severe on the international warning scale. 15 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T14:00:00Z",
+  "ends": "2027-01-02T02:00:00Z",
+  "as_of": "2026-12-31T06:57:59Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Queensland: Gulf Country, Northern Goldfields and Upper Flinders, North Tropical Coast and Tablelands, Central Coast and Whitsundays, Capricornia, Central Highlands and Coalfields, Central West, North West, Channel Country, Maranoa and …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 02:20 UTC.",
@@ -1540,20 +1582,6 @@
   "as_of": "2026-12-30T09:56:55Z"
  },
  {
-  "description": "Freezing rain, icing, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. Perm Krai. Severe on the international warning scale. As of 2026-12-30 06:58 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/ru-roshydromet-en/2026/12/30/06/58/23-35d10fc01f96643d77941784201b297e.xml",
-  "latitude": 59.0909,
-  "longitude": 56.2735,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Freezing rain, icing",
-  "place": "Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring",
-  "details": "Perm Krai. Severe on the international warning scale.",
-  "starts": "2026-12-30T06:00:00Z",
-  "ends": "2027-01-03T15:00:00Z",
-  "as_of": "2026-12-30T06:58:23Z"
- },
- {
   "description": "Snow, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. North of Sakhalin; South of Sakhalin. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 03:17 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/ru-roshydromet-en/2026/12/31/03/17/21-ebe75c9d99df1e28fed1507e783b20a7.xml",
   "latitude": 51.835,
@@ -1566,6 +1594,20 @@
   "starts": "2026-12-31T21:00:00Z",
   "ends": "2027-01-02T09:00:00Z",
   "as_of": "2026-12-31T03:17:21Z"
+ },
+ {
+  "description": "Freezing rain, icing, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. Perm Krai. Severe on the international warning scale. As of 2026-12-31 07:30 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/ru-roshydromet-en/2026/12/31/07/30/23-7292adc9503a1358ae436284a865fcaa.xml",
+  "latitude": 59.0909,
+  "longitude": 56.2735,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Freezing rain, icing",
+  "place": "Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring",
+  "details": "Perm Krai. Severe on the international warning scale.",
+  "starts": "2026-12-31T07:00:00Z",
+  "ends": "2027-01-04T15:00:00Z",
+  "as_of": "2026-12-31T07:30:23Z"
  },
  {
   "description": "Moderate rains, Saudi Arabia, National Center for Meteorology. Jazan region - Jazan : The entire governorate. Severe on the international warning scale. As of 2026-12-30 18:38 UTC.",
@@ -1638,20 +1680,6 @@
   "as_of": "2026-12-31T06:13:31Z"
  },
  {
-  "description": "Orange wind warning, Austria. Sankt Johann im Pongau; Tamsweg; Zell am See; Innsbruck (Stadt); Innsbruck (Land); Imst; Kitzbühel; Landeck; Reutte; Kufstein; Bludenz; Schwaz; Feldkirch; Bregenz; Dornbirn. The source gives area names without coordinates, so the marker sits on the capital, Vienna, not on the warned area. As of 2026-12-31 06:57 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/AT",
-  "latitude": 48.2085,
-  "longitude": 16.3721,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Orange wind warning",
-  "place": "Austria",
-  "details": "Sankt Johann im Pongau; Tamsweg; Zell am See; Innsbruck (Stadt); Innsbruck (Land); Imst; Kitzbühel; Landeck; Reutte; Kufstein; Bludenz; Schwaz; Feldkirch; Bregenz; Dornbirn. The source gives area names without coordinates, so the marker sits on the capital, Vienna, not on the warned area.",
-  "starts": "2027-01-01T14:00:00Z",
-  "ends": "2027-01-02T02:00:00Z",
-  "as_of": "2026-12-31T06:57:59Z"
- },
- {
   "description": "Orange wind warning, Germany. Kreis Harz - Bergland (Oberharz); Erzgebirgskreis; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis Ostallgäu; Kreis Bad Tölz-Wolfratshausen; Kreis Traunstein; Kreis Oberallgäu; Kreis und Stadt Rosenheim …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-30 17:56 UTC.",
   "url": "https://meteoalarm.org/en/live/region/DE",
   "latitude": 52.5244,
@@ -1666,18 +1694,74 @@
   "as_of": "2026-12-30T17:56:00Z"
  },
  {
-  "description": "Orange coastalevent warning, Israel. Sea - North; Sea - Center; Sea - South. The source gives area names without coordinates, so the marker sits on the capital, Jerusalem, not on the warned area. As of 2026-12-30 15:32 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/IL",
-  "latitude": 31.769,
-  "longitude": 35.2163,
-  "category": "Coastal",
+  "description": "Volcanic activity, Reventador, Ecuador. Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 08:09:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 08:18 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=957ad764-796d-4a28-8b77-caeb5a20a81f",
+  "latitude": -0.077,
+  "longitude": -77.656,
+  "category": "Volcano",
   "priority": "Medium",
-  "title": "Orange coastalevent warning",
-  "place": "Israel",
-  "details": "Sea - North; Sea - Center; Sea - South. The source gives area names without coordinates, so the marker sits on the capital, Jerusalem, not on the warned area.",
-  "starts": "2026-12-30T16:00:00Z",
-  "ends": "2026-12-31T08:00:00Z",
-  "as_of": "2026-12-30T15:32:27Z"
+  "title": "Volcanic activity",
+  "place": "Reventador, Ecuador",
+  "details": "Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 08:09:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-29T10:09:59Z",
+  "ends": "2027-01-05T08:17:36Z",
+  "as_of": "2026-12-31T08:18:19Z"
+ },
+ {
+  "description": "Wildfire, Red hill Buckland, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 30, 2026 20:57:04 UTC through January 01, 2027 08:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 08:03 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=4cb1041e-b9b0-4ee5-90fa-12d8736adcb3",
+  "latitude": -42.4695,
+  "longitude": 147.8449,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "Red hill Buckland, Tasmania, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 30, 2026 20:57:04 UTC through January 01, 2027 08:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-07T04:57:02Z",
+  "ends": "2027-01-01T08:00:15Z",
+  "as_of": "2026-12-31T08:03:16Z"
+ },
+ {
+  "description": "Wildfire, Palana road Emita, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 30, 2026 20:57:00 UTC through January 01, 2027 08:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 08:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0a19fa1d-1374-4245-9be1-8ebf0b60d6dc",
+  "latitude": -39.8559,
+  "longitude": 147.9455,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "Palana road Emita, Tasmania, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 30, 2026 20:57:00 UTC through January 01, 2027 08:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-11-23T12:56:59Z",
+  "ends": "2027-01-01T08:00:15Z",
+  "as_of": "2026-12-31T08:01:47Z"
+ },
+ {
+  "description": "Wildfire, Prossers road Underwood, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 30, 2026 20:57:00 UTC through January 01, 2027 08:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 08:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a66ec91a-7c54-49d8-8666-05eab2c53686",
+  "latitude": -41.3701,
+  "longitude": 147.1935,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "Prossers road Underwood, Tasmania, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 30, 2026 20:57:00 UTC through January 01, 2027 08:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-22T12:56:59Z",
+  "ends": "2027-01-01T08:00:15Z",
+  "as_of": "2026-12-31T08:01:25Z"
+ },
+ {
+  "description": "Wildfire, F2612290118 Swan Reach, South Australia, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 01, 2027 08:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 08:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=227e5ab0-0093-4219-bd09-8350e0fc2d36",
+  "latitude": -34.5542,
+  "longitude": 139.6703,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "F2612290118 Swan Reach, South Australia, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 01, 2027 08:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-29T08:29:59Z",
+  "ends": "2027-01-01T08:00:15Z",
+  "as_of": "2026-12-31T08:01:21Z"
  },
  {
   "description": "Volcanic activity, Purace, Colombia. Volcanic activity has been reported for Purace in Colombia, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 07:13:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 07:22 UTC.",
@@ -1734,62 +1818,6 @@
   "starts": "2026-12-22T22:59:59Z",
   "ends": "2027-01-05T04:21:57Z",
   "as_of": "2026-12-31T04:22:18Z"
- },
- {
-  "description": "Wildfire, Red hill Buckland, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 30, 2026 16:57:03 UTC through January 01, 2027 04:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 04:02 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=4cb1041e-b9b0-4ee5-90fa-12d8736adcb3",
-  "latitude": -42.4695,
-  "longitude": 147.8449,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "Red hill Buckland, Tasmania, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 30, 2026 16:57:03 UTC through January 01, 2027 04:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-07T04:57:02Z",
-  "ends": "2027-01-01T04:00:15Z",
-  "as_of": "2026-12-31T04:02:36Z"
- },
- {
-  "description": "Wildfire, Prossers road Underwood, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 30, 2026 16:57:00 UTC through January 01, 2027 04:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 04:02 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a66ec91a-7c54-49d8-8666-05eab2c53686",
-  "latitude": -41.3701,
-  "longitude": 147.1935,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "Prossers road Underwood, Tasmania, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 30, 2026 16:57:00 UTC through January 01, 2027 04:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-22T12:56:59Z",
-  "ends": "2027-01-01T04:00:15Z",
-  "as_of": "2026-12-31T04:02:03Z"
- },
- {
-  "description": "Wildfire, F2612290118 Swan Reach, South Australia, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 01, 2027 04:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 04:01 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=57b8d3be-f402-4fab-8900-44a5d477a827",
-  "latitude": -34.5542,
-  "longitude": 139.6703,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "F2612290118 Swan Reach, South Australia, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 01, 2027 04:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-29T08:29:59Z",
-  "ends": "2027-01-01T04:00:15Z",
-  "as_of": "2026-12-31T04:01:12Z"
- },
- {
-  "description": "Wildfire, Palana road Emita, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 30, 2026 16:57:00 UTC through January 01, 2027 04:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 04:00 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0a19fa1d-1374-4245-9be1-8ebf0b60d6dc",
-  "latitude": -39.856,
-  "longitude": 147.9455,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "Palana road Emita, Tasmania, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 30, 2026 16:57:00 UTC through January 01, 2027 04:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-11-23T12:56:59Z",
-  "ends": "2027-01-01T04:00:15Z",
-  "as_of": "2026-12-31T04:00:50Z"
  },
  {
   "description": "Volcanic activity, Dukono, Indonesia. Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 03:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 03:23 UTC.",
@@ -1958,20 +1986,6 @@
   "starts": "2026-12-30T14:15:29Z",
   "ends": "2026-12-31T14:52:41Z",
   "as_of": "2026-12-31T02:22:53Z"
- },
- {
-  "description": "Volcanic activity, Reventador, Ecuador. Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 02:14:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 02:21 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=957ad764-796d-4a28-8b77-caeb5a20a81f",
-  "latitude": -0.077,
-  "longitude": -77.656,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Reventador, Ecuador",
-  "details": "Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 02:14:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-29T10:09:59Z",
-  "ends": "2027-01-05T02:21:10Z",
-  "as_of": "2026-12-31T02:21:33Z"
  },
  {
   "description": "Flood, NE of Singkawang, Kalimantan Barat, Indonesia. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 02:15:58 UTC through January 01, 2027, 02:16:12 UTC for NE of Singkawang, Kalimantan Barat, Indonesia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 02:16 UTC.",
