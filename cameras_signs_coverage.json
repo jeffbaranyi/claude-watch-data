@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T08:53:42Z",
+ "updated": "2026-12-31T09:53:51Z",
  "cameras": {
   "Alabama": {
    "status": "read",
-   "rows": 619,
+   "rows": 618,
    "left_out": {}
   },
   "Arkansas": {
@@ -20,7 +20,7 @@
   },
   "Colorado": {
    "status": "read",
-   "rows": 1213,
+   "rows": 1215,
    "left_out": {
     "no usable coordinates": 1
    }
@@ -39,9 +39,9 @@
   },
   "Delaware": {
    "status": "read",
-   "rows": 376,
+   "rows": 378,
    "left_out": {
-    "off": 5
+    "off": 3
    }
   },
   "Georgia": {
@@ -63,9 +63,9 @@
   },
   "Maryland": {
    "status": "read",
-   "rows": 493,
+   "rows": 496,
    "left_out": {
-    "offline": 61
+    "offline": 58
    }
   },
   "Michigan": {
@@ -153,34 +153,34 @@
   },
   "Iowa": {
    "status": "read",
-   "rows": 1069,
+   "rows": 1068,
    "left_out": {
-    "no picture or video link": 3,
+    "no picture or video link": 4,
     "picture does not exist": 162
    }
   },
   "Indiana": {
    "status": "read",
-   "rows": 784,
+   "rows": 741,
    "left_out": {
-    "no picture or video link": 7
+    "no picture or video link": 50
    }
   },
   "Kansas": {
    "status": "read",
-   "rows": 535,
+   "rows": 536,
    "left_out": {
     "no picture or video link": 14,
-    "the state shows a placeholder picture": 3,
+    "the state shows a placeholder picture": 2,
     "no usable coordinates": 52
    }
   },
   "Nebraska": {
    "status": "read",
-   "rows": 913,
+   "rows": 910,
    "left_out": {
-    "no picture or video link": 5,
-    "picture does not exist": 185
+    "no picture or video link": 7,
+    "picture does not exist": 186
    }
   },
   "Massachusetts": {
@@ -297,12 +297,12 @@
   },
   "Minnesota": {
    "status": "read",
-   "rows": 12,
+   "rows": 11,
    "left_out": {}
   },
   "New York": {
    "status": "read",
-   "rows": 378,
+   "rows": 372,
    "left_out": {}
   },
   "Delaware": {
@@ -365,7 +365,7 @@
   },
   "Virginia": {
    "status": "read",
-   "rows": 250,
+   "rows": 230,
    "left_out": {}
   },
   "West Virginia": {

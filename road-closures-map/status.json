@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T08:53:35Z",
- "rows": 108,
+ "updated": "2026-12-31T09:53:43Z",
+ "rows": 109,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 172,
+   "records_read": 175,
    "left_out": {
     "long-term": 1
    },
@@ -42,7 +42,7 @@
    "status": "full",
    "note": "",
    "closures": 22,
-   "records_read": 5196,
+   "records_read": 5201,
    "left_out": {
     "long-term": 4
    },
@@ -52,7 +52,7 @@
    "status": "full",
    "note": "",
    "closures": 9,
-   "records_read": 275,
+   "records_read": 281,
    "left_out": {
     "future": 1,
     "long-term": 2
@@ -63,7 +63,7 @@
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every Connecticut closure.",
    "closures": 0,
-   "records_read": 116,
+   "records_read": 112,
    "left_out": {
     "long-term": 9,
     "date in the text does not match": 1
@@ -135,7 +135,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 350,
+   "records_read": 349,
    "left_out": {
     "long-term": 19
    },
@@ -198,7 +198,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 85,
+   "records_read": 88,
    "left_out": {
     "long-term": 2
    },
@@ -208,7 +208,7 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 112,
+   "records_read": 99,
    "left_out": {
     "long-term": 5
    },
@@ -218,7 +218,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 103,
+   "records_read": 101,
    "left_out": {
     "long-term": 17,
     "future": 3
@@ -229,7 +229,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 613,
+   "records_read": 617,
    "left_out": {
     "long-term": 5
    },
@@ -299,7 +299,7 @@
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey closure.",
    "closures": 3,
-   "records_read": 275,
+   "records_read": 343,
    "left_out": {
     "future": 6,
     "long-term": 3
@@ -321,7 +321,7 @@
    "status": "full",
    "note": "",
    "closures": 4,
-   "records_read": 1069,
+   "records_read": 1066,
    "left_out": {
     "long-term": 20,
     "future": 13,
@@ -361,7 +361,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 42,
+   "records_read": 43,
    "left_out": {
     "long-term": 1
    },
@@ -427,7 +427,7 @@
    "status": "full",
    "note": "",
    "closures": 25,
-   "records_read": 135,
+   "records_read": 131,
    "left_out": {
     "long-term": 21
    },
@@ -436,8 +436,8 @@
   "Washington": {
    "status": "full",
    "note": "",
-   "closures": 3,
-   "records_read": 83,
+   "closures": 4,
+   "records_read": 84,
    "left_out": {
     "long-term": 2
    },
@@ -447,7 +447,7 @@
    "status": "full",
    "note": "",
    "closures": 5,
-   "records_read": 77,
+   "records_read": 76,
    "left_out": {
     "future": 3
    },
@@ -468,7 +468,7 @@
    "status": "full",
    "note": "",
    "closures": 9,
-   "records_read": 142,
+   "records_read": 154,
    "left_out": {},
    "unplaced": []
   }
