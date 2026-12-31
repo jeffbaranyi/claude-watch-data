@@ -42,7 +42,7 @@
   "as_of": ""
  },
  {
-  "description": "Flash Flood Warning from NWS San Francisco CA: Monterey, CA. In effect now, until 2026-12-30 18:45 (UTC-08:00).",
+  "description": "Flash Flood Warning from NWS San Francisco CA: Monterey, CA. In effect now, until 2026-12-30 20:45 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.2529&lon=-121.7054",
   "latitude": 36.2529,
   "longitude": -121.7054,
@@ -52,7 +52,7 @@
   "place": "NWS San Francisco CA",
   "details": "Monterey, CA",
   "starts": "",
-  "ends": "2026-12-31T02:45:00Z",
+  "ends": "2026-12-31T04:45:00Z",
   "as_of": ""
  },
  {
@@ -82,6 +82,20 @@
   "starts": "",
   "ends": "2027-01-02T12:00:00Z",
   "as_of": ""
+ },
+ {
+  "description": "Magnitude 6.0 earthquake, 144 km S of Boyolangu, Indonesia. Reported by the US Geological Survey. As of 2026-12-31 02:17 UTC.",
+  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
+  "latitude": -9.4194,
+  "longitude": 111.8264,
+  "category": "Earthquake",
+  "priority": "High",
+  "title": "Magnitude 6.0 earthquake",
+  "place": "144 km S of Boyolangu, Indonesia",
+  "details": "Reported by the US Geological Survey.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-31T02:17:00Z"
  },
  {
   "description": "Magnitude 6.0 earthquake, 50 km WNW of San Antonio de los Cobres, Argentina. Reported by the US Geological Survey. As of 2026-12-30 13:08 UTC.",
@@ -196,21 +210,21 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Electronic records and the patient portal have been offline since a cyberattack around December 20. All locations are open and staff are using paper records. The network plans to restore both systems on Thursday. As of 2026-12-30 11:46 UTC.",
-  "url": "https://www.fox13news.com/news/orlando-health-cyberattack-mychart-patient-portals-set-return-thursday-amid-federal-lawsuit",
+  "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Orlando Health is recovering from a cyberattack that took its electronic records and patient portal offline. It plans to begin restoring the records system across the network on Thursday morning. All locations are open. As of 2026-12-30 14:06 UTC.",
+  "url": "https://www.cfpublic.org/health/2026-12-30/after-ai-cyberattack-orlando-healths-medical-record-system-moves-toward-recovery",
   "latitude": 28.5383,
   "longitude": -81.3792,
   "category": "Cyber",
   "priority": "High",
   "title": "Hospital network cyberattack",
   "place": "Orlando Health, Orlando, FL",
-  "details": "Electronic records and the patient portal have been offline since a cyberattack around December 20. All locations are open and staff are using paper records. The network plans to restore both systems on Thursday.",
+  "details": "Orlando Health is recovering from a cyberattack that took its electronic records and patient portal offline. It plans to begin restoring the records system across the network on Thursday morning. All locations are open.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T11:46:00Z"
+  "as_of": "2026-12-30T14:06:00Z"
  },
  {
-  "description": "Nor’easter power outages, Massachusetts and New Hampshire (shown at Haverhill, MA). More than 36,000 customers were still without power across the two states on Wednesday evening. National Grid aims to restore power by Thursday, but Newbury, MA, is not expected back until 10 p.m. Thursday. As of 2026-12-30.",
+  "description": "Nor’easter power outages, Massachusetts and New Hampshire (shown at Haverhill, MA). More than 24,000 customers were still without power across the two states on Wednesday evening. National Grid aims to restore power by Thursday. Newbury, MA, is not expected back until 10 p.m. Thursday. As of 2026-12-30.",
   "url": "https://bostonglobe.com/2026/12/30/metro/mass-nh-power-outages-drag-on",
   "latitude": 42.7762,
   "longitude": -71.0773,
@@ -218,7 +232,7 @@
   "priority": "High",
   "title": "Nor’easter power outages",
   "place": "Massachusetts and New Hampshire (shown at Haverhill, MA)",
-  "details": "More than 36,000 customers were still without power across the two states on Wednesday evening. National Grid aims to restore power by Thursday, but Newbury, MA, is not expected back until 10 p.m. Thursday.",
+  "details": "More than 24,000 customers were still without power across the two states on Wednesday evening. National Grid aims to restore power by Thursday. Newbury, MA, is not expected back until 10 p.m. Thursday.",
   "starts": "",
   "ends": "",
   "as_of": "2026-12-30"
@@ -308,60 +322,32 @@
   "as_of": "2026-12-30T16:03:00Z"
  },
  {
-  "description": "Evacuation warnings for foothill areas, Sierra Madre, CA. Warnings for canyon and foothill neighborhoods began at 8 a.m. Wednesday ahead of heavy rain. As of 2026-12-30 13:00 UTC.",
-  "url": "https://laist.com/news/climate-environment/socal-storm-nye-el-nino-rain",
+  "description": "Evacuation warnings for foothill areas, Sierra Madre, CA. Warnings for canyon areas near the Eaton Fire burn scar run from 8 a.m. Wednesday to 8 a.m. on January 2. As of 2026-12-29 19:08 UTC.",
+  "url": "https://www.yahoo.com/news/weather-news/articles/evacuation-warnings-issued-near-eaton-190809792.html",
   "latitude": 34.1617,
   "longitude": -118.0529,
   "category": "Evacuation",
   "priority": "High",
   "title": "Evacuation warnings for foothill areas",
   "place": "Sierra Madre, CA",
-  "details": "Warnings for canyon and foothill neighborhoods began at 8 a.m. Wednesday ahead of heavy rain.",
+  "details": "Warnings for canyon areas near the Eaton Fire burn scar run from 8 a.m. Wednesday to 8 a.m. on January 2.",
   "starts": "2026-12-30T16:00:00Z",
-  "ends": "",
-  "as_of": "2026-12-30T13:00:00Z"
+  "ends": "2027-01-02T16:00:00Z",
+  "as_of": "2026-12-29T19:08:00Z"
  },
  {
-  "description": "Evacuation orders for flooding, Carmel River area, Monterey County, CA. Monterey County ordered evacuations Wednesday morning in Carmel River zones D031, D049, D057A, D057B, D057C, D065, D066A and D066B. The marker is the town, not the zones. As of 2026-12-30 22:49 UTC.",
+  "description": "Evacuation warnings for flooding, Monterey County, CA (shown at Carmel Valley). Monterey County downgraded its evacuation orders to warnings on Wednesday, including for the Carmel River, Bolsa Knolls and Pajaro areas. Warnings also remain for parts of Capitola, Aptos and Pajaro Dunes in Santa Cruz County. As of 2026-12-31 02:03 UTC.",
   "url": "https://www.ksbw.com/article/december-29-winter-storm-evacuation-orders-in-santa-cruz-county-tens-of-thousand-without-power/74815048",
   "latitude": 36.5061,
   "longitude": -121.7659,
   "category": "Evacuation",
   "priority": "High",
-  "title": "Evacuation orders for flooding",
-  "place": "Carmel River area, Monterey County, CA",
-  "details": "Monterey County ordered evacuations Wednesday morning in Carmel River zones D031, D049, D057A, D057B, D057C, D065, D066A and D066B. The marker is the town, not the zones.",
+  "title": "Evacuation warnings for flooding",
+  "place": "Monterey County, CA (shown at Carmel Valley)",
+  "details": "Monterey County downgraded its evacuation orders to warnings on Wednesday, including for the Carmel River, Bolsa Knolls and Pajaro areas. Warnings also remain for parts of Capitola, Aptos and Pajaro Dunes in Santa Cruz County.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T22:49:00Z"
- },
- {
-  "description": "Evacuation orders for flooding, Bolsa Knolls, Monterey County, CA. Monterey County ordered evacuations Wednesday morning in Bolsa Knolls zone C045-C. The marker is nearby Salinas. As of 2026-12-30 22:49 UTC.",
-  "url": "https://www.ksbw.com/article/december-29-winter-storm-evacuation-orders-in-santa-cruz-county-tens-of-thousand-without-power/74815048",
-  "latitude": 36.6777,
-  "longitude": -121.6555,
-  "category": "Evacuation",
-  "priority": "High",
-  "title": "Evacuation orders for flooding",
-  "place": "Bolsa Knolls, Monterey County, CA",
-  "details": "Monterey County ordered evacuations Wednesday morning in Bolsa Knolls zone C045-C. The marker is nearby Salinas.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-30T22:49:00Z"
- },
- {
-  "description": "Evacuation orders for flooding, Pajaro, CA. Monterey County ordered evacuations Wednesday morning in Pajaro zones B003-B and B004-B. As of 2026-12-30 22:49 UTC.",
-  "url": "https://www.ksbw.com/article/december-29-winter-storm-evacuation-orders-in-santa-cruz-county-tens-of-thousand-without-power/74815048",
-  "latitude": 36.9041,
-  "longitude": -121.7486,
-  "category": "Evacuation",
-  "priority": "High",
-  "title": "Evacuation orders for flooding",
-  "place": "Pajaro, CA",
-  "details": "Monterey County ordered evacuations Wednesday morning in Pajaro zones B003-B and B004-B.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-30T22:49:00Z"
+  "as_of": "2026-12-31T02:03:00Z"
  },
  {
   "description": "Tanker hit by projectile at refinery, Jazan, Saudi Arabia. UK Maritime Trade Operations said a projectile struck a tanker at the Aramco refinery early Wednesday, with the crew safe. The Houthis later said they had attacked Jazan port and set a tanker on fire. The Saudi-led coalition said a Houthi projectile landed in the province. As of 2026-12-30.",
@@ -446,6 +432,20 @@
   "starts": "",
   "ends": "",
   "as_of": "2026-12-30"
+ },
+ {
+  "description": "Evacuation warnings for flood-prone areas, Ventura County, CA (shown at Ventura). Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon. As of 2026-12-29 21:11 UTC.",
+  "url": "https://gsmglobalnews.com/article/d20261229-laevacwarn1.html",
+  "latitude": 34.2783,
+  "longitude": -119.2932,
+  "category": "Evacuation",
+  "priority": "High",
+  "title": "Evacuation warnings for flood-prone areas",
+  "place": "Ventura County, CA (shown at Ventura)",
+  "details": "Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon.",
+  "starts": "2026-12-31T02:00:00Z",
+  "ends": "",
+  "as_of": "2026-12-29T21:11:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2026-12-30 05:28 UTC.",
@@ -616,7 +616,7 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: San Luis Obispo County Interior Valleys; Antelope Valley; Northern Ventura County Mountains; Eastern San Gabriel Mountains; and 10 more areas. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
+  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Antelope Valley; San Luis Obispo County Interior Valleys; Northern Ventura County Mountains; Eastern San Gabriel Mountains; and 10 more areas. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
   "longitude": -119.1611,
@@ -624,7 +624,7 @@
   "priority": "Medium",
   "title": "High Wind Warning",
   "place": "NWS Los Angeles/Oxnard CA",
-  "details": "San Luis Obispo County Interior Valleys; Antelope Valley; Northern Ventura County Mountains; Eastern San Gabriel Mountains; and 10 more areas",
+  "details": "Antelope Valley; San Luis Obispo County Interior Valleys; Northern Ventura County Mountains; Eastern San Gabriel Mountains; and 10 more areas",
   "starts": "",
   "ends": "2027-01-01T00:00:00Z",
   "as_of": ""
@@ -644,7 +644,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Boston/Norton MA: Kent, RI; Providence, RI; Middlesex, MA; Worcester, MA; and 9 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Norfolk, MA; Kent, RI; Providence, RI; and 9 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=41.7496&lon=-71.4772",
   "latitude": 41.7496,
   "longitude": -71.4772,
@@ -652,7 +652,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Boston/Norton MA",
-  "details": "Kent, RI; Providence, RI; Middlesex, MA; Worcester, MA; and 9 more areas",
+  "details": "Middlesex, MA; Norfolk, MA; Kent, RI; Providence, RI; and 9 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -686,7 +686,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains East; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2026-12-31 23:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains East; Yellowstone National Park; Wind River Mountains West; and 2 more areas. In effect now, until 2026-12-31 23:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055,
@@ -694,13 +694,13 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Riverton WY",
-  "details": "Jackson Hole; Wind River Mountains East; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas",
+  "details": "Jackson Hole; Wind River Mountains East; Yellowstone National Park; Wind River Mountains West; and 2 more areas",
   "starts": "",
   "ends": "2027-01-01T06:00:00Z",
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ; Cumberland, NJ; and 1 more area. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Passaic, NJ; Morris, NJ; Cumberland, NJ; and 1 more area. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.8478&lon=-74.3259",
   "latitude": 40.8478,
   "longitude": -74.3259,
@@ -708,7 +708,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Mount Holly NJ",
-  "details": "Essex, NJ; Morris, NJ; Passaic, NJ; Cumberland, NJ; and 1 more area",
+  "details": "Essex, NJ; Passaic, NJ; Morris, NJ; Cumberland, NJ; and 1 more area",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -728,7 +728,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Elko NV: Southern Lander County and Southern Eureka County; White Pine County; Northwestern Nye County; Northeastern Nye County; and 1 more area. Starts 2026-12-30 19:00 (UTC-08:00), until 2027-01-02 22:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Elko NV: Southern Lander County and Southern Eureka County; Ruby Mountains and East Humboldt Range; White Pine County; Northwestern Nye County; and 1 more area. In effect now in some areas, later in others, until 2027-01-02 22:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=39.6136&lon=-116.7096",
   "latitude": 39.6136,
   "longitude": -116.7096,
@@ -736,13 +736,13 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Elko NV",
-  "details": "Southern Lander County and Southern Eureka County; White Pine County; Northwestern Nye County; Northeastern Nye County; and 1 more area",
-  "starts": "2026-12-31T03:00:00Z",
+  "details": "Southern Lander County and Southern Eureka County; Ruby Mountains and East Humboldt Range; White Pine County; Northwestern Nye County; and 1 more area",
+  "starts": "",
   "ends": "2027-01-03T06:00:00Z",
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Wilmington NC: Robeson, NC; Pender, NC; Florence, SC; Marion, SC. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Wilmington NC: Florence, SC; Marion, SC; Pender, NC; Robeson, NC. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
   "latitude": 34.6096,
   "longitude": -79.0428,
@@ -750,7 +750,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Wilmington NC",
-  "details": "Robeson, NC; Pender, NC; Florence, SC; Marion, SC",
+  "details": "Florence, SC; Marion, SC; Pender, NC; Robeson, NC",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -784,7 +784,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Eureka CA: Northwestern and Central Trinity; Northeastern Trinity; Northeastern Interior Mendocino; Southern Trinity. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Eureka CA: Northeastern Interior Mendocino; Northwestern and Central Trinity; Northeastern Trinity; Southern Trinity. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.3374&lon=-123.2788",
   "latitude": 40.3374,
   "longitude": -123.2788,
@@ -792,7 +792,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Eureka CA",
-  "details": "Northwestern and Central Trinity; Northeastern Trinity; Northeastern Interior Mendocino; Southern Trinity",
+  "details": "Northeastern Interior Mendocino; Northwestern and Central Trinity; Northeastern Trinity; Southern Trinity",
   "starts": "",
   "ends": "2027-01-01T12:00:00Z",
   "as_of": ""
@@ -924,7 +924,7 @@
   "as_of": ""
  },
  {
-  "description": "Ground delay program, San Francisco, San Francisco International Airport (SFO). Arriving flights delayed 1 hour and 40 minutes on average, up to 4 hours and 2 minutes. Reason: wind. As of 2026-12-31 02:25 UTC.",
+  "description": "Ground delay program, San Francisco, San Francisco International Airport (SFO). Arriving flights delayed 1 hour and 40 minutes on average, up to 4 hours and 2 minutes. Reason: wind. As of 2026-12-31 03:26 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 37.6196,
   "longitude": -122.3656,
@@ -935,10 +935,10 @@
   "details": "Arriving flights delayed 1 hour and 40 minutes on average, up to 4 hours and 2 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T02:25:17Z"
+  "as_of": "2026-12-31T03:26:07Z"
  },
  {
-  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 1 hour and 15 minutes on average, up to 4 hours and 37 minutes. Reason: wind. As of 2026-12-31 02:25 UTC.",
+  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 1 hour and 15 minutes on average, up to 4 hours and 37 minutes. Reason: wind. As of 2026-12-31 03:26 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 36.0719,
   "longitude": -115.1634,
@@ -949,21 +949,7 @@
   "details": "Arriving flights delayed 1 hour and 15 minutes on average, up to 4 hours and 37 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T02:25:17Z"
- },
- {
-  "description": "Increased security after US strikes on Cuba, New York State (shown at Albany). The governor told state law enforcement to increase security, described as a precaution. No end date was given. As of 2026-12-29 10:23 UTC.",
-  "url": "https://www.fingerlakes1.com/2026/12/29/hochul-increased-security-new-york-cuba-strikes/",
-  "latitude": 42.6526,
-  "longitude": -73.7562,
-  "category": "Security",
-  "priority": "Medium",
-  "title": "Increased security after US strikes on Cuba",
-  "place": "New York State (shown at Albany)",
-  "details": "The governor told state law enforcement to increase security, described as a precaution. No end date was given.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-29T10:23:00Z"
+  "as_of": "2026-12-31T03:26:07Z"
  },
  {
   "description": "Yosemite National Park closure, Yosemite Valley, CA. The whole park is closed to visitors until 8 a.m. on January 1 because of the storm, unless extended. As of 2026-12-30.",
@@ -1022,32 +1008,18 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Local emergency after flooding, San Mateo, CA. The city manager declared a local emergency on Tuesday evening after flooding. The shelter-in-place advisory was lifted at 9:38 a.m. Wednesday, but police discouraged unnecessary travel. As of 2026-12-30 17:52 UTC.",
-  "url": "https://patch.com/california/pacifica/emergency-declared-thousands-without-power-storms-batter-san-mateo-county",
+  "description": "Local emergency after flooding, San Mateo, CA. City officials declared a local emergency and opened an emergency operations center after flooding on Tuesday night. As of 2026-12-30 20:52 UTC.",
+  "url": "https://www.yahoo.com/news/weather-news/articles/500-storm-floods-san-mateo-205209062.html",
   "latitude": 37.563,
   "longitude": -122.3255,
   "category": "Infrastructure",
   "priority": "Medium",
   "title": "Local emergency after flooding",
   "place": "San Mateo, CA",
-  "details": "The city manager declared a local emergency on Tuesday evening after flooding. The shelter-in-place advisory was lifted at 9:38 a.m. Wednesday, but police discouraged unnecessary travel.",
+  "details": "City officials declared a local emergency and opened an emergency operations center after flooding on Tuesday night.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T17:52:00Z"
- },
- {
-  "description": "Freight train derailment, Memphis, TN. CSX said three cars were leaning after a derailment along Bayliss Avenue. No injuries were reported. Traffic was being detoured. The marker is the city, not the site. As of 2026-12-30 21:34 UTC.",
-  "url": "https://www.actionnews5.com/2026/12/30/train-derailment-under-investigation-no-injuries-reported/",
-  "latitude": 35.1495,
-  "longitude": -90.049,
-  "category": "Infrastructure",
-  "priority": "Medium",
-  "title": "Freight train derailment",
-  "place": "Memphis, TN",
-  "details": "CSX said three cars were leaning after a derailment along Bayliss Avenue. No injuries were reported. Traffic was being detoured. The marker is the city, not the site.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-30T21:34:00Z"
+  "as_of": "2026-12-30T20:52:00Z"
  },
  {
   "description": "Amtrak service suspended for storm, San Luis Obispo, CA. Amtrak suspended the Coast Starlight, and the Pacific Surfliner between Los Angeles and San Luis Obispo, for New Year’s Eve and New Year’s Day. No replacement buses will run. As of 2026-12-30.",
@@ -1106,20 +1078,6 @@
   "as_of": "2026-12-31T00:04:18Z"
  },
  {
-  "description": "Thunderstorms, Argentina, Servicio Meteorologico Nacional. MISIONES: EL DORADO - GRAL MANUEL BELGRANO - IGUAZU - SAN PEDRO. Issued as “TORMENTAS FUERTES”. Severe on the international warning scale. As of 2026-12-31 01:25 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/ar-smn-es/2026/12/31/01/25/00-f85044a0dc45e67fc5eb428830c32f91.xml",
-  "latitude": -26.1612,
-  "longitude": -54.1495,
-  "category": "Storm",
-  "priority": "Medium",
-  "title": "Thunderstorms",
-  "place": "Argentina, Servicio Meteorologico Nacional",
-  "details": "MISIONES: EL DORADO - GRAL MANUEL BELGRANO - IGUAZU - SAN PEDRO. Issued as “TORMENTAS FUERTES”. Severe on the international warning scale.",
-  "starts": "2026-12-31T01:25:00Z",
-  "ends": "2026-12-31T03:25:00Z",
-  "as_of": "2026-12-31T01:25:00Z"
- },
- {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Pilbara, Gascoyne and North Interior Districts. Severe on the international warning scale. As of 2026-12-30 05:28 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2026/12/30/05/28/43-f1c2195a259cbdadf2aa532a2d026a8d.xml",
   "latitude": -26.1224,
@@ -1148,7 +1106,7 @@
   "as_of": "2026-12-30T04:25:27Z"
  },
  {
-  "description": "Extreme Heat, Australia, Bureau of Meteorology. Queensland: Gulf Country, Northern Goldfields and Upper Flinders, North Tropical Coast and Tablelands, Central Coast and Whitsundays, Capricornia, Central Highlands and Coalfields, Central West, North West, Channel Country, Maranoa and …. Severe on the international warning scale. As of 2026-12-30 04:04 UTC.",
+  "description": "Extreme Heat, Australia, Bureau of Meteorology. Queensland: Gulf Country, Northern Goldfields and Upper Flinders, North Tropical Coast and Tablelands, Central Coast and Whitsundays, Capricornia, Central Highlands and Coalfields, Central West, North West, Channel Country, Maranoa and …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 02:20 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2026/12/30/04/04/18-e3a31629c5e7ba5f4a59f7b27eab85f4.xml",
   "latitude": -25.6894,
   "longitude": 141.3498,
@@ -1156,10 +1114,10 @@
   "priority": "Medium",
   "title": "Extreme Heat",
   "place": "Australia, Bureau of Meteorology",
-  "details": "Queensland: Gulf Country, Northern Goldfields and Upper Flinders, North Tropical Coast and Tablelands, Central Coast and Whitsundays, Capricornia, Central Highlands and Coalfields, Central West, North West, Channel Country, Maranoa and …. Severe on the international warning scale.",
+  "details": "Queensland: Gulf Country, Northern Goldfields and Upper Flinders, North Tropical Coast and Tablelands, Central Coast and Whitsundays, Capricornia, Central Highlands and Coalfields, Central West, North West, Channel Country, Maranoa and …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-30T04:04:18Z",
-  "ends": "2026-12-31T10:04:18Z",
-  "as_of": "2026-12-30T04:04:18Z"
+  "ends": "2027-01-01T08:20:09Z",
+  "as_of": "2026-12-31T02:20:09Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. New South Wales: Northern Rivers, Mid North Coast, Hunter, Northern Tablelands, Metropolitan, Illawarra, Central Tablelands, North West Slopes and Plains, Central West Slopes and Plains and Upper Western Districts. Severe on the international warning scale. As of 2026-12-30 04:04 UTC.",
@@ -1176,6 +1134,20 @@
   "as_of": "2026-12-30T04:04:39Z"
  },
  {
+  "description": "Extreme Heat, Australia, Bureau of Meteorology. New South Wales: Northern Rivers and Northern Tablelands Districts. Severe on the international warning scale. As of 2026-12-31 02:59 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2026/12/31/02/59/27-b14d8af12db50b6056089e724921a8d3.xml",
+  "latitude": -29.869,
+  "longitude": 151.9377,
+  "category": "Heat",
+  "priority": "Medium",
+  "title": "Extreme Heat",
+  "place": "Australia, Bureau of Meteorology",
+  "details": "New South Wales: Northern Rivers and Northern Tablelands Districts. Severe on the international warning scale.",
+  "starts": "2026-12-31T02:59:27Z",
+  "ends": "2027-01-01T02:59:27Z",
+  "as_of": "2026-12-31T02:59:27Z"
+ },
+ {
   "description": "Wind Orange Warning, Bosnia and Herzegovina, Federalni hidrometeorološki zavod BiH. Banja Luka; Sarajevo; Visegrad; Livno; Foca; Trebinje. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 05:54 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/ba-fhmzbih-bs/2026/12/30/05/54/05-f17ea67da083d99d41da2ac5cc430f11.xml",
   "latitude": 44.5863,
@@ -1188,6 +1160,20 @@
   "starts": "2026-12-30T23:00:00Z",
   "ends": "2026-12-31T22:59:59Z",
   "as_of": "2026-12-30T05:54:05Z"
+ },
+ {
+  "description": "Winter storm, Canada, Meteorological Service of Canada. Postville - Makkovik. Severe on the international warning scale. As of 2026-12-31 01:59 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/ca-msc-xx/2026/12/31/01/59/37-466d54586d1f8594f37c053df4b2b607.xml",
+  "latitude": 54.8395,
+  "longitude": -59.251,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter storm",
+  "place": "Canada, Meteorological Service of Canada",
+  "details": "Postville - Makkovik. Severe on the international warning scale.",
+  "starts": "2026-12-31T06:00:00Z",
+  "ends": "2026-12-31T17:59:37Z",
+  "as_of": "2026-12-31T01:59:37Z"
  },
  {
   "description": "Heavy snowfall, Switzerland, MeteoSwiss, Bundesamt für Meteorologie und Klimatologie. Lötschental - Naters; Jogne - Haute-Gruyere; Aletschgebiet; Sion - Crans-Montana; Val d'Entremont - Val Ferret; Conthey - Fully; Pays-d'Enhaut; Martigny - Verbier; Lauterbrunnen-Wilderswil; Adelboden-Kandersteg; Arolla; Val d'Hérens; Bex - …. Severe on the international warning scale. 24 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 10:04 UTC.",
@@ -1260,7 +1246,7 @@
   "as_of": "2026-12-30T04:40:53Z"
  },
  {
-  "description": "Dense fog, China, China Meteorological Administration. Weining Yi, Hui and Miao Autonomous County; Dafang County; Hezhang County; Zhijin County. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 01:07 UTC.",
+  "description": "Dense fog, China, China Meteorological Administration. Weining Yi, Hui and Miao Autonomous County; Dafang County. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 01:07 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/30/23/31/58-dc011fbd2a0ff89225a8c24725544c43.xml",
   "latitude": 26.9097,
   "longitude": 104.1286,
@@ -1268,8 +1254,8 @@
   "priority": "Medium",
   "title": "Dense fog",
   "place": "China, China Meteorological Administration",
-  "details": "Weining Yi, Hui and Miao Autonomous County; Dafang County; Hezhang County; Zhijin County. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-30T13:20:29Z",
+  "details": "Weining Yi, Hui and Miao Autonomous County; Dafang County. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2026-12-30T23:31:58Z",
   "ends": "2027-01-01T01:07:45Z",
   "as_of": "2026-12-31T01:07:45Z"
  },
@@ -1426,20 +1412,6 @@
   "starts": "2026-12-29T10:00:00Z",
   "ends": "2026-12-31T23:00:00Z",
   "as_of": "2026-12-29T12:48:00Z"
- },
- {
-  "description": "Coastal event, Israel, Meteorological Service. Sea - North; Sea - Center; Sea - South. Severe on the international warning scale. As of 2026-12-30 15:32 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/il-met-en/2026/12/30/15/32/27-c2ca2d1679595cc06e1956f46b613a36.xml",
-  "latitude": 32.2188,
-  "longitude": 34.7005,
-  "category": "Coastal",
-  "priority": "Medium",
-  "title": "Coastal event",
-  "place": "Israel, Meteorological Service",
-  "details": "Sea - North; Sea - Center; Sea - South. Severe on the international warning scale.",
-  "starts": "2026-12-30T16:00:00Z",
-  "ends": "2026-12-31T08:00:00Z",
-  "as_of": "2026-12-30T15:32:27Z"
  },
  {
   "description": "Severe weather warning, Iran (Islamic Republic of), Iran Meteorological Organization. دوشنبه ۱۴۰۵/۱۰/۰۷: جنوب آذربایجان غربی، کردستان، کرمانشاه، لرستان، ایلام، شمال خوزستان، سه‌شنبه ۱۴۰۵/۱۰/۰۸: شرق لرستان، شمال شرق خوزستان، چهارمحال و بختیاری، ارتفاعات غرب اصفهان و ارتفاعات شمال البرز و تهران، چهارشنبه ۱۴۰۵/۱۰/۰۹: جنوب …. Issued in the local language as “بارش شدید برف، در نواحی گرمسیر بارش شدید باران با رعد و برق، وزش باد شدید موقت و پدیده مه”. Severe on the international warning scale. As of 2026-12-27 11:24 UTC.",
@@ -1750,6 +1722,132 @@
   "as_of": "2026-12-30T17:56:00Z"
  },
  {
+  "description": "Orange coastalevent warning, Israel. Sea - North; Sea - Center; Sea - South. The source gives area names without coordinates, so the marker sits on the capital, Jerusalem, not on the warned area. As of 2026-12-30 15:32 UTC.",
+  "url": "https://meteoalarm.org/en/live/region/IL",
+  "latitude": 31.769,
+  "longitude": 35.2163,
+  "category": "Coastal",
+  "priority": "Medium",
+  "title": "Orange coastalevent warning",
+  "place": "Israel",
+  "details": "Sea - North; Sea - Center; Sea - South. The source gives area names without coordinates, so the marker sits on the capital, Jerusalem, not on the warned area.",
+  "starts": "2026-12-30T16:00:00Z",
+  "ends": "2026-12-31T08:00:00Z",
+  "as_of": "2026-12-30T15:32:27Z"
+ },
+ {
+  "description": "Volcanic activity, Dukono, Indonesia. Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 03:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 03:23 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0c7b86df-449e-4cab-af48-6d17e170c32b",
+  "latitude": 1.68,
+  "longitude": 127.88,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Dukono, Indonesia",
+  "details": "Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 03:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-15T22:09:59Z",
+  "ends": "2027-01-05T03:23:17Z",
+  "as_of": "2026-12-31T03:23:48Z"
+ },
+ {
+  "description": "Flood, S of Narathiwat, Thailand. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 03:15:54 UTC through January 01, 2027, 03:16:09 UTC for S of Narathiwat, Thailand. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 03:16 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a5d73766-fd50-49cf-b589-ea404959fca5",
+  "latitude": 6.1792,
+  "longitude": 101.7195,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood",
+  "place": "S of Narathiwat, Thailand",
+  "details": "The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 03:15:54 UTC through January 01, 2027, 03:16:09 UTC for S of Narathiwat, Thailand. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-28T03:30:56Z",
+  "ends": "2027-01-01T03:16:08Z",
+  "as_of": "2026-12-31T03:16:11Z"
+ },
+ {
+  "description": "Volcanic activity, Karangetang, Indonesia. Volcanic activity has been reported for Karangetang in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 03:15:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 03:13 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=51c094e0-5db8-49ae-87d3-7d668cac9e68",
+  "latitude": 2.78,
+  "longitude": 125.4,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Karangetang, Indonesia",
+  "details": "Volcanic activity has been reported for Karangetang in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 03:15:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-28T16:59:59Z",
+  "ends": "2027-01-05T03:12:46Z",
+  "as_of": "2026-12-31T03:13:02Z"
+ },
+ {
+  "description": "Flood, S of Kuala Terengganu, Trengganu, Malaysia. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 03:00:53 UTC through January 01, 2027, 03:01:09 UTC for S of Kuala Terengganu, Trengganu, Malaysia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 03:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a4897490-fdbb-40af-b55a-ebd38992fd8c",
+  "latitude": 4.9267,
+  "longitude": 102.9526,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood",
+  "place": "S of Kuala Terengganu, Trengganu, Malaysia",
+  "details": "The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 03:00:53 UTC through January 01, 2027, 03:01:09 UTC for S of Kuala Terengganu, Trengganu, Malaysia. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-28T03:00:55Z",
+  "ends": "2027-01-01T03:01:08Z",
+  "as_of": "2026-12-31T03:01:09Z"
+ },
+ {
+  "description": "Volcanic activity, Santa Maria, Guatemala. Volcanic activity has been reported for Santa Maria in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 02:54:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 03:00 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=ecf3fcbd-a708-4fab-b842-d19bf73f49e4",
+  "latitude": 14.756,
+  "longitude": -91.552,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Santa Maria, Guatemala",
+  "details": "Volcanic activity has been reported for Santa Maria in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 02:54:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-10-12T10:09:59Z",
+  "ends": "2027-01-05T03:00:11Z",
+  "as_of": "2026-12-31T03:00:37Z"
+ },
+ {
+  "description": "Volcanic activity, Ibu, Indonesia. Volcanic activity has been reported for Ibu in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 03:00:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 02:47 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=5a60c3e2-15fc-4068-b86f-ff57e1f4093c",
+  "latitude": 1.488,
+  "longitude": 127.63,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Ibu, Indonesia",
+  "details": "Volcanic activity has been reported for Ibu in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 03:00:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-01-07T23:39:59Z",
+  "ends": "2027-01-05T02:46:56Z",
+  "as_of": "2026-12-31T02:47:17Z"
+ },
+ {
+  "description": "Flood, W of Raba, Nusa Tenggara Barat, Indonesia. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 02:45:56 UTC through January 01, 2027, 02:46:07 UTC for W of Raba, Nusa Tenggara Barat, Indonesia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 02:46 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=b3b577a0-ee29-4e6a-ae9f-68966e9b4b4a",
+  "latitude": -8.4748,
+  "longitude": 118.6186,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood",
+  "place": "W of Raba, Nusa Tenggara Barat, Indonesia",
+  "details": "The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 02:45:56 UTC through January 01, 2027, 02:46:07 UTC for W of Raba, Nusa Tenggara Barat, Indonesia. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-31T02:45:55Z",
+  "ends": "2027-01-01T02:46:06Z",
+  "as_of": "2026-12-31T02:46:15Z"
+ },
+ {
+  "description": "Flood, NW of Lahat, Sumatera Selatan, Indonesia. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 02:30:56 UTC through January 01, 2027, 02:31:14 UTC for NW of Lahat, Sumatera Selatan, Indonesia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 02:31 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=4237d198-8984-4b40-b09f-5f57ee9a6dbc",
+  "latitude": -2.9639,
+  "longitude": 102.9487,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood",
+  "place": "NW of Lahat, Sumatera Selatan, Indonesia",
+  "details": "The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 02:30:56 UTC through January 01, 2027, 02:31:14 UTC for NW of Lahat, Sumatera Selatan, Indonesia. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-31T02:30:55Z",
+  "ends": "2027-01-01T02:31:13Z",
+  "as_of": "2026-12-31T02:31:24Z"
+ },
+ {
   "description": "Landslide risk (computer model), Cordillera Central, Juliaca, Puno, Peru. The NASA Global Model of Models LHASA has issued a Landslide warning for December 29, 2026 14:15:31 UTC through December 31, 2026 14:53:04 UTC for Cordillera Central, Juliaca, Puno, Peru. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 02:23 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=eef95a20-10aa-46eb-9852-dcfbbcb311e3",
   "latitude": -15.8568,
@@ -1960,76 +2058,6 @@
   "as_of": "2026-12-30T21:50:16Z"
  },
  {
-  "description": "Volcanic activity, Dukono, Indonesia. Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 21:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 21:25 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0c7b86df-449e-4cab-af48-6d17e170c32b",
-  "latitude": 1.68,
-  "longitude": 127.88,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Dukono, Indonesia",
-  "details": "Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 21:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-15T22:09:59Z",
-  "ends": "2027-01-04T21:23:27Z",
-  "as_of": "2026-12-30T21:25:07Z"
- },
- {
-  "description": "Volcanic activity, Karangetang, Indonesia. Volcanic activity has been reported for Karangetang in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 21:15:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 21:23 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=51c094e0-5db8-49ae-87d3-7d668cac9e68",
-  "latitude": 2.78,
-  "longitude": 125.4,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Karangetang, Indonesia",
-  "details": "Volcanic activity has been reported for Karangetang in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 21:15:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-28T16:59:59Z",
-  "ends": "2027-01-04T21:23:01Z",
-  "as_of": "2026-12-30T21:23:32Z"
- },
- {
-  "description": "Volcanic activity, Santa Maria, Guatemala. Volcanic activity has been reported for Santa Maria in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 21:01:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 21:09 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=ecf3fcbd-a708-4fab-b842-d19bf73f49e4",
-  "latitude": 14.756,
-  "longitude": -91.552,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Santa Maria, Guatemala",
-  "details": "Volcanic activity has been reported for Santa Maria in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 21:01:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-10-12T10:09:59Z",
-  "ends": "2027-01-04T21:05:27Z",
-  "as_of": "2026-12-30T21:09:25Z"
- },
- {
-  "description": "Volcanic activity, Ibu, Indonesia. Volcanic activity has been reported for Ibu in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 21:00:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 21:09 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=5a60c3e2-15fc-4068-b86f-ff57e1f4093c",
-  "latitude": 1.488,
-  "longitude": 127.63,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Ibu, Indonesia",
-  "details": "Volcanic activity has been reported for Ibu in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 21:00:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-01-07T23:39:59Z",
-  "ends": "2027-01-04T21:05:30Z",
-  "as_of": "2026-12-30T21:09:23Z"
- },
- {
-  "description": "Winter Storm, Postville and Makkovik, Canada. Meteorological Service of Canada has issued a Winter Storm warning for December 31, 2026 06:00:00 UTC through December 31, 2026 11:44:28 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 19:53 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=ad6e6534-4de9-4298-9f5e-1e5ce377312f",
-  "latitude": 54.8435,
-  "longitude": -59.1908,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm",
-  "place": "Postville and Makkovik, Canada",
-  "details": "Meteorological Service of Canada has issued a Winter Storm warning for December 31, 2026 06:00:00 UTC through December 31, 2026 11:44:28 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-31T05:59:59Z",
-  "ends": "2026-12-31T11:44:27Z",
-  "as_of": "2026-12-30T19:53:27Z"
- },
- {
   "description": "Avalanche, Ladakh and Jammu and Kashmir, India. India National Disaster Management Authority has issued an Avalanche warning for December 30, 2026 10:11:47 UTC through December 31, 2026 12:00:00 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 16:21 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=59f4db32-8ffb-4010-bca8-8e6ddcc8c598",
   "latitude": 34.6197,
@@ -2056,20 +2084,6 @@
   "starts": "2026-12-30T02:59:59Z",
   "ends": "2027-01-05T02:58:59Z",
   "as_of": "2026-12-30T15:42:45Z"
- },
- {
-  "description": "Landslide risk (computer model), Andes, Guayaquil, Guayas, Ecuador. The NASA Global Model of Models LHASA has issued a Landslide warning for December 29, 2026 14:15:31 UTC through December 31, 2026 02:53:27 UTC for Andes, Guayaquil, Guayas, Ecuador. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 14:24 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=dd351ec4-1872-4e82-b5e4-c7de848f4854",
-  "latitude": -2.6346,
-  "longitude": -80.1227,
-  "category": "Landslide",
-  "priority": "Medium",
-  "title": "Landslide risk (computer model)",
-  "place": "Andes, Guayaquil, Guayas, Ecuador",
-  "details": "The NASA Global Model of Models LHASA has issued a Landslide warning for December 29, 2026 14:15:31 UTC through December 31, 2026 02:53:27 UTC for Andes, Guayaquil, Guayas, Ecuador. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-29T14:15:30Z",
-  "ends": "2026-12-31T02:53:26Z",
-  "as_of": "2026-12-30T14:24:18Z"
  },
  {
   "description": "Volcanic activity, Aira, Japan. Volcanic activity has been reported for Aira in Japan, by the Tokyo Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 10:14:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 10:16 UTC.",
@@ -2100,118 +2114,6 @@
   "as_of": "2026-12-30T04:01:41Z"
  },
  {
-  "description": "Flood, S of Kuala Terengganu, Trengganu, Malaysia. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 03:30:55 UTC through December 31, 2026, 03:31:11 UTC for S of Kuala Terengganu, Trengganu, Malaysia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 03:31 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a4897490-fdbb-40af-b55a-ebd38992fd8c",
-  "latitude": 4.9267,
-  "longitude": 102.9526,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood",
-  "place": "S of Kuala Terengganu, Trengganu, Malaysia",
-  "details": "The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 03:30:55 UTC through December 31, 2026, 03:31:11 UTC for S of Kuala Terengganu, Trengganu, Malaysia. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-28T03:00:55Z",
-  "ends": "2026-12-31T03:31:10Z",
-  "as_of": "2026-12-30T03:31:12Z"
- },
- {
-  "description": "Flood, S of Narathiwat, Thailand. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 03:00:53 UTC through December 31, 2026, 03:01:04 UTC for S of Narathiwat, Thailand. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 03:01 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a5d73766-fd50-49cf-b589-ea404959fca5",
-  "latitude": 6.1792,
-  "longitude": 101.7195,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood",
-  "place": "S of Narathiwat, Thailand",
-  "details": "The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 03:00:53 UTC through December 31, 2026, 03:01:04 UTC for S of Narathiwat, Thailand. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-28T03:30:56Z",
-  "ends": "2026-12-31T03:01:03Z",
-  "as_of": "2026-12-30T03:01:05Z"
- },
- {
-  "description": "Flood, W of Jambi, Indonesia. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 02:45:56 UTC through December 31, 2026, 02:46:25 UTC for W of Jambi, Indonesia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 02:46 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=ba879986-dbb4-40cc-afb8-bf52363b1a84",
-  "latitude": -1.7497,
-  "longitude": 103.0961,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood",
-  "place": "W of Jambi, Indonesia",
-  "details": "The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 02:45:56 UTC through December 31, 2026, 02:46:25 UTC for W of Jambi, Indonesia. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-30T02:45:55Z",
-  "ends": "2026-12-31T02:46:24Z",
-  "as_of": "2026-12-30T02:46:39Z"
- },
- {
-  "description": "Flood, NW of Pontianak, Kalimantan Barat, Indonesia. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 02:45:56 UTC through December 31, 2026, 02:46:26 UTC for NW of Pontianak, Kalimantan Barat, Indonesia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 02:46 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=7f07a4d3-766c-4bf7-823e-b277206af4d4",
-  "latitude": 0.3583,
-  "longitude": 109.1559,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood",
-  "place": "NW of Pontianak, Kalimantan Barat, Indonesia",
-  "details": "The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 02:45:56 UTC through December 31, 2026, 02:46:26 UTC for NW of Pontianak, Kalimantan Barat, Indonesia. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-30T02:45:55Z",
-  "ends": "2026-12-31T02:46:25Z",
-  "as_of": "2026-12-30T02:46:38Z"
- },
- {
-  "description": "Flood, S of Sibu, Sarawak, Malaysia. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 02:45:56 UTC through December 31, 2026, 02:46:25 UTC for S of Sibu, Sarawak, Malaysia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 02:46 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=665d5838-7084-4713-90a7-54fb4bf0c334",
-  "latitude": 0.0933,
-  "longitude": 112.0701,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood",
-  "place": "S of Sibu, Sarawak, Malaysia",
-  "details": "The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 02:45:56 UTC through December 31, 2026, 02:46:25 UTC for S of Sibu, Sarawak, Malaysia. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-30T02:45:55Z",
-  "ends": "2026-12-31T02:46:24Z",
-  "as_of": "2026-12-30T02:46:35Z"
- },
- {
-  "description": "Flood, SW of Pasuruan, Jawa Timur, Indonesia. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 02:30:59 UTC through December 31, 2026, 02:31:30 UTC for SW of Pasuruan, Jawa Timur, Indonesia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 02:31 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=4dcc817d-b519-4ba1-908b-3ac3c09f4dee",
-  "latitude": -7.7432,
-  "longitude": 112.8316,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood",
-  "place": "SW of Pasuruan, Jawa Timur, Indonesia",
-  "details": "The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 02:30:59 UTC through December 31, 2026, 02:31:30 UTC for SW of Pasuruan, Jawa Timur, Indonesia. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-30T02:30:58Z",
-  "ends": "2026-12-31T02:31:29Z",
-  "as_of": "2026-12-30T02:31:43Z"
- },
- {
-  "description": "Flood, NE of Palu, Sulawesi Tengah, Indonesia. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 02:30:59 UTC through December 31, 2026, 02:31:29 UTC for NE of Palu, Sulawesi Tengah, Indonesia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 02:31 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=ba4c06ce-715b-4f31-a030-c8d40f651af9",
-  "latitude": 0.0157,
-  "longitude": 120.4511,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood",
-  "place": "NE of Palu, Sulawesi Tengah, Indonesia",
-  "details": "The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 02:30:59 UTC through December 31, 2026, 02:31:29 UTC for NE of Palu, Sulawesi Tengah, Indonesia. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-30T02:30:58Z",
-  "ends": "2026-12-31T02:31:28Z",
-  "as_of": "2026-12-30T02:31:42Z"
- },
- {
-  "description": "Flood, W of Palembang, Sumatera Selatan, Indonesia. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 02:30:59 UTC through December 31, 2026, 02:31:29 UTC for W of Palembang, Sumatera Selatan, Indonesia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 02:31 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=cc4aa882-5b14-4a3f-a464-4084fb2d728c",
-  "latitude": -2.9733,
-  "longitude": 104.7315,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood",
-  "place": "W of Palembang, Sumatera Selatan, Indonesia",
-  "details": "The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 30, 2026, 02:30:59 UTC through December 31, 2026, 02:31:29 UTC for W of Palembang, Sumatera Selatan, Indonesia. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-30T02:30:58Z",
-  "ends": "2026-12-31T02:31:28Z",
-  "as_of": "2026-12-30T02:31:39Z"
- },
- {
   "description": "Flood, Ulverston, United Kingdom. United Kingdom of Great Britain and Northern Ireland Met Office has issued a Flood Warning for December 29, 2026, 18:07:54 UTC through December 31, 2026, 18:07:54 UTC for Dragley Beck from Dragley Beck Bridge on Well Lane downstream to South Ulverston … Listed at Warning level by the Pacific Disaster Center. As of 2026-12-29 18:18 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=932c7de9-0299-4e16-9b0a-67355cd30dba",
   "latitude": 54.1902,
@@ -2224,20 +2126,6 @@
   "starts": "2026-12-29T18:07:53Z",
   "ends": "2026-12-31T18:07:53Z",
   "as_of": "2026-12-29T18:18:20Z"
- },
- {
-  "description": "Heat Wave, Central-Western, Northern, Northeastern, Southeastern, and Southern Brazil. Brazil National Institute of Meteorology has issued a Heat Wave warning for December 30, 2026 03:00:00 UTC through December 31, 2026 02:59:00 UTC. Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-28 19:14 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=019b6679-377d-49ab-b983-6e716df096b3",
-  "latitude": -15.6199,
-  "longitude": -47.1085,
-  "category": "Heat",
-  "priority": "Medium",
-  "title": "Heat Wave",
-  "place": "Central-Western, Northern, Northeastern, Southeastern, and Southern Brazil",
-  "details": "Brazil National Institute of Meteorology has issued a Heat Wave warning for December 30, 2026 03:00:00 UTC through December 31, 2026 02:59:00 UTC. Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area.",
-  "starts": "2026-12-30T02:59:59Z",
-  "ends": "2026-12-31T02:58:59Z",
-  "as_of": "2026-12-28T19:14:28Z"
  },
  {
   "description": "Volcanic activity, Mayon, Philippines. Volcanic activity has been reported for Mayon in Philippines, by the Tokyo Volcanic Ash Advisory Centre (VAAC) on December 28, 2026, 17:05:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-28 17:10 UTC.",
