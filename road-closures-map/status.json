@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T11:53:30Z",
- "rows": 109,
+ "updated": "2026-12-31T12:53:43Z",
+ "rows": 106,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 178,
+   "records_read": 173,
    "left_out": {
     "long-term": 1
    },
@@ -21,7 +21,7 @@
    "status": "partial",
    "note": "Planned road work only. The state publishes no open feed of weather, flood or crash closures, so those are missing here.",
    "closures": 0,
-   "records_read": 2741,
+   "records_read": 2739,
    "left_out": {
     "long-term": 71,
     "future": 22
@@ -41,8 +41,8 @@
   "California": {
    "status": "full",
    "note": "",
-   "closures": 22,
-   "records_read": 5187,
+   "closures": 25,
+   "records_read": 5193,
    "left_out": {
     "long-term": 4
    },
@@ -52,7 +52,7 @@
    "status": "full",
    "note": "",
    "closures": 9,
-   "records_read": 282,
+   "records_read": 281,
    "left_out": {
     "future": 1,
     "long-term": 2
@@ -62,8 +62,8 @@
   "Connecticut": {
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every Connecticut closure.",
-   "closures": 1,
-   "records_read": 113,
+   "closures": 0,
+   "records_read": 112,
    "left_out": {
     "long-term": 4,
     "date in the text does not match": 1
@@ -74,7 +74,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 17,
+   "records_read": 20,
    "left_out": {
     "long-term": 3
    },
@@ -91,8 +91,8 @@
   "Georgia": {
    "status": "full",
    "note": "",
-   "closures": 6,
-   "records_read": 55,
+   "closures": 8,
+   "records_read": 60,
    "left_out": {
     "long-term": 17,
     "future": 5,
@@ -115,7 +115,7 @@
    "status": "partial",
    "note": "Planned road work only. The state publishes no open feed of weather, flood or crash closures, so those are missing here.",
    "closures": 0,
-   "records_read": 811,
+   "records_read": 810,
    "left_out": {
     "long-term": 24
    },
@@ -127,7 +127,8 @@
    "closures": 0,
    "records_read": 30,
    "left_out": {
-    "long-term": 18
+    "long-term": 17,
+    "ended": 1
    },
    "unplaced": []
   },
@@ -135,7 +136,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 349,
+   "records_read": 350,
    "left_out": {
     "long-term": 19
    },
@@ -145,7 +146,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 1075,
+   "records_read": 1076,
    "left_out": {
     "county road closure with no date": 137,
     "long-term": 9,
@@ -157,7 +158,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 112,
+   "records_read": 113,
    "left_out": {
     "long-term": 14,
     "future": 2
@@ -198,7 +199,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 88,
+   "records_read": 93,
    "left_out": {
     "long-term": 2
    },
@@ -208,7 +209,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 81,
+   "records_read": 119,
    "left_out": {
     "long-term": 5
    },
@@ -217,8 +218,8 @@
   "Michigan": {
    "status": "full",
    "note": "",
-   "closures": 2,
-   "records_read": 103,
+   "closures": 1,
+   "records_read": 104,
    "left_out": {
     "long-term": 17,
     "future": 3
@@ -229,9 +230,10 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 660,
+   "records_read": 655,
    "left_out": {
-    "long-term": 5
+    "long-term": 5,
+    "future": 1
    },
    "unplaced": []
   },
@@ -248,7 +250,7 @@
   "Missouri": {
    "status": "full",
    "note": "",
-   "closures": 4,
+   "closures": 2,
    "records_read": 670,
    "left_out": {
     "long-term": 61,
@@ -260,7 +262,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 31,
+   "records_read": 30,
    "left_out": {
     "long-term": 3
    },
@@ -289,7 +291,7 @@
    "status": "partial",
    "note": "Planned road work only. The state publishes no open feed of weather, flood or crash closures, so those are missing here.",
    "closures": 0,
-   "records_read": 44,
+   "records_read": 45,
    "left_out": {
     "long-term": 8
    },
@@ -298,8 +300,8 @@
   "New Jersey": {
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey closure.",
-   "closures": 1,
-   "records_read": 321,
+   "closures": 2,
+   "records_read": 322,
    "left_out": {
     "future": 6,
     "long-term": 3
@@ -321,9 +323,10 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 1053,
+   "records_read": 1061,
    "left_out": {
-    "long-term": 15,
+    "long-term": 24,
+    "no start date": 1,
     "future": 13,
     "ended": 1
    },
@@ -361,7 +364,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 42,
+   "records_read": 44,
    "left_out": {
     "long-term": 1
    },
@@ -396,7 +399,7 @@
    "status": "full",
    "note": "",
    "closures": 4,
-   "records_read": 69,
+   "records_read": 68,
    "left_out": {
     "long-term": 16,
     "ended": 1
@@ -426,8 +429,8 @@
   "Virginia": {
    "status": "full",
    "note": "",
-   "closures": 25,
-   "records_read": 124,
+   "closures": 20,
+   "records_read": 131,
    "left_out": {
     "long-term": 22
    },
@@ -437,7 +440,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 84,
+   "records_read": 81,
    "left_out": {
     "long-term": 2
    },
@@ -447,7 +450,7 @@
    "status": "full",
    "note": "",
    "closures": 5,
-   "records_read": 76,
+   "records_read": 64,
    "left_out": {
     "future": 3
    },
@@ -457,7 +460,7 @@
    "status": "partial",
    "note": "Planned road work only. The state publishes no open feed of weather, flood or crash closures, so those are missing here.",
    "closures": 0,
-   "records_read": 1449,
+   "records_read": 1465,
    "left_out": {
     "long-term": 18,
     "future": 19
@@ -468,7 +471,7 @@
    "status": "full",
    "note": "",
    "closures": 10,
-   "records_read": 162,
+   "records_read": 168,
    "left_out": {},
    "unplaced": []
   }
