@@ -42,6 +42,20 @@
   "as_of": ""
  },
  {
+  "description": "Flash Flood Warning from NWS San Francisco CA: Monterey, CA. In effect now, until 2026-12-30 18:45 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=36.2529&lon=-121.7054",
+  "latitude": 36.2529,
+  "longitude": -121.7054,
+  "category": "Flood",
+  "priority": "High",
+  "title": "Flash Flood Warning",
+  "place": "NWS San Francisco CA",
+  "details": "Monterey, CA",
+  "starts": "",
+  "ends": "2026-12-31T02:45:00Z",
+  "as_of": ""
+ },
+ {
   "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. Starts 2026-12-31 03:00 (UTC-09:00), until 2027-01-01 09:00 (UTC-09:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=57.1845&lon=-170.2791",
   "latitude": 57.1845,
@@ -53,20 +67,6 @@
   "details": "Pribilof Islands",
   "starts": "2026-12-31T12:00:00Z",
   "ends": "2027-01-01T18:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "Flash Flood Warning from NWS San Francisco CA: Monterey, CA. In effect now, until 2026-12-30 16:45 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=36.2529&lon=-121.7054",
-  "latitude": 36.2529,
-  "longitude": -121.7054,
-  "category": "Flood",
-  "priority": "High",
-  "title": "Flash Flood Warning",
-  "place": "NWS San Francisco CA",
-  "details": "Monterey, CA",
-  "starts": "",
-  "ends": "2026-12-31T00:45:00Z",
   "as_of": ""
  },
  {
@@ -140,18 +140,18 @@
   "as_of": "2026-12-29T23:42:00Z"
  },
  {
-  "description": "Evacuation warning for a burn scar area, Pacific Palisades, CA. The warning covers the Palisades Fire burn scar area ahead of heavy rain and lasts until at least 8 a.m. on January 2. As of 2026-12-29 21:47 UTC.",
-  "url": "https://palipost.com/evacuation-warning-issued-for-palisades-burn-scar-area-through-january-2/",
+  "description": "Evacuation warning for a burn scar area, Pacific Palisades, CA. The warning covers the Palisades Fire burn scar area from 6 p.m. Wednesday. City officials expect it to last until at least 8 a.m. on January 2. As of 2026-12-30 13:00 UTC.",
+  "url": "https://laist.com/news/climate-environment/socal-storm-nye-el-nino-rain",
   "latitude": 34.0481,
   "longitude": -118.5265,
   "category": "Evacuation",
   "priority": "High",
   "title": "Evacuation warning for a burn scar area",
   "place": "Pacific Palisades, CA",
-  "details": "The warning covers the Palisades Fire burn scar area ahead of heavy rain and lasts until at least 8 a.m. on January 2.",
+  "details": "The warning covers the Palisades Fire burn scar area from 6 p.m. Wednesday. City officials expect it to last until at least 8 a.m. on January 2.",
   "starts": "2026-12-31T02:00:00Z",
   "ends": "",
-  "as_of": "2026-12-29T21:47:00Z"
+  "as_of": "2026-12-30T13:00:00Z"
  },
  {
   "description": "Evacuation warning for a burn scar area, Altadena, CA. The warning covers areas near the Eaton Fire burn scar because of possible mud and debris flows. As of 2026-12-30 19:48 UTC.",
@@ -168,32 +168,32 @@
   "as_of": "2026-12-30T19:48:00Z"
  },
  {
-  "description": "State of emergency over cyberattacks, Wyoming (statewide, shown at Cheyenne). The governor declared an emergency on December 28 after attacks on state systems. Some state websites and services were taken offline and some personal data was stolen. As of 2026-12-28 22:47 UTC.",
-  "url": "https://wyofile.com/wyoming-governor-readies-national-guard-under-cyberattack-state-of-emergency/",
+  "description": "State of emergency over cyberattacks, Wyoming (statewide, shown at Cheyenne). The governor declared an emergency on December 28. The state said Wednesday evening that containment is complete and services are returning in phases. The Governor’s Office website, some health services and several Secretary of State systems were still affected. As of 2026-12-31 00:45 UTC.",
+  "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update",
   "latitude": 41.14,
   "longitude": -104.8203,
   "category": "Cyber",
   "priority": "High",
   "title": "State of emergency over cyberattacks",
   "place": "Wyoming (statewide, shown at Cheyenne)",
-  "details": "The governor declared an emergency on December 28 after attacks on state systems. Some state websites and services were taken offline and some personal data was stolen.",
+  "details": "The governor declared an emergency on December 28. The state said Wednesday evening that containment is complete and services are returning in phases. The Governor’s Office website, some health services and several Secretary of State systems were still affected.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-28T22:47:00Z"
+  "as_of": "2026-12-31T00:45:00Z"
  },
  {
-  "description": "Storm power outages, Northern and Central California (shown at San Francisco). At 10:17 a.m. Pacific on December 30, 18,093 PG&E customers were without power in Santa Cruz County and 20,104 in Monterey County. At 9 a.m. at least 18,000 were out in the Bay Area. As of 2026-12-30 18:23 UTC.",
-  "url": "https://www.yahoo.com/news/weather-news/articles/bay-area-storm-live-updates-182331954.html",
+  "description": "Storm power outages, Northern and Central California (shown at San Francisco). About 130,000 PG&E customers lost power since Tuesday, and about 75,000 were still out on Wednesday morning. Nearly 92,000 customers were out statewide that morning. As of 2026-12-30.",
+  "url": "https://english.news.cn/northamerica/20261231/0551fe22a44748cf851b77b7e19582f8/c.html",
   "latitude": 37.7749,
   "longitude": -122.4194,
   "category": "Power",
   "priority": "High",
   "title": "Storm power outages",
   "place": "Northern and Central California (shown at San Francisco)",
-  "details": "At 10:17 a.m. Pacific on December 30, 18,093 PG&E customers were without power in Santa Cruz County and 20,104 in Monterey County. At 9 a.m. at least 18,000 were out in the Bay Area.",
+  "details": "About 130,000 PG&E customers lost power since Tuesday, and about 75,000 were still out on Wednesday morning. Nearly 92,000 customers were out statewide that morning.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T18:23:00Z"
+  "as_of": "2026-12-30"
  },
  {
   "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Electronic records and the patient portal have been offline since a cyberattack around December 20. All locations are open and staff are using paper records. The network plans to restore both systems on Thursday. As of 2026-12-30 11:46 UTC.",
@@ -238,18 +238,18 @@
   "as_of": "2026-12-30T11:35:00Z"
  },
  {
-  "description": "Deadly drone strike, Lgov, Kursk region, Russia. The regional governor said a Ukrainian drone attack killed at least 18 people and injured 40. He said it hit a grocery store, a bus station and police stations. The Reuters report carried no comment from Ukraine. As of 2026-12-30 20:18 UTC.",
-  "url": "https://www.aol.com/articles/ten-people-killed-ukrainian-attack-105813000.html",
+  "description": "Deadly drone strike, Lgov, Kursk region, Russia. The regional governor said Ukrainian strikes killed 18 people and injured 40, including at a grocery store. The reports opened carried no comment from Ukraine. As of 2026-12-30 22:13 UTC.",
+  "url": "https://www.anews.com.tr/world/2026/12/30/new-year-ceasefire-between-russia-and-ukraine-begins",
   "latitude": 51.6893,
   "longitude": 35.2845,
   "category": "Conflict",
   "priority": "High",
   "title": "Deadly drone strike",
   "place": "Lgov, Kursk region, Russia",
-  "details": "The regional governor said a Ukrainian drone attack killed at least 18 people and injured 40. He said it hit a grocery store, a bus station and police stations. The Reuters report carried no comment from Ukraine.",
+  "details": "The regional governor said Ukrainian strikes killed 18 people and injured 40, including at a grocery store. The reports opened carried no comment from Ukraine.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T20:18:00Z"
+  "as_of": "2026-12-30T22:13:00Z"
  },
  {
   "description": "Airstrike on port city, Mocha, Yemen. The Houthi-run health ministry said on Tuesday that the death toll from a Saudi airstrike had risen to 37. Reuters earlier said it could not verify the figures, and a Saudi-backed official said armed Houthis were the target. As of 2026-12-30 13:28 UTC.",
@@ -415,6 +415,34 @@
   "title": "Vehicle carrier on fire after attack",
   "place": "Off Fujairah, United Arab Emirates",
   "details": "UK Maritime Trade Operations said an unidentified projectile hit a vessel about five nautical miles east of Fujairah on Wednesday and started a fire. Early reports said the crew was evacuated. No one was confirmed as responsible. The marker is the port city.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-30"
+ },
+ {
+  "description": "Rose Parade postponed by storm, Pasadena, CA. The January 1 Rose Parade will not take place because of the storm. Organizers aim for January 2 but have not confirmed it, and plan an update at noon Pacific on Thursday. The Rose Bowl game is still scheduled for 5 p.m. Friday. As of 2026-12-30 23:49 UTC.",
+  "url": "https://www.yahoo.com/news/weather-news/articles/organizers-postpone-day-rose-parade-234921592.html",
+  "latitude": 34.1478,
+  "longitude": -118.1445,
+  "category": "Crowds",
+  "priority": "High",
+  "title": "Rose Parade postponed by storm",
+  "place": "Pasadena, CA",
+  "details": "The January 1 Rose Parade will not take place because of the storm. Organizers aim for January 2 but have not confirmed it, and plan an update at noon Pacific on Thursday. The Rose Bowl game is still scheduled for 5 p.m. Friday.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-30T23:49:00Z"
+ },
+ {
+  "description": "Coast highway closed by landslide, Pacific Coast Highway near Malibu, CA. About six miles of Pacific Coast Highway remain closed in both directions near the Los Angeles and Ventura county line, with no reopening date. The marker is Malibu, not the slide. As of 2026-12-30.",
+  "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
+  "latitude": 34.0258,
+  "longitude": -118.7804,
+  "category": "Roads",
+  "priority": "High",
+  "title": "Coast highway closed by landslide",
+  "place": "Pacific Coast Highway near Malibu, CA",
+  "details": "About six miles of Pacific Coast Highway remain closed in both directions near the Los Angeles and Ventura county line, with no reopening date. The marker is Malibu, not the slide.",
   "starts": "",
   "ends": "",
   "as_of": "2026-12-30"
@@ -588,7 +616,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Jacksonville FL: Brantley, GA; Pierce, GA; Ware, GA; Appling, GA; and 11 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Jacksonville FL: Appling, GA; Tattnall, GA; Toombs, GA; Wayne, GA; and 11 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.4521&lon=-82.0355",
   "latitude": 30.4521,
   "longitude": -82.0355,
@@ -596,13 +624,13 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Jacksonville FL",
-  "details": "Brantley, GA; Pierce, GA; Ware, GA; Appling, GA; and 11 more areas",
+  "details": "Appling, GA; Tattnall, GA; Toombs, GA; Wayne, GA; and 11 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Wakefield VA: Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; Amelia, VA; and 10 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Wakefield VA: Caroline, VA; Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; and 10 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.2483&lon=-77.3838",
   "latitude": 37.2483,
   "longitude": -77.3838,
@@ -610,13 +638,13 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Wakefield VA",
-  "details": "Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; Amelia, VA; and 10 more areas",
+  "details": "Caroline, VA; Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; and 10 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: San Luis Obispo County Interior Valleys; Antelope Valley; Northern Ventura County Mountains; Eastern San Gabriel Mountains; and 10 more areas. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
+  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Antelope Valley; San Luis Obispo County Interior Valleys; Northern Ventura County Mountains; Eastern San Gabriel Mountains; and 10 more areas. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
   "longitude": -119.1611,
@@ -624,7 +652,7 @@
   "priority": "Medium",
   "title": "High Wind Warning",
   "place": "NWS Los Angeles/Oxnard CA",
-  "details": "San Luis Obispo County Interior Valleys; Antelope Valley; Northern Ventura County Mountains; Eastern San Gabriel Mountains; and 10 more areas",
+  "details": "Antelope Valley; San Luis Obispo County Interior Valleys; Northern Ventura County Mountains; Eastern San Gabriel Mountains; and 10 more areas",
   "starts": "",
   "ends": "2027-01-01T00:00:00Z",
   "as_of": ""
@@ -672,7 +700,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2026-12-31 23:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains East; Yellowstone National Park; Wind River Mountains West; and 2 more areas. In effect now, until 2026-12-31 23:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055,
@@ -680,7 +708,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Riverton WY",
-  "details": "Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas",
+  "details": "Jackson Hole; Wind River Mountains East; Yellowstone National Park; Wind River Mountains West; and 2 more areas",
   "starts": "",
   "ends": "2027-01-01T06:00:00Z",
   "as_of": ""
@@ -700,7 +728,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Newport/Morehead City NC: Jones, NC; Craven, NC; Lenoir, NC; Pitt, NC; and 1 more area. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Newport/Morehead City NC: Greene, NC; Lenoir, NC; Pitt, NC; Jones, NC; and 1 more area. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=35.3710&lon=-77.4330",
   "latitude": 35.371,
   "longitude": -77.433,
@@ -708,7 +736,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Newport/Morehead City NC",
-  "details": "Jones, NC; Craven, NC; Lenoir, NC; Pitt, NC; and 1 more area",
+  "details": "Greene, NC; Lenoir, NC; Pitt, NC; Jones, NC; and 1 more area",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -728,7 +756,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Elko NV: Southern Lander County and Southern Eureka County; White Pine County; Northwestern Nye County; Northeastern Nye County; and 1 more area. Starts 2026-12-30 19:00 (UTC-08:00), until 2027-01-02 22:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Elko NV: Southern Lander County and Southern Eureka County; Ruby Mountains and East Humboldt Range; White Pine County; Northwestern Nye County; and 1 more area. Starts 2026-12-30 19:00 (UTC-08:00), until 2027-01-02 22:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=39.6136&lon=-116.7096",
   "latitude": 39.6136,
   "longitude": -116.7096,
@@ -736,9 +764,23 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Elko NV",
-  "details": "Southern Lander County and Southern Eureka County; White Pine County; Northwestern Nye County; Northeastern Nye County; and 1 more area",
+  "details": "Southern Lander County and Southern Eureka County; Ruby Mountains and East Humboldt Range; White Pine County; Northwestern Nye County; and 1 more area",
   "starts": "2026-12-31T03:00:00Z",
   "ends": "2027-01-03T06:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Flood Warning from NWS Melbourne FL: Lake, FL; Volusia, FL; Seminole, FL; Brevard, FL. In effect now, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=28.8249&lon=-81.2732",
+  "latitude": 28.8249,
+  "longitude": -81.2732,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood Warning",
+  "place": "NWS Melbourne FL",
+  "details": "Lake, FL; Volusia, FL; Seminole, FL; Brevard, FL",
+  "starts": "",
+  "ends": "",
   "as_of": ""
  },
  {
@@ -756,7 +798,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Eureka CA: Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity; Northeastern Interior Mendocino. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Eureka CA: Northeastern Interior Mendocino; Northwestern and Central Trinity; Northeastern Trinity; Southern Trinity. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.3374&lon=-123.2788",
   "latitude": 40.3374,
   "longitude": -123.2788,
@@ -764,7 +806,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Eureka CA",
-  "details": "Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity; Northeastern Interior Mendocino",
+  "details": "Northeastern Interior Mendocino; Northwestern and Central Trinity; Northeastern Trinity; Southern Trinity",
   "starts": "",
   "ends": "2027-01-01T12:00:00Z",
   "as_of": ""
@@ -784,7 +826,7 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS Cheyenne WY: North Snowy Range Foothills; Central Laramie Range and Southwest Platte County; South Laramie Range; South Laramie Range Foothills. In effect now in some areas, later in others, until 2026-12-31 11:00 (UTC-07:00).",
+  "description": "High Wind Warning from NWS Cheyenne WY: Central Laramie Range and Southwest Platte County; South Laramie Range; South Laramie Range Foothills; North Snowy Range Foothills. In effect now in some areas, later in others, until 2026-12-31 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=41.2851&lon=-105.3769",
   "latitude": 41.2851,
   "longitude": -105.3769,
@@ -792,7 +834,7 @@
   "priority": "Medium",
   "title": "High Wind Warning",
   "place": "NWS Cheyenne WY",
-  "details": "North Snowy Range Foothills; Central Laramie Range and Southwest Platte County; South Laramie Range; South Laramie Range Foothills",
+  "details": "Central Laramie Range and Southwest Platte County; South Laramie Range; South Laramie Range Foothills; North Snowy Range Foothills",
   "starts": "",
   "ends": "2026-12-31T18:00:00Z",
   "as_of": ""
@@ -809,20 +851,6 @@
   "details": "Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County; Modoc County",
   "starts": "",
   "ends": "2027-01-01T12:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "Flood Warning from NWS Melbourne FL: Lake, FL; Volusia, FL; Seminole, FL; Brevard, FL. In effect now, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=28.8249&lon=-81.2732",
-  "latitude": 28.8249,
-  "longitude": -81.2732,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Melbourne FL",
-  "details": "Lake, FL; Volusia, FL; Seminole, FL; Brevard, FL",
-  "starts": "",
-  "ends": "",
   "as_of": ""
  },
  {
@@ -910,7 +938,7 @@
   "as_of": ""
  },
  {
-  "description": "Ground delay program, San Francisco, San Francisco International Airport (SFO). Arriving flights delayed 1 hour and 40 minutes on average, up to 4 hours and 2 minutes. Reason: wind. As of 2026-12-31 00:27 UTC.",
+  "description": "Ground delay program, San Francisco, San Francisco International Airport (SFO). Arriving flights delayed 1 hour and 40 minutes on average, up to 4 hours and 2 minutes. Reason: wind. As of 2026-12-31 01:25 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 37.6196,
   "longitude": -122.3656,
@@ -921,10 +949,10 @@
   "details": "Arriving flights delayed 1 hour and 40 minutes on average, up to 4 hours and 2 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T00:27:14Z"
+  "as_of": "2026-12-31T01:25:44Z"
  },
  {
-  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 1 hour and 15 minutes on average, up to 4 hours and 37 minutes. Reason: wind. As of 2026-12-31 00:27 UTC.",
+  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 1 hour and 15 minutes on average, up to 4 hours and 37 minutes. Reason: wind. As of 2026-12-31 01:25 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 36.0719,
   "longitude": -115.1634,
@@ -935,7 +963,7 @@
   "details": "Arriving flights delayed 1 hour and 15 minutes on average, up to 4 hours and 37 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T00:27:14Z"
+  "as_of": "2026-12-31T01:25:44Z"
  },
  {
   "description": "Increased security after US strikes on Cuba, New York State (shown at Albany). The governor told state law enforcement to increase security, described as a precaution. No end date was given. As of 2026-12-29 10:23 UTC.",
@@ -952,18 +980,18 @@
   "as_of": "2026-12-29T10:23:00Z"
  },
  {
-  "description": "Yosemite National Park closure, Yosemite Valley, CA. The park is closed to visitors from Wednesday until Friday morning because of the storm. The closure could be extended. As of 2026-12-30 16:29 UTC.",
-  "url": "https://www.kpbs.org/news/public-safety/2026/12/30/massive-storm-inflicts-flooding-in-bay-area-as-southern-california-braces-for-heavy-rain",
+  "description": "Yosemite National Park closure, Yosemite Valley, CA. The whole park is closed to visitors until 8 a.m. on January 1 because of the storm, unless extended. As of 2026-12-30.",
+  "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
   "latitude": 37.7407,
   "longitude": -119.5779,
   "category": "Infrastructure",
   "priority": "Medium",
   "title": "Yosemite National Park closure",
   "place": "Yosemite Valley, CA",
-  "details": "The park is closed to visitors from Wednesday until Friday morning because of the storm. The closure could be extended.",
+  "details": "The whole park is closed to visitors until 8 a.m. on January 1 because of the storm, unless extended.",
   "starts": "",
   "ends": "2027-01-01T16:00:00Z",
-  "as_of": "2026-12-30T16:29:00Z"
+  "as_of": "2026-12-30"
  },
  {
   "description": "Airstrike near a bus, Near Tripoli, Lebanon. The Israeli military said it struck a weapons shipment meant for Hezbollah near Tripoli on Wednesday. Lebanon’s National News Agency said the bus was not hit directly and the driver and an assistant got out. No casualties were reported. As of 2026-12-30 15:20 UTC.",
@@ -1008,18 +1036,18 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Local emergency after flooding, San Mateo, CA. The city declared a local emergency on Wednesday after more than 2.5 inches of rain fell in three hours on Tuesday night. A shelter-in-place advisory has been lifted. As of 2026-12-30 18:23 UTC.",
-  "url": "https://www.yahoo.com/news/weather-news/articles/bay-area-storm-live-updates-182331954.html",
+  "description": "Local emergency after flooding, San Mateo, CA. The city manager declared a local emergency on Tuesday evening after flooding. The shelter-in-place advisory was lifted at 9:38 a.m. Wednesday, but police discouraged unnecessary travel. As of 2026-12-30 17:52 UTC.",
+  "url": "https://patch.com/california/pacifica/emergency-declared-thousands-without-power-storms-batter-san-mateo-county",
   "latitude": 37.563,
   "longitude": -122.3255,
   "category": "Infrastructure",
   "priority": "Medium",
   "title": "Local emergency after flooding",
   "place": "San Mateo, CA",
-  "details": "The city declared a local emergency on Wednesday after more than 2.5 inches of rain fell in three hours on Tuesday night. A shelter-in-place advisory has been lifted.",
+  "details": "The city manager declared a local emergency on Tuesday evening after flooding. The shelter-in-place advisory was lifted at 9:38 a.m. Wednesday, but police discouraged unnecessary travel.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T18:23:00Z"
+  "as_of": "2026-12-30T17:52:00Z"
  },
  {
   "description": "Freight train derailment, Memphis, TN. CSX said three cars were leaning after a derailment along Bayliss Avenue. No injuries were reported. Traffic was being detoured. The marker is the city, not the site. As of 2026-12-30 21:34 UTC.",
@@ -1246,7 +1274,7 @@
   "as_of": "2026-12-30T09:45:05Z"
  },
  {
-  "description": "Dense fog, China, China Meteorological Administration. Weining Yi, Hui and Miao Autonomous County; Dafang County; Hezhang County; Zhijin County; Qinglong County; Xixiu District. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 23:31 UTC.",
+  "description": "Dense fog, China, China Meteorological Administration. Weining Yi, Hui and Miao Autonomous County; Hezhang County; Zhijin County; Qinglong County. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 23:31 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/30/23/31/58-dc011fbd2a0ff89225a8c24725544c43.xml",
   "latitude": 26.9097,
   "longitude": 104.1286,
@@ -1254,38 +1282,24 @@
   "priority": "Medium",
   "title": "Dense fog",
   "place": "China, China Meteorological Administration",
-  "details": "Weining Yi, Hui and Miao Autonomous County; Dafang County; Hezhang County; Zhijin County; Qinglong County; Xixiu District. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Weining Yi, Hui and Miao Autonomous County; Hezhang County; Zhijin County; Qinglong County. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-30T02:04:44Z",
   "ends": "2026-12-31T23:31:58Z",
   "as_of": "2026-12-30T23:31:58Z"
  },
  {
-  "description": "Dense fog, China, China Meteorological Administration. Rudong County; Coastal city; Luqiao District; Dongtou District. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 18:02 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/30/18/02/49-433cdfc157295796a24912f4a9c0416d.xml",
-  "latitude": 32.3875,
-  "longitude": 121.0626,
+  "description": "Dense fog, China, China Meteorological Administration. Midong District. Severe on the international warning scale. As of 2026-12-31 00:18 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/31/00/18/36-49f1996e85d4c6c13231498f6d705fbb.xml",
+  "latitude": 44.4835,
+  "longitude": 87.7315,
   "category": "Fog",
   "priority": "Medium",
   "title": "Dense fog",
   "place": "China, China Meteorological Administration",
-  "details": "Rudong County; Coastal city; Luqiao District; Dongtou District. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-30T01:56:00Z",
-  "ends": "2027-01-01T01:56:00Z",
-  "as_of": "2026-12-30T18:02:49Z"
- },
- {
-  "description": "Dense fog, China, China Meteorological Administration. Pingyang County. Severe on the international warning scale. As of 2026-12-30 09:21 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/30/09/21/00-b2b51855e936a461e98f4bfc17c43589.xml",
-  "latitude": 27.6372,
-  "longitude": 120.369,
-  "category": "Fog",
-  "priority": "Medium",
-  "title": "Dense fog",
-  "place": "China, China Meteorological Administration",
-  "details": "Pingyang County. Severe on the international warning scale.",
-  "starts": "2026-12-30T09:21:00Z",
-  "ends": "2026-12-31T09:21:00Z",
-  "as_of": "2026-12-30T09:21:00Z"
+  "details": "Midong District. Severe on the international warning scale.",
+  "starts": "2026-12-31T00:18:36Z",
+  "ends": "2026-12-31T12:18:36Z",
+  "as_of": "2026-12-31T00:18:36Z"
  },
  {
   "description": "Dense fog, China, China Meteorological Administration. Wanshanqu. Severe on the international warning scale. As of 2026-12-30 22:34 UTC.",
@@ -1302,6 +1316,20 @@
   "as_of": "2026-12-30T22:34:43Z"
  },
  {
+  "description": "Dense fog, China, China Meteorological Administration. Dongtou District. Severe on the international warning scale. As of 2026-12-30 01:56 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/30/01/56/00-b0d92c02140ebf86a3c982646119a3b1.xml",
+  "latitude": 27.965,
+  "longitude": 121.0912,
+  "category": "Fog",
+  "priority": "Medium",
+  "title": "Dense fog",
+  "place": "China, China Meteorological Administration",
+  "details": "Dongtou District. Severe on the international warning scale.",
+  "starts": "2026-12-30T01:56:00Z",
+  "ends": "2027-01-01T01:56:00Z",
+  "as_of": "2026-12-30T01:56:00Z"
+ },
+ {
   "description": "Gale, China, China Meteorological Administration. Zhidoi County. Severe on the international warning scale. As of 2026-12-30 02:25 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/30/02/25/00-d56ce34e60e07990a7939646e403cfb5.xml",
   "latitude": 34.87,
@@ -1316,18 +1344,18 @@
   "as_of": "2026-12-30T02:25:00Z"
  },
  {
-  "description": "Gale, China, China Meteorological Administration. Weining Yi, Hui and Miao Autonomous County; Hezhang County. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 08:11 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/30/08/11/39-f07251b3b8de6875b40eb72b9b4b8af2.xml",
-  "latitude": 26.9097,
-  "longitude": 104.1286,
+  "description": "Gale, China, China Meteorological Administration. Hezhang County. Severe on the international warning scale. As of 2026-12-30 04:40 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/30/04/40/53-c36425b0d6454f658db917f5d5ef4b84.xml",
+  "latitude": 27.1333,
+  "longitude": 104.6296,
   "category": "Wind",
   "priority": "Medium",
   "title": "Gale",
   "place": "China, China Meteorological Administration",
-  "details": "Weining Yi, Hui and Miao Autonomous County; Hezhang County. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Hezhang County. Severe on the international warning scale.",
   "starts": "2026-12-30T04:40:53Z",
-  "ends": "2026-12-31T08:11:39Z",
-  "as_of": "2026-12-30T08:11:39Z"
+  "ends": "2026-12-31T04:40:53Z",
+  "as_of": "2026-12-30T04:40:53Z"
  },
  {
   "description": "Landslide warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Cauca (Balboa, Corinto, El Tambo, Miranda, Patía), Chocó (Nóvita), Huila (Neiva, Rivera), Nariño (Cumbal, Cumbitara, El Rosario, Francisco Pizarro, La Llanada, Mallama, Roberto Payán, Samaniego, Santacruz), Putumayo (San Francisco …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 20:30 UTC.",
@@ -1972,20 +2000,6 @@
   "starts": "2026-01-07T23:39:59Z",
   "ends": "2027-01-04T21:05:30Z",
   "as_of": "2026-12-30T21:09:23Z"
- },
- {
-  "description": "Volcanic activity, Purace, Colombia. Volcanic activity has been reported for Purace in Colombia, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 18:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 18:43 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=409d912b-de63-4d08-8fc9-f9202eeee3fc",
-  "latitude": 2.32,
-  "longitude": -76.4,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Purace, Colombia",
-  "details": "Volcanic activity has been reported for Purace in Colombia, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 18:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-23T10:19:59Z",
-  "ends": "2027-01-04T18:43:25Z",
-  "as_of": "2026-12-30T18:43:55Z"
  },
  {
   "description": "Avalanche, Ladakh and Jammu and Kashmir, India. India National Disaster Management Authority has issued an Avalanche warning for December 30, 2026 10:11:47 UTC through December 31, 2026 12:00:00 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 16:21 UTC.",
