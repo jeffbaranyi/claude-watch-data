@@ -1,15 +1,21 @@
 [
  {
-  "description": "Flood Warning from NWS Tallahassee FL: Jackson, FL; Jefferson, FL; Madison, FL; Taylor, FL; and 10 more areas. In effect now in some areas, later in others, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-83.8589",
-  "latitude": 30.2835,
-  "longitude": -83.8589
- },
- {
-  "description": "Winter Storm Warning from NWS Pocatello ID: Big Hole Mountains; Marsh and Arbon Highlands; Bear River Range; Blackfoot Mountains; and 10 more areas. In effect now, until 2027-01-01 05:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Pocatello ID: Centennial Mountains/Island Park; Beaverhead/Lemhi Highlands; Marsh and Arbon Highlands; Bear River Range; and 10 more areas. In effect now, until 2027-01-01 05:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.8834&lon=-113.4263",
   "latitude": 43.8834,
   "longitude": -113.4263
+ },
+ {
+  "description": "Flood Warning from NWS Wakefield VA: Charles City, VA; New Kent, VA; Caroline, VA; Chesterfield, VA; and 9 more areas. In effect now in some areas, later in others, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.2483&lon=-77.3838",
+  "latitude": 37.2483,
+  "longitude": -77.3838
+ },
+ {
+  "description": "Flood Warning from NWS Tallahassee FL: Calhoun, FL; Jefferson, FL; Madison, FL; Taylor, FL; and 9 more areas. In effect now in some areas, later in others, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-83.8589",
+  "latitude": 30.2835,
+  "longitude": -83.8589
  },
  {
   "description": "Flood Warning from NWS Boston/Norton MA: New London, CT; Washington, RI; Kent, RI; Providence, RI; and 9 more areas. In effect now, until further notice.",
@@ -18,28 +24,22 @@
   "longitude": -71.4772
  },
  {
-  "description": "Flood Warning from NWS Wakefield VA: Caroline, VA; Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; and 7 more areas. In effect now in some areas, later in others, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=37.2483&lon=-77.3838",
-  "latitude": 37.2483,
-  "longitude": -77.3838
- },
- {
   "description": "Flood Warning from NWS Jacksonville FL: Pierce, GA; Ware, GA; Brantley, GA; Columbia, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.4521&lon=-82.0355",
   "latitude": 30.4521,
   "longitude": -82.0355
  },
  {
-  "description": "Winter Storm Warning from NWS Elko NV: White Pine County; Northwestern Nye County; Northeastern Nye County; Southern Lander County and Southern Eureka County; and 4 more areas. In effect now in some areas, later in others, until 2027-01-02 22:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
-  "latitude": 40.5818,
-  "longitude": -115.3765
- },
- {
   "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Antelope Valley; Northern Ventura County Mountains; Eastern San Gabriel Mountains; Santa Susana Mountains; and 4 more areas. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.4617&lon=-118.2964",
   "latitude": 34.4617,
   "longitude": -118.2964
+ },
+ {
+  "description": "Winter Storm Warning from NWS Elko NV: White Pine County; Northwestern Nye County; Northeastern Nye County; Ruby Mountains and East Humboldt Range; and 4 more areas. In effect now in some areas, later in others, until 2027-01-02 22:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
+  "latitude": 40.5818,
+  "longitude": -115.3765
  },
  {
   "description": "Blizzard Warning from NWS Hanford CA: Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
@@ -54,13 +54,13 @@
   "longitude": -121.7702
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2026-12-31 23:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains West; Yellowstone National Park; Wind River Mountains East; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055
  },
  {
-  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ; Cumberland, NJ; and 1 more area. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Passaic, NJ; Morris, NJ; Cumberland, NJ; and 1 more area. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.8478&lon=-74.3259",
   "latitude": 40.8478,
   "longitude": -74.3259
@@ -84,7 +84,7 @@
   "longitude": -123.2788
  },
  {
-  "description": "Flood Warning from NWS Wilmington NC: Robeson, NC; Pender, NC; Florence, SC; Marion, SC. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Wilmington NC: Florence, SC; Marion, SC; Pender, NC; Robeson, NC. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
   "latitude": 34.6096,
   "longitude": -79.0428
@@ -120,16 +120,22 @@
   "longitude": -120.2142
  },
  {
-  "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. Starts 2027-01-01 16:00 (UTC-08:00), until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
-  "latitude": 33.6162,
-  "longitude": -116.6251
+  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Ventura, CA; San Luis Obispo, CA. In effect now, until 2026-12-31 06:30 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.4456&lon=-119.1077",
+  "latitude": 34.4456,
+  "longitude": -119.1077
  },
  {
   "description": "Winter Storm Warning from NWS Great Falls MT: Ruby Mountains and Southern Beaverhead Mountains; Gallatin and Madison County Mountains and Centennial Mountains. In effect now, until 2026-12-31 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=44.8223&lon=-112.6561",
   "latitude": 44.8223,
   "longitude": -112.6561
+ },
+ {
+  "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. Starts 2027-01-01 16:00 (UTC-08:00), until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
+  "latitude": 33.6162,
+  "longitude": -116.6251
  },
  {
   "description": "Blizzard Warning from NWS Reno NV: Greater Lake Tahoe Area; Mono. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
@@ -142,6 +148,12 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
   "longitude": -119.1611
+ },
+ {
+  "description": "High Wind Warning from NWS San Diego CA: Apple and Lucerne Valleys. In effect now, until 2026-12-31 13:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.5432&lon=-117.0201",
+  "latitude": 34.5432,
+  "longitude": -117.0201
  },
  {
   "description": "Winter Storm Warning from NWS Billings MT: Absaroka/Beartooth Mountains. In effect now, until 2026-12-31 17:00 (UTC-07:00).",
@@ -172,11 +184,5 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.8269&lon=-118.3410",
   "latitude": 36.8269,
   "longitude": -118.341
- },
- {
-  "description": "High Wind Warning from NWS San Diego CA: Apple and Lucerne Valleys. In effect now, until 2026-12-31 13:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.5432&lon=-117.0201",
-  "latitude": 34.5432,
-  "longitude": -117.0201
  }
 ]

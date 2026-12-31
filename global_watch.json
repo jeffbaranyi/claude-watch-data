@@ -28,6 +28,20 @@
   "as_of": ""
  },
  {
+  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Ventura, CA; San Luis Obispo, CA. In effect now, until 2026-12-31 06:30 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.4456&lon=-119.1077",
+  "latitude": 34.4456,
+  "longitude": -119.1077,
+  "category": "Flood",
+  "priority": "High",
+  "title": "Flash Flood Warning",
+  "place": "NWS Los Angeles/Oxnard CA",
+  "details": "Ventura, CA; San Luis Obispo, CA",
+  "starts": "",
+  "ends": "2026-12-31T14:30:00Z",
+  "as_of": ""
+ },
+ {
   "description": "Blizzard Warning from NWS Reno NV: Greater Lake Tahoe Area; Mono. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=38.9481&lon=-119.9683",
   "latitude": 38.9481,
@@ -546,7 +560,7 @@
   "as_of": "2026-12-31T07:30:00Z"
  },
  {
-  "description": "Avalanche buried a village, Gurez valley, Bandipora district, Indian-administered Kashmir. An avalanche buried a village on Thursday. Officials said 28 people were killed and 63 were missing. The chief minister said about 60 may be dead, but the toll is not confirmed. The Bandipora-Gurez road is closed. The marker is the district’s main town, not the village. As of 2026-12-31 08:42 UTC.",
+  "description": "Avalanche buried a village, Gurez valley, Bandipora district, Indian-administered Kashmir. An avalanche buried a village on Thursday. Officials said at least 31 bodies had been recovered. The chief minister expects the toll to pass 60, but it is not confirmed. The marker is the district’s main town, not the village. As of 2026-12-31 10:23 UTC.",
   "url": "https://www.tribuneindia.com/news/j-k/at-least-60-feared-buried-under-avalanche-in-kashmirs-gurez-village/",
   "latitude": 34.4173,
   "longitude": 74.6431,
@@ -554,10 +568,10 @@
   "priority": "High",
   "title": "Avalanche buried a village",
   "place": "Gurez valley, Bandipora district, Indian-administered Kashmir",
-  "details": "An avalanche buried a village on Thursday. Officials said 28 people were killed and 63 were missing. The chief minister said about 60 may be dead, but the toll is not confirmed. The Bandipora-Gurez road is closed. The marker is the district’s main town, not the village.",
+  "details": "An avalanche buried a village on Thursday. Officials said at least 31 bodies had been recovered. The chief minister expects the toll to pass 60, but it is not confirmed. The marker is the district’s main town, not the village.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T08:42:00Z"
+  "as_of": "2026-12-31T10:23:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2026-12-31 05:50 UTC.",
@@ -572,20 +586,6 @@
   "starts": "2026-12-31T05:50:11Z",
   "ends": "2027-01-01T05:50:11Z",
   "as_of": "2026-12-31T05:50:11Z"
- },
- {
-  "description": "Extreme Heat, Australia, Bureau of Meteorology. Queensland: Herbert and Lower Burdekin Districts. Extreme on the international warning scale. As of 2026-12-30 04:04 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2026/12/30/04/04/18-e3a31629c5e7ba5f4a59f7b27eab85f4.xml",
-  "latitude": -19.4116,
-  "longitude": 146.4199,
-  "category": "Heat",
-  "priority": "High",
-  "title": "Extreme Heat",
-  "place": "Australia, Bureau of Meteorology",
-  "details": "Queensland: Herbert and Lower Burdekin Districts. Extreme on the international warning scale.",
-  "starts": "2026-12-30T04:04:18Z",
-  "ends": "2026-12-31T10:04:18Z",
-  "as_of": "2026-12-30T04:04:18Z"
  },
  {
   "description": "Landslide warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Caldas (Samaná, Victoria), Cauca (Argelia, Guapi, López De Micay, Piamonte, Piendamó - Tunía, Santa Rosa, Timbiquí), Nariño (Barbacoas, El Charco, Los Andes, Magüí, Ricaurte, San Andrés De Tumaco, Santa Bárbara), Putumayo (Mocoa, Puerto …. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 20:30 UTC.",
@@ -700,21 +700,7 @@
   "as_of": "2026-12-18T19:31:57Z"
  },
  {
-  "description": "Flood Warning from NWS Tallahassee FL: Jackson, FL; Jefferson, FL; Madison, FL; Taylor, FL; and 10 more areas. In effect now in some areas, later in others, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-83.8589",
-  "latitude": 30.2835,
-  "longitude": -83.8589,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Tallahassee FL",
-  "details": "Jackson, FL; Jefferson, FL; Madison, FL; Taylor, FL; and 10 more areas",
-  "starts": "",
-  "ends": "",
-  "as_of": ""
- },
- {
-  "description": "Winter Storm Warning from NWS Pocatello ID: Big Hole Mountains; Marsh and Arbon Highlands; Bear River Range; Blackfoot Mountains; and 10 more areas. In effect now, until 2027-01-01 05:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Pocatello ID: Centennial Mountains/Island Park; Beaverhead/Lemhi Highlands; Marsh and Arbon Highlands; Bear River Range; and 10 more areas. In effect now, until 2027-01-01 05:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.8834&lon=-113.4263",
   "latitude": 43.8834,
   "longitude": -113.4263,
@@ -722,9 +708,37 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Pocatello ID",
-  "details": "Big Hole Mountains; Marsh and Arbon Highlands; Bear River Range; Blackfoot Mountains; and 10 more areas",
+  "details": "Centennial Mountains/Island Park; Beaverhead/Lemhi Highlands; Marsh and Arbon Highlands; Bear River Range; and 10 more areas",
   "starts": "",
   "ends": "2027-01-01T12:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Flood Warning from NWS Wakefield VA: Charles City, VA; New Kent, VA; Caroline, VA; Chesterfield, VA; and 9 more areas. In effect now in some areas, later in others, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.2483&lon=-77.3838",
+  "latitude": 37.2483,
+  "longitude": -77.3838,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood Warning",
+  "place": "NWS Wakefield VA",
+  "details": "Charles City, VA; New Kent, VA; Caroline, VA; Chesterfield, VA; and 9 more areas",
+  "starts": "",
+  "ends": "",
+  "as_of": ""
+ },
+ {
+  "description": "Flood Warning from NWS Tallahassee FL: Calhoun, FL; Jefferson, FL; Madison, FL; Taylor, FL; and 9 more areas. In effect now in some areas, later in others, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-83.8589",
+  "latitude": 30.2835,
+  "longitude": -83.8589,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood Warning",
+  "place": "NWS Tallahassee FL",
+  "details": "Calhoun, FL; Jefferson, FL; Madison, FL; Taylor, FL; and 9 more areas",
+  "starts": "",
+  "ends": "",
   "as_of": ""
  },
  {
@@ -737,20 +751,6 @@
   "title": "Flood Warning",
   "place": "NWS Boston/Norton MA",
   "details": "New London, CT; Washington, RI; Kent, RI; Providence, RI; and 9 more areas",
-  "starts": "",
-  "ends": "",
-  "as_of": ""
- },
- {
-  "description": "Flood Warning from NWS Wakefield VA: Caroline, VA; Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; and 7 more areas. In effect now in some areas, later in others, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=37.2483&lon=-77.3838",
-  "latitude": 37.2483,
-  "longitude": -77.3838,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Wakefield VA",
-  "details": "Caroline, VA; Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; and 7 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -770,20 +770,6 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Elko NV: White Pine County; Northwestern Nye County; Northeastern Nye County; Southern Lander County and Southern Eureka County; and 4 more areas. In effect now in some areas, later in others, until 2027-01-02 22:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
-  "latitude": 40.5818,
-  "longitude": -115.3765,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Elko NV",
-  "details": "White Pine County; Northwestern Nye County; Northeastern Nye County; Southern Lander County and Southern Eureka County; and 4 more areas",
-  "starts": "",
-  "ends": "2027-01-03T06:00:00Z",
-  "as_of": ""
- },
- {
   "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Antelope Valley; Northern Ventura County Mountains; Eastern San Gabriel Mountains; Santa Susana Mountains; and 4 more areas. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.4617&lon=-118.2964",
   "latitude": 34.4617,
@@ -795,6 +781,20 @@
   "details": "Antelope Valley; Northern Ventura County Mountains; Eastern San Gabriel Mountains; Santa Susana Mountains; and 4 more areas",
   "starts": "",
   "ends": "2027-01-01T00:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Winter Storm Warning from NWS Elko NV: White Pine County; Northwestern Nye County; Northeastern Nye County; Ruby Mountains and East Humboldt Range; and 4 more areas. In effect now in some areas, later in others, until 2027-01-02 22:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
+  "latitude": 40.5818,
+  "longitude": -115.3765,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS Elko NV",
+  "details": "White Pine County; Northwestern Nye County; Northeastern Nye County; Ruby Mountains and East Humboldt Range; and 4 more areas",
+  "starts": "",
+  "ends": "2027-01-03T06:00:00Z",
   "as_of": ""
  },
  {
@@ -812,7 +812,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2026-12-31 23:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains West; Yellowstone National Park; Wind River Mountains East; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055,
@@ -820,13 +820,13 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Riverton WY",
-  "details": "Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas",
+  "details": "Jackson Hole; Wind River Mountains West; Yellowstone National Park; Wind River Mountains East; and 2 more areas",
   "starts": "",
-  "ends": "2027-01-01T06:00:00Z",
+  "ends": "2027-01-01T18:00:00Z",
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ; Cumberland, NJ; and 1 more area. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Passaic, NJ; Morris, NJ; Cumberland, NJ; and 1 more area. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.8478&lon=-74.3259",
   "latitude": 40.8478,
   "longitude": -74.3259,
@@ -834,7 +834,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Mount Holly NJ",
-  "details": "Essex, NJ; Morris, NJ; Passaic, NJ; Cumberland, NJ; and 1 more area",
+  "details": "Essex, NJ; Passaic, NJ; Morris, NJ; Cumberland, NJ; and 1 more area",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -882,7 +882,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Wilmington NC: Robeson, NC; Pender, NC; Florence, SC; Marion, SC. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Wilmington NC: Florence, SC; Marion, SC; Pender, NC; Robeson, NC. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
   "latitude": 34.6096,
   "longitude": -79.0428,
@@ -890,7 +890,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Wilmington NC",
-  "details": "Robeson, NC; Pender, NC; Florence, SC; Marion, SC",
+  "details": "Florence, SC; Marion, SC; Pender, NC; Robeson, NC",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -952,20 +952,6 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. Starts 2027-01-01 16:00 (UTC-08:00), until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
-  "latitude": 33.6162,
-  "longitude": -116.6251,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS San Diego CA",
-  "details": "San Bernardino County Mountains; Riverside County Mountains",
-  "starts": "2027-01-02T00:00:00Z",
-  "ends": "2027-01-02T12:00:00Z",
-  "as_of": ""
- },
- {
   "description": "Winter Storm Warning from NWS Great Falls MT: Ruby Mountains and Southern Beaverhead Mountains; Gallatin and Madison County Mountains and Centennial Mountains. In effect now, until 2026-12-31 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=44.8223&lon=-112.6561",
   "latitude": 44.8223,
@@ -980,6 +966,20 @@
   "as_of": ""
  },
  {
+  "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. Starts 2027-01-01 16:00 (UTC-08:00), until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
+  "latitude": 33.6162,
+  "longitude": -116.6251,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS San Diego CA",
+  "details": "San Bernardino County Mountains; Riverside County Mountains",
+  "starts": "2027-01-02T00:00:00Z",
+  "ends": "2027-01-02T12:00:00Z",
+  "as_of": ""
+ },
+ {
   "description": "Winter Storm Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains. Starts 2026-12-31 16:00 (UTC-08:00), until 2027-01-02 10:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
@@ -991,6 +991,20 @@
   "details": "Northern Ventura County Mountains; Eastern San Gabriel Mountains",
   "starts": "2027-01-01T00:00:00Z",
   "ends": "2027-01-02T18:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "High Wind Warning from NWS San Diego CA: Apple and Lucerne Valleys. In effect now, until 2026-12-31 13:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.5432&lon=-117.0201",
+  "latitude": 34.5432,
+  "longitude": -117.0201,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "High Wind Warning",
+  "place": "NWS San Diego CA",
+  "details": "Apple and Lucerne Valleys",
+  "starts": "",
+  "ends": "2026-12-31T21:00:00Z",
   "as_of": ""
  },
  {
@@ -1019,20 +1033,6 @@
   "details": "Atka and Adak",
   "starts": "2026-12-31T16:00:00Z",
   "ends": "2027-01-01T04:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "High Wind Warning from NWS San Diego CA: Apple and Lucerne Valleys. In effect now, until 2026-12-31 13:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.5432&lon=-117.0201",
-  "latitude": 34.5432,
-  "longitude": -117.0201,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "High Wind Warning",
-  "place": "NWS San Diego CA",
-  "details": "Apple and Lucerne Valleys",
-  "starts": "",
-  "ends": "2026-12-31T21:00:00Z",
   "as_of": ""
  },
  {
@@ -1092,32 +1092,18 @@
   "as_of": "2026-12-31T04:19:00Z"
  },
  {
-  "description": "Stormwarning, Austria, Zentralanstalt für Meteorologie und Geodynamik. Zell am See; Innsbruck (Land); Schwaz; Sankt Johann im Pongau; Imst; Landeck; Bludenz; Reutte; Kitzbühel; Tamsweg; Kufstein; Bregenz; Feldkirch; Dornbirn; Innsbruck (Stadt). Severe on the international warning scale. 15 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 06:57 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/at-zamg-en/2026/12/31/06/57/57-53c8966be3952056ab984bd28e96b518.xml",
-  "latitude": 47.2971,
-  "longitude": 12.6538,
+  "description": "Stormwarning, Austria, Zentralanstalt für Meteorologie und Geodynamik. Spittal an der Drau; Innsbruck (Land); Schwaz; Innsbruck (Stadt). Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 09:09 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/at-zamg-en/2026/12/31/09/09/24-2fff54266bde276a751ed857ee170eaf.xml",
+  "latitude": 46.8987,
+  "longitude": 13.2715,
   "category": "Storm",
   "priority": "Medium",
   "title": "Stormwarning",
   "place": "Austria, Zentralanstalt für Meteorologie und Geodynamik",
-  "details": "Zell am See; Innsbruck (Land); Schwaz; Sankt Johann im Pongau; Imst; Landeck; Bludenz; Reutte; Kitzbühel; Tamsweg; Kufstein; Bregenz; Feldkirch; Dornbirn; Innsbruck (Stadt). Severe on the international warning scale. 15 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Spittal an der Drau; Innsbruck (Land); Schwaz; Innsbruck (Stadt). Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2027-01-01T14:00:00Z",
   "ends": "2027-01-02T02:00:00Z",
-  "as_of": "2026-12-31T06:57:59Z"
- },
- {
-  "description": "Extreme Heat, Australia, Bureau of Meteorology. Queensland: Gulf Country, Northern Goldfields and Upper Flinders, North Tropical Coast and Tablelands, Central Coast and Whitsundays, Capricornia, Central Highlands and Coalfields, Central West, North West, Channel Country, Maranoa and …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 02:20 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2026/12/30/04/04/18-e3a31629c5e7ba5f4a59f7b27eab85f4.xml",
-  "latitude": -25.6894,
-  "longitude": 141.3498,
-  "category": "Heat",
-  "priority": "Medium",
-  "title": "Extreme Heat",
-  "place": "Australia, Bureau of Meteorology",
-  "details": "Queensland: Gulf Country, Northern Goldfields and Upper Flinders, North Tropical Coast and Tablelands, Central Coast and Whitsundays, Capricornia, Central Highlands and Coalfields, Central West, North West, Channel Country, Maranoa and …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-30T04:04:18Z",
-  "ends": "2027-01-01T08:20:09Z",
-  "as_of": "2026-12-31T02:20:09Z"
+  "as_of": "2026-12-31T09:09:28Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Pilbara and South East Coastal Districts. Severe on the international warning scale. As of 2026-12-31 05:50 UTC.",
@@ -1132,6 +1118,20 @@
   "starts": "2026-12-31T05:50:11Z",
   "ends": "2027-01-01T05:50:11Z",
   "as_of": "2026-12-31T05:50:11Z"
+ },
+ {
+  "description": "Extreme Heat, Australia, Bureau of Meteorology. Queensland: Northern Goldfields and Upper Flinders, North Tropical Coast and Tablelands, Herbert and Lower Burdekin, Central Coast and Whitsundays, Capricornia, Central Highlands and Coalfields, Central West, Wide Bay and Burnett and …. Severe on the international warning scale. As of 2026-12-31 02:20 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2026/12/31/02/20/09-cf5265ef5fce78c3583ba59386117b26.xml",
+  "latitude": -23.2508,
+  "longitude": 144.4408,
+  "category": "Heat",
+  "priority": "Medium",
+  "title": "Extreme Heat",
+  "place": "Australia, Bureau of Meteorology",
+  "details": "Queensland: Northern Goldfields and Upper Flinders, North Tropical Coast and Tablelands, Herbert and Lower Burdekin, Central Coast and Whitsundays, Capricornia, Central Highlands and Coalfields, Central West, Wide Bay and Burnett and …. Severe on the international warning scale.",
+  "starts": "2026-12-31T02:20:09Z",
+  "ends": "2027-01-01T08:20:09Z",
+  "as_of": "2026-12-31T02:20:09Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Northern Territory: Daly and Gregory Districts. Severe on the international warning scale. As of 2026-12-31 03:16 UTC.",
@@ -1176,8 +1176,22 @@
   "as_of": "2026-12-30T05:54:05Z"
  },
  {
-  "description": "Winter storm, Canada, Meteorological Service of Canada. Postville - Makkovik. Severe on the international warning scale. As of 2026-12-31 01:59 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/ca-msc-xx/2026/12/31/01/59/37-466d54586d1f8594f37c053df4b2b607.xml",
+  "description": "Wind, Belarus, State institution 'Republican center for hydrometeorology, control of radioactive contamination and environmental monitoring'. Brest Region; Mogilev Region; Grodno Region. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 09:17 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/by-belhydromet-en/2026/12/31/09/17/01-cd0114b96e5a1f3206ca1fba04059bf5.xml",
+  "latitude": 52.3637,
+  "longitude": 25.4312,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Wind",
+  "place": "Belarus, State institution 'Republican center for hydrometeorology, control of radioactive contamination and environmental monitoring'",
+  "details": "Brest Region; Mogilev Region; Grodno Region. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2026-12-31T18:00:00Z",
+  "ends": "2027-01-02T18:00:00Z",
+  "as_of": "2026-12-31T09:17:01Z"
+ },
+ {
+  "description": "Winter storm, Canada, Meteorological Service of Canada. Postville - Makkovik. Severe on the international warning scale. As of 2026-12-31 09:26 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/ca-msc-xx/2026/12/31/09/26/43-9fde4a7df0fbdac8785e4f19934cedb9.xml",
   "latitude": 54.8395,
   "longitude": -59.251,
   "category": "Winter",
@@ -1185,9 +1199,9 @@
   "title": "Winter storm",
   "place": "Canada, Meteorological Service of Canada",
   "details": "Postville - Makkovik. Severe on the international warning scale.",
-  "starts": "2026-12-31T06:00:00Z",
-  "ends": "2026-12-31T17:59:37Z",
-  "as_of": "2026-12-31T01:59:37Z"
+  "starts": "2026-12-31T09:23:00Z",
+  "ends": "2027-01-01T01:26:43Z",
+  "as_of": "2026-12-31T09:26:43Z"
  },
  {
   "description": "Heavy snowfall, Switzerland, MeteoSwiss, Bundesamt für Meteorologie und Klimatologie. Lötschental - Naters; Jogne - Haute-Gruyere; Aletschgebiet; Sion - Crans-Montana; Val d'Entremont - Val Ferret; Conthey - Fully; Pays-d'Enhaut; Martigny - Verbier; Lauterbrunnen-Wilderswil; Adelboden-Kandersteg; Arolla; Val d'Hérens; Bex - …. Severe on the international warning scale. 24 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 10:04 UTC.",
@@ -1216,20 +1230,6 @@
   "starts": "2027-01-01T08:00:00Z",
   "ends": "2027-01-02T07:00:00Z",
   "as_of": "2026-12-30T11:06:51Z"
- },
- {
-  "description": "Cold wave, China, China Meteorological Administration. Shangyi County. Severe on the international warning scale. As of 2026-12-30 09:45 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/30/09/45/05-56df8a344e6a5b6c6319e9db850f9992.xml",
-  "latitude": 41.1233,
-  "longitude": 114.14,
-  "category": "Cold",
-  "priority": "Medium",
-  "title": "Cold wave",
-  "place": "China, China Meteorological Administration",
-  "details": "Shangyi County. Severe on the international warning scale.",
-  "starts": "2026-12-30T09:45:05Z",
-  "ends": "2026-12-31T09:45:05Z",
-  "as_of": "2026-12-30T09:45:05Z"
  },
  {
   "description": "Dense fog, China, China Meteorological Administration. Weining Yi, Hui and Miao Autonomous County; Dafang County. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 01:07 UTC.",
@@ -1274,7 +1274,7 @@
   "as_of": "2026-12-30T22:34:43Z"
  },
  {
-  "description": "Low temperature, China, China Meteorological Administration. Xintai city; laiwu district; Yiyuan County; Boshan District; Taishan District; Feicheng City. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 04:00 UTC.",
+  "description": "Low temperature, China, China Meteorological Administration. Xintai city; laiwu district; Yiyuan County; Shanghe County; Boshan District; Taishan District; Feicheng City. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 08:34 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/31/04/00/00-65414e4c150739f62a5918303808b980.xml",
   "latitude": 35.8892,
   "longitude": 117.6011,
@@ -1282,10 +1282,10 @@
   "priority": "Medium",
   "title": "Low temperature",
   "place": "China, China Meteorological Administration",
-  "details": "Xintai city; laiwu district; Yiyuan County; Boshan District; Taishan District; Feicheng City. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Xintai city; laiwu district; Yiyuan County; Shanghe County; Boshan District; Taishan District; Feicheng City. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T01:50:00Z",
   "ends": "2027-01-02T03:34:38Z",
-  "as_of": "2026-12-31T04:00:00Z"
+  "as_of": "2026-12-31T08:34:35Z"
  },
  {
   "description": "Landslide warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Cauca (Balboa, Corinto, El Tambo, Miranda, Patía), Chocó (Nóvita), Huila (Neiva, Rivera), Nariño (Cumbal, Cumbitara, El Rosario, Francisco Pizarro, La Llanada, Mallama, Roberto Payán, Samaniego, Santacruz), Putumayo (San Francisco …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 20:30 UTC.",
@@ -1386,6 +1386,34 @@
   "as_of": "2026-12-30T22:50:01Z"
  },
  {
+  "description": "Severe wind warning, France, Meteo-France. Calvados; Aube; Eure-et-Loir; Ille-et-Vilaine; Jura; Yvelines; Loiret; Orne; Bas-Rhin; Haut-Rhin; Seine-Maritime; Yonne; Seine-Saint-Denis; Ardennes; Charente-Maritime; Eure; Indre-et-Loire; Essonne; Val-d'Oise; Saône-et-Loire; Paris …. Severe on the international warning scale. As of 2026-12-31 09:04 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2026/12/31/09/04/29-cbcd2daa229032ef3385228652d9dcd2.xml",
+  "latitude": 47.4195,
+  "longitude": 4.766,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Severe wind warning",
+  "place": "France, Meteo-France",
+  "details": "Calvados; Aube; Eure-et-Loir; Ille-et-Vilaine; Jura; Yvelines; Loiret; Orne; Bas-Rhin; Haut-Rhin; Seine-Maritime; Yonne; Seine-Saint-Denis; Ardennes; Charente-Maritime; Eure; Indre-et-Loire; Essonne; Val-d'Oise; Saône-et-Loire; Paris …. Severe on the international warning scale.",
+  "starts": "2026-12-31T23:00:00Z",
+  "ends": "2027-01-01T23:00:00Z",
+  "as_of": "2026-12-31T09:04:29Z"
+ },
+ {
+  "description": "Severe rain-flood warning, France, Meteo-France. Landes; Corrèze; Dordogne; Gironde. Severe on the international warning scale. As of 2026-12-31 09:04 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2026/12/31/09/04/33-9f440321ded719be38b64c8dfdc44775.xml",
+  "latitude": 44.8205,
+  "longitude": -0.5766,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Severe rain-flood warning",
+  "place": "France, Meteo-France",
+  "details": "Landes; Corrèze; Dordogne; Gironde. Severe on the international warning scale.",
+  "starts": "2026-12-31T23:00:00Z",
+  "ends": "2027-01-01T23:00:00Z",
+  "as_of": "2026-12-31T09:04:33Z"
+ },
+ {
   "description": "Wind, Guinea-Bissau, Instituto Nacional de Meteorologia da Guine-Bissau. Em todo o território nacional da Guiné-Bissau. Issued as “Vento”. Severe on the international warning scale. As of 2026-12-29 12:48 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/gw-inm-pt/2026/12/29/12/48/00-c7099f5eabe75349126f9116470f045d.xml",
   "latitude": 12.0477,
@@ -1426,20 +1454,6 @@
   "starts": "2027-01-01T18:00:00Z",
   "ends": "2027-01-01T22:59:00Z",
   "as_of": "2026-12-30T10:39:30Z"
- },
- {
-  "description": "Freezing rain, icing, Kazakhstan, Kazhydromet. Akzhaik district (West Kazakhstan Region); Zhanakala district (West Kazakhstan Region); Bokey Orda district (West Kazakhstan Region); Zhanybek district (West Kazakhstan Region). Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 09:17 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/kz-kazhydromet-en/2026/12/30/09/17/01-a6c88252fc8ece73aebdd78e1855a5b6.xml",
-  "latitude": 49.5459,
-  "longitude": 51.5662,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Freezing rain, icing",
-  "place": "Kazakhstan, Kazhydromet",
-  "details": "Akzhaik district (West Kazakhstan Region); Zhanakala district (West Kazakhstan Region); Bokey Orda district (West Kazakhstan Region); Zhanybek district (West Kazakhstan Region). Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-30T15:00:00Z",
-  "ends": "2026-12-31T15:00:00Z",
-  "as_of": "2026-12-30T09:17:01Z"
  },
  {
   "description": "Wind, Montenegro, Institute of Hydrometeorology and Seismology of Montenegro. Adriatic coast; Central; Continental and Mountains. Severe on the international warning scale. As of 2026-12-30 07:34 UTC.",
@@ -1498,7 +1512,7 @@
   "as_of": "2026-12-30T02:35:19Z"
  },
  {
-  "description": "Avalanches, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. Krasnodar Krai; Republic of North Ossetia-Alania; Republic of Adygea; Sochi; Republic of Ingushetia. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 08:10 UTC.",
+  "description": "Avalanches, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. Krasnodar Krai; Karachay-Cherkess Republic; Kabardino-Balkar Republic; Republic of North Ossetia-Alania; Republic of Adygea; Sochi; Republic of Ingushetia. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 08:50 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/ru-roshydromet-en/2026/12/30/09/10/15-f10f9f2058f3b3b9a814329a3b3cb501.xml",
   "latitude": 45.3042,
   "longitude": 39.4592,
@@ -1506,10 +1520,10 @@
   "priority": "Medium",
   "title": "Avalanches",
   "place": "Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring",
-  "details": "Krasnodar Krai; Republic of North Ossetia-Alania; Republic of Adygea; Sochi; Republic of Ingushetia. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Krasnodar Krai; Karachay-Cherkess Republic; Kabardino-Balkar Republic; Republic of North Ossetia-Alania; Republic of Adygea; Sochi; Republic of Ingushetia. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-30T06:00:00Z",
-  "ends": "2027-01-01T19:00:00Z",
-  "as_of": "2026-12-31T08:10:53Z"
+  "ends": "2027-01-03T15:00:00Z",
+  "as_of": "2026-12-31T08:50:39Z"
  },
  {
   "description": "Avalanches, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. Chechen Republic. Severe on the international warning scale. As of 2026-12-30 09:56 UTC.",
@@ -1538,6 +1552,20 @@
   "starts": "2026-12-31T21:00:00Z",
   "ends": "2027-01-02T09:00:00Z",
   "as_of": "2026-12-31T03:17:21Z"
+ },
+ {
+  "description": "Wind, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. Arctic coast of Sakha Republic. Severe on the international warning scale. As of 2026-12-31 08:55 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/ru-roshydromet-en/2026/12/31/08/55/42-e7e01d589002c5e3ab4830f2fc5e3649.xml",
+  "latitude": 72.379,
+  "longitude": 120.6132,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Wind",
+  "place": "Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring",
+  "details": "Arctic coast of Sakha Republic. Severe on the international warning scale.",
+  "starts": "2026-12-31T12:00:00Z",
+  "ends": "2027-01-03T04:00:00Z",
+  "as_of": "2026-12-31T08:55:42Z"
  },
  {
   "description": "Wind, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. South of Kuril islands. Severe on the international warning scale. As of 2026-12-31 03:17 UTC.",
@@ -1610,20 +1638,6 @@
   "as_of": "2026-12-31T06:25:00Z"
  },
  {
-  "description": "Severe Wind Warning, Slovenia, National Meteorological Service. Slovenia / North-East; Slovenia / South-East; Slovenia / North-West; Slovenia / South-West; Slovenia / Sea. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 12:48 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/si-meteo-xx/2026/12/30/12/48/02-827ca7d4bea12e1bf261a17f118d5057.xml",
-  "latitude": 46.4498,
-  "longitude": 15.5528,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Severe Wind Warning",
-  "place": "Slovenia, National Meteorological Service",
-  "details": "Slovenia / North-East; Slovenia / South-East; Slovenia / North-West; Slovenia / South-West; Slovenia / Sea. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-01T20:00:00Z",
-  "ends": "2027-01-02T10:59:00Z",
-  "as_of": "2026-12-30T12:48:02Z"
- },
- {
   "description": "Severe wind on mountains warning, Slovakia, Slovenský hydrometeorologický ústav. Liptovský Mikuláš; Brezno; Poprad; Banská Bystrica; Žilina; Martin; Námestovo; Ružomberok; Dolný Kubín; Turčianske Teplice. Severe on the international warning scale. 10 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 08:54 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/sk-shmu-sk/2026/12/31/08/54/43-e16d0fc0ef72b4eb78db6cbbbce43b2a.xml",
   "latitude": 49.0527,
@@ -1638,7 +1652,7 @@
   "as_of": "2026-12-31T08:54:43Z"
  },
  {
-  "description": "Severe rain warning, Slovakia, Slovenský hydrometeorologický ústav. Liptovský Mikuláš; Brezno; Banská Bystrica; Ružomberok. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 08:51 UTC.",
+  "description": "Severe rain warning, Slovakia, Slovenský hydrometeorologický ústav. Liptovský Mikuláš; Brezno; Michalovce; Banská Bystrica; Snina; Humenné; Ružomberok; Sobrance. Severe on the international warning scale. 8 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 09:13 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/sk-shmu-sk/2026/12/31/08/51/06-88d7069145c407318e38f7cd4301e657.xml",
   "latitude": 49.0527,
   "longitude": 19.707,
@@ -1646,38 +1660,10 @@
   "priority": "Medium",
   "title": "Severe rain warning",
   "place": "Slovakia, Slovenský hydrometeorologický ústav",
-  "details": "Liptovský Mikuláš; Brezno; Banská Bystrica; Ružomberok. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Liptovský Mikuláš; Brezno; Michalovce; Banská Bystrica; Snina; Humenné; Ružomberok; Sobrance. Severe on the international warning scale. 8 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T08:25:00Z",
-  "ends": "2027-01-01T01:00:00Z",
-  "as_of": "2026-12-31T08:51:06Z"
- },
- {
-  "description": "Orange wind warning, France. Calvados; Aube; Eure-et-Loir; Ille-et-Vilaine; Jura; Yvelines; Loiret; Orne; Bas-Rhin; Haut-Rhin; Seine-Maritime; Yonne; Seine-Saint-Denis; Ardennes; Charente-Maritime; Eure; Indre-et-Loire; Essonne; Val-d'Oise; Saône-et-Loire; Paris …. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area. As of 2026-12-31 09:04 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/FR",
-  "latitude": 48.8534,
-  "longitude": 2.3488,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Orange wind warning",
-  "place": "France",
-  "details": "Calvados; Aube; Eure-et-Loir; Ille-et-Vilaine; Jura; Yvelines; Loiret; Orne; Bas-Rhin; Haut-Rhin; Seine-Maritime; Yonne; Seine-Saint-Denis; Ardennes; Charente-Maritime; Eure; Indre-et-Loire; Essonne; Val-d'Oise; Saône-et-Loire; Paris …. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area.",
-  "starts": "2026-12-31T23:00:00Z",
-  "ends": "2027-01-01T23:00:00Z",
-  "as_of": "2026-12-31T09:04:29Z"
- },
- {
-  "description": "Orange rain-flood warning, France. Landes; Corrèze; Dordogne; Gironde. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area. As of 2026-12-31 09:04 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/FR",
-  "latitude": 48.8534,
-  "longitude": 2.3488,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Orange rain-flood warning",
-  "place": "France",
-  "details": "Landes; Corrèze; Dordogne; Gironde. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area.",
-  "starts": "2026-12-31T23:00:00Z",
-  "ends": "2027-01-01T23:00:00Z",
-  "as_of": "2026-12-31T09:04:33Z"
+  "ends": "2027-01-01T06:00:00Z",
+  "as_of": "2026-12-31T09:13:20Z"
  },
  {
   "description": "Orange wind warning, Germany. Kreis Harz - Bergland (Oberharz); Erzgebirgskreis; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis Ostallgäu; Kreis Bad Tölz-Wolfratshausen; Kreis Traunstein; Kreis Oberallgäu; Kreis und Stadt Rosenheim …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-30 17:56 UTC.",
@@ -1692,6 +1678,76 @@
   "starts": "2026-12-30T13:14:00Z",
   "ends": "2027-01-01T16:00:00Z",
   "as_of": "2026-12-30T17:56:00Z"
+ },
+ {
+  "description": "Orange thunderstorm warning, Germany. Schwarzwald-Baar-Kreis; Kreis Ravensburg; Kreis Tuttlingen; Kreis Konstanz; Kreis Waldshut; Bodenseekreis; Kreis Sigmaringen; Kreis Rastatt; Kreis Calw; Kreis Freudenstadt; Ortenaukreis; Kreis Rottweil. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-31 10:20 UTC.",
+  "url": "https://meteoalarm.org/en/live/region/DE",
+  "latitude": 52.5244,
+  "longitude": 13.4105,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Orange thunderstorm warning",
+  "place": "Germany",
+  "details": "Schwarzwald-Baar-Kreis; Kreis Ravensburg; Kreis Tuttlingen; Kreis Konstanz; Kreis Waldshut; Bodenseekreis; Kreis Sigmaringen; Kreis Rastatt; Kreis Calw; Kreis Freudenstadt; Ortenaukreis; Kreis Rottweil. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
+  "starts": "2026-12-31T10:15:00Z",
+  "ends": "2026-12-31T11:00:00Z",
+  "as_of": "2026-12-31T10:20:00Z"
+ },
+ {
+  "description": "Orange wind warning, Slovenia. Slovenia / North-East; Slovenia / North-West; Slovenia / South-West; Slovenia / South-East; Slovenia / Central; Slovenia / Sea. The source gives area names without coordinates, so the marker sits on the capital, Ljubljana, not on the warned area. As of 2026-12-31 10:08 UTC.",
+  "url": "https://meteoalarm.org/en/live/region/SI",
+  "latitude": 46.0511,
+  "longitude": 14.5051,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Orange wind warning",
+  "place": "Slovenia",
+  "details": "Slovenia / North-East; Slovenia / North-West; Slovenia / South-West; Slovenia / South-East; Slovenia / Central; Slovenia / Sea. The source gives area names without coordinates, so the marker sits on the capital, Ljubljana, not on the warned area.",
+  "starts": "2027-01-01T20:00:00Z",
+  "ends": "2027-01-02T10:59:00Z",
+  "as_of": "2026-12-31T10:08:50Z"
+ },
+ {
+  "description": "Orange avalanches warning, Slovenia. Slovenia / North-West. The source gives area names without coordinates, so the marker sits on the capital, Ljubljana, not on the warned area. As of 2026-12-31 10:08 UTC.",
+  "url": "https://meteoalarm.org/en/live/region/SI",
+  "latitude": 46.0511,
+  "longitude": 14.5051,
+  "category": "Landslide",
+  "priority": "Medium",
+  "title": "Orange avalanches warning",
+  "place": "Slovenia",
+  "details": "Slovenia / North-West. The source gives area names without coordinates, so the marker sits on the capital, Ljubljana, not on the warned area.",
+  "starts": "2026-12-31T23:00:00Z",
+  "ends": "2027-01-02T22:59:00Z",
+  "as_of": "2026-12-31T10:08:50Z"
+ },
+ {
+  "description": "Volcanic activity, Sangay, Ecuador. Volcanic activity has been reported for Sangay in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 10:10:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 10:16 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=58b5d34c-29f6-4541-8d68-aaa47076b1d8",
+  "latitude": -2.005,
+  "longitude": -78.341,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Sangay, Ecuador",
+  "details": "Volcanic activity has been reported for Sangay in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 10:10:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-22T22:59:59Z",
+  "ends": "2027-01-05T10:16:14Z",
+  "as_of": "2026-12-31T10:16:33Z"
+ },
+ {
+  "description": "Volcanic activity, Dukono, Indonesia. Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 09:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 09:26 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0c7b86df-449e-4cab-af48-6d17e170c32b",
+  "latitude": 1.68,
+  "longitude": 127.88,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Dukono, Indonesia",
+  "details": "Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 09:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-15T22:09:59Z",
+  "ends": "2027-01-05T09:26:10Z",
+  "as_of": "2026-12-31T09:26:33Z"
  },
  {
   "description": "Volcanic activity, Karangetang, Indonesia. Volcanic activity has been reported for Karangetang in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 09:15:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 09:15 UTC.",
@@ -1846,34 +1902,6 @@
   "starts": "2025-12-17T06:39:59Z",
   "ends": "2027-01-05T04:31:52Z",
   "as_of": "2026-12-31T04:32:12Z"
- },
- {
-  "description": "Volcanic activity, Sangay, Ecuador. Volcanic activity has been reported for Sangay in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 04:15:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 04:22 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=58b5d34c-29f6-4541-8d68-aaa47076b1d8",
-  "latitude": -2.005,
-  "longitude": -78.341,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Sangay, Ecuador",
-  "details": "Volcanic activity has been reported for Sangay in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 04:15:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-22T22:59:59Z",
-  "ends": "2027-01-05T04:21:57Z",
-  "as_of": "2026-12-31T04:22:18Z"
- },
- {
-  "description": "Volcanic activity, Dukono, Indonesia. Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 03:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 03:23 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0c7b86df-449e-4cab-af48-6d17e170c32b",
-  "latitude": 1.68,
-  "longitude": 127.88,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Dukono, Indonesia",
-  "details": "Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 03:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-15T22:09:59Z",
-  "ends": "2027-01-05T03:23:17Z",
-  "as_of": "2026-12-31T03:23:48Z"
  },
  {
   "description": "Flood, S of Narathiwat, Thailand. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 03:15:54 UTC through January 01, 2027, 03:16:09 UTC for S of Narathiwat, Thailand. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 03:16 UTC.",
@@ -2070,6 +2098,20 @@
   "starts": "2026-12-26T08:32:34Z",
   "ends": "2027-01-07T09:33:25Z",
   "as_of": "2026-12-28T09:48:14Z"
+ },
+ {
+  "description": "Flood, South Hayling and South Eastoke, United Kingdom. United Kingdom of Great Britain and Northern Ireland Met Office has issued a Flood Warning for December 25, 2026, 16:30:27 UTC through January 04, 2027, 16:30:27 UTC for South Hayling and South Eastoke seafront, including Eastoke corner near the nature … Listed at Warning level by the Pacific Disaster Center. As of 2026-12-25 16:48 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8a594f66-c842-4b37-96af-37d389001ede",
+  "latitude": 50.784,
+  "longitude": -0.9616,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood",
+  "place": "South Hayling and South Eastoke, United Kingdom",
+  "details": "United Kingdom of Great Britain and Northern Ireland Met Office has issued a Flood Warning for December 25, 2026, 16:30:27 UTC through January 04, 2027, 16:30:27 UTC for South Hayling and South Eastoke seafront, including Eastoke corner near the nature … Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-23T16:11:34Z",
+  "ends": "2027-01-04T16:30:26Z",
+  "as_of": "2026-12-25T16:48:07Z"
  },
  {
   "description": "Extreme Heat, Malawi, Sudan, and South Sudan. Extreme heat is forecast across parts of Zimbabwe, Mozambique, southern Zambia, Malawi, southern Sudan, and northern South Sudan. High and above-average temperatures are expected to persist, potentially resulting in prolonged heat exposure across affected … Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-24 18:16 UTC.",

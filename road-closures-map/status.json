@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T09:53:43Z",
+ "updated": "2026-12-31T10:53:35Z",
  "rows": 109,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 175,
+   "records_read": 177,
    "left_out": {
     "long-term": 1
    },
@@ -42,7 +42,7 @@
    "status": "full",
    "note": "",
    "closures": 22,
-   "records_read": 5201,
+   "records_read": 5193,
    "left_out": {
     "long-term": 4
    },
@@ -63,9 +63,9 @@
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every Connecticut closure.",
    "closures": 0,
-   "records_read": 112,
+   "records_read": 113,
    "left_out": {
-    "long-term": 9,
+    "long-term": 4,
     "date in the text does not match": 1
    },
    "unplaced": []
@@ -74,7 +74,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 15,
+   "records_read": 16,
    "left_out": {
     "long-term": 3
    },
@@ -91,12 +91,12 @@
   "Georgia": {
    "status": "full",
    "note": "",
-   "closures": 5,
-   "records_read": 53,
+   "closures": 7,
+   "records_read": 58,
    "left_out": {
     "long-term": 17,
     "future": 5,
-    "ended": 1
+    "ended": 3
    },
    "unplaced": []
   },
@@ -104,10 +104,10 @@
    "status": "partial",
    "note": "Planned lane closures only. Weather and crash closures are not in the open feed.",
    "closures": 1,
-   "records_read": 606,
+   "records_read": 599,
    "left_out": {
     "ended": 1,
-    "future": 16
+    "future": 15
    },
    "unplaced": []
   },
@@ -157,7 +157,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 111,
+   "records_read": 112,
    "left_out": {
     "long-term": 14,
     "future": 2
@@ -198,7 +198,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 88,
+   "records_read": 87,
    "left_out": {
     "long-term": 2
    },
@@ -207,8 +207,8 @@
   "Massachusetts": {
    "status": "full",
    "note": "",
-   "closures": 1,
-   "records_read": 99,
+   "closures": 0,
+   "records_read": 82,
    "left_out": {
     "long-term": 5
    },
@@ -217,8 +217,8 @@
   "Michigan": {
    "status": "full",
    "note": "",
-   "closures": 0,
-   "records_read": 101,
+   "closures": 2,
+   "records_read": 103,
    "left_out": {
     "long-term": 17,
     "future": 3
@@ -229,7 +229,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 617,
+   "records_read": 634,
    "left_out": {
     "long-term": 5
    },
@@ -251,8 +251,8 @@
    "closures": 3,
    "records_read": 658,
    "left_out": {
-    "long-term": 62,
-    "outside work hours": 8
+    "long-term": 61,
+    "outside work hours": 9
    },
    "unplaced": []
   },
@@ -260,7 +260,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 33,
+   "records_read": 32,
    "left_out": {
     "long-term": 3
    },
@@ -298,8 +298,8 @@
   "New Jersey": {
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey closure.",
-   "closures": 3,
-   "records_read": 343,
+   "closures": 1,
+   "records_read": 331,
    "left_out": {
     "future": 6,
     "long-term": 3
@@ -320,10 +320,10 @@
   "New York": {
    "status": "full",
    "note": "",
-   "closures": 4,
-   "records_read": 1066,
+   "closures": 2,
+   "records_read": 1067,
    "left_out": {
-    "long-term": 20,
+    "long-term": 16,
     "future": 13,
     "ended": 1
    },
@@ -361,7 +361,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 43,
+   "records_read": 41,
    "left_out": {
     "long-term": 1
    },
@@ -427,7 +427,7 @@
    "status": "full",
    "note": "",
    "closures": 25,
-   "records_read": 131,
+   "records_read": 123,
    "left_out": {
     "long-term": 21
    },
@@ -437,7 +437,7 @@
    "status": "full",
    "note": "",
    "closures": 4,
-   "records_read": 84,
+   "records_read": 83,
    "left_out": {
     "long-term": 2
    },
@@ -447,7 +447,7 @@
    "status": "full",
    "note": "",
    "closures": 5,
-   "records_read": 76,
+   "records_read": 75,
    "left_out": {
     "future": 3
    },
@@ -467,8 +467,8 @@
   "Wyoming": {
    "status": "full",
    "note": "",
-   "closures": 9,
-   "records_read": 154,
+   "closures": 10,
+   "records_read": 162,
    "left_out": {},
    "unplaced": []
   }
