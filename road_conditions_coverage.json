@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T21:53:31Z",
- "rows": 8344,
- "adverse": 809,
+ "updated": "2026-12-31T22:53:50Z",
+ "rows": 8343,
+ "adverse": 791,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,18 +22,18 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 192,
-   "adverse": 192,
-   "records_read": 1203,
+   "segments": 191,
+   "adverse": 191,
+   "records_read": 1202,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 6,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
-    "neighbors too far apart to join": 15
+    "neighbors too far apart to join": 14
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 50
+   "checkpoints_shown_as_points": 47
   },
   "Colorado": {
    "status": "partial",
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 339,
+   "segments": 340,
    "adverse": 2,
-   "records_read": 339,
+   "records_read": 340,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -283,7 +283,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 27,
+   "adverse": 8,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -364,12 +364,12 @@
   "Wyoming": {
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
-   "segments": 261,
-   "adverse": 69,
-   "records_read": 354,
-   "adverse_not_drawn": 30,
+   "segments": 260,
+   "adverse": 71,
+   "records_read": 355,
+   "adverse_not_drawn": 32,
    "left_out": {
-    "no line could be drawn": 93,
+    "no line could be drawn": 95,
     "same as a one-direction row": 3
    },
    "no_line": [
@@ -414,6 +414,8 @@
     "US 189: between I-80 and WY 412",
     "US 191: between Mile Marker 12, Yellowstone Rd and Farson",
     "US 191: between Farson and WY 351",
+    "WY 28: between WY 372 and Farson",
+    "WY 28: between Farson and the Fremont/Sublette Cty Line",
     "US 30: between Opal and I-80, Granger Jct",
     "WY 374: between I-80 and US 30",
     "US 26/89: between Jackson and the S Boundary of Grand Teton Nat'l Park",

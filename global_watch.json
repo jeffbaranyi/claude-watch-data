@@ -28,7 +28,7 @@
   "as_of": ""
  },
  {
-  "description": "Blizzard Warning from NWS Reno NV: Greater Lake Tahoe Area; Mono. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "description": "Blizzard Warning from NWS Reno NV: Mono; Greater Lake Tahoe Area. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=38.9481&lon=-119.9683",
   "latitude": 38.9481,
   "longitude": -119.9683,
@@ -36,7 +36,7 @@
   "priority": "High",
   "title": "Blizzard Warning",
   "place": "NWS Reno NV",
-  "details": "Greater Lake Tahoe Area; Mono",
+  "details": "Mono; Greater Lake Tahoe Area",
   "starts": "",
   "ends": "2027-01-02T12:00:00Z",
   "as_of": ""
@@ -140,8 +140,8 @@
   "as_of": "2026-12-29T23:42:00Z"
  },
  {
-  "description": "Evacuation warning for a burn scar area, Pacific Palisades, CA. The warning covers the Palisades Fire burn scar area from 6 p.m. Wednesday. City officials expect it to last until at least 8 a.m. on January 2. As of 2026-12-31 16:44 UTC.",
-  "url": "https://mynewsla.com/orange-county/2026/12/31/la-steps-up-storm-response-as-forecasters-warn-of-life-threatening-flooding-2/",
+  "description": "Evacuation warning for a burn scar area, Pacific Palisades, CA. The warning covers the Palisades Fire burn scar area from 6 p.m. Wednesday. City officials expect it to last until at least 8 a.m. on January 2. As of 2026-12-31 21:52 UTC.",
+  "url": "https://patch.com/california/san-diego/worst-socal-storm-hits-tonight-county-county-guide-flooding-evacs-closures",
   "latitude": 34.0481,
   "longitude": -118.5265,
   "category": "Evacuation",
@@ -151,7 +151,7 @@
   "details": "The warning covers the Palisades Fire burn scar area from 6 p.m. Wednesday. City officials expect it to last until at least 8 a.m. on January 2.",
   "starts": "2026-12-31T02:00:00Z",
   "ends": "",
-  "as_of": "2026-12-31T16:44:00Z"
+  "as_of": "2026-12-31T21:52:00Z"
  },
  {
   "description": "Evacuation warning for a burn scar area, Altadena, CA. The warning covers foothill zones near the Eaton Fire burn scar, not all of Altadena, from 6 p.m. Wednesday. The debris-flow forecast and orders for especially vulnerable properties run through 8 a.m. on January 2. As of 2026-12-29 21:14 UTC.",
@@ -210,7 +210,7 @@
   "as_of": "2026-12-31"
  },
  {
-  "description": "Evacuation orders and warnings for burn scar areas, Hurst and Sunset burn scars, Los Angeles, CA. The city ordered evacuation of more than 200 especially vulnerable properties in burn areas. Wider warnings cover the Palisades, Hurst and Sunset burn scars. The marker is the city, not the burn scars. As of 2026-12-31 20:45 UTC.",
+  "description": "Evacuation orders and warnings for burn scar areas, Hurst and Sunset burn scars, Los Angeles, CA. The city ordered evacuation of more than 200 especially vulnerable properties in burn areas. Wider warnings cover the Palisades, Hurst and Sunset burn scars. The marker is the city, not the burn scars. As of 2026-12-31 21:52 UTC.",
   "url": "https://patch.com/california/san-diego/worst-socal-storm-hits-tonight-county-county-guide-flooding-evacs-closures",
   "latitude": 34.0522,
   "longitude": -118.2437,
@@ -221,7 +221,7 @@
   "details": "The city ordered evacuation of more than 200 especially vulnerable properties in burn areas. Wider warnings cover the Palisades, Hurst and Sunset burn scars. The marker is the city, not the burn scars.",
   "starts": "2026-12-31T02:00:00Z",
   "ends": "",
-  "as_of": "2026-12-31T20:45:00Z"
+  "as_of": "2026-12-31T21:52:00Z"
  },
  {
   "description": "Evacuation warnings for foothill areas, Sierra Madre, CA. Warnings for canyon areas near the Eaton Fire burn scar run from 8 a.m. Wednesday to 8 a.m. on January 2. As of 2026-12-29 19:08 UTC.",
@@ -266,20 +266,6 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Rose Parade postponed by storm, Pasadena, CA. The January 1 Rose Parade was postponed because of the storm. Pasadena’s mayor said it is planned for 8 a.m. Saturday, but organizers have not confirmed that and moved their update to 1 p.m. Pacific on Thursday. The Rose Bowl game is still set for 5 p.m. Friday. As of 2026-12-31.",
-  "url": "https://southpasadenan.com/rose-parade-saturday-is-still-not-confirmed-announcement-pushed-back-to-1-p-m-today/",
-  "latitude": 34.1478,
-  "longitude": -118.1445,
-  "category": "Crowds",
-  "priority": "High",
-  "title": "Rose Parade postponed by storm",
-  "place": "Pasadena, CA",
-  "details": "The January 1 Rose Parade was postponed because of the storm. Pasadena’s mayor said it is planned for 8 a.m. Saturday, but organizers have not confirmed that and moved their update to 1 p.m. Pacific on Thursday. The Rose Bowl game is still set for 5 p.m. Friday.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-31"
- },
- {
   "description": "Coast highway closed by landslide, Pacific Coast Highway near Malibu, CA. About six miles of Pacific Coast Highway remain closed in both directions near the Los Angeles and Ventura county line, with no reopening date. The marker is Malibu, not the slide. As of 2026-12-30.",
   "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
   "latitude": 34.0258,
@@ -294,7 +280,7 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Evacuation warnings for flood-prone areas, Ventura County, CA (shown at Ventura). Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon. Parts of Simi Valley near the Sandy Fire burn area were added. As of 2026-12-31 19:30 UTC.",
+  "description": "Evacuation warnings for flood-prone areas, Ventura County, CA (shown at Ventura). Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon. Parts of Simi Valley near the Sandy Fire burn area were added. As of 2026-12-31 22:01 UTC.",
   "url": "https://www.yahoo.com/news/weather-news/articles/live-storm-coverage-latest-evacuation-135527124.html",
   "latitude": 34.2783,
   "longitude": -119.2932,
@@ -305,10 +291,10 @@
   "details": "Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon. Parts of Simi Valley near the Sandy Fire burn area were added.",
   "starts": "2026-12-31T02:00:00Z",
   "ends": "",
-  "as_of": "2026-12-31T19:30:00Z"
+  "as_of": "2026-12-31T22:01:00Z"
  },
  {
-  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2026-12-31 17:00 UTC.",
+  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2026-12-31 21:56 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 37.1305,
   "longitude": -121.6544,
@@ -319,18 +305,18 @@
   "details": "Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T17:00:00Z"
+  "as_of": "2026-12-31T21:56:00Z"
  },
  {
-  "description": "Nor’easter power outages, Virginia (shown at Richmond). Appalachian Power, which serves parts of Virginia and West Virginia, had about 16,658 customers out at 10 a.m. Thursday. It aims to restore 90% of those affected by the storm by 6 p.m. This is one utility, not a statewide total. As of 2026-12-31 15:00 UTC.",
-  "url": "https://www.wvva.com/2026/12/31/update-16658-appalachian-power-customers-remain-without-electricity/",
+  "description": "Nor’easter power outages, Virginia (shown at Richmond). Appalachian Power had 14,954 Virginia customers out at 10 a.m. Thursday. It aims to restore 90% of those affected by the storm by 6 p.m. This is one utility, not a statewide total. As of 2026-12-31 15:00 UTC.",
+  "url": "https://www.wdbj7.com/2026/12/31/crews-continue-into-new-years-eve-restoring-power-customers-affected-by-sunday-storm/",
   "latitude": 37.5538,
   "longitude": -77.4603,
   "category": "Power",
   "priority": "High",
   "title": "Nor’easter power outages",
   "place": "Virginia (shown at Richmond)",
-  "details": "Appalachian Power, which serves parts of Virginia and West Virginia, had about 16,658 customers out at 10 a.m. Thursday. It aims to restore 90% of those affected by the storm by 6 p.m. This is one utility, not a statewide total.",
+  "details": "Appalachian Power had 14,954 Virginia customers out at 10 a.m. Thursday. It aims to restore 90% of those affected by the storm by 6 p.m. This is one utility, not a statewide total.",
   "starts": "",
   "ends": "",
   "as_of": "2026-12-31T15:00:00Z"
@@ -364,7 +350,7 @@
   "as_of": "2026-12-31T08:12:00Z"
  },
  {
-  "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2026-12-31 17:00 UTC.",
+  "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2026-12-31 21:56 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 35.18,
   "longitude": -120.7318,
@@ -375,7 +361,7 @@
   "details": "San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T17:00:00Z"
+  "as_of": "2026-12-31T21:56:00Z"
  },
  {
   "description": "Avalanche buried a village, Gurez valley, Bandipora district, Indian-administered Kashmir. An avalanche buried a village. India’s earth sciences minister, Jitendra Singh, said on Thursday that at least 65 people were killed. Bad weather is slowing the recovery of bodies. The marker is the district’s main town, not the village. As of 2026-12-31 11:30 UTC.",
@@ -434,18 +420,18 @@
   "as_of": "2026-12-31T14:50:00Z"
  },
  {
-  "description": "Evacuation order for a debris flow, Camarillo, CA. Ventura County ordered evacuation of Marissa Lane in Camarillo Heights and a small area across Mission Drive at about 10 a.m. Thursday, after mud and debris flowed onto Mission Drive. Part of Mission Drive is closed. As of 2026-12-31 19:30 UTC.",
+  "description": "Evacuation orders for flooding and a debris flow, Camarillo, CA. The sheriff ordered evacuation along Lewis Road south of Camarillo for flood risk shortly after noon Thursday. An earlier order covers 14 homes on Marissa Lane and a small area nearby after a debris flow. Lewis Road is closed from Cawelti Road to University Drive. As of 2026-12-31 22:01 UTC.",
   "url": "https://www.yahoo.com/news/weather-news/articles/live-storm-coverage-latest-evacuation-135527124.html",
   "latitude": 34.2164,
   "longitude": -119.0376,
   "category": "Evacuation",
   "priority": "High",
-  "title": "Evacuation order for a debris flow",
+  "title": "Evacuation orders for flooding and a debris flow",
   "place": "Camarillo, CA",
-  "details": "Ventura County ordered evacuation of Marissa Lane in Camarillo Heights and a small area across Mission Drive at about 10 a.m. Thursday, after mud and debris flowed onto Mission Drive. Part of Mission Drive is closed.",
+  "details": "The sheriff ordered evacuation along Lewis Road south of Camarillo for flood risk shortly after noon Thursday. An earlier order covers 14 homes on Marissa Lane and a small area nearby after a debris flow. Lewis Road is closed from Cawelti Road to University Drive.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T19:30:00Z"
+  "as_of": "2026-12-31T22:01:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2026-12-31 05:50 UTC.",
@@ -476,21 +462,7 @@
   "as_of": "2026-12-31T10:01:16Z"
  },
  {
-  "description": "Flash flood probability watch, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Patía Medio, Río Telembí; Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Naya - Yurumanguí, Río Patía Medio, Río San Juan del Micay, Río Telembí. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 20:10 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/15/40/02-b1531953105f486c7cae64fe26bd5f66.xml",
-  "latitude": 8.742,
-  "longitude": -75.0769,
-  "category": "Flood",
-  "priority": "High",
-  "title": "Flash flood probability watch",
-  "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Patía Medio, Río Telembí; Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Naya - Yurumanguí, Río Patía Medio, Río San Juan del Micay, Río Telembí. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-31T15:36:00Z",
-  "ends": "2027-01-01T02:07:28Z",
-  "as_of": "2026-12-31T20:10:02Z"
- },
- {
-  "description": "Forest fire warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Antioquia (Anzá, Apartadó, Belmira, Carepa, Caucasia, Chigorodó, Cáceres, Dabeiba, Ebéjico, Frontino, Heliconia, Ituango, Medellín, Murindó, Mutatá, Nechí, Olaya, San Jerónimo, San Pedro De Los Milagros, San Pedro De Urabá, Santa Fé De …. Extreme on the international warning scale. As of 2026-12-31 16:05 UTC.",
+  "description": "Forest fire warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Antioquia (Anzá, Apartadó, Belmira, Carepa, Caucasia, Chigorodó, Cáceres, Dabeiba, Ebéjico, Frontino, Heliconia, Ituango, Medellín, Murindó, Mutatá, Nechí, Olaya, San Jerónimo, San Pedro De Los Milagros, San Pedro De Urabá, Santa Fé De …. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 20:30 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/16/05/02-7b544a9a7f7ae3f4f3be9c6e747bda8c.xml",
   "latitude": 4.2624,
   "longitude": -69.5214,
@@ -498,13 +470,13 @@
   "priority": "High",
   "title": "Forest fire warning",
   "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Antioquia (Anzá, Apartadó, Belmira, Carepa, Caucasia, Chigorodó, Cáceres, Dabeiba, Ebéjico, Frontino, Heliconia, Ituango, Medellín, Murindó, Mutatá, Nechí, Olaya, San Jerónimo, San Pedro De Los Milagros, San Pedro De Urabá, Santa Fé De …. Extreme on the international warning scale.",
+  "details": "Antioquia (Anzá, Apartadó, Belmira, Carepa, Caucasia, Chigorodó, Cáceres, Dabeiba, Ebéjico, Frontino, Heliconia, Ituango, Medellín, Murindó, Mutatá, Nechí, Olaya, San Jerónimo, San Pedro De Los Milagros, San Pedro De Urabá, Santa Fé De …. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T16:00:00Z",
   "ends": "2027-01-01T16:00:00Z",
-  "as_of": "2026-12-31T16:05:02Z"
+  "as_of": "2026-12-31T20:30:02Z"
  },
  {
-  "description": "Landslide warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Caquetá (San José Del Fragua), Cauca (Argelia, Cajibío, El Tambo, Guapi, López De Micay, Patía, Piamonte, Santa Rosa, Timbiquí), Nariño (Barbacoas, Cumbal, Magüí, Mallama, Ricaurte, Samaniego, San Andrés De Tumaco, Santacruz), Putumayo …. Extreme on the international warning scale. As of 2026-12-31 16:05 UTC.",
+  "description": "Landslide warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Caquetá (San José Del Fragua), Cauca (Argelia, Cajibío, El Tambo, Guapi, López De Micay, Patía, Piamonte, Santa Rosa, Timbiquí), Nariño (Barbacoas, Cumbal, Magüí, Mallama, Ricaurte, Samaniego, San Andrés De Tumaco, Santacruz), Putumayo …. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 20:30 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/16/05/02-b5773981941360ba211d7fcbeba9b7b4.xml",
   "latitude": 3.6114,
   "longitude": -77.0859,
@@ -512,10 +484,24 @@
   "priority": "High",
   "title": "Landslide warning",
   "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Caquetá (San José Del Fragua), Cauca (Argelia, Cajibío, El Tambo, Guapi, López De Micay, Patía, Piamonte, Santa Rosa, Timbiquí), Nariño (Barbacoas, Cumbal, Magüí, Mallama, Ricaurte, Samaniego, San Andrés De Tumaco, Santacruz), Putumayo …. Extreme on the international warning scale.",
+  "details": "Caquetá (San José Del Fragua), Cauca (Argelia, Cajibío, El Tambo, Guapi, López De Micay, Patía, Piamonte, Santa Rosa, Timbiquí), Nariño (Barbacoas, Cumbal, Magüí, Mallama, Ricaurte, Samaniego, San Andrés De Tumaco, Santacruz), Putumayo …. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T16:00:00Z",
   "ends": "2027-01-01T16:00:00Z",
-  "as_of": "2026-12-31T16:05:02Z"
+  "as_of": "2026-12-31T20:30:02Z"
+ },
+ {
+  "description": "Flash flood probability watch, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Naya - Yurumanguí, Río Patía Medio, Río San Juan del Micay, Río Telembí. Extreme on the international warning scale. As of 2026-12-31 20:10 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/20/10/02-171041b14ab7716415328aca3fb41f9b.xml",
+  "latitude": 8.742,
+  "longitude": -75.0769,
+  "category": "Flood",
+  "priority": "High",
+  "title": "Flash flood probability watch",
+  "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
+  "details": "Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Naya - Yurumanguí, Río Patía Medio, Río San Juan del Micay, Río Telembí. Extreme on the international warning scale.",
+  "starts": "2026-12-31T20:07:28Z",
+  "ends": "2027-01-01T02:07:28Z",
+  "as_of": "2026-12-31T20:10:02Z"
  },
  {
   "description": "Rain and thunderstorms, Ecuador, Instituto Nacional de Meteorología e Hidrología (INAMHI). Litoral y Sierra; Esmeraldas; Napo; Zamora Chinchipe. Issued as “lluvia tormenta eléctrica”. Extreme on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-27 22:43 UTC.",
@@ -630,7 +616,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Jacksonville FL: Pierce, GA; Ware, GA; Brantley, GA; Columbia, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Jacksonville FL: Brantley, GA; Pierce, GA; Ware, GA; Columbia, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.4521&lon=-82.0355",
   "latitude": 30.4521,
   "longitude": -82.0355,
@@ -638,7 +624,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Jacksonville FL",
-  "details": "Pierce, GA; Ware, GA; Brantley, GA; Columbia, FL; and 7 more areas",
+  "details": "Brantley, GA; Pierce, GA; Ware, GA; Columbia, FL; and 7 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -658,20 +644,6 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS Phoenix AZ: Parker Valley; Kofa; Yuma; Central La Paz; and 4 more areas. Starts 2027-01-01 14:00 (UTC-07:00), until 2027-01-01 23:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.2172&lon=-114.0280",
-  "latitude": 33.2172,
-  "longitude": -114.028,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "High Wind Warning",
-  "place": "NWS Phoenix AZ",
-  "details": "Parker Valley; Kofa; Yuma; Central La Paz; and 4 more areas",
-  "starts": "2027-01-01T21:00:00Z",
-  "ends": "2027-01-02T06:00:00Z",
-  "as_of": ""
- },
- {
   "description": "Winter Storm Warning from NWS Elko NV: Southern Lander County and Southern Eureka County; Northern Elko County; Southwest Elko County; South Central Elko County; and 4 more areas. In effect now in some areas, later in others, until 2027-01-02 22:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
   "latitude": 40.5818,
@@ -686,7 +658,21 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Sacramento CA: Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin; Tehama County Coast Range Above 3000 ft; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "description": "High Wind Warning from NWS Phoenix AZ: Parker Valley; Kofa; Yuma; Central La Paz; and 4 more areas. Starts 2027-01-01 14:00 (UTC-07:00), until 2027-01-01 23:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.2172&lon=-114.0280",
+  "latitude": 33.2172,
+  "longitude": -114.028,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "High Wind Warning",
+  "place": "NWS Phoenix AZ",
+  "details": "Parker Valley; Kofa; Yuma; Central La Paz; and 4 more areas",
+  "starts": "2027-01-01T21:00:00Z",
+  "ends": "2027-01-02T06:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Winter Storm Warning from NWS Sacramento CA: Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft; Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.6578&lon=-121.7702",
   "latitude": 40.6578,
   "longitude": -121.7702,
@@ -694,7 +680,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Sacramento CA",
-  "details": "Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin; Tehama County Coast Range Above 3000 ft; and 3 more areas",
+  "details": "Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft; Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft; and 3 more areas",
   "starts": "",
   "ends": "2027-01-02T12:00:00Z",
   "as_of": ""
@@ -714,7 +700,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Passaic, NJ; Morris, NJ; Cumberland, NJ; and 1 more area. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
+  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ; Cumberland, NJ; and 1 more area. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.8478&lon=-74.3259",
   "latitude": 40.8478,
   "longitude": -74.3259,
@@ -722,7 +708,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Mount Holly NJ",
-  "details": "Essex, NJ; Passaic, NJ; Morris, NJ; Cumberland, NJ; and 1 more area",
+  "details": "Essex, NJ; Morris, NJ; Passaic, NJ; Cumberland, NJ; and 1 more area",
   "starts": "",
   "ends": "2027-01-03T15:00:00Z",
   "as_of": ""
@@ -812,20 +798,6 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Reno NV: Greater Reno-Carson City-Minden Area; Surprise Valley California; Northern Washoe County; Lassen-Eastern Plumas-Eastern Sierra Counties. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.4660&lon=-120.5471",
-  "latitude": 40.466,
-  "longitude": -120.5471,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Reno NV",
-  "details": "Greater Reno-Carson City-Minden Area; Surprise Valley California; Northern Washoe County; Lassen-Eastern Plumas-Eastern Sierra Counties",
-  "starts": "",
-  "ends": "2027-01-02T12:00:00Z",
-  "as_of": ""
- },
- {
   "description": "High Wind Warning from NWS Tucson AZ: Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak. Starts 2027-01-01 16:00 (UTC-07:00), until 2027-01-02 02:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=32.1434&lon=-112.0640",
   "latitude": 32.1434,
@@ -837,6 +809,20 @@
   "details": "Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak",
   "starts": "2027-01-01T23:00:00Z",
   "ends": "2027-01-02T09:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Winter Storm Warning from NWS Reno NV: Greater Reno-Carson City-Minden Area; Lassen-Eastern Plumas-Eastern Sierra Counties. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.4660&lon=-120.5471",
+  "latitude": 40.466,
+  "longitude": -120.5471,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS Reno NV",
+  "details": "Greater Reno-Carson City-Minden Area; Lassen-Eastern Plumas-Eastern Sierra Counties",
+  "starts": "",
+  "ends": "2027-01-02T12:00:00Z",
   "as_of": ""
  },
  {
@@ -924,7 +910,7 @@
   "as_of": ""
  },
  {
-  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind. As of 2026-12-31 21:24 UTC.",
+  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind. As of 2026-12-31 22:25 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 36.0719,
   "longitude": -115.1634,
@@ -935,7 +921,7 @@
   "details": "Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T21:24:51Z"
+  "as_of": "2026-12-31T22:25:48Z"
  },
  {
   "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Electronic health records came back across the network on Thursday morning, 11 days after systems were taken offline. Pharmacy, imaging and laboratory systems are being reconnected in phases. As of 2026-12-31.",
@@ -1008,6 +994,20 @@
   "as_of": "2026-12-30"
  },
  {
+  "description": "Rose Parade moved by storm, Pasadena, CA. Organizers confirmed that the Rose Parade will be held at 8 a.m. on Saturday, January 2, instead of January 1. The Rose Bowl game is still set for 5 p.m. Friday. As of 2026-12-31 21:52 UTC.",
+  "url": "https://patch.com/california/san-diego/worst-socal-storm-hits-tonight-county-county-guide-flooding-evacs-closures",
+  "latitude": 34.1478,
+  "longitude": -118.1445,
+  "category": "Crowds",
+  "priority": "Medium",
+  "title": "Rose Parade moved by storm",
+  "place": "Pasadena, CA",
+  "details": "Organizers confirmed that the Rose Parade will be held at 8 a.m. on Saturday, January 2, instead of January 1. The Rose Bowl game is still set for 5 p.m. Friday.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-31T21:52:00Z"
+ },
+ {
   "description": "Stormwarning, Austria, Zentralanstalt für Meteorologie und Geodynamik. Spittal an der Drau; Innsbruck (Land); Schwaz; Imst; Landeck; Bludenz; Reutte; Bregenz; Feldkirch; Dornbirn; Innsbruck (Stadt). Severe on the international warning scale. 11 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 13:14 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/at-zamg-en/2026/12/31/13/14/08-ac1ae2dc84a3fed85a5e3c4578865d41.xml",
   "latitude": 46.8987,
@@ -1078,16 +1078,16 @@
   "as_of": "2026-12-31T02:59:27Z"
  },
  {
-  "description": "Wind Orange Warning, Bosnia and Herzegovina, Federalni hidrometeorološki zavod BiH. Banja Luka; Sarajevo; Visegrad; Livno; Foca; Trebinje. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 05:54 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/ba-fhmzbih-bs/2026/12/30/05/54/05-f17ea67da083d99d41da2ac5cc430f11.xml",
-  "latitude": 44.5863,
-  "longitude": 17.4134,
+  "description": "Wind Orange Warning, Bosnia and Herzegovina, Federalni hidrometeorološki zavod BiH. Sarajevo; Visegrad; Livno; Foca; Trebinje. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 05:54 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/ba-fhmzbih-bs/2026/12/29/12/37/30-3d09ee750d4992e7bdfbd84e067aac59.xml",
+  "latitude": 43.8326,
+  "longitude": 17.9227,
   "category": "Wind",
   "priority": "Medium",
   "title": "Wind Orange Warning",
   "place": "Bosnia and Herzegovina, Federalni hidrometeorološki zavod BiH",
-  "details": "Banja Luka; Sarajevo; Visegrad; Livno; Foca; Trebinje. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-30T23:00:00Z",
+  "details": "Sarajevo; Visegrad; Livno; Foca; Trebinje. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2026-12-31T05:00:00Z",
   "ends": "2026-12-31T22:59:59Z",
   "as_of": "2026-12-30T05:54:05Z"
  },
@@ -1190,20 +1190,6 @@
   "as_of": "2026-12-31T14:38:11Z"
  },
  {
-  "description": "Dense fog, China, China Meteorological Administration. Xingan. Severe on the international warning scale. As of 2026-12-31 12:58 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/31/12/58/00-8269843445c36e354e757c28eeea4ac2.xml",
-  "latitude": 27.7359,
-  "longitude": 115.4968,
-  "category": "Fog",
-  "priority": "Medium",
-  "title": "Dense fog",
-  "place": "China, China Meteorological Administration",
-  "details": "Xingan. Severe on the international warning scale.",
-  "starts": "2026-12-31T12:58:00Z",
-  "ends": "2026-12-31T21:58:00Z",
-  "as_of": "2026-12-31T12:58:00Z"
- },
- {
   "description": "Dense fog, China, China Meteorological Administration. Wanshanqu. Severe on the international warning scale. As of 2026-12-31 13:27 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/31/13/27/34-1da1d22ead78dadff4e93a0293975ffc.xml",
   "latitude": 27.5539,
@@ -1218,21 +1204,7 @@
   "as_of": "2026-12-31T13:27:34Z"
  },
  {
-  "description": "Flash flood probability watch, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Dagua - Buenaventura - Bahía Málaga, Río Anchicayá, Río Chagüi, Río Guapi, Río Naya - Yurumanguí, Río Ovejas, Río Palacé, Río Patia Alto, Río Patía Bajo, Río Piendamo, Río Rosario, Río Saija, Río San Jorge, Río San Juan del Micay, Río …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 20:10 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/15/40/02-9d45e3a358bfbc192178eea262d03380.xml",
-  "latitude": 2.2088,
-  "longitude": -78.3815,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flash flood probability watch",
-  "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Dagua - Buenaventura - Bahía Málaga, Río Anchicayá, Río Chagüi, Río Guapi, Río Naya - Yurumanguí, Río Ovejas, Río Palacé, Río Patia Alto, Río Patía Bajo, Río Piendamo, Río Rosario, Río Saija, Río San Jorge, Río San Juan del Micay, Río …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-31T15:36:00Z",
-  "ends": "2027-01-01T02:07:28Z",
-  "as_of": "2026-12-31T20:10:02Z"
- },
- {
-  "description": "Landslide warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Caldas (La Dorada, Samaná, Victoria), Cauca (Almaguer, Balboa, Bolívar, Buenos Aires, Caldono, Corinto, Jambaló, La Sierra, La Vega, Mercaderes, Miranda, Morales, Piendamó - Tunía, Popayán, Rosas, Santander De Quilichao, Silvia, Sotará …. Severe on the international warning scale. As of 2026-12-31 16:05 UTC.",
+  "description": "Landslide warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Caldas (La Dorada, Samaná, Victoria), Cauca (Almaguer, Balboa, Bolívar, Buenos Aires, Caldono, Corinto, Jambaló, La Sierra, La Vega, Mercaderes, Miranda, Morales, Piendamó - Tunía, Popayán, Rosas, Santander De Quilichao, Silvia, Sotará …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 20:30 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/16/05/02-ad63fa86a25862c2ab8ea8a44db631ae.xml",
   "latitude": 0.7464,
   "longitude": -75.8803,
@@ -1240,13 +1212,13 @@
   "priority": "Medium",
   "title": "Landslide warning",
   "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Caldas (La Dorada, Samaná, Victoria), Cauca (Almaguer, Balboa, Bolívar, Buenos Aires, Caldono, Corinto, Jambaló, La Sierra, La Vega, Mercaderes, Miranda, Morales, Piendamó - Tunía, Popayán, Rosas, Santander De Quilichao, Silvia, Sotará …. Severe on the international warning scale.",
+  "details": "Caldas (La Dorada, Samaná, Victoria), Cauca (Almaguer, Balboa, Bolívar, Buenos Aires, Caldono, Corinto, Jambaló, La Sierra, La Vega, Mercaderes, Miranda, Morales, Piendamó - Tunía, Popayán, Rosas, Santander De Quilichao, Silvia, Sotará …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T16:00:00Z",
   "ends": "2027-01-01T16:00:00Z",
-  "as_of": "2026-12-31T16:05:02Z"
+  "as_of": "2026-12-31T20:30:02Z"
  },
  {
-  "description": "Forest fire warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Antioquia (Abejorral, Amagá, Armenia, Bello, Betulia, Buriticá, Caicedo, Caldas, Caramanta, Concordia, El Bagre, Fredonia, Giraldo, Jericó, La Pintada, Liborina, Montebello, Peque, Sabanalarga, Salgar, San Andrés De Cuerquía, San José De …. Severe on the international warning scale. As of 2026-12-31 16:05 UTC.",
+  "description": "Forest fire warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Antioquia (Abejorral, Amagá, Armenia, Bello, Betulia, Buriticá, Caicedo, Caldas, Caramanta, Concordia, El Bagre, Fredonia, Giraldo, Jericó, La Pintada, Liborina, Montebello, Peque, Sabanalarga, Salgar, San Andrés De Cuerquía, San José De …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 20:30 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/16/05/02-d69473da30288768ec42ebd226db2663.xml",
   "latitude": 3.1175,
   "longitude": -71.9382,
@@ -1254,10 +1226,10 @@
   "priority": "Medium",
   "title": "Forest fire warning",
   "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Antioquia (Abejorral, Amagá, Armenia, Bello, Betulia, Buriticá, Caicedo, Caldas, Caramanta, Concordia, El Bagre, Fredonia, Giraldo, Jericó, La Pintada, Liborina, Montebello, Peque, Sabanalarga, Salgar, San Andrés De Cuerquía, San José De …. Severe on the international warning scale.",
+  "details": "Antioquia (Abejorral, Amagá, Armenia, Bello, Betulia, Buriticá, Caicedo, Caldas, Caramanta, Concordia, El Bagre, Fredonia, Giraldo, Jericó, La Pintada, Liborina, Montebello, Peque, Sabanalarga, Salgar, San Andrés De Cuerquía, San José De …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T16:00:00Z",
   "ends": "2027-01-01T16:00:00Z",
-  "as_of": "2026-12-31T16:05:02Z"
+  "as_of": "2026-12-31T20:30:02Z"
  },
  {
   "description": "Severe weather warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Pacific southern. Severe on the international warning scale. As of 2026-12-31 17:35 UTC.",
@@ -1272,6 +1244,20 @@
   "starts": "2026-12-31T16:00:00Z",
   "ends": "2027-01-01T16:00:00Z",
   "as_of": "2026-12-31T17:35:02Z"
+ },
+ {
+  "description": "Flash flood probability watch, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Dagua - Buenaventura - Bahía Málaga, Río Anchicayá, Río Chagüi, Río Guapi, Río Ovejas, Río Palacé, Río Patia Alto, Río Patía Bajo, Río Piendamo, Río Rosario, Río Saija, Río San Jorge, Río Tapaje, Río Timbiquí, Ríos Cajambre - Mayorquín - …. Severe on the international warning scale. As of 2026-12-31 20:10 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/20/10/02-99195d7a6564c3228ef00022f96a3f68.xml",
+  "latitude": 2.2088,
+  "longitude": -78.3815,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flash flood probability watch",
+  "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
+  "details": "Dagua - Buenaventura - Bahía Málaga, Río Anchicayá, Río Chagüi, Río Guapi, Río Ovejas, Río Palacé, Río Patia Alto, Río Patía Bajo, Río Piendamo, Río Rosario, Río Saija, Río San Jorge, Río Tapaje, Río Timbiquí, Ríos Cajambre - Mayorquín - …. Severe on the international warning scale.",
+  "starts": "2026-12-31T20:07:28Z",
+  "ends": "2027-01-01T02:07:28Z",
+  "as_of": "2026-12-31T20:10:02Z"
  },
  {
   "description": "Major Wind Related Impact, Czechia, Český hydrometeorologický ústav. Jihočeský kraj (Blatná, Český Krumlov, Kaplice, Prachatice, Strakonice, Vimperk); Plzeňský kraj (Blovice, Domažlice, Horažďovice, Horšovský Týn, Klatovy, Nepomuk, Plzeň, Přeštice, Rokycany, Stod, Sušice); Středočeský kraj (Hořovice …. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:19 UTC.",
@@ -1778,6 +1764,48 @@
   "as_of": "2026-12-31T16:39:30Z"
  },
  {
+  "description": "Volcanic activity, Sangay, Ecuador. Volcanic activity has been reported for Sangay in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 21:43:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 21:50 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=58b5d34c-29f6-4541-8d68-aaa47076b1d8",
+  "latitude": -2.005,
+  "longitude": -78.341,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Sangay, Ecuador",
+  "details": "Volcanic activity has been reported for Sangay in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 21:43:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-22T22:59:59Z",
+  "ends": "2027-01-05T21:50:03Z",
+  "as_of": "2026-12-31T21:50:23Z"
+ },
+ {
+  "description": "Volcanic activity, Santa Maria, Guatemala. Volcanic activity has been reported for Santa Maria in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 21:25:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 21:33 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=ecf3fcbd-a708-4fab-b842-d19bf73f49e4",
+  "latitude": 14.756,
+  "longitude": -91.552,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Santa Maria, Guatemala",
+  "details": "Volcanic activity has been reported for Santa Maria in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 21:25:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-10-12T10:09:59Z",
+  "ends": "2027-01-05T21:29:00Z",
+  "as_of": "2026-12-31T21:33:54Z"
+ },
+ {
+  "description": "Volcanic activity, Dukono, Indonesia. Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 21:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 21:33 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0c7b86df-449e-4cab-af48-6d17e170c32b",
+  "latitude": 1.68,
+  "longitude": 127.88,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Dukono, Indonesia",
+  "details": "Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 21:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-15T22:09:59Z",
+  "ends": "2027-01-05T21:28:30Z",
+  "as_of": "2026-12-31T21:33:51Z"
+ },
+ {
   "description": "Volcanic activity, Karangetang, Indonesia. Volcanic activity has been reported for Karangetang in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 20:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 20:47 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=51c094e0-5db8-49ae-87d3-7d668cac9e68",
   "latitude": 2.78,
@@ -1916,48 +1944,6 @@
   "starts": "2025-12-17T06:39:59Z",
   "ends": "2027-01-05T16:36:56Z",
   "as_of": "2026-12-31T16:37:21Z"
- },
- {
-  "description": "Volcanic activity, Sangay, Ecuador. Volcanic activity has been reported for Sangay in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 15:56:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 16:06 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=58b5d34c-29f6-4541-8d68-aaa47076b1d8",
-  "latitude": -2.005,
-  "longitude": -78.341,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Sangay, Ecuador",
-  "details": "Volcanic activity has been reported for Sangay in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 15:56:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-22T22:59:59Z",
-  "ends": "2027-01-05T16:05:57Z",
-  "as_of": "2026-12-31T16:06:13Z"
- },
- {
-  "description": "Volcanic activity, Santa Maria, Guatemala. Volcanic activity has been reported for Santa Maria in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 15:37:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 15:42 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=ecf3fcbd-a708-4fab-b842-d19bf73f49e4",
-  "latitude": 14.756,
-  "longitude": -91.552,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Santa Maria, Guatemala",
-  "details": "Volcanic activity has been reported for Santa Maria in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 15:37:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-10-12T10:09:59Z",
-  "ends": "2027-01-05T15:42:26Z",
-  "as_of": "2026-12-31T15:42:49Z"
- },
- {
-  "description": "Volcanic activity, Dukono, Indonesia. Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 15:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 15:21 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0c7b86df-449e-4cab-af48-6d17e170c32b",
-  "latitude": 1.68,
-  "longitude": 127.88,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Dukono, Indonesia",
-  "details": "Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 15:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-15T22:09:59Z",
-  "ends": "2027-01-05T15:21:24Z",
-  "as_of": "2026-12-31T15:21:50Z"
  },
  {
   "description": "Landslide risk (computer model), Cordillera Oriental, E of Camargo, Chuquisaca, Bolivia. The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 02:53:03 UTC for Cordillera Oriental, E of Camargo, Chuquisaca, Bolivia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 14:23 UTC.",
