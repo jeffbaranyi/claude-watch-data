@@ -12,16 +12,16 @@
   "longitude": -71.4772
  },
  {
-  "description": "Flood Warning from NWS Wakefield VA: Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; Brunswick, VA; and 8 more areas. In effect now in some areas, later in others, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=37.2483&lon=-77.3838",
-  "latitude": 37.2483,
-  "longitude": -77.3838
- },
- {
-  "description": "Flood Warning from NWS Jacksonville FL: Pierce, GA; Ware, GA; Brantley, GA; Columbia, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Jacksonville FL: Brantley, GA; Pierce, GA; Ware, GA; Columbia, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.4521&lon=-82.0355",
   "latitude": 30.4521,
   "longitude": -82.0355
+ },
+ {
+  "description": "Flood Warning from NWS Wakefield VA: Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; Charles City, VA; and 6 more areas. In effect now in some areas, later in others, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.2483&lon=-77.3838",
+  "latitude": 37.2483,
+  "longitude": -77.3838
  },
  {
   "description": "High Wind Warning from NWS Phoenix AZ: Parker Valley; Kofa; Yuma; Central La Paz; and 4 more areas. Starts 2027-01-01 14:00 (UTC-07:00), until 2027-01-01 23:00 (UTC-07:00).",
@@ -48,7 +48,7 @@
   "longitude": -121.7702
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Yellowstone National Park; Jackson Hole; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055
@@ -70,6 +70,12 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=42.9895&lon=-111.7470",
   "latitude": 42.9895,
   "longitude": -111.747
+ },
+ {
+  "description": "Winter Storm Warning from NWS Flagstaff AZ: Western Mogollon Rim; Eastern Mogollon Rim; White Mountains; Kaibab Plateau. Starts 2027-01-02 00:00 (UTC-07:00), until 2027-01-03 05:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=35.2296&lon=-111.7689",
+  "latitude": 35.2296,
+  "longitude": -111.7689
  },
  {
   "description": "Winter Storm Warning from NWS Eureka CA: Southern Trinity; Northeastern Interior Mendocino; Northwestern and Central Trinity; Northeastern Trinity. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
@@ -102,6 +108,12 @@
   "longitude": -120.5471
  },
  {
+  "description": "High Wind Warning from NWS Tucson AZ: Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak. Starts 2027-01-01 16:00 (UTC-07:00), until 2027-01-02 02:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=32.1434&lon=-112.0640",
+  "latitude": 32.1434,
+  "longitude": -112.064
+ },
+ {
   "description": "Blizzard Warning from NWS Sacramento CA: Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50; Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=38.7350&lon=-120.2142",
   "latitude": 38.735,
@@ -130,6 +142,12 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
   "longitude": -119.1611
+ },
+ {
+  "description": "Winter Storm Warning from NWS Salt Lake City UT: Southern Mountains. Starts 2027-01-01 20:00 (UTC-07:00), until 2027-01-02 23:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.9584&lon=-112.2709",
+  "latitude": 37.9584,
+  "longitude": -112.2709
  },
  {
   "description": "Flash Flood Warning from NWS San Francisco CA: Monterey, CA. In effect now, until 2026-12-31 15:00 (UTC-08:00).",

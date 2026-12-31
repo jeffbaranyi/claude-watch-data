@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T18:53:39Z",
+ "updated": "2026-12-31T19:53:28Z",
  "rows": 110,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 143,
+   "records_read": 144,
    "left_out": {
     "long-term": 1
    },
@@ -21,7 +21,7 @@
    "status": "partial",
    "note": "Planned road work only. The state publishes no open feed of weather, flood or crash closures, so those are missing here.",
    "closures": 0,
-   "records_read": 2933,
+   "records_read": 2927,
    "left_out": {
     "long-term": 71,
     "future": 22
@@ -42,7 +42,7 @@
    "status": "full",
    "note": "",
    "closures": 23,
-   "records_read": 5752,
+   "records_read": 5755,
    "left_out": {
     "long-term": 4
    },
@@ -51,8 +51,8 @@
   "Colorado": {
    "status": "full",
    "note": "",
-   "closures": 9,
-   "records_read": 314,
+   "closures": 8,
+   "records_read": 318,
    "left_out": {
     "future": 1,
     "long-term": 2
@@ -65,7 +65,7 @@
    "closures": 0,
    "records_read": 112,
    "left_out": {
-    "long-term": 5,
+    "long-term": 4,
     "date in the text does not match": 1
    },
    "unplaced": []
@@ -74,7 +74,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 17,
+   "records_read": 15,
    "left_out": {
     "long-term": 3
    },
@@ -84,18 +84,17 @@
    "status": "partial",
    "note": "Planned road work only. The state publishes no open feed of weather, flood or crash closures, so those are missing here.",
    "closures": 0,
-   "records_read": 27,
+   "records_read": 28,
    "left_out": {},
    "unplaced": []
   },
   "Georgia": {
    "status": "full",
    "note": "",
-   "closures": 6,
-   "records_read": 63,
+   "closures": 5,
+   "records_read": 66,
    "left_out": {
     "long-term": 16,
-    "ended": 1,
     "future": 5
    },
    "unplaced": []
@@ -104,7 +103,7 @@
    "status": "partial",
    "note": "Planned lane closures only. Weather and crash closures are not in the open feed.",
    "closures": 1,
-   "records_read": 600,
+   "records_read": 601,
    "left_out": {
     "ended": 1,
     "future": 15
@@ -146,10 +145,10 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 1076,
+   "records_read": 1072,
    "left_out": {
     "county road closure with no date": 137,
-    "long-term": 9,
+    "long-term": 8,
     "future": 1
    },
    "unplaced": []
@@ -158,7 +157,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 114,
+   "records_read": 115,
    "left_out": {
     "long-term": 14,
     "future": 2
@@ -199,7 +198,7 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 102,
+   "records_read": 101,
    "left_out": {
     "long-term": 2
    },
@@ -209,7 +208,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 132,
+   "records_read": 131,
    "left_out": {
     "long-term": 5
    },
@@ -219,7 +218,7 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 106,
+   "records_read": 105,
    "left_out": {
     "long-term": 17,
     "future": 3
@@ -229,8 +228,8 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "closures": 2,
-   "records_read": 550,
+   "closures": 0,
+   "records_read": 535,
    "left_out": {
     "long-term": 5,
     "future": 1
@@ -251,7 +250,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 692,
+   "records_read": 694,
    "left_out": {
     "long-term": 69,
     "outside work hours": 1,
@@ -302,7 +301,7 @@
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey closure.",
    "closures": 2,
-   "records_read": 334,
+   "records_read": 362,
    "left_out": {
     "future": 6,
     "long-term": 3
@@ -324,10 +323,9 @@
    "status": "full",
    "note": "",
    "closures": 10,
-   "records_read": 1067,
+   "records_read": 1065,
    "left_out": {
-    "long-term": 83,
-    "no start date": 1,
+    "long-term": 78,
     "future": 13,
     "ended": 1
    },
@@ -365,7 +363,7 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 48,
+   "records_read": 43,
    "left_out": {
     "long-term": 1
    },
@@ -399,7 +397,7 @@
   "Tennessee": {
    "status": "full",
    "note": "",
-   "closures": 0,
+   "closures": 1,
    "records_read": 64,
    "left_out": {
     "long-term": 16,
@@ -435,8 +433,8 @@
   "Virginia": {
    "status": "full",
    "note": "",
-   "closures": 20,
-   "records_read": 110,
+   "closures": 22,
+   "records_read": 119,
    "left_out": {
     "long-term": 19
    },
@@ -445,8 +443,8 @@
   "Washington": {
    "status": "full",
    "note": "",
-   "closures": 3,
-   "records_read": 80,
+   "closures": 4,
+   "records_read": 82,
    "left_out": {
     "long-term": 2
    },
@@ -456,7 +454,7 @@
    "status": "full",
    "note": "",
    "closures": 4,
-   "records_read": 63,
+   "records_read": 61,
    "left_out": {
     "future": 3
    },
@@ -466,7 +464,7 @@
    "status": "partial",
    "note": "Planned road work only. The state publishes no open feed of weather, flood or crash closures, so those are missing here.",
    "closures": 0,
-   "records_read": 1553,
+   "records_read": 1558,
    "left_out": {
     "long-term": 18,
     "future": 19
@@ -477,7 +475,7 @@
    "status": "full",
    "note": "",
    "closures": 9,
-   "records_read": 155,
+   "records_read": 147,
    "left_out": {},
    "unplaced": []
   }

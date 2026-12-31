@@ -84,20 +84,6 @@
   "as_of": ""
  },
  {
-  "description": "Ground stop, San Diego International Airport (SAN). Reason: wind. Expected to end 11:15 am PST. As of 2026-12-31 18:25 UTC.",
-  "url": "https://nasstatus.faa.gov/",
-  "latitude": 32.7336,
-  "longitude": -117.1831,
-  "category": "Air travel",
-  "priority": "High",
-  "title": "Ground stop",
-  "place": "San Diego International Airport (SAN)",
-  "details": "Reason: wind. Expected to end 11:15 am PST.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-31T18:25:13Z"
- },
- {
   "description": "Magnitude 6.0 earthquake, 144 km S of Boyolangu, Indonesia. Reported by the US Geological Survey. As of 2026-12-31 02:17 UTC.",
   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
   "latitude": -9.4194,
@@ -196,20 +182,6 @@
   "as_of": "2026-12-31T15:30:00Z"
  },
  {
-  "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. A cyberattack has disrupted the hospital network for 10 days. It plans to begin bringing its systems, including electronic health records, back online on Thursday. As of 2026-12-30 23:26 UTC.",
-  "url": "https://www.wesh.com/article/orlando-health-cyberattack-system-restore-delays/74820227",
-  "latitude": 28.5383,
-  "longitude": -81.3792,
-  "category": "Cyber",
-  "priority": "High",
-  "title": "Hospital network cyberattack",
-  "place": "Orlando Health, Orlando, FL",
-  "details": "A cyberattack has disrupted the hospital network for 10 days. It plans to begin bringing its systems, including electronic health records, back online on Thursday.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-30T23:26:00Z"
- },
- {
   "description": "Deadly drone strike, Lgov, Kursk region, Russia. The regional governor said Ukrainian strikes killed 18 people and wounded 40 before the New Year ceasefire, hitting a grocery store and a police station among other targets. As of 2026-12-31 01:04 UTC.",
   "url": "https://www.malaymail.com/news/world/2026/12/31/us-brokered-new-year-ceasefire-begins-as-russia-ukraine-trade-blame-for-deadly-strikes/249020",
   "latitude": 51.6893,
@@ -294,7 +266,7 @@
   "as_of": "2026-12-29T19:08:00Z"
  },
  {
-  "description": "Evacuation warnings for flooding, Monterey County, CA (shown at Carmel Valley). Monterey County downgraded its evacuation orders to warnings on Wednesday, including for the Carmel River, Bolsa Knolls and Pajaro areas. Warnings also remain for parts of Capitola, Aptos and Pajaro Dunes in Santa Cruz County. As of 2026-12-31 02:03 UTC.",
+  "description": "Evacuation warnings for flooding, Monterey County, CA (shown at Carmel Valley). Evacuation warnings, not orders, remain for the Carmel River, Bolsa Knolls and Pajaro areas. In Santa Cruz County, warnings cover areas including Pajaro Dunes, Watsonville and Capitola. As of 2026-12-31 19:06 UTC.",
   "url": "https://www.ksbw.com/article/december-29-winter-storm-evacuation-orders-in-santa-cruz-county-tens-of-thousand-without-power/74815048",
   "latitude": 36.5061,
   "longitude": -121.7659,
@@ -302,10 +274,10 @@
   "priority": "High",
   "title": "Evacuation warnings for flooding",
   "place": "Monterey County, CA (shown at Carmel Valley)",
-  "details": "Monterey County downgraded its evacuation orders to warnings on Wednesday, including for the Carmel River, Bolsa Knolls and Pajaro areas. Warnings also remain for parts of Capitola, Aptos and Pajaro Dunes in Santa Cruz County.",
+  "details": "Evacuation warnings, not orders, remain for the Carmel River, Bolsa Knolls and Pajaro areas. In Santa Cruz County, warnings cover areas including Pajaro Dunes, Watsonville and Capitola.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T02:03:00Z"
+  "as_of": "2026-12-31T19:06:00Z"
  },
  {
   "description": "Tanker hit by projectile at refinery, Jazan, Saudi Arabia. UK Maritime Trade Operations said a projectile struck a tanker at the Aramco refinery early Wednesday, with the crew safe. The Houthis later said they had attacked Jazan port and set a tanker on fire. The Saudi-led coalition said a Houthi projectile landed in the province. As of 2026-12-30.",
@@ -448,18 +420,18 @@
   "as_of": "2026-12-31T17:00:00Z"
  },
  {
-  "description": "Nor’easter power outages, Virginia (shown at Richmond). Thousands of customers were still without power late Wednesday. Appalachian Power moved its goal of restoring 90% of those affected by the storm to 6 p.m. Thursday. As of 2026-12-31 03:00 UTC.",
-  "url": "https://www.wdbj7.com/2026/12/31/family-waits-power-return-after-winter-storm/",
+  "description": "Nor’easter power outages, Virginia (shown at Richmond). Appalachian Power, which serves parts of Virginia and West Virginia, had about 16,658 customers out at 10 a.m. Thursday. It aims to restore 90% of those affected by the storm by 6 p.m. This is one utility, not a statewide total. As of 2026-12-31 15:00 UTC.",
+  "url": "https://www.wvva.com/2026/12/31/update-16658-appalachian-power-customers-remain-without-electricity/",
   "latitude": 37.5538,
   "longitude": -77.4603,
   "category": "Power",
   "priority": "High",
   "title": "Nor’easter power outages",
   "place": "Virginia (shown at Richmond)",
-  "details": "Thousands of customers were still without power late Wednesday. Appalachian Power moved its goal of restoring 90% of those affected by the storm to 6 p.m. Thursday.",
+  "details": "Appalachian Power, which serves parts of Virginia and West Virginia, had about 16,658 customers out at 10 a.m. Thursday. It aims to restore 90% of those affected by the storm by 6 p.m. This is one utility, not a statewide total.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T03:00:00Z"
+  "as_of": "2026-12-31T15:00:00Z"
  },
  {
   "description": "Nor’easter power outages, West Virginia (shown at Charleston). About 27,080 customers were without power at 7:53 a.m. Thursday, down from nearly 40,000 on Wednesday. FirstEnergy, which had most of them, is aiming to finish by midnight Saturday. As of 2026-12-31 12:53 UTC.",
@@ -686,20 +658,6 @@
   "as_of": "2026-12-29T23:38:20Z"
  },
  {
-  "description": "Red wind warning, Germany. Schwarzwald-Baar-Kreis; Kreis Emmendingen; Kreis Lörrach; Kreis Freudenstadt; Kreis Breisgau-Hochschwarzwald und Stadt Freiburg; Ortenaukreis; Kreis Waldshut; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-31 18:12 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/DE",
-  "latitude": 52.5244,
-  "longitude": 13.4105,
-  "category": "Wind",
-  "priority": "High",
-  "title": "Red wind warning",
-  "place": "Germany",
-  "details": "Schwarzwald-Baar-Kreis; Kreis Emmendingen; Kreis Lörrach; Kreis Freudenstadt; Kreis Breisgau-Hochschwarzwald und Stadt Freiburg; Ortenaukreis; Kreis Waldshut; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
-  "starts": "2027-01-01T11:00:00Z",
-  "ends": "2027-01-02T03:00:00Z",
-  "as_of": "2026-12-31T18:12:00Z"
- },
- {
   "description": "Food crisis, South Sudan. Severe acute malnutrition has been reported in South Sudan according to the provided IPC analysis. Reports indicate that approximately 2.16 million children aged 6–59 months are suffering or expected to suffer from acute malnutrition by June 2027, including … Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-29 20:17 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=72bc4fe6-c7c7-4aa9-9ce1-3027ee3a29b2",
   "latitude": 9.3962,
@@ -784,21 +742,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Wakefield VA: Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; Brunswick, VA; and 8 more areas. In effect now in some areas, later in others, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=37.2483&lon=-77.3838",
-  "latitude": 37.2483,
-  "longitude": -77.3838,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Wakefield VA",
-  "details": "Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; Brunswick, VA; and 8 more areas",
-  "starts": "",
-  "ends": "",
-  "as_of": ""
- },
- {
-  "description": "Flood Warning from NWS Jacksonville FL: Pierce, GA; Ware, GA; Brantley, GA; Columbia, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Jacksonville FL: Brantley, GA; Pierce, GA; Ware, GA; Columbia, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.4521&lon=-82.0355",
   "latitude": 30.4521,
   "longitude": -82.0355,
@@ -806,7 +750,21 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Jacksonville FL",
-  "details": "Pierce, GA; Ware, GA; Brantley, GA; Columbia, FL; and 7 more areas",
+  "details": "Brantley, GA; Pierce, GA; Ware, GA; Columbia, FL; and 7 more areas",
+  "starts": "",
+  "ends": "",
+  "as_of": ""
+ },
+ {
+  "description": "Flood Warning from NWS Wakefield VA: Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; Charles City, VA; and 6 more areas. In effect now in some areas, later in others, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.2483&lon=-77.3838",
+  "latitude": 37.2483,
+  "longitude": -77.3838,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood Warning",
+  "place": "NWS Wakefield VA",
+  "details": "Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; Charles City, VA; and 6 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -854,7 +812,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Yellowstone National Park; Jackson Hole; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055,
@@ -862,7 +820,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Riverton WY",
-  "details": "Wind River Mountains East; Yellowstone National Park; Jackson Hole; Teton and Gros Ventre Mountains; and 2 more areas",
+  "details": "Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas",
   "starts": "",
   "ends": "2027-01-01T18:00:00Z",
   "as_of": ""
@@ -907,6 +865,20 @@
   "details": "Marsh and Arbon Highlands; Bear River Range; Blackfoot Mountains; Caribou Range",
   "starts": "",
   "ends": "2027-01-01T12:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Winter Storm Warning from NWS Flagstaff AZ: Western Mogollon Rim; Eastern Mogollon Rim; White Mountains; Kaibab Plateau. Starts 2027-01-02 00:00 (UTC-07:00), until 2027-01-03 05:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=35.2296&lon=-111.7689",
+  "latitude": 35.2296,
+  "longitude": -111.7689,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS Flagstaff AZ",
+  "details": "Western Mogollon Rim; Eastern Mogollon Rim; White Mountains; Kaibab Plateau",
+  "starts": "2027-01-02T07:00:00Z",
+  "ends": "2027-01-03T12:00:00Z",
   "as_of": ""
  },
  {
@@ -980,6 +952,20 @@
   "as_of": ""
  },
  {
+  "description": "High Wind Warning from NWS Tucson AZ: Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak. Starts 2027-01-01 16:00 (UTC-07:00), until 2027-01-02 02:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=32.1434&lon=-112.0640",
+  "latitude": 32.1434,
+  "longitude": -112.064,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "High Wind Warning",
+  "place": "NWS Tucson AZ",
+  "details": "Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak",
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T09:00:00Z",
+  "as_of": ""
+ },
+ {
   "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
@@ -1022,6 +1008,20 @@
   "as_of": ""
  },
  {
+  "description": "Winter Storm Warning from NWS Salt Lake City UT: Southern Mountains. Starts 2027-01-01 20:00 (UTC-07:00), until 2027-01-02 23:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.9584&lon=-112.2709",
+  "latitude": 37.9584,
+  "longitude": -112.2709,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS Salt Lake City UT",
+  "details": "Southern Mountains",
+  "starts": "2027-01-02T03:00:00Z",
+  "ends": "2027-01-03T06:00:00Z",
+  "as_of": ""
+ },
+ {
   "description": "High Wind Warning from NWS Anchorage AK: Atka and Adak. In effect now, until 2026-12-31 19:00 (UTC-09:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=52.1822&lon=-174.2902",
   "latitude": 52.1822,
@@ -1048,6 +1048,34 @@
   "starts": "",
   "ends": "2026-12-31T21:00:00Z",
   "as_of": ""
+ },
+ {
+  "description": "Ground delay program, San Diego International Airport (SAN). Arriving flights delayed 39 minutes on average, up to 1 hour and 45 minutes. Reason: wind. As of 2026-12-31 19:24 UTC.",
+  "url": "https://nasstatus.faa.gov/",
+  "latitude": 32.7336,
+  "longitude": -117.1831,
+  "category": "Air travel",
+  "priority": "Medium",
+  "title": "Ground delay program",
+  "place": "San Diego International Airport (SAN)",
+  "details": "Arriving flights delayed 39 minutes on average, up to 1 hour and 45 minutes. Reason: wind.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-31T19:24:30Z"
+ },
+ {
+  "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Electronic health records came back across the network on Thursday morning, 11 days after systems were taken offline. Pharmacy, imaging and laboratory systems are being reconnected in phases. As of 2026-12-31.",
+  "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-restores-epic-systemwide-after-ai-enabled-cyberattack/",
+  "latitude": 28.5383,
+  "longitude": -81.3792,
+  "category": "Cyber",
+  "priority": "Medium",
+  "title": "Hospital network cyberattack",
+  "place": "Orlando Health, Orlando, FL",
+  "details": "Electronic health records came back across the network on Thursday morning, 11 days after systems were taken offline. Pharmacy, imaging and laboratory systems are being reconnected in phases.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-31"
  },
  {
   "description": "Nor’easter power outages, Massachusetts (shown at Haverhill). The state map showed 8,968 Massachusetts customers without power at 6:30 a.m. Thursday, most of them in Essex County. Boxford was hardest hit, with 56% out. As of 2026-12-31 11:30 UTC.",
@@ -1190,7 +1218,7 @@
   "as_of": "2026-12-30T05:54:05Z"
  },
  {
-  "description": "Wind, Belarus, State institution 'Republican center for hydrometeorology, control of radioactive contamination and environmental monitoring'. Brest Region; Mogilev Region; Grodno Region. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 09:17 UTC.",
+  "description": "Wind, Belarus, State institution 'Republican center for hydrometeorology, control of radioactive contamination and environmental monitoring'. Brest Region; Mogilev Region; Grodno Region. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 18:47 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/by-belhydromet-en/2026/12/31/09/17/01-cd0114b96e5a1f3206ca1fba04059bf5.xml",
   "latitude": 52.3637,
   "longitude": 25.4312,
@@ -1201,7 +1229,7 @@
   "details": "Brest Region; Mogilev Region; Grodno Region. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T18:00:00Z",
   "ends": "2027-01-02T18:00:00Z",
-  "as_of": "2026-12-31T09:17:01Z"
+  "as_of": "2026-12-31T18:47:01Z"
  },
  {
   "description": "Winter storm, Canada, Meteorological Service of Canada. Postville - Makkovik. Severe on the international warning scale. As of 2026-12-31 14:53 UTC.",
@@ -1372,6 +1400,34 @@
   "as_of": "2026-12-31T10:19:12Z"
  },
  {
+  "description": "Hurricane-force gusts, Germany, German Meteorological Office. Gemeinde Hinterzarten; Stadt Triberg im Schwarzwald; Stadt Oppenau; Gemeinde Schönwald im Schwarzwald; Gemeinde Schonach im Schwarzwald; Gemeinde Glottertal; Gemeinde Ibach; Gemeinde Sasbach; Gemeinde Lenzkirch; Gemeinde Sasbachwalden …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 18:12 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/de-dwd-en/2026/12/31/18/12/00-1f46648453ee2819d30e76e29ac69387.xml",
+  "latitude": 47.898,
+  "longitude": 8.0526,
+  "category": "Tropical",
+  "priority": "Medium",
+  "title": "Hurricane-force gusts",
+  "place": "Germany, German Meteorological Office",
+  "details": "Gemeinde Hinterzarten; Stadt Triberg im Schwarzwald; Stadt Oppenau; Gemeinde Schönwald im Schwarzwald; Gemeinde Schonach im Schwarzwald; Gemeinde Glottertal; Gemeinde Ibach; Gemeinde Sasbach; Gemeinde Lenzkirch; Gemeinde Sasbachwalden …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T13:00:00Z",
+  "ends": "2027-01-02T03:00:00Z",
+  "as_of": "2026-12-31T18:12:00Z"
+ },
+ {
+  "description": "Violent storm gusts, Germany, German Meteorological Office. Gemeinde Schliersee; Gemeinde Rottach-Egern; Gemeinde Brannenburg; Gemeinde Aschau i. Chiemgau; Gemeinde Unterwössen; Gemeinde Kreuth; gemeindefreies Gebiet Ettaler Forst; Gemeinde Schneizlreuth; Gemeinde Fischbachau; Gemeinde Ramsau b …. Severe on the international warning scale. As of 2026-12-31 18:12 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/de-dwd-en/2026/12/31/18/12/00-4c2bca7c03e74cbca764dcc1a51777cc.xml",
+  "latitude": 47.5905,
+  "longitude": 11.3905,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Violent storm gusts",
+  "place": "Germany, German Meteorological Office",
+  "details": "Gemeinde Schliersee; Gemeinde Rottach-Egern; Gemeinde Brannenburg; Gemeinde Aschau i. Chiemgau; Gemeinde Unterwössen; Gemeinde Kreuth; gemeindefreies Gebiet Ettaler Forst; Gemeinde Schneizlreuth; Gemeinde Fischbachau; Gemeinde Ramsau b …. Severe on the international warning scale.",
+  "starts": "2027-01-01T11:00:00Z",
+  "ends": "2027-01-01T14:00:00Z",
+  "as_of": "2026-12-31T18:12:00Z"
+ },
+ {
   "description": "Rain and thunderstorms, Ecuador, Instituto Nacional de Meteorología e Hidrología (INAMHI). Ecuador. Issued as “lluvia tormenta eléctrica”. Severe on the international warning scale. As of 2026-12-27 22:37 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/ec-inamhi-es/2026/12/27/22/37/36-a67c91cc08e08208947b8549b1e41012.xml",
   "latitude": -1.5237,
@@ -1414,6 +1470,20 @@
   "as_of": "2026-12-31T10:32:20Z"
  },
  {
+  "description": "Severe coastal event warning, Spain, Agencia Estatal de Meteorología. Costa - Poniente y Almería Capital; Costa - Costa granadina. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 18:00 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/es-aemet-es/2026/12/31/18/00/13-f8f47bd2eb17f5c3121482e0e7dbeb89.xml",
+  "latitude": 36.5767,
+  "longitude": -2.6278,
+  "category": "Coastal",
+  "priority": "Medium",
+  "title": "Severe coastal event warning",
+  "place": "Spain, Agencia Estatal de Meteorología",
+  "details": "Costa - Poniente y Almería Capital; Costa - Costa granadina. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-02T09:00:00Z",
+  "ends": "2027-01-02T22:59:59Z",
+  "as_of": "2026-12-31T18:00:13Z"
+ },
+ {
   "description": "Severe coastal event warning, Spain, Agencia Estatal de Meteorología. Costa - Gipuzkoa litoral. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:25 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/es-aemet-es/2026/12/31/10/21/08-6f71d9bf39b40c6b4ce2811230419c39.xml",
   "latitude": 43.5059,
@@ -1426,6 +1496,20 @@
   "starts": "2026-12-31T10:00:00Z",
   "ends": "2027-01-02T10:59:59Z",
   "as_of": "2026-12-31T10:25:52Z"
+ },
+ {
+  "description": "Severe wind warning, Spain, Agencia Estatal de Meteorología. Interior sur de Valencia; Litoral norte de Valencia; Prelitoral sur de Tarragona; Litoral sur de Valencia; Interior norte de Castellón. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 18:00 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/es-aemet-es/2026/12/31/18/00/13-ea96a1b97401ccfb203f71b09a18c830.xml",
+  "latitude": 39.0135,
+  "longitude": -0.8083,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Severe wind warning",
+  "place": "Spain, Agencia Estatal de Meteorología",
+  "details": "Interior sur de Valencia; Litoral norte de Valencia; Prelitoral sur de Tarragona; Litoral sur de Valencia; Interior norte de Castellón. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-02T05:00:00Z",
+  "ends": "2027-01-02T16:59:59Z",
+  "as_of": "2026-12-31T18:00:13Z"
  },
  {
   "description": "Severe wind warning, France, Meteo-France. Calvados; Aube; Eure-et-Loir; Ille-et-Vilaine; Jura; Yvelines; Loiret; Orne; Bas-Rhin; Haut-Rhin; Seine-Maritime; Yonne; Seine-Saint-Denis; Ardennes; Charente-Maritime; Eure; Indre-et-Loire; Essonne; Val-d'Oise; Saône-et-Loire; Paris …. Severe on the international warning scale. As of 2026-12-31 15:05 UTC.",
@@ -1820,32 +1904,18 @@
   "as_of": "2026-12-31T16:39:30Z"
  },
  {
-  "description": "Orange wind warning, Germany. Erzgebirgskreis; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis Ostallgäu; Kreis Bad Tölz-Wolfratshausen; Kreis Traunstein; Kreis Oberallgäu; Kreis und Stadt Rosenheim; Schwarzwald-Baar-Kreis; Kreis …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-31 18:12 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/DE",
-  "latitude": 52.5244,
-  "longitude": 13.4105,
-  "category": "Wind",
+  "description": "Volcanic activity, Ibu, Indonesia. Volcanic activity has been reported for Ibu in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 18:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 18:42 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=5a60c3e2-15fc-4068-b86f-ff57e1f4093c",
+  "latitude": 1.488,
+  "longitude": 127.63,
+  "category": "Volcano",
   "priority": "Medium",
-  "title": "Orange wind warning",
-  "place": "Germany",
-  "details": "Erzgebirgskreis; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis Ostallgäu; Kreis Bad Tölz-Wolfratshausen; Kreis Traunstein; Kreis Oberallgäu; Kreis und Stadt Rosenheim; Schwarzwald-Baar-Kreis; Kreis …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
-  "starts": "2026-12-30T13:14:00Z",
-  "ends": "2027-01-02T05:00:00Z",
-  "as_of": "2026-12-31T18:12:00Z"
- },
- {
-  "description": "Orange thunderstorm warning, Germany. Kreis Celle; Kreis Nienburg (Weser); Heidekreis; Kreis Uelzen; Kreis Gifhorn; Region Hannover. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-31 17:18 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/DE",
-  "latitude": 52.5244,
-  "longitude": 13.4105,
-  "category": "Storm",
-  "priority": "Medium",
-  "title": "Orange thunderstorm warning",
-  "place": "Germany",
-  "details": "Kreis Celle; Kreis Nienburg (Weser); Heidekreis; Kreis Uelzen; Kreis Gifhorn; Region Hannover. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
-  "starts": "2026-12-31T17:18:00Z",
-  "ends": "2026-12-31T18:30:00Z",
-  "as_of": "2026-12-31T17:18:00Z"
+  "title": "Volcanic activity",
+  "place": "Ibu, Indonesia",
+  "details": "Volcanic activity has been reported for Ibu in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 18:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-01-07T23:39:59Z",
+  "ends": "2027-01-05T18:41:58Z",
+  "as_of": "2026-12-31T18:42:19Z"
  },
  {
   "description": "Volcanic activity, Fuego, Guatemala. Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 17:48:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 17:59 UTC.",
@@ -2084,20 +2154,6 @@
   "starts": "2026-12-29T10:09:59Z",
   "ends": "2027-01-05T13:59:21Z",
   "as_of": "2026-12-31T13:59:36Z"
- },
- {
-  "description": "Volcanic activity, Ibu, Indonesia. Volcanic activity has been reported for Ibu in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 14:00:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 13:54 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=5a60c3e2-15fc-4068-b86f-ff57e1f4093c",
-  "latitude": 1.488,
-  "longitude": 127.63,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Ibu, Indonesia",
-  "details": "Volcanic activity has been reported for Ibu in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 14:00:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-01-07T23:39:59Z",
-  "ends": "2027-01-05T13:54:23Z",
-  "as_of": "2026-12-31T13:54:43Z"
  },
  {
   "description": "Flood, S of Narathiwat, Thailand. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 03:15:54 UTC through January 01, 2027, 03:16:09 UTC for S of Narathiwat, Thailand. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 03:16 UTC.",

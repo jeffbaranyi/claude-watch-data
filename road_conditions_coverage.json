@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T18:53:39Z",
- "rows": 8366,
- "adverse": 1083,
+ "updated": "2026-12-31T19:53:28Z",
+ "rows": 8381,
+ "adverse": 980,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,18 +22,18 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 218,
-   "adverse": 218,
-   "records_read": 1229,
+   "segments": 214,
+   "adverse": 214,
+   "records_read": 1225,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 4,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
-    "neighbors too far apart to join": 23
+    "neighbors too far apart to join": 20
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 47
+   "checkpoints_shown_as_points": 44
   },
   "Colorado": {
    "status": "partial",
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 358,
-   "adverse": 15,
-   "records_read": 358,
+   "segments": 346,
+   "adverse": 3,
+   "records_read": 346,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 68,
-   "adverse": 1,
-   "records_read": 544,
+   "segments": 100,
+   "adverse": 0,
+   "records_read": 546,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 476
+    "no report given": 446
    },
    "no_line": []
   },
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 372,
+   "adverse": 329,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -246,15 +246,14 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 79,
-   "adverse": 62,
-   "records_read": 90,
+   "segments": 78,
+   "adverse": 61,
+   "records_read": 88,
    "adverse_not_drawn": 9,
    "left_out": {
-    "report expired": 21,
+    "report expired": 23,
     "no line could be drawn": 10,
-    "line did not match the report": 2,
-    "no report given": 1
+    "line did not match the report": 2
    },
    "no_line": [
     "OR 140: Adel, milepost 28.03 to 28.03",
@@ -285,7 +284,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 110,
+   "adverse": 81,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -316,9 +315,9 @@
   "Virginia": {
    "status": "partial",
    "note": "Only roads with a problem are listed. County-wide ratings of secondary roads are left out.",
-   "segments": 52,
-   "adverse": 52,
-   "records_read": 52,
+   "segments": 50,
+   "adverse": 50,
+   "records_read": 50,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -366,12 +365,12 @@
   "Wyoming": {
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
-   "segments": 259,
-   "adverse": 104,
+   "segments": 261,
+   "adverse": 93,
    "records_read": 356,
-   "adverse_not_drawn": 44,
+   "adverse_not_drawn": 38,
    "left_out": {
-    "no line could be drawn": 97,
+    "no line could be drawn": 95,
     "same as a one-direction row": 3
    },
    "no_line": [
@@ -404,7 +403,6 @@
     "WY 196: between I-25 and Kaycee",
     "WY 196: between Kaycee and Beaver Creek",
     "WY 270: between Manville and US 18/85",
-    "WY 387: between Midwest and Pine Tree Jct",
     "WY 487: between the South Jct WY 77 and the North Jct WY 77",
     "US 26: between I-25, Dwyer Jct and Guernsey",
     "WY 319: between I-25 / US 26/87 and US 18/20",
@@ -446,7 +444,6 @@
     "WY 450: between Newcastle and WY 116",
     "US 16: between Canyon Creek Rd and Sheep Mountain Rd",
     "US 16: between Sheep Mountain Rd and Hunter Ranger Station",
-    "WY 387: between Pine Tree Jct and Wright",
     "WY 194: between Story and End of State Route",
     "WY 335: between US 87 and Red Grade Rd",
     "WY 336: between Sheridan and Dutch Creek Rd",
