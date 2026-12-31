@@ -11,28 +11,28 @@
    "held": false
   },
   "road_closures": {
-   "updated": "2026-12-31T14:53:39Z",
-   "rows": 124,
+   "updated": "2026-12-31T15:56:16Z",
+   "rows": 126,
    "held": false
   },
   "traffic_cameras": {
-   "updated": "2026-12-31T14:54:26Z",
-   "rows": 33849,
+   "updated": "2026-12-31T15:57:04Z",
+   "rows": 33848,
    "held": false
   },
   "message_signs": {
-   "updated": "2026-12-31T14:54:26Z",
-   "rows": 4988,
+   "updated": "2026-12-31T15:57:04Z",
+   "rows": 5197,
    "held": false
   },
   "road_conditions": {
-   "updated": "2026-12-31T15:42:11Z",
-   "rows": 8211,
+   "updated": "2026-12-31T15:56:25Z",
+   "rows": 8503,
    "held": false
   },
   "chain_controls": {
-   "updated": "2026-12-31T15:42:11Z",
-   "rows": 1008,
+   "updated": "2026-12-31T15:56:25Z",
+   "rows": 1007,
    "held": false
   },
   "ski_cameras": {

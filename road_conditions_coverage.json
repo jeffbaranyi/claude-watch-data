@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T15:42:11Z",
- "rows": 8211,
- "adverse": 1818,
+ "updated": "2026-12-31T15:56:25Z",
+ "rows": 8503,
+ "adverse": 1621,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,17 +22,18 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 219,
-   "adverse": 219,
-   "records_read": 1230,
+   "segments": 221,
+   "adverse": 221,
+   "records_read": 1232,
    "adverse_not_drawn": 2,
    "left_out": {
+    "status or route not readable": 1,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
     "neighbors too far apart to join": 23
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 52
+   "checkpoints_shown_as_points": 51
   },
   "Colorado": {
    "status": "partial",
@@ -145,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 455,
-   "adverse": 140,
-   "records_read": 455,
+   "segments": 463,
+   "adverse": 143,
+   "records_read": 463,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -205,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 61,
+   "segments": 70,
    "adverse": 2,
-   "records_read": 549,
+   "records_read": 545,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 488
+    "no report given": 475
    },
    "no_line": []
   },
@@ -222,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 475,
+   "adverse": 469,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -286,7 +287,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 302,
+   "adverse": 304,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -301,8 +302,14 @@
    "note": "The state 511 site needs a developer key, so its conditions are not included."
   },
   "Utah": {
-   "status": "none",
-   "note": "The state 511 site needs a developer key, so its conditions are not included."
+   "status": "full",
+   "note": "",
+   "segments": 280,
+   "adverse": 78,
+   "records_read": 280,
+   "adverse_not_drawn": 0,
+   "left_out": {},
+   "no_line": []
   },
   "Vermont": {
    "status": "none",
@@ -311,9 +318,9 @@
   "Virginia": {
    "status": "partial",
    "note": "Only roads with a problem are listed. County-wide ratings of secondary roads are left out.",
-   "segments": 83,
-   "adverse": 83,
-   "records_read": 83,
+   "segments": 76,
+   "adverse": 76,
+   "records_read": 76,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -346,7 +353,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 339,
+   "adverse": 70,
    "records_read": 1270,
    "adverse_not_drawn": 0,
    "left_out": {
