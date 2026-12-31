@@ -12,12 +12,6 @@
   "longitude": -82.0355
  },
  {
-  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains; San Luis Obispo County Interior Valleys; Antelope Valley; and 10 more areas. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
-  "latitude": 34.7342,
-  "longitude": -119.1611
- },
- {
   "description": "Winter Storm Warning from NWS Pocatello ID: Big Hole Mountains; Marsh and Arbon Highlands; Bear River Range; Blackfoot Mountains; and 10 more areas. In effect now in some areas, later in others, until 2027-01-01 05:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.8834&lon=-113.4263",
   "latitude": 43.8834,
@@ -36,16 +30,22 @@
   "longitude": -77.3838
  },
  {
-  "description": "Winter Storm Warning from NWS Sacramento CA: Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin; Tehama County Coast Range Above 3000 ft; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.6578&lon=-121.7702",
-  "latitude": 40.6578,
-  "longitude": -121.7702
+  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains; Antelope Valley; Santa Susana Mountains; and 4 more areas. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.4617&lon=-118.2964",
+  "latitude": 34.4617,
+  "longitude": -118.2964
  },
  {
   "description": "Blizzard Warning from NWS Hanford CA: Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.7902&lon=-118.8599",
   "latitude": 36.7902,
   "longitude": -118.8599
+ },
+ {
+  "description": "Winter Storm Warning from NWS Sacramento CA: Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin; Tehama County Coast Range Above 3000 ft; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.6578&lon=-121.7702",
+  "latitude": 40.6578,
+  "longitude": -121.7702
  },
  {
   "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains East; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2026-12-31 23:00 (UTC-07:00).",

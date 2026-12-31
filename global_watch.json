@@ -224,7 +224,7 @@
   "as_of": "2026-12-30T14:06:00Z"
  },
  {
-  "description": "Nor’easter power outages, Massachusetts and New Hampshire (shown at Haverhill, MA). More than 24,000 customers were still without power across the two states on Wednesday evening. National Grid aims to restore power by Thursday. Newbury, MA, is not expected back until 10 p.m. Thursday. As of 2026-12-30.",
+  "description": "Nor’easter power outages, Massachusetts and New Hampshire (shown at Haverhill, MA). More than 24,000 customers were still without power across the two states on Wednesday evening. National Grid aims to restore power by Thursday. Newbury, MA, is not expected back until 10 p.m. Thursday. As of 2026-12-31 02:25 UTC.",
   "url": "https://bostonglobe.com/2026/12/30/metro/mass-nh-power-outages-drag-on",
   "latitude": 42.7762,
   "longitude": -71.0773,
@@ -235,35 +235,21 @@
   "details": "More than 24,000 customers were still without power across the two states on Wednesday evening. National Grid aims to restore power by Thursday. Newbury, MA, is not expected back until 10 p.m. Thursday.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30"
+  "as_of": "2026-12-31T02:25:00Z"
  },
  {
-  "description": "Missile and drone attack, utility cuts, Kyiv, Ukraine. Russian attacks across Ukraine killed at least 8 people and injured at least 56 over the past day, local authorities said. In Kyiv four people were injured and water was disrupted in many areas. A two-day ceasefire then began at 21:01 UTC on December 30. As of 2026-12-30 11:35 UTC.",
-  "url": "https://kyivindependent.com/russian-attacks-cut-power-heating-and-water-hours-before-new-years-ceasefire-as-8-killed-56-injured-across-ukraine/",
-  "latitude": 50.4547,
-  "longitude": 30.5238,
-  "category": "Conflict",
-  "priority": "High",
-  "title": "Missile and drone attack, utility cuts",
-  "place": "Kyiv, Ukraine",
-  "details": "Russian attacks across Ukraine killed at least 8 people and injured at least 56 over the past day, local authorities said. In Kyiv four people were injured and water was disrupted in many areas. A two-day ceasefire then began at 21:01 UTC on December 30.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-30T11:35:00Z"
- },
- {
-  "description": "Deadly drone strike, Lgov, Kursk region, Russia. The regional governor said Ukrainian strikes killed 18 people and injured 40, including at a grocery store. The reports opened carried no comment from Ukraine. As of 2026-12-30 22:13 UTC.",
-  "url": "https://www.anews.com.tr/world/2026/12/30/new-year-ceasefire-between-russia-and-ukraine-begins",
+  "description": "Deadly drone strike, Lgov, Kursk region, Russia. The regional governor said a Ukrainian drone attack killed 18 people and injured 40 before the New Year ceasefire. Reuters reported no immediate ceasefire violations after it began at 21:00 UTC on December 30. As of 2026-12-31 03:17 UTC.",
+  "url": "https://bdnews24.com/world/europe/p1sibfavwx",
   "latitude": 51.6893,
   "longitude": 35.2845,
   "category": "Conflict",
   "priority": "High",
   "title": "Deadly drone strike",
   "place": "Lgov, Kursk region, Russia",
-  "details": "The regional governor said Ukrainian strikes killed 18 people and injured 40, including at a grocery store. The reports opened carried no comment from Ukraine.",
+  "details": "The regional governor said a Ukrainian drone attack killed 18 people and injured 40 before the New Year ceasefire. Reuters reported no immediate ceasefire violations after it began at 21:00 UTC on December 30.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T22:13:00Z"
+  "as_of": "2026-12-31T03:17:00Z"
  },
  {
   "description": "Airstrike on port city, Mocha, Yemen. The Houthi-run health ministry said a Saudi airstrike killed 37 people and wounded 12, and that the toll could rise. A Saudi-backed official said armed Houthis were the target and denied targeting civilians. Reuters could not verify the figures. As of 2026-12-29 20:02 UTC.",
@@ -280,7 +266,7 @@
   "as_of": "2026-12-29T20:02:00Z"
  },
  {
-  "description": "Flight and airspace limits after US strikes, Havana, Cuba. US airlines remain barred from eastern Cuba airspace until 2 p.m. Eastern on January 1. Reuters reported some flights to Havana have returned since Monday’s US strikes, but American Airlines does not plan to resume until January 2. As of 2026-12-30 17:29 UTC.",
+  "description": "Flight and airspace limits after US strikes, Havana, Cuba. US airlines remain barred from eastern Cuba airspace until 2 p.m. Eastern on January 1. Reuters reported some flights to Havana have returned since Monday’s US strikes, but American Airlines does not plan to resume until January 2. As of 2026-12-30 21:07 UTC.",
   "url": "https://www.thecontrail.org/cuba-miami-airspace-rumors-faa-special-operations-reroutes-dec-2026/",
   "latitude": 23.133,
   "longitude": -82.383,
@@ -291,21 +277,21 @@
   "details": "US airlines remain barred from eastern Cuba airspace until 2 p.m. Eastern on January 1. Reuters reported some flights to Havana have returned since Monday’s US strikes, but American Airlines does not plan to resume until January 2.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T17:29:00Z"
+  "as_of": "2026-12-30T21:07:00Z"
  },
  {
-  "description": "Volcano evacuations and curfew, Canlaon City, Negros, Philippines. Kanlaon Volcano is at Alert Level 3. Canlaon City ordered a curfew from 10 p.m. to 4 a.m. on Wednesday. Earlier reports counted 5,344 people evacuated as of December 27. As of 2026-12-30 16:43 UTC.",
-  "url": "https://www.gmanetwork.com/news/topstories/regions/1014176/canlaon-city-enforces-curfew-before-new-year-due-to-kanlaon-volcano-unrest/story/",
+  "description": "Volcano evacuations and curfew, Canlaon City, Negros, Philippines. Kanlaon Volcano is at Alert Level 3 and Canlaon City has a curfew from 10 p.m. to 4 a.m. Reports on December 29 counted 5,344 people in evacuation centers. As of 2026-12-30 15:08 UTC.",
+  "url": "https://newsinfo.inquirer.net/2365619/canlaon-city-imposes-curfew-restricts-firecrackers-gatherings",
   "latitude": 10.387,
   "longitude": 123.2227,
   "category": "Evacuation",
   "priority": "High",
   "title": "Volcano evacuations and curfew",
   "place": "Canlaon City, Negros, Philippines",
-  "details": "Kanlaon Volcano is at Alert Level 3. Canlaon City ordered a curfew from 10 p.m. to 4 a.m. on Wednesday. Earlier reports counted 5,344 people evacuated as of December 27.",
+  "details": "Kanlaon Volcano is at Alert Level 3 and Canlaon City has a curfew from 10 p.m. to 4 a.m. Reports on December 29 counted 5,344 people in evacuation centers.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T16:43:00Z"
+  "as_of": "2026-12-30T15:08:00Z"
  },
  {
   "description": "Evacuation orders and warnings for burn scar areas, Hurst and Sunset burn scars, Los Angeles, CA. About 200 especially vulnerable properties in the Palisades, Hurst and Sunset burn areas were ordered to evacuate. Wider warnings began at 6 p.m. Wednesday. The marker is the city, not the burn scars. As of 2026-12-30 16:03 UTC.",
@@ -364,8 +350,8 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Airstrike on a vehicle, Al Dalea province, Yemen. A Houthi-run health ministry spokesman said a Saudi airstrike killed 12 people in a vehicle on Wednesday, Reuters reported. Saudi Arabia had no immediate comment. The exact location was not given, so the marker is the provincial capital. As of 2026-12-30 13:28 UTC.",
-  "url": "https://www.yahoo.com/news/articles/saudi-airstrike-kills-12-people-132833322.html",
+  "description": "Airstrike on a vehicle, Al Dalea province, Yemen. A Houthi-run health ministry spokesman said a Saudi airstrike killed 12 people in a vehicle on Wednesday, Reuters reported. Saudi Arabia had no immediate comment. The exact location was not given, so the marker is the provincial capital. As of 2026-12-30.",
+  "url": "https://whtc.com/2026/12/30/saudi-airstrike-kills-12-people-in-yemen-houthi-health-ministry-says/",
   "latitude": 13.6957,
   "longitude": 44.7314,
   "category": "Conflict",
@@ -375,7 +361,7 @@
   "details": "A Houthi-run health ministry spokesman said a Saudi airstrike killed 12 people in a vehicle on Wednesday, Reuters reported. Saudi Arabia had no immediate comment. The exact location was not given, so the marker is the provincial capital.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T13:28:00Z"
+  "as_of": "2026-12-30"
  },
  {
   "description": "Attack threat to Red Sea ports, Saudi Red Sea ports (shown at Jeddah). The Houthis called for the evacuation of seven Saudi Red Sea ports and warned ships that do not comply. On Wednesday they said they had attacked Jeddah and Jazan ports, a Riyadh power station and Abha airport. Saudi Arabia had not confirmed those claims. As of 2026-12-30.",
@@ -392,8 +378,8 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Vehicle carrier on fire after attack, Off Fujairah, United Arab Emirates. UK Maritime Trade Operations said an unidentified projectile hit a vessel about five nautical miles east of Fujairah on Wednesday and started a fire. Early reports said the crew was evacuated. No one was confirmed as responsible. The marker is the port city. As of 2026-12-30.",
-  "url": "https://maritime-executive.com/article/chinese-car-carrier-hit-and-damaged-off-fujairah",
+  "description": "Vehicle carrier on fire after attack, Off Fujairah, United Arab Emirates. UK Maritime Trade Operations said an unidentified projectile hit a vessel about five nautical miles east of Fujairah on Wednesday and started a fire. Early reports said the crew was evacuated. No one was confirmed as responsible. The marker is the port city. As of 2026-12-31.",
+  "url": "https://www.bairdmaritime.com/security/incidents/yt-victory-fujairah-projectile-strike",
   "latitude": 25.1164,
   "longitude": 56.3414,
   "category": "Conflict",
@@ -403,11 +389,11 @@
   "details": "UK Maritime Trade Operations said an unidentified projectile hit a vessel about five nautical miles east of Fujairah on Wednesday and started a fire. Early reports said the crew was evacuated. No one was confirmed as responsible. The marker is the port city.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30"
+  "as_of": "2026-12-31"
  },
  {
-  "description": "Rose Parade postponed by storm, Pasadena, CA. The January 1 Rose Parade will not take place because of the storm. Organizers aim for January 2 but have not confirmed it, and plan an update at noon Pacific on Thursday. The Rose Bowl game is still scheduled for 5 p.m. Friday. As of 2026-12-30 23:49 UTC.",
-  "url": "https://www.yahoo.com/news/weather-news/articles/organizers-postpone-day-rose-parade-234921592.html",
+  "description": "Rose Parade postponed by storm, Pasadena, CA. The January 1 Rose Parade will not take place because of the storm. Organizers aim for January 2 but have not confirmed it, and plan an update at noon Pacific on Thursday. The Rose Bowl game is still scheduled for 5 p.m. Friday. As of 2026-12-31 00:31 UTC.",
+  "url": "https://pbs.org/newshour/nation/powerful-california-storm-forces-unprecedented-delay-of-new-years-day-rose-parade",
   "latitude": 34.1478,
   "longitude": -118.1445,
   "category": "Crowds",
@@ -417,7 +403,7 @@
   "details": "The January 1 Rose Parade will not take place because of the storm. Organizers aim for January 2 but have not confirmed it, and plan an update at noon Pacific on Thursday. The Rose Bowl game is still scheduled for 5 p.m. Friday.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T23:49:00Z"
+  "as_of": "2026-12-31T00:31:00Z"
  },
  {
   "description": "Coast highway closed by landslide, Pacific Coast Highway near Malibu, CA. About six miles of Pacific Coast Highway remain closed in both directions near the Los Angeles and Ventura county line, with no reopening date. The marker is Malibu, not the slide. As of 2026-12-30.",
@@ -488,6 +474,48 @@
   "starts": "",
   "ends": "",
   "as_of": "2026-12-30T20:48:00Z"
+ },
+ {
+  "description": "Oil storage explosion, fire and evacuation, Kurten, Brazos County, TX (shown at Bryan). Explosions on Wednesday set 10 to 12 crude oil tanks on fire near Kurten. The city’s evacuation order remained late Wednesday, though some nearby residents could return. Highway 21 traffic was diverted. Three minor injuries were reported. The marker is Bryan, southwest of the site. As of 2026-12-31 03:21 UTC.",
+  "url": "https://fox4news.com/news/brazos-county-fire-evacuation-orders-issued-due-hazardous-materials-fire",
+  "latitude": 30.6744,
+  "longitude": -96.37,
+  "category": "Fire and hazmat",
+  "priority": "High",
+  "title": "Oil storage explosion, fire and evacuation",
+  "place": "Kurten, Brazos County, TX (shown at Bryan)",
+  "details": "Explosions on Wednesday set 10 to 12 crude oil tanks on fire near Kurten. The city’s evacuation order remained late Wednesday, though some nearby residents could return. Highway 21 traffic was diverted. Three minor injuries were reported. The marker is Bryan, southwest of the site.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-31T03:21:00Z"
+ },
+ {
+  "description": "Nor’easter power outages, Virginia (shown at Richmond). About 65,000 customers were without power on Wednesday afternoon, with restoration not expected until at least Thursday. As of 2026-12-30 22:09 UTC.",
+  "url": "https://www.pbs.org/newshour/nation/blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for-heavy-rain",
+  "latitude": 37.5538,
+  "longitude": -77.4603,
+  "category": "Power",
+  "priority": "High",
+  "title": "Nor’easter power outages",
+  "place": "Virginia (shown at Richmond)",
+  "details": "About 65,000 customers were without power on Wednesday afternoon, with restoration not expected until at least Thursday.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-30T22:09:00Z"
+ },
+ {
+  "description": "Nor’easter power outages, West Virginia (shown at Charleston). Nearly 40,000 customers were without power on Wednesday afternoon, with restoration not expected until at least Thursday. As of 2026-12-30 22:09 UTC.",
+  "url": "https://www.pbs.org/newshour/nation/blizzard-conditions-and-flooding-hit-california-while-southern-areas-prepare-for-heavy-rain",
+  "latitude": 38.3498,
+  "longitude": -81.6326,
+  "category": "Power",
+  "priority": "High",
+  "title": "Nor’easter power outages",
+  "place": "West Virginia (shown at Charleston)",
+  "details": "Nearly 40,000 customers were without power on Wednesday afternoon, with restoration not expected until at least Thursday.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-30T22:09:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2026-12-30 05:28 UTC.",
@@ -658,20 +686,6 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains; San Luis Obispo County Interior Valleys; Antelope Valley; and 10 more areas. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
-  "latitude": 34.7342,
-  "longitude": -119.1611,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "High Wind Warning",
-  "place": "NWS Los Angeles/Oxnard CA",
-  "details": "Northern Ventura County Mountains; Eastern San Gabriel Mountains; San Luis Obispo County Interior Valleys; Antelope Valley; and 10 more areas",
-  "starts": "",
-  "ends": "2027-01-01T00:00:00Z",
-  "as_of": ""
- },
- {
   "description": "Winter Storm Warning from NWS Pocatello ID: Big Hole Mountains; Marsh and Arbon Highlands; Bear River Range; Blackfoot Mountains; and 10 more areas. In effect now in some areas, later in others, until 2027-01-01 05:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.8834&lon=-113.4263",
   "latitude": 43.8834,
@@ -711,6 +725,20 @@
   "details": "Caroline, VA; Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; and 7 more areas",
   "starts": "",
   "ends": "",
+  "as_of": ""
+ },
+ {
+  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains; Antelope Valley; Santa Susana Mountains; and 4 more areas. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.4617&lon=-118.2964",
+  "latitude": 34.4617,
+  "longitude": -118.2964,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "High Wind Warning",
+  "place": "NWS Los Angeles/Oxnard CA",
+  "details": "Northern Ventura County Mountains; Eastern San Gabriel Mountains; Antelope Valley; Santa Susana Mountains; and 4 more areas",
+  "starts": "",
+  "ends": "2027-01-01T00:00:00Z",
   "as_of": ""
  },
  {
@@ -966,7 +994,7 @@
   "as_of": ""
  },
  {
-  "description": "Ground delay program, San Francisco, San Francisco International Airport (SFO). Arriving flights delayed 1 hour and 40 minutes on average, up to 4 hours and 2 minutes. Reason: wind. As of 2026-12-31 04:25 UTC.",
+  "description": "Ground delay program, San Francisco, San Francisco International Airport (SFO). Arriving flights delayed 1 hour and 40 minutes on average, up to 4 hours and 2 minutes. Reason: wind. As of 2026-12-31 05:25 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 37.6196,
   "longitude": -122.3656,
@@ -977,7 +1005,7 @@
   "details": "Arriving flights delayed 1 hour and 40 minutes on average, up to 4 hours and 2 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T04:25:31Z"
+  "as_of": "2026-12-31T05:25:49Z"
  },
  {
   "description": "Yosemite National Park closure, Yosemite Valley, CA. The whole park is closed to visitors until 8 a.m. on January 1 because of the storm, unless extended. As of 2026-12-30.",
@@ -994,20 +1022,6 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Airstrike near a bus, Near Tripoli, Lebanon. The Israeli military said it struck a weapons shipment meant for Hezbollah near Tripoli on Wednesday. Lebanon’s National News Agency said the bus was not hit directly and the driver and an assistant got out. No casualties were reported. As of 2026-12-30 15:20 UTC.",
-  "url": "https://www.thenationalnews.com/news/mena/2026/12/30/israel-strikes-hezbollah-weapons-shipment-in-rare-attack-on-north-lebanon/",
-  "latitude": 34.4335,
-  "longitude": 35.8441,
-  "category": "Conflict",
-  "priority": "Medium",
-  "title": "Airstrike near a bus",
-  "place": "Near Tripoli, Lebanon",
-  "details": "The Israeli military said it struck a weapons shipment meant for Hezbollah near Tripoli on Wednesday. Lebanon’s National News Agency said the bus was not hit directly and the driver and an assistant got out. No casualties were reported.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-30T15:20:43Z"
- },
- {
   "description": "easyJet cabin crew strike, Lisbon, Portugal. The strike affects easyJet flights to and from Portugal through January 3. The airline canceled 280 flights in advance and expects to operate about 61% of its schedule. As of 2026-12-30.",
   "url": "https://english.news.cn/20261230/52ebf6927ab9445f95273dc82426491f/c.html",
   "latitude": 38.7251,
@@ -1020,20 +1034,6 @@
   "starts": "2026-12-30T00:00:00Z",
   "ends": "2027-01-03T23:59:00Z",
   "as_of": "2026-12-30"
- },
- {
-  "description": "Local emergency after flooding, San Mateo, CA. City officials declared a local emergency and opened an emergency operations center after flooding on Tuesday night. As of 2026-12-30 20:52 UTC.",
-  "url": "https://www.yahoo.com/news/weather-news/articles/500-storm-floods-san-mateo-205209062.html",
-  "latitude": 37.563,
-  "longitude": -122.3255,
-  "category": "Infrastructure",
-  "priority": "Medium",
-  "title": "Local emergency after flooding",
-  "place": "San Mateo, CA",
-  "details": "City officials declared a local emergency and opened an emergency operations center after flooding on Tuesday night.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-30T20:52:00Z"
  },
  {
   "description": "Amtrak service suspended for storm, San Luis Obispo, CA. Amtrak suspended the Coast Starlight, and the Pacific Surfliner between Los Angeles and San Luis Obispo, for New Year’s Eve and New Year’s Day. No replacement buses will run. As of 2026-12-30.",
@@ -1204,20 +1204,6 @@
   "as_of": "2026-12-30T11:06:51Z"
  },
  {
-  "description": "Gale, China, China Meteorological Administration. Hezhang County. Severe on the international warning scale. As of 2026-12-30 04:40 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/30/04/40/53-c36425b0d6454f658db917f5d5ef4b84.xml",
-  "latitude": 27.1333,
-  "longitude": 104.6296,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Gale",
-  "place": "China, China Meteorological Administration",
-  "details": "Hezhang County. Severe on the international warning scale.",
-  "starts": "2026-12-30T04:40:53Z",
-  "ends": "2026-12-31T04:40:53Z",
-  "as_of": "2026-12-30T04:40:53Z"
- },
- {
   "description": "Cold wave, China, China Meteorological Administration. Shangyi County. Severe on the international warning scale. As of 2026-12-30 09:45 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/30/09/45/05-56df8a344e6a5b6c6319e9db850f9992.xml",
   "latitude": 41.1233,
@@ -1274,18 +1260,18 @@
   "as_of": "2026-12-30T22:34:43Z"
  },
  {
-  "description": "Low temperature, China, China Meteorological Administration. laiwu district; Yiyuan County; Boshan District; Taishan District; Feicheng City. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 03:59 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/31/01/50/00-e13b1946397ef88d892dbbcb944fc24d.xml",
-  "latitude": 36.3141,
-  "longitude": 117.6177,
+  "description": "Low temperature, China, China Meteorological Administration. Xintai city; laiwu district; Yiyuan County; Boshan District; Taishan District; Feicheng City. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 04:00 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/31/04/00/00-65414e4c150739f62a5918303808b980.xml",
+  "latitude": 35.8892,
+  "longitude": 117.6011,
   "category": "Cold",
   "priority": "Medium",
   "title": "Low temperature",
   "place": "China, China Meteorological Administration",
-  "details": "laiwu district; Yiyuan County; Boshan District; Taishan District; Feicheng City. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Xintai city; laiwu district; Yiyuan County; Boshan District; Taishan District; Feicheng City. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T01:50:00Z",
   "ends": "2027-01-02T03:34:38Z",
-  "as_of": "2026-12-31T03:59:10Z"
+  "as_of": "2026-12-31T04:00:00Z"
  },
  {
   "description": "Landslide warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Cauca (Balboa, Corinto, El Tambo, Miranda, Patía), Chocó (Nóvita), Huila (Neiva, Rivera), Nariño (Cumbal, Cumbitara, El Rosario, Francisco Pizarro, La Llanada, Mallama, Roberto Payán, Samaniego, Santacruz), Putumayo (San Francisco …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 20:30 UTC.",
@@ -1384,6 +1370,34 @@
   "starts": "2026-12-30T23:00:00Z",
   "ends": "2027-01-02T07:59:59Z",
   "as_of": "2026-12-30T22:50:01Z"
+ },
+ {
+  "description": "Severe wind warning, France, Meteo-France. Côtes d'Armor; Finistère; Manche. Severe on the international warning scale. As of 2026-12-31 05:00 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2026/12/31/05/00/56-620116c0b0dae08621e45ff3dcdf0f3d.xml",
+  "latitude": 48.4439,
+  "longitude": -2.8603,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Severe wind warning",
+  "place": "France, Meteo-France",
+  "details": "Côtes d'Armor; Finistère; Manche. Severe on the international warning scale.",
+  "starts": "2026-12-31T23:00:00Z",
+  "ends": "2027-01-01T23:00:00Z",
+  "as_of": "2026-12-31T05:00:56Z"
+ },
+ {
+  "description": "Severe rain-flood warning, France, Meteo-France. Corrèze; Dordogne; Gironde. Severe on the international warning scale. As of 2026-12-31 05:00 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2026/12/31/05/00/59-51bb4ca49873a30037d9be4ae44440d0.xml",
+  "latitude": 44.8205,
+  "longitude": -0.5766,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Severe rain-flood warning",
+  "place": "France, Meteo-France",
+  "details": "Corrèze; Dordogne; Gironde. Severe on the international warning scale.",
+  "starts": "2026-12-31T23:00:00Z",
+  "ends": "2027-01-01T23:00:00Z",
+  "as_of": "2026-12-31T05:00:59Z"
  },
  {
   "description": "Wind, Guinea-Bissau, Instituto Nacional de Meteorologia da Guine-Bissau. Em todo o território nacional da Guiné-Bissau. Issued as “Vento”. Severe on the international warning scale. As of 2026-12-29 12:48 UTC.",
@@ -1610,76 +1624,6 @@
   "as_of": "2026-12-30T15:31:22Z"
  },
  {
-  "description": "Thick Fog, Saudi Arabia, National Center for Meteorology. Eastern region - Al Khafji : The entire; Eastern region - An Nuayriyah : The entire; Eastern region - Qaryah Al Ulya : The entire. Extreme on the international warning scale. As of 2026-12-30 15:30 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/sa-ncm-en/2026/12/30/15/30/35-8ac42f4d16fa9863d91439829917ecc8.xml",
-  "latitude": 27.1423,
-  "longitude": 47.0947,
-  "category": "Fog",
-  "priority": "Medium",
-  "title": "Thick Fog",
-  "place": "Saudi Arabia, National Center for Meteorology",
-  "details": "Eastern region - Al Khafji : The entire; Eastern region - An Nuayriyah : The entire; Eastern region - Qaryah Al Ulya : The entire. Extreme on the international warning scale.",
-  "starts": "2026-12-30T19:00:00Z",
-  "ends": "2026-12-31T05:00:00Z",
-  "as_of": "2026-12-30T15:30:35Z"
- },
- {
-  "description": "Thick Fog, Saudi Arabia, National Center for Meteorology. Makkah region - Al Taif : The entire governorate; Makkah region - Adam : The entire governorate; Makkah region - Maysan : The entire governorate; Bahah region - Al Bahah : The entire governorate; Bahah region - Hajrah : The entire …. Extreme on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 14:28 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/sa-ncm-en/2026/12/30/14/28/10-2d68d587336881c8cb16987f79cb64b6.xml",
-  "latitude": 21.7345,
-  "longitude": 40.7325,
-  "category": "Fog",
-  "priority": "Medium",
-  "title": "Thick Fog",
-  "place": "Saudi Arabia, National Center for Meteorology",
-  "details": "Makkah region - Al Taif : The entire governorate; Makkah region - Adam : The entire governorate; Makkah region - Maysan : The entire governorate; Bahah region - Al Bahah : The entire governorate; Bahah region - Hajrah : The entire …. Extreme on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-30T15:00:00Z",
-  "ends": "2026-12-31T05:00:00Z",
-  "as_of": "2026-12-30T14:28:14Z"
- },
- {
-  "description": "Fog, Saudi Arabia, National Center for Meteorology. Eastern region - Al Ahsa : The entire governorate; Eastern region - Al Udayd : The entire governorate; Riyadh region - Thadiq : The entire governorate; Riyadh region - Huraymila : The entire governorate; Riyadh region - Rumah : The entire …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 15:31 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/sa-ncm-en/2026/12/30/15/30/44-71aaeb7d85e2c3aa2a6bc87b141e33ca.xml",
-  "latitude": 22.3216,
-  "longitude": 49.5211,
-  "category": "Fog",
-  "priority": "Medium",
-  "title": "Fog",
-  "place": "Saudi Arabia, National Center for Meteorology",
-  "details": "Eastern region - Al Ahsa : The entire governorate; Eastern region - Al Udayd : The entire governorate; Riyadh region - Thadiq : The entire governorate; Riyadh region - Huraymila : The entire governorate; Riyadh region - Rumah : The entire …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-30T19:00:00Z",
-  "ends": "2026-12-31T05:00:00Z",
-  "as_of": "2026-12-30T15:31:26Z"
- },
- {
-  "description": "Fog, Saudi Arabia, National Center for Meteorology. Riyadh region - Az Zulfi : The entire governorate; Riyadh region - Al Ghat : The entire governorate; Riyadh region - Al Majmaah : The entire; Eastern region - Al Jubayl : The entire; Eastern region - Al Khubar : The entire; Eastern region …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 15:31 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/sa-ncm-en/2026/12/30/15/31/31-74906ec42e12048fe27541d772b5673e.xml",
-  "latitude": 26.4085,
-  "longitude": 45.6329,
-  "category": "Fog",
-  "priority": "Medium",
-  "title": "Fog",
-  "place": "Saudi Arabia, National Center for Meteorology",
-  "details": "Riyadh region - Az Zulfi : The entire governorate; Riyadh region - Al Ghat : The entire governorate; Riyadh region - Al Majmaah : The entire; Eastern region - Al Jubayl : The entire; Eastern region - Al Khubar : The entire; Eastern region …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-30T19:00:00Z",
-  "ends": "2026-12-31T05:00:00Z",
-  "as_of": "2026-12-30T15:31:31Z"
- },
- {
-  "description": "Fog, Saudi Arabia, National Center for Meteorology. Asir region - Abha : The entire governorate; Asir region - Ahad Rufaydah : The entire; Asir region - Khamis Mushayt : The entire; Asir region - Al Namas : The entire governorate; Asir region - Balqarn : The entire governorate; Asir region …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 14:28 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/sa-ncm-en/2026/12/30/14/28/23-7a668f6720b7adc94a6ce056b431524c.xml",
-  "latitude": 18.6709,
-  "longitude": 42.8158,
-  "category": "Fog",
-  "priority": "Medium",
-  "title": "Fog",
-  "place": "Saudi Arabia, National Center for Meteorology",
-  "details": "Asir region - Abha : The entire governorate; Asir region - Ahad Rufaydah : The entire; Asir region - Khamis Mushayt : The entire; Asir region - Al Namas : The entire governorate; Asir region - Balqarn : The entire governorate; Asir region …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-30T15:00:00Z",
-  "ends": "2026-12-31T05:00:00Z",
-  "as_of": "2026-12-30T14:28:23Z"
- },
- {
   "description": "Moderate rains, Saudi Arabia, National Center for Meteorology. Jazan region - Jazan : The entire governorate. Severe on the international warning scale. As of 2026-12-30 18:38 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/sa-ncm-en/2026/12/30/18/38/31-65e98dbf3601e27b9ab5c493d6d596d1.xml",
   "latitude": 16.9113,
@@ -1708,7 +1652,21 @@
   "as_of": "2026-12-30T12:48:02Z"
  },
  {
-  "description": "Orange wind warning, Germany. Kreis Harz - Bergland (Oberharz); Wartburgkreis; Kreis Saalfeld-Rudolstadt; Kreis Hildburghausen; Saale-Orla-Kreis; Kreis Gotha; Kreis Kronach; Stadt Suhl; Kreis Schmalkalden-Meiningen; Ilm-Kreis; Kreis Sonneberg; Erzgebirgskreis; Kreis …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-30 17:56 UTC.",
+  "description": "Severe wind on mountains warning, Slovakia, Slovenský hydrometeorologický ústav. Liptovský Mikuláš; Brezno; Poprad; Banská Bystrica; Žilina; Martin; Námestovo; Ružomberok; Dolný Kubín; Turčianske Teplice. Severe on the international warning scale. 10 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 04:10 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/sk-shmu-sk/2026/12/31/04/10/12-47dbad0725d7a83fb85034e069e84312.xml",
+  "latitude": 49.0527,
+  "longitude": 19.707,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Severe wind on mountains warning",
+  "place": "Slovakia, Slovenský hydrometeorologický ústav",
+  "details": "Liptovský Mikuláš; Brezno; Poprad; Banská Bystrica; Žilina; Martin; Námestovo; Ružomberok; Dolný Kubín; Turčianske Teplice. Severe on the international warning scale. 10 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T18:00:00Z",
+  "ends": "2027-01-02T10:00:00Z",
+  "as_of": "2026-12-31T04:10:12Z"
+ },
+ {
+  "description": "Orange wind warning, Germany. Kreis Harz - Bergland (Oberharz); Erzgebirgskreis; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis Ostallgäu; Kreis Bad Tölz-Wolfratshausen; Kreis Traunstein; Kreis Oberallgäu; Kreis und Stadt Rosenheim …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-30 17:56 UTC.",
   "url": "https://meteoalarm.org/en/live/region/DE",
   "latitude": 52.5244,
   "longitude": 13.4105,
@@ -1716,10 +1674,24 @@
   "priority": "Medium",
   "title": "Orange wind warning",
   "place": "Germany",
-  "details": "Kreis Harz - Bergland (Oberharz); Wartburgkreis; Kreis Saalfeld-Rudolstadt; Kreis Hildburghausen; Saale-Orla-Kreis; Kreis Gotha; Kreis Kronach; Stadt Suhl; Kreis Schmalkalden-Meiningen; Ilm-Kreis; Kreis Sonneberg; Erzgebirgskreis; Kreis …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
+  "details": "Kreis Harz - Bergland (Oberharz); Erzgebirgskreis; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis Ostallgäu; Kreis Bad Tölz-Wolfratshausen; Kreis Traunstein; Kreis Oberallgäu; Kreis und Stadt Rosenheim …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
   "starts": "2026-12-30T13:14:00Z",
   "ends": "2027-01-01T16:00:00Z",
   "as_of": "2026-12-30T17:56:00Z"
+ },
+ {
+  "description": "Orange thunderstorm warning, Germany. Kreis Unna; Stadt Gelsenkirchen; Stadt Duisburg; Stadt Bottrop; Stadt Essen; Stadt Mülheim an der Ruhr; Stadt Herne; Stadt Münster; Stadt Krefeld; Kreis Wesel; Kreis Kleve; Kreis Viersen; Kreis Borken; Kreis Steinfurt; Kreis Coesfeld …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-31 04:26 UTC.",
+  "url": "https://meteoalarm.org/en/live/region/DE",
+  "latitude": 52.5244,
+  "longitude": 13.4105,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Orange thunderstorm warning",
+  "place": "Germany",
+  "details": "Kreis Unna; Stadt Gelsenkirchen; Stadt Duisburg; Stadt Bottrop; Stadt Essen; Stadt Mülheim an der Ruhr; Stadt Herne; Stadt Münster; Stadt Krefeld; Kreis Wesel; Kreis Kleve; Kreis Viersen; Kreis Borken; Kreis Steinfurt; Kreis Coesfeld …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
+  "starts": "2026-12-31T04:26:00Z",
+  "ends": "2026-12-31T05:30:00Z",
+  "as_of": "2026-12-31T04:26:00Z"
  },
  {
   "description": "Orange coastalevent warning, Israel. Sea - North; Sea - Center; Sea - South. The source gives area names without coordinates, so the marker sits on the capital, Jerusalem, not on the warned area. As of 2026-12-30 15:32 UTC.",
@@ -1736,18 +1708,18 @@
   "as_of": "2026-12-30T15:32:27Z"
  },
  {
-  "description": "Orange wind warning, Slovakia. Dolný Kubín; Žilina; Martin; Ružomberok; Turčianske Teplice; Banská Bystrica; Brezno; Tvrdošín; Námestovo; Liptovský Mikuláš; Poprad. The source gives area names without coordinates, so the marker sits on the capital, Bratislava, not on the warned area. As of 2026-12-31 04:10 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/SK",
-  "latitude": 48.1482,
-  "longitude": 17.1067,
-  "category": "Wind",
+  "description": "Volcanic activity, Semeru, Indonesia. Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 04:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 04:32 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8bc44d8d-2a40-4de6-bd85-d5b165c44241",
+  "latitude": -8.108,
+  "longitude": 112.92,
+  "category": "Volcano",
   "priority": "Medium",
-  "title": "Orange wind warning",
-  "place": "Slovakia",
-  "details": "Dolný Kubín; Žilina; Martin; Ružomberok; Turčianske Teplice; Banská Bystrica; Brezno; Tvrdošín; Námestovo; Liptovský Mikuláš; Poprad. The source gives area names without coordinates, so the marker sits on the capital, Bratislava, not on the warned area.",
-  "starts": "2026-12-31T04:00:00Z",
-  "ends": "2027-01-02T10:00:00Z",
-  "as_of": "2026-12-31T04:10:12Z"
+  "title": "Volcanic activity",
+  "place": "Semeru, Indonesia",
+  "details": "Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 04:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2025-12-17T06:39:59Z",
+  "ends": "2027-01-05T04:31:52Z",
+  "as_of": "2026-12-31T04:32:12Z"
  },
  {
   "description": "Volcanic activity, Sangay, Ecuador. Volcanic activity has been reported for Sangay in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 04:15:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 04:22 UTC.",
@@ -2044,20 +2016,6 @@
   "as_of": "2026-12-31T00:11:05Z"
  },
  {
-  "description": "Volcanic activity, Semeru, Indonesia. Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 22:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 22:41 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8bc44d8d-2a40-4de6-bd85-d5b165c44241",
-  "latitude": -8.108,
-  "longitude": 112.92,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Semeru, Indonesia",
-  "details": "Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 30, 2026, 22:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2025-12-17T06:39:59Z",
-  "ends": "2027-01-04T22:41:03Z",
-  "as_of": "2026-12-30T22:41:19Z"
- },
- {
   "description": "Avalanche, Ladakh and Jammu and Kashmir, India. India National Disaster Management Authority has issued an Avalanche warning for December 30, 2026 10:11:47 UTC through December 31, 2026 12:00:00 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 16:21 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=59f4db32-8ffb-4010-bca8-8e6ddcc8c598",
   "latitude": 34.6197,
@@ -2296,7 +2254,7 @@
   "as_of": "2026-12-18T16:14:24Z"
  },
  {
-  "description": "Orange alert: drought, Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda. Medium impact for agricultural drought in 765904 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2026-12-30 05:57 UTC.",
+  "description": "Orange alert: drought, Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda. Medium impact for agricultural drought in 765904 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2026-12-31 05:17 UTC.",
   "url": "https://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450",
   "latitude": 8.351,
   "longitude": 31.169,
@@ -2307,10 +2265,10 @@
   "details": "Medium impact for agricultural drought in 765904 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area.",
   "starts": "2026-05-21T00:00:00Z",
   "ends": "",
-  "as_of": "2026-12-30T05:57:25Z"
+  "as_of": "2026-12-31T05:17:43Z"
  },
  {
-  "description": "Orange alert: drought, Aruba, Bolivia, Brazil, Colombia, Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela. Medium impact for agricultural drought in 3207231 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2026-12-30 05:57 UTC.",
+  "description": "Orange alert: drought, Aruba, Bolivia, Brazil, Colombia, Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela. Medium impact for agricultural drought in 3207231 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2026-12-31 05:17 UTC.",
   "url": "https://www.gdacs.org/report.aspx?eventtype=DR&eventid=1023877",
   "latitude": 9.161,
   "longitude": -79.547,
@@ -2321,10 +2279,10 @@
   "details": "Medium impact for agricultural drought in 3207231 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area.",
   "starts": "2026-04-21T00:00:00Z",
   "ends": "",
-  "as_of": "2026-12-30T05:57:07Z"
+  "as_of": "2026-12-31T05:17:12Z"
  },
  {
-  "description": "Orange alert: drought, Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam. Medium impact for agricultural drought in 860054 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2026-12-30 05:57 UTC.",
+  "description": "Orange alert: drought, Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam. Medium impact for agricultural drought in 860054 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2026-12-31 05:17 UTC.",
   "url": "https://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018545",
   "latitude": 13.746,
   "longitude": 107.999,
@@ -2335,7 +2293,7 @@
   "details": "Medium impact for agricultural drought in 860054 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area.",
   "starts": "2026-03-21T00:00:00Z",
   "ends": "",
-  "as_of": "2026-12-30T05:57:15Z"
+  "as_of": "2026-12-31T05:17:29Z"
  },
  {
   "description": "New Unrest, Kanlaon, Philippines. The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported intensifying seismicity at Kanlaon. A swarm of volcano-tectonic (VT) earthquakes beneath the E flank began at 2124 on 22 December and consisted of events with magnitudes of 2.5-4.3 … Weekly report for 24 December-30 December 2026. As of 2026-12-30 07:18 UTC.",

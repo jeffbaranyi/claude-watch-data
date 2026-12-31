@@ -1,28 +1,28 @@
 {
  "tables": {
   "global_watch": {
-   "updated": "2026-12-31T04:25:55Z",
-   "rows": 168,
+   "updated": "2026-12-31T05:26:32Z",
+   "rows": 165,
    "held": false
   },
   "disruptive_weather": {
-   "updated": "2026-12-31T04:24:54Z",
+   "updated": "2026-12-31T05:24:58Z",
    "rows": 30,
    "held": false
   },
   "road_closures": {
-   "updated": "2026-12-31T04:53:40Z",
-   "rows": 122,
+   "updated": "2026-12-31T05:53:43Z",
+   "rows": 124,
    "held": false
   },
   "traffic_cameras": {
-   "updated": "2026-12-31T04:53:47Z",
-   "rows": 33849,
+   "updated": "2026-12-31T05:53:52Z",
+   "rows": 33893,
    "held": false
   },
   "message_signs": {
-   "updated": "2026-12-31T04:53:47Z",
-   "rows": 4559,
+   "updated": "2026-12-31T05:53:52Z",
+   "rows": 4611,
    "held": false
   }
  }
