@@ -1,6 +1,6 @@
 # claude-watch-data
 
-Disruptive events worldwide and US road conditions, refreshed about once an hour. Each table comes as CSV, JSON and GeoJSON at an address that never changes.
+Disruptive events worldwide, US road conditions and ski resort cameras. All tables except `ski_cameras` are refreshed about once an hour. Each table comes as CSV, JSON and GeoJSON at an address that never changes.
 
 ## Maps
 
@@ -19,6 +19,7 @@ Address pattern: `https://raw.githubusercontent.com/jeffbaranyi/claude-watch-dat
 | `road_closures` | Full road closures due to weather, crashes, hazards or other short-term events, from state transportation departments |
 | `traffic_cameras` | Traffic camera locations, with the address of the updating picture or video |
 | `message_signs` | Location and current message of electronic highway signs |
+| `ski_cameras` | Cameras at US ski resorts, with the address of the picture or video. Not refreshed hourly |
 
 Coordinates are decimal degrees (WGS 84). Times ending in `Z` are UTC. An empty field means the source gave no value.
 
@@ -28,8 +29,14 @@ Coordinates are decimal degrees (WGS 84). Times ending in `Z` are UTC. An empty 
 
 `traffic_cameras` changes little, so its files are replaced only when something other than a picture time changes.
 
+`ski_cameras` has no refresh schedule. Its `status` column describes each camera at the time given in `status.json`, not now.
+
 ## Limits
 
 - This is an automated, unofficial collection. Do not use it for life-safety decisions. Check the linked source.
 - Some states and countries have partial data or none. `road_closures_coverage.json` and `cameras_signs_coverage.json` give the state-by-state detail. A place with no rows is not necessarily clear.
-- Many event points are approximate: a spot inside a warned area, or the town or site the source names.
+- Many event points are approximate: a spot inside a warned area, or the town or site the source names. In `ski_cameras`, `location_type` and `located_by` say how each point was placed; many are the middle of the ski area, not the camera.
+
+## Credits
+
+`ski_cameras`: Lift and place locations © OpenStreetMap contributors, via OpenSkiMap (ODbL).

@@ -24,6 +24,11 @@
    "updated": "2026-12-31T12:53:50Z",
    "rows": 4992,
    "held": false
+  },
+  "ski_cameras": {
+   "updated": "2026-12-31T14:14:09Z",
+   "rows": 320,
+   "held": false
   }
  }
 }
