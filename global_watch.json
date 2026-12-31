@@ -42,7 +42,7 @@
   "as_of": ""
  },
  {
-  "description": "Flash Flood Warning from NWS San Francisco CA: Monterey, CA. In effect now, until 2026-12-31 09:00 (UTC-08:00).",
+  "description": "Flash Flood Warning from NWS San Francisco CA: Monterey, CA. In effect now, until 2026-12-31 15:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.2529&lon=-121.7054",
   "latitude": 36.2529,
   "longitude": -121.7054,
@@ -52,7 +52,7 @@
   "place": "NWS San Francisco CA",
   "details": "Monterey, CA",
   "starts": "",
-  "ends": "2026-12-31T17:00:00Z",
+  "ends": "2026-12-31T23:00:00Z",
   "as_of": ""
  },
  {
@@ -82,20 +82,6 @@
   "starts": "",
   "ends": "2027-01-02T12:00:00Z",
   "as_of": ""
- },
- {
-  "description": "Ground stop, Austin-Bergstrom International Airport (AUS). Reason: low visibility. Expected to end 11:15 am CST. As of 2026-12-31 16:24 UTC.",
-  "url": "https://nasstatus.faa.gov/",
-  "latitude": 30.183,
-  "longitude": -97.6799,
-  "category": "Air travel",
-  "priority": "High",
-  "title": "Ground stop",
-  "place": "Austin-Bergstrom International Airport (AUS)",
-  "details": "Reason: low visibility. Expected to end 11:15 am CST.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-31T16:24:59Z"
  },
  {
   "description": "Magnitude 6.0 earthquake, 144 km S of Boyolangu, Indonesia. Reported by the US Geological Survey. As of 2026-12-31 02:17 UTC.",
@@ -208,20 +194,6 @@
   "starts": "",
   "ends": "",
   "as_of": "2026-12-30T23:26:00Z"
- },
- {
-  "description": "Nor’easter power outages, Massachusetts and New Hampshire (shown at Haverhill, MA). More than 19,000 customers were still without power across the two states on Thursday morning. National Grid aims to restore power by Thursday. Newbury, MA, is not expected back until 10 p.m. Thursday. As of 2026-12-31.",
-  "url": "https://bostonglobe.com/2026/12/30/metro/mass-nh-power-outages-drag-on",
-  "latitude": 42.7762,
-  "longitude": -71.0773,
-  "category": "Power",
-  "priority": "High",
-  "title": "Nor’easter power outages",
-  "place": "Massachusetts and New Hampshire (shown at Haverhill, MA)",
-  "details": "More than 19,000 customers were still without power across the two states on Thursday morning. National Grid aims to restore power by Thursday. Newbury, MA, is not expected back until 10 p.m. Thursday.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-31"
  },
  {
   "description": "Deadly drone strike, Lgov, Kursk region, Russia. The regional governor said Ukrainian strikes killed 18 people and wounded 40 before the New Year ceasefire, hitting a grocery store and a police station among other targets. As of 2026-12-31 01:04 UTC.",
@@ -574,6 +546,20 @@
   "as_of": "2026-12-31T13:40:00Z"
  },
  {
+  "description": "Evacuation warning for a burn scar area, Trabuco Creek, Bell Canyon and Hot Springs Canyon, CA (shown at Trabuco Canyon). Orange County issued a voluntary evacuation warning from 8 a.m. Thursday for canyons near the Airport Fire burn scar. It could become mandatory with little notice. As of 2026-12-31 16:45 UTC.",
+  "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
+  "latitude": 33.6625,
+  "longitude": -117.5903,
+  "category": "Evacuation",
+  "priority": "High",
+  "title": "Evacuation warning for a burn scar area",
+  "place": "Trabuco Creek, Bell Canyon and Hot Springs Canyon, CA (shown at Trabuco Canyon)",
+  "details": "Orange County issued a voluntary evacuation warning from 8 a.m. Thursday for canyons near the Airport Fire burn scar. It could become mandatory with little notice.",
+  "starts": "2026-12-31T16:00:00Z",
+  "ends": "",
+  "as_of": "2026-12-31T16:45:00Z"
+ },
+ {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2026-12-31 05:50 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2026/12/31/05/50/11-edb9a76b533cd7b7e732d50646721ccd.xml",
   "latitude": -17.4679,
@@ -600,6 +586,48 @@
   "starts": "2027-01-01T11:00:00Z",
   "ends": "2027-01-02T07:00:00Z",
   "as_of": "2026-12-31T10:01:16Z"
+ },
+ {
+  "description": "Flash flood probability watch, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Patía Medio, Río Telembí. Extreme on the international warning scale. As of 2026-12-31 15:40 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/15/40/02-b1531953105f486c7cae64fe26bd5f66.xml",
+  "latitude": 8.742,
+  "longitude": -75.0769,
+  "category": "Flood",
+  "priority": "High",
+  "title": "Flash flood probability watch",
+  "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
+  "details": "Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Patía Medio, Río Telembí. Extreme on the international warning scale.",
+  "starts": "2026-12-31T15:36:00Z",
+  "ends": "2026-12-31T21:36:00Z",
+  "as_of": "2026-12-31T15:40:02Z"
+ },
+ {
+  "description": "Forest fire warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Antioquia (Anzá, Apartadó, Belmira, Carepa, Caucasia, Chigorodó, Cáceres, Dabeiba, Ebéjico, Frontino, Heliconia, Ituango, Medellín, Murindó, Mutatá, Nechí, Olaya, San Jerónimo, San Pedro De Los Milagros, San Pedro De Urabá, Santa Fé De …. Extreme on the international warning scale. As of 2026-12-31 16:05 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/16/05/02-7b544a9a7f7ae3f4f3be9c6e747bda8c.xml",
+  "latitude": 4.2624,
+  "longitude": -69.5214,
+  "category": "Wildfire",
+  "priority": "High",
+  "title": "Forest fire warning",
+  "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
+  "details": "Antioquia (Anzá, Apartadó, Belmira, Carepa, Caucasia, Chigorodó, Cáceres, Dabeiba, Ebéjico, Frontino, Heliconia, Ituango, Medellín, Murindó, Mutatá, Nechí, Olaya, San Jerónimo, San Pedro De Los Milagros, San Pedro De Urabá, Santa Fé De …. Extreme on the international warning scale.",
+  "starts": "2026-12-31T16:00:00Z",
+  "ends": "2027-01-01T16:00:00Z",
+  "as_of": "2026-12-31T16:05:02Z"
+ },
+ {
+  "description": "Landslide warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Caquetá (San José Del Fragua), Cauca (Argelia, Cajibío, El Tambo, Guapi, López De Micay, Patía, Piamonte, Santa Rosa, Timbiquí), Nariño (Barbacoas, Cumbal, Magüí, Mallama, Ricaurte, Samaniego, San Andrés De Tumaco, Santacruz), Putumayo …. Extreme on the international warning scale. As of 2026-12-31 16:05 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/16/05/02-b5773981941360ba211d7fcbeba9b7b4.xml",
+  "latitude": 3.6114,
+  "longitude": -77.0859,
+  "category": "Landslide",
+  "priority": "High",
+  "title": "Landslide warning",
+  "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
+  "details": "Caquetá (San José Del Fragua), Cauca (Argelia, Cajibío, El Tambo, Guapi, López De Micay, Patía, Piamonte, Santa Rosa, Timbiquí), Nariño (Barbacoas, Cumbal, Magüí, Mallama, Ricaurte, Samaniego, San Andrés De Tumaco, Santacruz), Putumayo …. Extreme on the international warning scale.",
+  "starts": "2026-12-31T16:00:00Z",
+  "ends": "2027-01-01T16:00:00Z",
+  "as_of": "2026-12-31T16:05:02Z"
  },
  {
   "description": "Rain and thunderstorms, Ecuador, Instituto Nacional de Meteorología e Hidrología (INAMHI). Litoral y Sierra; Esmeraldas; Napo; Zamora Chinchipe. Issued as “lluvia tormenta eléctrica”. Extreme on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-27 22:43 UTC.",
@@ -868,7 +896,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Eureka CA: Northeastern Interior Mendocino; Northwestern and Central Trinity; Northeastern Trinity; Southern Trinity. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Eureka CA: Southern Trinity; Northeastern Interior Mendocino; Northwestern and Central Trinity; Northeastern Trinity. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.3374&lon=-123.2788",
   "latitude": 40.3374,
   "longitude": -123.2788,
@@ -876,7 +904,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Eureka CA",
-  "details": "Northeastern Interior Mendocino; Northwestern and Central Trinity; Northeastern Trinity; Southern Trinity",
+  "details": "Southern Trinity; Northeastern Interior Mendocino; Northwestern and Central Trinity; Northeastern Trinity",
   "starts": "",
   "ends": "2027-01-01T12:00:00Z",
   "as_of": ""
@@ -1034,6 +1062,20 @@
   "starts": "",
   "ends": "2027-01-01T00:00:00Z",
   "as_of": ""
+ },
+ {
+  "description": "Nor’easter power outages, Massachusetts (shown at Haverhill). The state map showed 8,968 Massachusetts customers without power at 6:30 a.m. Thursday, most of them in Essex County. Boxford was hardest hit, with 56% out. As of 2026-12-31 11:30 UTC.",
+  "url": "https://www.yahoo.com/news/weather-news/articles/thousands-still-without-power-days-121210708.html",
+  "latitude": 42.7762,
+  "longitude": -71.0773,
+  "category": "Power",
+  "priority": "Medium",
+  "title": "Nor’easter power outages",
+  "place": "Massachusetts (shown at Haverhill)",
+  "details": "The state map showed 8,968 Massachusetts customers without power at 6:30 a.m. Thursday, most of them in Essex County. Boxford was hardest hit, with 56% out.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-31T11:30:00Z"
  },
  {
   "description": "Yosemite National Park closure, Yosemite Valley, CA. The whole park is closed to visitors until 8 a.m. on January 1 because of the storm, unless extended. As of 2026-12-30.",
@@ -1286,6 +1328,48 @@
   "starts": "2026-12-31T13:27:34Z",
   "ends": "2027-01-01T13:27:34Z",
   "as_of": "2026-12-31T13:27:34Z"
+ },
+ {
+  "description": "Flash flood probability watch, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Dagua - Buenaventura - Bahía Málaga, Río Anchicayá, Río Chagüi, Río Guapi, Río Naya - Yurumanguí, Río Ovejas, Río Palacé, Río Patia Alto, Río Patía Bajo, Río Piendamo, Río Rosario, Río Saija, Río San Jorge, Río San Juan del Micay, Río …. Severe on the international warning scale. As of 2026-12-31 15:40 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/15/40/02-9d45e3a358bfbc192178eea262d03380.xml",
+  "latitude": 2.2088,
+  "longitude": -78.3815,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flash flood probability watch",
+  "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
+  "details": "Dagua - Buenaventura - Bahía Málaga, Río Anchicayá, Río Chagüi, Río Guapi, Río Naya - Yurumanguí, Río Ovejas, Río Palacé, Río Patia Alto, Río Patía Bajo, Río Piendamo, Río Rosario, Río Saija, Río San Jorge, Río San Juan del Micay, Río …. Severe on the international warning scale.",
+  "starts": "2026-12-31T15:36:00Z",
+  "ends": "2026-12-31T21:36:00Z",
+  "as_of": "2026-12-31T15:40:02Z"
+ },
+ {
+  "description": "Landslide warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Caldas (La Dorada, Samaná, Victoria), Cauca (Almaguer, Balboa, Bolívar, Buenos Aires, Caldono, Corinto, Jambaló, La Sierra, La Vega, Mercaderes, Miranda, Morales, Piendamó - Tunía, Popayán, Rosas, Santander De Quilichao, Silvia, Sotará …. Severe on the international warning scale. As of 2026-12-31 16:05 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/16/05/02-ad63fa86a25862c2ab8ea8a44db631ae.xml",
+  "latitude": 0.7464,
+  "longitude": -75.8803,
+  "category": "Landslide",
+  "priority": "Medium",
+  "title": "Landslide warning",
+  "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
+  "details": "Caldas (La Dorada, Samaná, Victoria), Cauca (Almaguer, Balboa, Bolívar, Buenos Aires, Caldono, Corinto, Jambaló, La Sierra, La Vega, Mercaderes, Miranda, Morales, Piendamó - Tunía, Popayán, Rosas, Santander De Quilichao, Silvia, Sotará …. Severe on the international warning scale.",
+  "starts": "2026-12-31T16:00:00Z",
+  "ends": "2027-01-01T16:00:00Z",
+  "as_of": "2026-12-31T16:05:02Z"
+ },
+ {
+  "description": "Forest fire warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Antioquia (Abejorral, Amagá, Armenia, Bello, Betulia, Buriticá, Caicedo, Caldas, Caramanta, Concordia, El Bagre, Fredonia, Giraldo, Jericó, La Pintada, Liborina, Montebello, Peque, Sabanalarga, Salgar, San Andrés De Cuerquía, San José De …. Severe on the international warning scale. As of 2026-12-31 16:05 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/16/05/02-d69473da30288768ec42ebd226db2663.xml",
+  "latitude": 3.1175,
+  "longitude": -71.9382,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Forest fire warning",
+  "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
+  "details": "Antioquia (Abejorral, Amagá, Armenia, Bello, Betulia, Buriticá, Caicedo, Caldas, Caramanta, Concordia, El Bagre, Fredonia, Giraldo, Jericó, La Pintada, Liborina, Montebello, Peque, Sabanalarga, Salgar, San Andrés De Cuerquía, San José De …. Severe on the international warning scale.",
+  "starts": "2026-12-31T16:00:00Z",
+  "ends": "2027-01-01T16:00:00Z",
+  "as_of": "2026-12-31T16:05:02Z"
  },
  {
   "description": "Major Wind Related Impact, Czechia, Český hydrometeorologický ústav. Jihočeský kraj (Blatná, Český Krumlov, Kaplice, Prachatice, Strakonice, Vimperk); Plzeňský kraj (Blovice, Domažlice, Horažďovice, Horšovský Týn, Klatovy, Nepomuk, Plzeň, Přeštice, Rokycany, Stod, Sušice); Středočeský kraj (Hořovice …. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:19 UTC.",
@@ -1750,7 +1834,7 @@
   "as_of": "2026-12-31T12:00:16Z"
  },
  {
-  "description": "Orange wind warning, Croatia. Karlovačka; Primorsko-goranska; Ličko-senjska; Zadarska; Šibensko-kninska. The source gives area names without coordinates, so the marker sits on the capital, Zagreb, not on the warned area. As of 2026-12-31 12:36 UTC.",
+  "description": "Orange wind warning, Croatia. Karlovačka; Primorsko-goranska; Ličko-senjska; Zadarska; Šibensko-kninska; Kvarner i Kvarneric region; Velebit channel region. The source gives area names without coordinates, so the marker sits on the capital, Zagreb, not on the warned area. As of 2026-12-31 16:39 UTC.",
   "url": "https://meteoalarm.org/en/live/region/HR",
   "latitude": 45.8144,
   "longitude": 15.978,
@@ -1758,13 +1842,13 @@
   "priority": "Medium",
   "title": "Orange wind warning",
   "place": "Croatia",
-  "details": "Karlovačka; Primorsko-goranska; Ličko-senjska; Zadarska; Šibensko-kninska. The source gives area names without coordinates, so the marker sits on the capital, Zagreb, not on the warned area.",
+  "details": "Karlovačka; Primorsko-goranska; Ličko-senjska; Zadarska; Šibensko-kninska; Kvarner i Kvarneric region; Velebit channel region. The source gives area names without coordinates, so the marker sits on the capital, Zagreb, not on the warned area.",
   "starts": "2027-01-01T23:00:00Z",
-  "ends": "2027-01-02T22:59:59Z",
-  "as_of": "2026-12-31T12:36:47Z"
+  "ends": "2027-01-03T22:59:59Z",
+  "as_of": "2026-12-31T16:39:30Z"
  },
  {
-  "description": "Orange wind warning, Germany. Kreis Harz - Bergland (Oberharz); Erzgebirgskreis; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis Ostallgäu; Kreis Bad Tölz-Wolfratshausen; Kreis Traunstein; Kreis Oberallgäu; Kreis und Stadt Rosenheim …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-31 15:58 UTC.",
+  "description": "Orange wind warning, Germany. Erzgebirgskreis; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis Ostallgäu; Kreis Bad Tölz-Wolfratshausen; Kreis Traunstein; Kreis Oberallgäu; Kreis und Stadt Rosenheim; Schwarzwald-Baar-Kreis; Kreis …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-31 16:14 UTC.",
   "url": "https://meteoalarm.org/en/live/region/DE",
   "latitude": 52.5244,
   "longitude": 13.4105,
@@ -1772,13 +1856,13 @@
   "priority": "Medium",
   "title": "Orange wind warning",
   "place": "Germany",
-  "details": "Kreis Harz - Bergland (Oberharz); Erzgebirgskreis; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis Ostallgäu; Kreis Bad Tölz-Wolfratshausen; Kreis Traunstein; Kreis Oberallgäu; Kreis und Stadt Rosenheim …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
+  "details": "Erzgebirgskreis; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis Ostallgäu; Kreis Bad Tölz-Wolfratshausen; Kreis Traunstein; Kreis Oberallgäu; Kreis und Stadt Rosenheim; Schwarzwald-Baar-Kreis; Kreis …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
   "starts": "2026-12-30T13:14:00Z",
   "ends": "2027-01-01T16:00:00Z",
-  "as_of": "2026-12-31T15:58:00Z"
+  "as_of": "2026-12-31T16:14:00Z"
  },
  {
-  "description": "Orange thunderstorm warning, Germany. Stadt Münster; Kreis Steinfurt; Kreis Coesfeld; Kreis Warendorf; Kreis Minden-Lübbecke; Kreis Verden; Kreis und Stadt Osnabrück; Kreis Nienburg (Weser); Kreis Vechta; Kreis und Stadt Oldenburg; Kreis Diepholz; Kreis Borken. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-31 16:09 UTC.",
+  "description": "Orange thunderstorm warning, Germany. Kreis Herford; Kreis Minden-Lübbecke; Kreis Gütersloh; Kreis Lippe. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-31 16:33 UTC.",
   "url": "https://meteoalarm.org/en/live/region/DE",
   "latitude": 52.5244,
   "longitude": 13.4105,
@@ -1786,10 +1870,38 @@
   "priority": "Medium",
   "title": "Orange thunderstorm warning",
   "place": "Germany",
-  "details": "Stadt Münster; Kreis Steinfurt; Kreis Coesfeld; Kreis Warendorf; Kreis Minden-Lübbecke; Kreis Verden; Kreis und Stadt Osnabrück; Kreis Nienburg (Weser); Kreis Vechta; Kreis und Stadt Oldenburg; Kreis Diepholz; Kreis Borken. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
-  "starts": "2026-12-31T15:15:00Z",
-  "ends": "2026-12-31T17:00:00Z",
-  "as_of": "2026-12-31T16:09:00Z"
+  "details": "Kreis Herford; Kreis Minden-Lübbecke; Kreis Gütersloh; Kreis Lippe. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
+  "starts": "2026-12-31T16:33:00Z",
+  "ends": "2026-12-31T17:45:00Z",
+  "as_of": "2026-12-31T16:33:00Z"
+ },
+ {
+  "description": "Volcanic activity, Nevados de Chillán, Chile. Volcanic activity has been reported for Nevados de Chillán in Chile, by the Buenos Aires Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 16:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 16:48 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=33fe3746-0214-4cd5-90b2-51326da22338",
+  "latitude": -36.863,
+  "longitude": -71.377,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Nevados de Chillán, Chile",
+  "details": "Volcanic activity has been reported for Nevados de Chillán in Chile, by the Buenos Aires Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 16:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-31T16:29:59Z",
+  "ends": "2027-01-05T16:47:56Z",
+  "as_of": "2026-12-31T16:48:14Z"
+ },
+ {
+  "description": "Volcanic activity, Semeru, Indonesia. Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 16:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 16:37 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8bc44d8d-2a40-4de6-bd85-d5b165c44241",
+  "latitude": -8.108,
+  "longitude": 112.92,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Semeru, Indonesia",
+  "details": "Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 16:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2025-12-17T06:39:59Z",
+  "ends": "2027-01-05T16:36:56Z",
+  "as_of": "2026-12-31T16:37:21Z"
  },
  {
   "description": "Volcanic activity, Sangay, Ecuador. Volcanic activity has been reported for Sangay in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 15:56:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 16:06 UTC.",
@@ -2016,20 +2128,6 @@
   "as_of": "2026-12-31T12:10:13Z"
  },
  {
-  "description": "Volcanic activity, Semeru, Indonesia. Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 10:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 10:37 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8bc44d8d-2a40-4de6-bd85-d5b165c44241",
-  "latitude": -8.108,
-  "longitude": 112.92,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Semeru, Indonesia",
-  "details": "Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 10:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2025-12-17T06:39:59Z",
-  "ends": "2027-01-05T10:37:14Z",
-  "as_of": "2026-12-31T10:37:30Z"
- },
- {
   "description": "Flood, S of Narathiwat, Thailand. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 03:15:54 UTC through January 01, 2027, 03:16:09 UTC for S of Narathiwat, Thailand. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 03:16 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a5d73766-fd50-49cf-b589-ea404959fca5",
   "latitude": 6.1792,
@@ -2238,20 +2336,6 @@
   "starts": "2026-12-22T23:14:39Z",
   "ends": "",
   "as_of": "2026-12-22T23:23:00Z"
- },
- {
-  "description": "Floods, Northwest Colombia. Flood warnings have been issued in Colombia by the Institute of Hydrology, Meteorology and Environmental Studies (IDEAM). Reports indicate that a Red Alert remains in effect due to continued flooding associated with water entering through breaches in the … Listed at Warning level by the Pacific Disaster Center. As of 2026-12-21 20:53 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=39ba17db-1b7e-4a69-9df9-2dd5febc162d",
-  "latitude": 9.101,
-  "longitude": -74.9586,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Floods",
-  "place": "Northwest Colombia",
-  "details": "Flood warnings have been issued in Colombia by the Institute of Hydrology, Meteorology and Environmental Studies (IDEAM). Reports indicate that a Red Alert remains in effect due to continued flooding associated with water entering through breaches in the … Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-07-13T20:03:27Z",
-  "ends": "",
-  "as_of": "2026-12-21T20:53:28Z"
  },
  {
   "description": "Drought, Central America. Drought warnings and increased risk are reported in parts of Central America by the Climate Prediction Center. Reports indicate that erratic rainfall patterns and below-average precipitation over the past 30 and 90 days have sustained abnormal dryness and … Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-18 18:53 UTC.",

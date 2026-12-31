@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T16:53:35Z",
+ "updated": "2026-12-31T17:53:30Z",
  "cameras": {
   "Alabama": {
    "status": "read",
-   "rows": 618,
+   "rows": 615,
    "left_out": {}
   },
   "Arkansas": {
@@ -20,7 +20,7 @@
   },
   "Colorado": {
    "status": "read",
-   "rows": 1213,
+   "rows": 1212,
    "left_out": {
     "no usable coordinates": 1
    }
@@ -39,9 +39,9 @@
   },
   "Delaware": {
    "status": "read",
-   "rows": 377,
+   "rows": 378,
    "left_out": {
-    "off": 4
+    "off": 3
    }
   },
   "Georgia": {
@@ -77,7 +77,7 @@
   },
   "Missouri": {
    "status": "read",
-   "rows": 1043,
+   "rows": 1048,
    "left_out": {
     "no usable coordinates": 42
    }
@@ -158,9 +158,9 @@
   },
   "Iowa": {
    "status": "read",
-   "rows": 1066,
+   "rows": 1065,
    "left_out": {
-    "no picture or video link": 6,
+    "no picture or video link": 7,
     "picture does not exist": 162
    }
   },
@@ -173,27 +173,25 @@
   },
   "Kansas": {
    "status": "read",
-   "rows": 536,
+   "rows": 535,
    "left_out": {
-    "no picture or video link": 14,
+    "no picture or video link": 15,
     "the state shows a placeholder picture": 2,
     "no usable coordinates": 52
    }
   },
   "Nebraska": {
    "status": "read",
-   "rows": 918,
+   "rows": 914,
    "left_out": {
-    "no picture or video link": 3,
+    "no picture or video link": 7,
     "picture does not exist": 182
    }
   },
   "Massachusetts": {
    "status": "read",
-   "rows": 310,
-   "left_out": {
-    "the state shows a placeholder picture": 2
-   }
+   "rows": 311,
+   "left_out": {}
   },
   "Alaska": {
    "status": "none",
@@ -293,7 +291,7 @@
   },
   "Colorado": {
    "status": "read",
-   "rows": 158,
+   "rows": 159,
    "left_out": {}
   },
   "Minnesota": {
@@ -303,7 +301,7 @@
   },
   "New York": {
    "status": "read",
-   "rows": 581,
+   "rows": 611,
    "left_out": {}
   },
   "Delaware": {
@@ -338,7 +336,7 @@
   },
   "Montana": {
    "status": "read",
-   "rows": 84,
+   "rows": 82,
    "left_out": {}
   },
   "North Dakota": {
@@ -366,7 +364,7 @@
   },
   "Virginia": {
    "status": "read",
-   "rows": 343,
+   "rows": 341,
    "left_out": {}
   },
   "West Virginia": {
@@ -376,7 +374,7 @@
   },
   "Iowa": {
    "status": "read",
-   "rows": 15,
+   "rows": 12,
    "left_out": {}
   },
   "Indiana": {

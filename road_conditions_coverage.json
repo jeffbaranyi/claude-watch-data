@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T16:53:35Z",
- "rows": 8429,
- "adverse": 1428,
+ "updated": "2026-12-31T17:53:30Z",
+ "rows": 8391,
+ "adverse": 1219,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,9 +22,9 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 218,
-   "adverse": 218,
-   "records_read": 1229,
+   "segments": 216,
+   "adverse": 216,
+   "records_read": 1227,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 4,
@@ -38,9 +38,9 @@
   "Colorado": {
    "status": "partial",
    "note": "Only segments with a condition worth reporting are listed.",
-   "segments": 9,
-   "adverse": 7,
-   "records_read": 9,
+   "segments": 12,
+   "adverse": 10,
+   "records_read": 12,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -96,9 +96,9 @@
   "Iowa": {
    "status": "full",
    "note": "",
-   "segments": 638,
-   "adverse": 16,
-   "records_read": 638,
+   "segments": 637,
+   "adverse": 0,
+   "records_read": 637,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -146,13 +146,11 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 405,
-   "adverse": 73,
-   "records_read": 405,
+   "segments": 380,
+   "adverse": 47,
+   "records_read": 380,
    "adverse_not_drawn": 0,
-   "left_out": {
-    "wording not recognised": 6
-   },
+   "left_out": {},
    "no_line": []
   },
   "Mississippi": {
@@ -209,7 +207,7 @@
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
    "segments": 66,
-   "adverse": 2,
+   "adverse": 1,
    "records_read": 543,
    "adverse_not_drawn": 0,
    "left_out": {
@@ -225,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 463,
+   "adverse": 428,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -248,13 +246,13 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 81,
-   "adverse": 68,
-   "records_read": 94,
-   "adverse_not_drawn": 12,
+   "segments": 79,
+   "adverse": 61,
+   "records_read": 90,
+   "adverse_not_drawn": 10,
    "left_out": {
     "report expired": 21,
-    "no line could be drawn": 12,
+    "no line could be drawn": 10,
     "line did not match the report": 2,
     "no report given": 1
    },
@@ -268,9 +266,7 @@
     "US 197: Maupin, milepost 45.09 to 45.09",
     "US 20: Burns, milepost 132.51 to 132.51",
     "US 20: Drinkwater Summit, milepost 174.4 to 184.7",
-    "US 395: Lakeview, milepost 142.64 to 142.64",
-    "US 97: Moro, milepost 17.96 to 17.96",
-    "US 97: Shaniko, milepost 56.04 to 56.04"
+    "US 395: Lakeview, milepost 142.64 to 142.64"
    ]
   },
   "Pennsylvania": {
@@ -289,7 +285,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 264,
+   "adverse": 148,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -320,9 +316,9 @@
   "Virginia": {
    "status": "partial",
    "note": "Only roads with a problem are listed. County-wide ratings of secondary roads are left out.",
-   "segments": 68,
-   "adverse": 68,
-   "records_read": 68,
+   "segments": 57,
+   "adverse": 57,
+   "records_read": 57,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -355,7 +351,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 6,
+   "adverse": 3,
    "records_read": 1270,
    "adverse_not_drawn": 0,
    "left_out": {
@@ -371,9 +367,9 @@
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
    "segments": 259,
-   "adverse": 105,
+   "adverse": 110,
    "records_read": 356,
-   "adverse_not_drawn": 47,
+   "adverse_not_drawn": 45,
    "left_out": {
     "no line could be drawn": 97,
     "same as a one-direction row": 3
