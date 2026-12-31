@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Traffic camera map</title>
+<meta name="description" content="A map of state traffic cameras and electronic highway signs across the United States. Tap a camera to see its current picture, or a sign to read its message.">
+<link rel="stylesheet" href="https://js.arcgis.com/5.2.13/esri/themes/light/main.css">
+<script type="module" src="https://js.arcgis.com/5.2.13/"></script>
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#0d1c24)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;display:grid;grid-template:minmax(0,1fr)/minmax(320px,390px) minmax(0,1fr);overflow:hidden;background:var(--calcite-color-foreground-1,Canvas);color:var(--calcite-color-text-1,CanvasText);font:16px/1.45 "Avenir Next",Avenir,"Helvetica Neue",Arial,sans-serif}
+#side{height:100%;min-height:0;display:grid;border-inline-end:1px solid var(--calcite-color-border-2,#8886)}
+calcite-flow{height:100%;min-height:0}
+#map{position:relative;height:100%;background:var(--sea)}
+#view{position:absolute;inset:0}
+#zoom{background:var(--calcite-color-foreground-1,Canvas);position:absolute;bottom:32px;right:12px;display:grid;border:1px solid var(--calcite-color-border-2,#8886)}
+#note{position:absolute;inset:16px 16px auto;margin:0;padding:10px 14px;background:var(--calcite-color-foreground-1,Canvas);width:fit-content}
+.esri-view .esri-attribution{position:absolute;inset:auto 0 0;display:flex;gap:8px;padding:2px 8px;font-size:12px;line-height:18px;background:#fff;color:#151515}
+@media(prefers-color-scheme:dark){.esri-view .esri-attribution{background:#2b2b2b;color:#fff}}
+.esri-attribution::before{content:'Borders: US Census Bureau.';flex:none}
+.esri-attribution__sources{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;cursor:pointer}
+.esri-view .esri-attribution.all{display:block;max-height:100%;overflow:auto;z-index:1}.esri-attribution.all .esri-attribution__sources{white-space:normal;padding:0}.esri-attribution.all .esri-attribution__powered-by{padding:0}
+.esri-attribution__powered-by{flex:none}.esri-attribution a{color:inherit}
+#tools{padding:12px;display:grid;gap:10px;border-bottom:1px solid var(--calcite-color-border-3,#8884)}
+#kinds{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}#kinds calcite-chip{flex:none;cursor:pointer}
+#kinds calcite-chip.off{opacity:.5;text-decoration:line-through}
+.pin{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--c);margin:4px}
+.pin svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+#kinds .pin{width:20px;height:20px;margin:0}#kinds .pin svg{width:13px;height:13px}
+#key{position:absolute;left:12px;bottom:32px;margin:0;padding:8px 12px;display:grid;gap:4px;font-size:14px;background:var(--calcite-color-foreground-1,Canvas);border:1px solid var(--calcite-color-border-2,#8886)}
+#key span{display:flex;gap:8px;align-items:center}#key i{width:22px;height:15px;border:1px solid #8a8f92;flex:none}#key [hidden],#key[hidden],#key.far{display:none}
+#key .p{background:repeating-linear-gradient(135deg,#8a8f92 0 1.5px,transparent 1.5px 6px)}#key .n{background:#9aa1a5}
+#body{padding:16px;overflow-wrap:anywhere}#body p,.pad{margin:0 0 14px}.pad{padding:16px 16px 0}#none{padding:16px;margin:0}
+#body calcite-button{margin:0 8px 14px 0}
+figure{margin:0 0 14px}figure img,figure video{display:block;width:100%;height:auto;background:#0003}
+figure img[hidden]{display:none}figcaption{padding:10px 12px;background:var(--calcite-color-foreground-3,#8882)}figcaption:empty{display:none}
+.sign{margin:0 0 14px;padding:14px 12px;background:#14130f;color:#ffb52e;border-radius:4px;font:700 17px/1.4 ui-monospace,Menlo,Consolas,monospace;text-align:center;white-space:pre-line}
+.sign+.sign{margin-top:-6px}
+@media(max-width:700px){body{grid-template:44% minmax(0,1fr)/minmax(0,1fr)}#map{grid-row:1}#side{grid-row:2;border:0;border-top:1px solid var(--calcite-color-border-2,#8886)}#tools{padding:8px 12px;gap:8px}#key{font-size:13px;left:8px;bottom:28px;padding:6px 8px}}
+</style>
+</head><body>
+<div id="side"><calcite-flow id="flow">
+<calcite-flow-item id="main" heading="Traffic cameras" description="Loading the camera and sign lists…" selected>
+<div id="tools">
+<calcite-notice id="stale" kind="warning" icon="exclamation-mark-triangle" scale="s"><div slot="message" id="staleText"></div></calcite-notice>
+<calcite-input-text id="q" icon="search" clearable placeholder="Search a road, place or sign text" aria-label="Search a road, place or sign text" scale="l"></calcite-input-text>
+<div id="kinds" role="group" aria-label="Show or hide cameras and signs"></div>
+<calcite-button id="cov" appearance="outline" kind="neutral" width="full" scale="m">Which states are covered</calcite-button></div>
+<p id="none">Loading…</p>
+<calcite-list id="list" label="Cameras and signs" selection-mode="none"></calcite-list>
+</calcite-flow-item></calcite-flow></div>
+<div id="map" role="region" aria-label="Map of traffic cameras and message signs"><div id="view"></div>
+<div id="zoom"><calcite-action id="in" icon="plus" text="Zoom in" scale="l"></calcite-action><calcite-action id="out" icon="minus" text="Zoom out" scale="l"></calcite-action><calcite-action id="home" icon="home" text="Show the whole country" scale="l"></calcite-action></div>
+<div id="key" aria-label="Map key"><span id="keyP"><i class="p"></i><b style="font-weight:400"></b></span><span id="keyN"><i class="n"></i><b style="font-weight:400"></b></span></div>
+<p id="note">Loading the map…</p></div>
+<script type="module">
+// Reads the hourly tables in the folder above this one and keeps no copy of them.
+// Pictures come straight from each state's own site, only when a camera is opened.
+const $=i=>document.getElementById(i);
+const KINDS=[
+ {id:'cam',name:'Cameras',one:'Camera',c:'#0b6e8f',d:'M3 8h4l2-3h6l2 3h4v11H3zM12 10a3.200 3.200 0 1 0 0 6.400 3.200 3.200 0 0 0 0-6.400'},
+ {id:'vid',name:'Video only',one:'Video-only camera',c:'#6a3a9c',d:'M3 6h12v12H3zM15 11l6-4v10l-6-4'},
+ {id:'sign',name:'Signs with a message',one:'Message sign',c:'#b8480a',d:'M3 5h18v10H3zM7 9h10M7 12h6M8 15v5M16 15v5'},
+ {id:'blank',name:'Blank or silent signs',one:'Message sign',c:'#59656c',d:'M3 5h18v10H3zM8 15v5M16 15v5'}];
+const K=Object.fromEntries(KINDS.map(k=>[k.id,k]));
+const el=(t,p={},...kids)=>{const e=document.createElement(t);for(const[k,v]of Object.entries(p))k in e&&!k.includes('-')?e[k]=v:e.setAttribute(k,v);e.append(...kids);return e};
+const pin=k=>{const t=document.createElement('template');t.innerHTML=`<span class="pin" style="--c:${k.c}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${k.d}"/></svg></span>`;return t.content.firstChild};
+const fmt=d=>d.toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
+const num=n=>n.toLocaleString('en-US');const many=(n,w)=>`${num(n)} ${w}${n===1?'':'s'}`;
+const csv=t=>{const out=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];
+ if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+ else if(c==='"')q=true;else if(c===','){r.push(f);f=''}else if(c==='\n'){r.push(f);out.push(r);r=[];f=''}else if(c!=='\r')f+=c}
+ if(f||r.length){r.push(f);out.push(r)}const h=out.shift().map(x=>x.replace(/^\uFEFF/,''));
+ return out.filter(r=>r.length===h.length).map(r=>Object.fromEntries(h.map((k,i)=>[k,r[i]])))};
+const load=async(u,k)=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw Error(`${r.status} ${u}`);return r[k]()};
+// Some state lists put a stray space in front of the address.
+const link=u=>{u=(u||'').replace(/^(?:%20|\s)+/,'');try{const x=new URL(u);return/^https?:$/.test(x.protocol)&&(x.pathname.length>1||x.search)?u:''}catch{return''}};
+const page=u=>/^https?:\/\//.test(u||'')?u:'';
+const R=6378137,merc=(lo,la)=>[R*lo*Math.PI/180,R*Math.log(Math.tan(Math.PI/4+la*Math.PI/360))];
+let ID=0;
+const base=r=>{const lat=+r.latitude,lon=+r.longitude,[x,y]=merc(lon,lat);return{id:ID++,name:r.name||r.road||'Unnamed',road:r.road,dir:r.direction,state:r.state,from:r.source_state,lat,lon,x,y,url:page(r.url)}};
+const camera=r=>{const b=base(r),img=link(r.image_url),v=link(r.video_url);
+ return{...b,cam:true,kind:img?K.cam:K.vid,img,stream:/^https:.*\.m3u8(\?|$)/i.test(v)?v:'',videoPage:!img&&!/\.m3u8(\?|$)/i.test(v)?v:'',when:r.image_updated,find:`${b.name} ${b.road} ${b.dir} ${b.state}`.toLowerCase()}};
+const sign=r=>{const b=base(r);
+ return{...b,kind:r.message||r.status==='see picture'?K.sign:K.blank,message:r.message,status:r.status,how:r.message_source,img:link(r.sign_image_url),when:r.message_updated,find:`${b.name} ${b.road} ${b.dir} ${b.state} ${r.message}`.toLowerCase()}};
+const good=r=>isFinite(r.lat)&&isFinite(r.lon)&&(r.lat||r.lon);
+const said=r=>r.message?r.message.replaceAll(' // ',' | ').replaceAll(' / ',' '):r.status==='see picture'?'See the picture of the sign':r.status==='blank'?'Blank':'No data from the sign';
+
+// A picture that says plainly when it cannot be shown.
+const picture=(r,what)=>{
+ const cap=el('figcaption',{role:'status'}),img=el('img',{alt:`${what}: ${r.name}`,referrerPolicy:'no-referrer',decoding:'async',hidden:true}),fig=el('figure',{},img,cap);
+ let slow;const host=new URL(r.img).hostname;
+ const get=u=>{clearTimeout(slow);cap.textContent='Loading the picture…';slow=setTimeout(()=>cap.textContent=`Still waiting for ${host}. The state site may be slow or down.`,12000);img.src=u};
+ const fail=()=>{clearTimeout(slow);img.hidden=true;
+  cap.textContent=r.img.startsWith('http:')?'This picture can’t be shown here, because the state serves it over an unsecured link that browsers block on secure pages. Use the button below to open it on its own.':`The picture can’t be loaded right now. ${host} did not send one. The camera may be off, or the state may block other sites.`};
+ img.onload=()=>{clearTimeout(slow);if(img.naturalWidth<20){fail();return}img.hidden=false;cap.textContent=''};img.onerror=fail;get(r.img);
+ return{fig,again:()=>get(r.img+(r.img.includes('?')?'&':'?')+'_='+Date.now())}};
+
+const start=async()=>{
+ const s={off:[],q:'',sel:null};let map=null;
+ const dark=matchMedia('(prefers-color-scheme:dark)');
+ const mode=()=>{document.body.classList.toggle('calcite-mode-dark',dark.matches);return dark.matches};mode();
+ const themed=[mode];dark.addEventListener('change',()=>themed.forEach(f=>f()));
+ let rows,cover,st;
+ try{const[c,g,v,t]=await Promise.all([load('../traffic_cameras.csv','text'),load('../message_signs.csv','text'),load('../cameras_signs_coverage.json','json'),load('../status.json','json')]);
+  rows=[...csv(c).map(camera),...csv(g).map(sign)].filter(good);cover=v;st=t.tables}
+ catch(e){console.error(e);$('main').setAttribute('description','The camera list could not be loaded.');$('none').textContent='Reload the page to try again.';$('note').textContent='The camera list could not be loaded.';return}
+ const cams=rows.filter(r=>r.cam),signs=rows.filter(r=>!r.cam);
+ const spots=new Map();for(const r of rows){const k=r.lat+','+r.lon;spots.has(k)?spots.get(k).push(r):spots.set(k,[r])}
+ // Newest picture time in each state's list, to tell which pictures lag far behind their neighbours.
+ const newest={};for(const r of cams)if(r.when&&!(newest[r.from]>r.when))newest[r.from]=r.when;
+ const upC=new Date(st.traffic_cameras.updated),upS=new Date(st.message_signs.updated);
+ const age=()=>{const h=(Date.now()-Math.min(upC,upS))/36e5,f=k=>Object.entries(cover[k]).filter(x=>x[1].status==='failed').map(x=>x[0]),a=f('cameras'),b=f('signs');
+  const m=[h>=2.5?`These lists are ${Math.floor(h)} hours old. Sign messages may have changed. Reload the page for the latest.`:'',a.length?`Cameras from an earlier check are shown for ${a.join(', ')}.`:'',b.length?`Signs could not be read in the last check: ${b.join(', ')}.`:''].filter(Boolean);
+  $('stale').toggleAttribute('open',m.length>0);$('staleText').textContent=m.join(' ')};
+ age();setInterval(age,6e4);
+
+ const words=()=>s.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ let shown=[];const filter=()=>{const w=words();shown=rows.filter(r=>!s.off.includes(r.kind.id)&&w.every(x=>r.find.includes(x)))};
+ const clear=()=>{for(const i of['detail','cover','spot'])$(i)?.remove()};
+ const close=()=>{clear();$('main').selected=true;s.sel=null;map?.select(null)};
+ const push=(f,back=close)=>{f.addEventListener('calciteFlowItemBack',e=>{e.preventDefault();back()});$('main').selected=false;f.selected=true;$('flow').append(f)};
+ const item=(r,go,back)=>{const p=pin(r.kind);p.slot='content-start';
+  const i=el('calcite-list-item',{label:r.name,description:[r.state,r.cam?(r.kind===K.vid?'Video only':r.dir):said(r)].filter(Boolean).join(' · '),value:String(r.id)},p);
+  i.addEventListener('calciteListItemSelect',()=>open(r,go,back));return i};
+
+ const open=(r,go,back)=>{clear();s.sel=r;const b=el('div',{id:'body'}),P=(...t)=>b.append(el('p',{},...t));
+  const btn=(t,o={},f)=>{const x=el('calcite-button',{scale:'l',appearance:'outline',...o},t);if(f)x.addEventListener('click',()=>f(x));b.append(x);return x};
+  const out={target:'_blank',rel:'noopener noreferrer','icon-end':'launch'};
+  if(r.cam){
+   if(r.img){const p=picture(r,'Camera picture');b.append(p.fig);btn('Reload picture',{},p.again);btn('Open picture alone',{href:r.img,...out});
+    if(r.when){const t=new Date(r.when),lag=(new Date(newest[r.from])-t)/864e5;
+     P(`Last picture time the state listed: ${fmt(t)}. The picture above can be newer.`);
+     if(lag>1)P(`This camera may be stuck: that time was ${many(Math.floor(lag),'day')} behind the newest picture in the same state list.`)}
+    else P('The state gives no time for this picture. Look for a time printed on it.')}
+   else P(r.videoPage?'This state publishes live video for this camera, not still pictures. It opens on the state’s own page.':r.stream?'This state publishes live video for this camera, not still pictures.':'The state list gives no picture or video that can be opened.');
+   if(r.videoPage)btn('Open the live video',{href:r.videoPage,...out});
+   if(r.stream){
+    const can=document.createElement('video').canPlayType('application/vnd.apple.mpegurl');
+    if(can)btn('Play live video',{'icon-start':''},x=>{const cap=el('figcaption',{role:'status'},'Loading the video…'),v=el('video',{controls:true,muted:true,playsInline:true,autoplay:true});
+     v.onplaying=()=>cap.textContent='';v.onerror=()=>{v.remove();cap.textContent='The video can’t be played here. The camera may be off, or the state may allow it only on its own site.'};v.src=r.stream;x.replaceWith(el('figure',{},v,cap))});
+    else P('This browser can’t play the state’s live video format. Safari on an iPhone, iPad or Mac can.')}
+  }else{
+   if(r.message)for(const g of r.message.split(' // '))b.append(el('div',{className:'sign'},g.split(' / ').join('\n')));
+   else P(r.status==='see picture'?'The state publishes this sign only as a picture, and its text could not be read with certainty.':r.status==='blank'?'The sign was blank at the last check.':'The state had no data from this sign at the last check.');
+   P(`Checked ${fmt(upS)}. The sign may have changed since then.`+(r.when?` The state’s own time for this sign: ${fmt(new Date(r.when))}.`:''));
+   if(r.how==='read from the sign picture')P('A program read this text from the state’s picture of the sign.');
+   else if(r.how&&r.how!=='state text')P(`Source of the text: ${r.how}.`);
+   if(r.img){b.append(picture(r,'Sign picture').fig)}}
+  P(`${r.lat.toFixed(5)}, ${r.lon.toFixed(5)}`,el('br'),`Listed by ${r.from}`+(r.state!==r.from?`, located in ${r.state}`:'')+'.');
+  if(r.url)btn('Open the state site',{href:r.url,appearance:'solid',...out});
+  const f=el('calcite-flow-item',{id:'detail',heading:r.name,description:[r.kind.one,r.state,r.dir].filter(Boolean).join(' · ')},b);
+  const near=spots.get(r.lat+','+r.lon).filter(x=>x!==r);
+  if(near.length)f.append(el('calcite-list',{label:'Also at this spot','selection-mode':'none'},el('calcite-list-item-group',{heading:`Also at this spot (${near.length})`},...near.map(x=>item(x,false,back)))));
+  push(f,back);map?.select(r,go)};
+ const spot=v=>{clear();s.sel=null;map?.select(v[0],false);
+  push(el('calcite-flow-item',{id:'spot',heading:`${v.length} at this spot`,description:v[0].state},el('calcite-list',{label:'At this spot','selection-mode':'none'},...v.map(r=>item(r,false,()=>spot(v))))))};
+
+ const count=(v,n)=>v.filter(r=>r.state===n).length;
+ const has=(k,n)=>cover[k][n]&&cover[k][n].status!=='none';
+ const showCover=()=>{clear();const names=[...new Set([...Object.keys(cover.cameras),...Object.keys(cover.signs)])].sort();
+  const f=el('calcite-flow-item',{id:'cover',heading:'State coverage',description:`${names.filter(n=>has('cameras',n)).length} states with cameras, ${names.filter(n=>has('signs',n)).length} with signs`});
+  f.append(el('p',{className:'pad'},'An empty area does not mean a state has no cameras or signs. It can mean that the state shares no open list. A few devices in uncovered states come from a neighboring state’s list.'));
+  const note=(k,w,n)=>{const c=cover[k][n],m=count(k==='cameras'?cams:signs,n);return(m?`${many(m,w)} on this map. `:'')+(!c||c.status==='none'?`${m?'No list of its own':'No '+w+'s'}: ${c?.note||'not listed.'}`:c.status==='failed'?(k==='cameras'?'Cameras are from an earlier check.':'Signs could not be read in the last check.'):m?'':`The state list has no ${w}s right now.`)};
+  for(const[t,test]of[['No state list',n=>!has('cameras',n)&&!has('signs',n)],['Signs only',n=>!has('cameras',n)&&has('signs',n)],['Cameras only',n=>has('cameras',n)&&!has('signs',n)],['Cameras and signs',n=>has('cameras',n)&&has('signs',n)]]){const v=names.filter(test);if(!v.length)continue;
+   f.append(el('calcite-list',{label:t,'selection-mode':'none'},el('calcite-list-item-group',{heading:`${t} (${v.length})`},...v.map(n=>{const i=el('calcite-list-item',{label:n,description:`${note('cameras','camera',n)} ${note('signs','sign',n)}`.trim()});i.addEventListener('calciteListItemSelect',()=>map?.state(n));return i}))))}
+  push(f)};
+ $('cov').addEventListener('click',showCover);
+
+ // The list follows the map: what is in view, nearest the middle first. A search lists matches everywhere.
+ const LIMIT=40;
+ const list=()=>{const box=map?.box(),q=words().length>0;let v=shown;
+  if(box&&!q)v=v.filter(r=>r.x>=box.xmin&&r.x<=box.xmax&&r.y>=box.ymin&&r.y<=box.ymax);
+  const n=v.length;if(box){const cx=(box.xmin+box.xmax)/2,cy=(box.ymin+box.ymax)/2,d=r=>(r.x-cx)**2+(r.y-cy)**2;v=v.map(r=>[d(r),r]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
+  v=v.slice(0,LIMIT);
+  $('none').textContent=!shown.length?'Nothing matches. Clear the search or turn a type back on.':!n?'Nothing in this part of the map. Zoom out or move the map.':n>LIMIT?`${num(n)} ${q?'matches':'in view'}. Showing the ${LIMIT} nearest the middle of the map. ${q?'Add a word':'Zoom in'} to narrow it down.`:`${num(n)} ${q?(n===1?'match':'matches'):'in view'}.`;
+  $('list').replaceChildren(...v.map(r=>item(r,true)))};
+ const shade=()=>{const c=!s.off.includes('cam')||!s.off.includes('vid'),g=!s.off.includes('sign')||!s.off.includes('blank');
+  const k=[c&&'cameras',g&&'signs'].filter(Boolean),both=k.length===2;$('keyP').hidden=!both;$('key').hidden=!k.length;
+  $('keyP').lastChild.textContent='Only cameras or only signs';$('keyN').lastChild.textContent=both?'No state list':`No ${k[0]} list`;
+  return n=>{const m=k.filter(x=>has(x,n)).length;return m===k.length?'':m?'part':'none'}};
+ const draw=()=>{filter();map?.show(shown,shade());shade();list()};
+ $('main').setAttribute('description',`${many(cams.length,'camera')} and ${many(signs.length,'sign')}. Checked ${fmt(new Date(Math.min(upC,upS)))}.`);
+ $('kinds').replaceChildren(...KINDS.map(k=>{const p=pin(k);p.slot='image';const n=rows.filter(r=>r.kind===k).length;
+  const c=el('calcite-chip',{value:k.id,label:`${k.name}, ${n}`,scale:'l',role:'button',tabindex:'0'},p,`${k.name} ${num(n)}`);
+  const show=()=>{const off=s.off.includes(k.id);c.classList.toggle('off',off);c.setAttribute('aria-pressed',!off)};show();
+  const flip=()=>{s.off=s.off.includes(k.id)?s.off.filter(x=>x!==k.id):[...s.off,k.id];show();draw()};
+  c.addEventListener('click',flip);c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}});return c}));
+ let wait;$('q').addEventListener('calciteInputTextInput',e=>{clearTimeout(wait);const v=e.target.value;wait=setTimeout(()=>{s.q=v;draw();if(words().length&&shown.length)map?.fit(shown)},350)});
+ draw();
+ try{map=await makeMap({rows,open,spot,themed,mode,moved:list});draw();if(s.sel)map.select(s.sel,true);$('note').remove()}
+ catch(e){console.error(e);$('note').textContent='The map could not load in this browser. The search and list still work.'}
+};
+
+const makeMap=async({rows,open,spot,themed,mode,moved})=>{
+ for(let i=0;!window.$arcgis;i++){if(i>300)throw Error('The Esri library did not load');await new Promise(r=>setTimeout(r,100))}
+ const[EsriMap,MapView,GraphicsLayer,TileLayer,Graphic,Extent,U]=await $arcgis.import(['@arcgis/core/Map.js','@arcgis/core/views/MapView.js','@arcgis/core/layers/GraphicsLayer.js','@arcgis/core/layers/TileLayer.js','@arcgis/core/Graphic.js','@arcgis/core/geometry/Extent.js','@arcgis/core/core/reactiveUtils.js']);
+ const wgs={wkid:4326},web={wkid:102100};
+ const states=new GraphicsLayer(),shades=new GraphicsLayer(),borders=new GraphicsLayer(),counties=new GraphicsLayer({minScale:7000000}),ring=new GraphicsLayer(),pins=new GraphicsLayer();
+ // Public domain road map from the US Geological Survey. If it is down, the plain map stays.
+ const roads=new TileLayer({url:'https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer',minScale:2400000,maxScale:0});
+ const home=new Extent({xmin:-125,ymin:24,xmax:-66.5,ymax:50,spatialReference:wgs});
+ const view=new MapView({container:'view',map:new EsriMap({layers:[states,shades,counties,borders,roads,ring,pins]}),spatialReference:web,extent:home,
+  constraints:{minScale:150000000,maxScale:9000,rotationEnabled:false,snapToZoom:false},ui:{components:[]},popupEnabled:false,background:{color:'#bfe3ee'}});
+ let level=()=>'';const none={color:[0,0,0,0],width:0};
+ const paint=()=>{const d=mode();view.background={color:d?'#0d1c24':'#bfe3ee'};roads.effect=d?'brightness(65%) saturate(60%)':null;
+  states.graphics.forEach(g=>g.symbol={type:'simple-fill',color:d?'#1d323c':'#fbfbf2',outline:none});
+  shades.graphics.forEach(g=>{const k=level(g.attributes.name);g.visible=!!k;g.symbol={type:'simple-fill',style:k==='part'?'backward-diagonal':'solid',color:k==='part'?(d?'#7d8d95':'#8a8f92'):(d?'#58666d':'#9aa1a5'),outline:none}});
+  borders.graphics.forEach(g=>g.symbol={type:'simple-line',color:d?'#56707c':'#b58a63',width:.8});counties.graphics.forEach(g=>g.symbol={type:'simple-line',color:d?'#2b444f':'#e2d5c4',width:.5})};
+ themed.push(paint);
+ load('../road-closures-map/states.json','json').then(t=>{const poly=s=>new Graphic({attributes:{name:s.name},geometry:{type:'polygon',rings:s.rings,spatialReference:wgs}});states.addMany(t.map(poly));shades.addMany(t.map(poly));borders.addMany(t.map(s=>new Graphic({geometry:{type:'polyline',paths:s.rings,spatialReference:wgs}})));paint()}).catch(console.error);
+ let asked=false;U.watch(()=>view.scale,c=>{if(asked||!c||c>7000000)return;asked=true;
+  load('../road-closures-map/counties.json','json').then(t=>{counties.add(new Graphic({geometry:{type:'polyline',paths:t,spatialReference:wgs}}));paint()}).catch(()=>{asked=false})},{initial:true});
+ const b64=s=>'data:image/svg+xml;base64,'+btoa(s);
+ const icon=Object.fromEntries(KINDS.map(k=>[k.id,{type:'picture-marker',width:'20px',height:'20px',url:b64(`<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 28 28"><circle cx="14" cy="14" r="13" fill="${k.c}" stroke="#fff" stroke-width="2"/><path transform="translate(5.6 5.6) scale(.7)" d="${k.d}" fill="none" stroke="#fff" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/></svg>`)}]));
+ const bubbles={},bubble=(n,c)=>{const t=n<1000?String(n):n<10000?(Math.floor(n/100)/10)+'k':Math.floor(n/1000)+'k',z=n<10?26:n<100?31:n<1000?37:44;
+  return bubbles[t+c]??={type:'picture-marker',width:z+'px',height:z+'px',url:b64(`<svg xmlns="http://www.w3.org/2000/svg" width="${z*3}" height="${z*3}" viewBox="0 0 ${z} ${z}"><circle cx="${z/2}" cy="${z/2}" r="${z/2-1.5}" fill="${c}" stroke="#fff" stroke-width="2"/><text x="${z/2}" y="${z/2+4.300}" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="12.500" fill="#fff">${t}</text></svg>`)}};
+ // Groups what is in view on a 54-pixel grid, so only a few hundred markers are ever drawn.
+ let all=[],groups=[];
+ const group=()=>{if(!view.extent)return;const e=view.extent,size=54*view.resolution,m=size*2,cells=new Map();
+  for(const r of all){if(r.x<e.xmin-m||r.x>e.xmax+m||r.y<e.ymin-m||r.y>e.ymax+m)continue;const k=Math.floor(r.x/size)+','+Math.floor(r.y/size);cells.has(k)?cells.get(k).push(r):cells.set(k,[r])}
+  groups=[...cells.values()];
+  pins.removeAll();pins.addMany(groups.map((v,i)=>{let x=0,y=0;for(const r of v){x+=r.x;y+=r.y}
+   const c=v.every(r=>r.cam)?K.cam.c:v.every(r=>!r.cam)?K.sign.c:'#37474f';
+   return new Graphic({geometry:{type:'point',x:x/v.length,y:y/v.length,spatialReference:web},attributes:{i},symbol:v.length===1?icon[v[0].kind.id]:bubble(v.length,c)})}))};
+ const calm=()=>({animate:!matchMedia('(prefers-reduced-motion:reduce)').matches});
+ const go=t=>view.goTo(t,calm()).catch(()=>{});
+ const span=v=>{const X=v.map(r=>r.x),Y=v.map(r=>r.y),f=(g,a)=>a.reduce((p,q)=>g(p,q));return{xmin:f(Math.min,X),xmax:f(Math.max,X),ymin:f(Math.min,Y),ymax:f(Math.max,Y)}};
+ const fit=v=>{const b=span(v),p=Math.max((b.xmax-b.xmin)*.15,(b.ymax-b.ymin)*.15,400);return go(new Extent({xmin:b.xmin-p,xmax:b.xmax+p,ymin:b.ymin-p,ymax:b.ymax+p,spatialReference:web}))};
+ const hit=async e=>(await view.hitTest(e,{include:pins})).results[0]?.graphic;
+ view.on('click',async e=>{const g=await hit(e),v=g&&groups[g.attributes.i];if(!v)return;if(v.length===1){open(v[0],false);return}
+  const b=span(v);if(Math.max(b.xmax-b.xmin,b.ymax-b.ymin)<60||view.scale<=9500)spot(v);else fit(v)});
+ view.on('pointer-move',async e=>{if(e.pointerType==='mouse')$('view').style.cursor=await hit(e)?'pointer':''});
+ $('in').addEventListener('click',()=>go({scale:view.scale/2}));$('out').addEventListener('click',()=>go({scale:view.scale*2}));$('home').addEventListener('click',()=>go(home));
+ await view.when();
+ $('view').addEventListener('click',e=>e.target.closest('.esri-attribution__sources')?.parentElement.classList.toggle('all'));
+ U.watch(()=>view.stationary&&view.extent&&[view.extent.xmin,view.extent.ymax,view.scale].join(),v=>{if(v){$('key').classList.toggle('far',view.scale<2400000);group();moved()}});
+ window.__view=view;window.__groups=()=>groups; // for debugging
+ return{box:()=>view.extent,fit,state(n){const g=states.graphics.find(g=>g.attributes.name===n);if(g)go(g.geometry.extent.expand(1.3))},
+  show(v,l){all=v;level=l;group();paint()},
+  select(r,move){ring.removeAll();if(!r)return;ring.add(new Graphic({geometry:{type:'point',x:r.x,y:r.y,spatialReference:web},symbol:{type:'simple-marker',size:32,color:[0,0,0,0],outline:{color:'#d6127e',width:4}}}));
+   if(move)go({center:[r.lon,r.lat],scale:Math.min(view.scale,150000)})}}};
+start();
+</script></body></html>
