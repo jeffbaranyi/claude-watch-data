@@ -48,13 +48,13 @@
   "longitude": -121.7702
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains East; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2026-12-31 23:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains East; Yellowstone National Park; Wind River Mountains West; and 2 more areas. In effect now, until 2026-12-31 23:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055
  },
  {
-  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ; Cumberland, NJ; and 1 more area. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Passaic, NJ; Morris, NJ; Cumberland, NJ; and 1 more area. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.8478&lon=-74.3259",
   "latitude": 40.8478,
   "longitude": -74.3259
@@ -66,7 +66,7 @@
   "longitude": -77.433
  },
  {
-  "description": "Winter Storm Warning from NWS Elko NV: Southern Lander County and Southern Eureka County; White Pine County; Northwestern Nye County; Northeastern Nye County; and 1 more area. In effect now in some areas, later in others, until 2027-01-02 22:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Elko NV: Southern Lander County and Southern Eureka County; Ruby Mountains and East Humboldt Range; White Pine County; Northwestern Nye County; and 1 more area. In effect now in some areas, later in others, until 2027-01-02 22:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=39.6136&lon=-116.7096",
   "latitude": 39.6136,
   "longitude": -116.7096
@@ -78,7 +78,7 @@
   "longitude": -123.2788
  },
  {
-  "description": "Flood Warning from NWS Wilmington NC: Robeson, NC; Pender, NC; Florence, SC; Marion, SC. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Wilmington NC: Florence, SC; Marion, SC; Pender, NC; Robeson, NC. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
   "latitude": 34.6096,
   "longitude": -79.0428
@@ -142,12 +142,6 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
   "longitude": -119.1611
- },
- {
-  "description": "Winter Storm Warning from NWS Spokane WA: Okanogan Highlands; Western Okanogan County. In effect now, until 2026-12-30 23:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=48.5329&lon=-118.6987",
-  "latitude": 48.5329,
-  "longitude": -118.6987
  },
  {
   "description": "Flash Flood Warning from NWS San Francisco CA: Monterey, CA. In effect now, until 2026-12-30 23:45 (UTC-08:00).",

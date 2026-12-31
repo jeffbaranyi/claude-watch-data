@@ -196,32 +196,18 @@
   "as_of": "2026-12-31T00:45:00Z"
  },
  {
-  "description": "Storm power outages, Northern and Central California (shown at San Francisco). About 130,000 PG&E customers lost power since Tuesday, and about 75,000 were still out on Wednesday morning. Nearly 92,000 customers were out statewide that morning. As of 2026-12-30.",
-  "url": "https://english.news.cn/northamerica/20261231/0551fe22a44748cf851b77b7e19582f8/c.html",
-  "latitude": 37.7749,
-  "longitude": -122.4194,
-  "category": "Power",
-  "priority": "High",
-  "title": "Storm power outages",
-  "place": "Northern and Central California (shown at San Francisco)",
-  "details": "About 130,000 PG&E customers lost power since Tuesday, and about 75,000 were still out on Wednesday morning. Nearly 92,000 customers were out statewide that morning.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-30"
- },
- {
-  "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Orlando Health is recovering from a cyberattack that took its electronic records and patient portal offline. It plans to begin restoring the records system across the network on Thursday morning. All locations are open. As of 2026-12-30 14:06 UTC.",
-  "url": "https://www.cfpublic.org/health/2026-12-30/after-ai-cyberattack-orlando-healths-medical-record-system-moves-toward-recovery",
+  "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. A cyberattack has disrupted the hospital network for 10 days. It plans to begin bringing its systems, including electronic health records, back online on Thursday. As of 2026-12-30 23:26 UTC.",
+  "url": "https://www.wesh.com/article/orlando-health-cyberattack-system-restore-delays/74820227",
   "latitude": 28.5383,
   "longitude": -81.3792,
   "category": "Cyber",
   "priority": "High",
   "title": "Hospital network cyberattack",
   "place": "Orlando Health, Orlando, FL",
-  "details": "Orlando Health is recovering from a cyberattack that took its electronic records and patient portal offline. It plans to begin restoring the records system across the network on Thursday morning. All locations are open.",
+  "details": "A cyberattack has disrupted the hospital network for 10 days. It plans to begin bringing its systems, including electronic health records, back online on Thursday.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T14:06:00Z"
+  "as_of": "2026-12-30T23:26:00Z"
  },
  {
   "description": "Nor’easter power outages, Massachusetts and New Hampshire (shown at Haverhill, MA). More than 24,000 customers were still without power across the two states on Wednesday evening. National Grid aims to restore power by Thursday. Newbury, MA, is not expected back until 10 p.m. Thursday. As of 2026-12-31 02:25 UTC.",
@@ -238,18 +224,18 @@
   "as_of": "2026-12-31T02:25:00Z"
  },
  {
-  "description": "Deadly drone strike, Lgov, Kursk region, Russia. The regional governor said a Ukrainian drone attack killed 18 people and injured 40 before the New Year ceasefire. Reuters reported no immediate ceasefire violations after it began at 21:00 UTC on December 30. As of 2026-12-31 03:17 UTC.",
-  "url": "https://bdnews24.com/world/europe/p1sibfavwx",
+  "description": "Deadly drone strike, Lgov, Kursk region, Russia. The regional governor said Ukrainian strikes killed 18 people and wounded 40 before the New Year ceasefire, hitting a grocery store and a police station among other targets. As of 2026-12-31 01:04 UTC.",
+  "url": "https://www.malaymail.com/news/world/2026/12/31/us-brokered-new-year-ceasefire-begins-as-russia-ukraine-trade-blame-for-deadly-strikes/249020",
   "latitude": 51.6893,
   "longitude": 35.2845,
   "category": "Conflict",
   "priority": "High",
   "title": "Deadly drone strike",
   "place": "Lgov, Kursk region, Russia",
-  "details": "The regional governor said a Ukrainian drone attack killed 18 people and injured 40 before the New Year ceasefire. Reuters reported no immediate ceasefire violations after it began at 21:00 UTC on December 30.",
+  "details": "The regional governor said Ukrainian strikes killed 18 people and wounded 40 before the New Year ceasefire, hitting a grocery store and a police station among other targets.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T03:17:00Z"
+  "as_of": "2026-12-31T01:04:00Z"
  },
  {
   "description": "Airstrike on port city, Mocha, Yemen. The Houthi health ministry said a Saudi airstrike on Monday killed 37 people. A Saudi-backed official said armed Houthis were the target and denied targeting civilians. Reuters could not verify the figures. As of 2026-12-30 08:09 UTC.",
@@ -280,8 +266,8 @@
   "as_of": "2026-12-30T21:07:00Z"
  },
  {
-  "description": "Volcano evacuations and curfew, Canlaon City, Negros, Philippines. Kanlaon Volcano is at Alert Level 3 and Canlaon City has a curfew from 10 p.m. to 4 a.m. Reports on December 29 counted 5,344 people in evacuation centers. As of 2026-12-30 15:08 UTC.",
-  "url": "https://newsinfo.inquirer.net/2365619/canlaon-city-imposes-curfew-restricts-firecrackers-gatherings",
+  "description": "Volcano evacuations and curfew, Canlaon City, Negros, Philippines. Kanlaon Volcano is at Alert Level 3 and Canlaon City has a curfew from 10 p.m. to 4 a.m. Reports on December 29 counted 5,344 people in evacuation centers. As of 2026-12-31.",
+  "url": "https://www.philstar.com/nation/2026/12/31/2580060/canlaon-city-imposes-curfew",
   "latitude": 10.387,
   "longitude": 123.2227,
   "category": "Evacuation",
@@ -291,7 +277,7 @@
   "details": "Kanlaon Volcano is at Alert Level 3 and Canlaon City has a curfew from 10 p.m. to 4 a.m. Reports on December 29 counted 5,344 people in evacuation centers.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T15:08:00Z"
+  "as_of": "2026-12-31"
  },
  {
   "description": "Evacuation orders and warnings for burn scar areas, Hurst and Sunset burn scars, Los Angeles, CA. About 200 especially vulnerable properties in the Palisades, Hurst and Sunset burn areas were ordered to evacuate. Wider warnings began at 6 p.m. Wednesday. The marker is the city, not the burn scars. As of 2026-12-30 16:03 UTC.",
@@ -518,6 +504,34 @@
   "as_of": "2026-12-30T22:09:00Z"
  },
  {
+  "description": "Tankers on fire, reported by Iran, Strait of Hormuz (shown at Khasab, Oman). Iranian forces said six oil tankers caught fire in and near the strait within 24 hours. No independent confirmation of that count was found. UK Maritime Trade Operations separately reported a tanker hit by a projectile there, with the crew safe. As of 2026-12-30 16:22 UTC.",
+  "url": "https://www.thehawk.in/news/world/middle-east/iran-says-six-violating-oil-tankers-ablaze-in-hormuz-strait",
+  "latitude": 26.1799,
+  "longitude": 56.2477,
+  "category": "Conflict",
+  "priority": "High",
+  "title": "Tankers on fire, reported by Iran",
+  "place": "Strait of Hormuz (shown at Khasab, Oman)",
+  "details": "Iranian forces said six oil tankers caught fire in and near the strait within 24 hours. No independent confirmation of that count was found. UK Maritime Trade Operations separately reported a tanker hit by a projectile there, with the crew safe.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-30T16:22:00Z"
+ },
+ {
+  "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2026-12-31 05:50 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2026/12/31/05/50/11-edb9a76b533cd7b7e732d50646721ccd.xml",
+  "latitude": -17.4679,
+  "longitude": 125.8155,
+  "category": "Heat",
+  "priority": "High",
+  "title": "Extreme Heat",
+  "place": "Australia, Bureau of Meteorology",
+  "details": "Western Australia: Kimberley District. Extreme on the international warning scale.",
+  "starts": "2026-12-31T05:50:11Z",
+  "ends": "2027-01-01T05:50:11Z",
+  "as_of": "2026-12-31T05:50:11Z"
+ },
+ {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Queensland: Herbert and Lower Burdekin Districts. Extreme on the international warning scale. As of 2026-12-30 04:04 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2026/12/30/04/04/18-e3a31629c5e7ba5f4a59f7b27eab85f4.xml",
   "latitude": -19.4116,
@@ -742,7 +756,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains East; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2026-12-31 23:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains East; Yellowstone National Park; Wind River Mountains West; and 2 more areas. In effect now, until 2026-12-31 23:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055,
@@ -750,13 +764,13 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Riverton WY",
-  "details": "Jackson Hole; Wind River Mountains East; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas",
+  "details": "Jackson Hole; Wind River Mountains East; Yellowstone National Park; Wind River Mountains West; and 2 more areas",
   "starts": "",
   "ends": "2027-01-01T06:00:00Z",
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ; Cumberland, NJ; and 1 more area. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Passaic, NJ; Morris, NJ; Cumberland, NJ; and 1 more area. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.8478&lon=-74.3259",
   "latitude": 40.8478,
   "longitude": -74.3259,
@@ -764,7 +778,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Mount Holly NJ",
-  "details": "Essex, NJ; Morris, NJ; Passaic, NJ; Cumberland, NJ; and 1 more area",
+  "details": "Essex, NJ; Passaic, NJ; Morris, NJ; Cumberland, NJ; and 1 more area",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -784,7 +798,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Elko NV: Southern Lander County and Southern Eureka County; White Pine County; Northwestern Nye County; Northeastern Nye County; and 1 more area. In effect now in some areas, later in others, until 2027-01-02 22:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Elko NV: Southern Lander County and Southern Eureka County; Ruby Mountains and East Humboldt Range; White Pine County; Northwestern Nye County; and 1 more area. In effect now in some areas, later in others, until 2027-01-02 22:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=39.6136&lon=-116.7096",
   "latitude": 39.6136,
   "longitude": -116.7096,
@@ -792,7 +806,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Elko NV",
-  "details": "Southern Lander County and Southern Eureka County; White Pine County; Northwestern Nye County; Northeastern Nye County; and 1 more area",
+  "details": "Southern Lander County and Southern Eureka County; Ruby Mountains and East Humboldt Range; White Pine County; Northwestern Nye County; and 1 more area",
   "starts": "",
   "ends": "2027-01-03T06:00:00Z",
   "as_of": ""
@@ -812,7 +826,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Wilmington NC: Robeson, NC; Pender, NC; Florence, SC; Marion, SC. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Wilmington NC: Florence, SC; Marion, SC; Pender, NC; Robeson, NC. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
   "latitude": 34.6096,
   "longitude": -79.0428,
@@ -820,7 +834,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Wilmington NC",
-  "details": "Robeson, NC; Pender, NC; Florence, SC; Marion, SC",
+  "details": "Florence, SC; Marion, SC; Pender, NC; Robeson, NC",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -938,20 +952,6 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Spokane WA: Okanogan Highlands; Western Okanogan County. In effect now, until 2026-12-30 23:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=48.5329&lon=-118.6987",
-  "latitude": 48.5329,
-  "longitude": -118.6987,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Spokane WA",
-  "details": "Okanogan Highlands; Western Okanogan County",
-  "starts": "",
-  "ends": "2026-12-31T07:00:00Z",
-  "as_of": ""
- },
- {
   "description": "High Wind Warning from NWS Anchorage AK: Atka and Adak. Starts 2026-12-31 07:00 (UTC-09:00), until 2026-12-31 19:00 (UTC-09:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=52.1822&lon=-174.2902",
   "latitude": 52.1822,
@@ -992,20 +992,6 @@
   "starts": "",
   "ends": "2027-01-01T00:00:00Z",
   "as_of": ""
- },
- {
-  "description": "Ground delay program, San Francisco, San Francisco International Airport (SFO). Arriving flights delayed 1 hour and 40 minutes on average, up to 4 hours and 2 minutes. Reason: wind. As of 2026-12-31 06:25 UTC.",
-  "url": "https://nasstatus.faa.gov/",
-  "latitude": 37.6196,
-  "longitude": -122.3656,
-  "category": "Air travel",
-  "priority": "Medium",
-  "title": "Ground delay program",
-  "place": "San Francisco, San Francisco International Airport (SFO)",
-  "details": "Arriving flights delayed 1 hour and 40 minutes on average, up to 4 hours and 2 minutes. Reason: wind.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-31T06:25:13Z"
  },
  {
   "description": "Yosemite National Park closure, Yosemite Valley, CA. The whole park is closed to visitors until 8 a.m. on January 1 because of the storm, unless extended. As of 2026-12-30.",
@@ -1076,6 +1062,20 @@
   "starts": "2026-12-30T04:04:18Z",
   "ends": "2027-01-01T08:20:09Z",
   "as_of": "2026-12-31T02:20:09Z"
+ },
+ {
+  "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Pilbara and South East Coastal Districts. Severe on the international warning scale. As of 2026-12-31 05:50 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2026/12/31/05/50/11-edb9a76b533cd7b7e732d50646721ccd.xml",
+  "latitude": -21.8584,
+  "longitude": 118.801,
+  "category": "Heat",
+  "priority": "Medium",
+  "title": "Extreme Heat",
+  "place": "Australia, Bureau of Meteorology",
+  "details": "Western Australia: Pilbara and South East Coastal Districts. Severe on the international warning scale.",
+  "starts": "2026-12-31T05:50:11Z",
+  "ends": "2027-01-01T05:50:11Z",
+  "as_of": "2026-12-31T05:50:11Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Northern Territory: Daly and Gregory Districts. Severe on the international warning scale. As of 2026-12-31 03:16 UTC.",
@@ -1582,6 +1582,20 @@
   "as_of": "2026-12-30T18:38:31Z"
  },
  {
+  "description": "Heavy Rain, Seychelles, Seychelles Meteorological Authority. Amirantes, Alphonse and Coetivy Island; Aldabra,Assumption,Cosmoledo and Farquhar Island; Mahe,Praslin,La Digue,Silhouette,Bird&Denis Island. Severe on the international warning scale. As of 2026-12-31 06:25 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/sc-meteo-en/2026/12/31/06/25/00-d1f3e54420e7b35dd841e5f78ba5c111.xml",
+  "latitude": -9.6946,
+  "longitude": 51.0041,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Heavy Rain",
+  "place": "Seychelles, Seychelles Meteorological Authority",
+  "details": "Amirantes, Alphonse and Coetivy Island; Aldabra,Assumption,Cosmoledo and Farquhar Island; Mahe,Praslin,La Digue,Silhouette,Bird&Denis Island. Severe on the international warning scale.",
+  "starts": "2026-12-31T06:00:00Z",
+  "ends": "2027-01-01T06:22:00Z",
+  "as_of": "2026-12-31T06:25:00Z"
+ },
+ {
   "description": "Severe Wind Warning, Slovenia, National Meteorological Service. Slovenia / North-East; Slovenia / South-East; Slovenia / North-West; Slovenia / South-West; Slovenia / Sea. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 12:48 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/si-meteo-xx/2026/12/30/12/48/02-827ca7d4bea12e1bf261a17f118d5057.xml",
   "latitude": 46.4498,
@@ -1610,6 +1624,34 @@
   "as_of": "2026-12-31T04:10:12Z"
  },
  {
+  "description": "Severe rain warning, Slovakia, Slovenský hydrometeorologický ústav. Liptovský Mikuláš; Brezno; Banská Bystrica; Ružomberok. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 06:13 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/sk-shmu-sk/2026/12/31/06/13/31-ef772a9eeb08d04a701aa415f232e1fe.xml",
+  "latitude": 49.0527,
+  "longitude": 19.707,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Severe rain warning",
+  "place": "Slovakia, Slovenský hydrometeorologický ústav",
+  "details": "Liptovský Mikuláš; Brezno; Banská Bystrica; Ružomberok. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2026-12-31T08:00:00Z",
+  "ends": "2026-12-31T20:00:00Z",
+  "as_of": "2026-12-31T06:13:31Z"
+ },
+ {
+  "description": "Orange wind warning, Austria. Sankt Johann im Pongau; Tamsweg; Zell am See; Innsbruck (Stadt); Innsbruck (Land); Imst; Kitzbühel; Landeck; Reutte; Kufstein; Bludenz; Schwaz; Feldkirch; Bregenz; Dornbirn. The source gives area names without coordinates, so the marker sits on the capital, Vienna, not on the warned area. As of 2026-12-31 06:57 UTC.",
+  "url": "https://meteoalarm.org/en/live/region/AT",
+  "latitude": 48.2085,
+  "longitude": 16.3721,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Orange wind warning",
+  "place": "Austria",
+  "details": "Sankt Johann im Pongau; Tamsweg; Zell am See; Innsbruck (Stadt); Innsbruck (Land); Imst; Kitzbühel; Landeck; Reutte; Kufstein; Bludenz; Schwaz; Feldkirch; Bregenz; Dornbirn. The source gives area names without coordinates, so the marker sits on the capital, Vienna, not on the warned area.",
+  "starts": "2027-01-01T14:00:00Z",
+  "ends": "2027-01-02T02:00:00Z",
+  "as_of": "2026-12-31T06:57:59Z"
+ },
+ {
   "description": "Orange wind warning, Germany. Kreis Harz - Bergland (Oberharz); Erzgebirgskreis; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis Ostallgäu; Kreis Bad Tölz-Wolfratshausen; Kreis Traunstein; Kreis Oberallgäu; Kreis und Stadt Rosenheim …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-30 17:56 UTC.",
   "url": "https://meteoalarm.org/en/live/region/DE",
   "latitude": 52.5244,
@@ -1636,6 +1678,20 @@
   "starts": "2026-12-30T16:00:00Z",
   "ends": "2026-12-31T08:00:00Z",
   "as_of": "2026-12-30T15:32:27Z"
+ },
+ {
+  "description": "Volcanic activity, Purace, Colombia. Volcanic activity has been reported for Purace in Colombia, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 07:13:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 07:22 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=409d912b-de63-4d08-8fc9-f9202eeee3fc",
+  "latitude": 2.32,
+  "longitude": -76.4,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Purace, Colombia",
+  "details": "Volcanic activity has been reported for Purace in Colombia, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 07:13:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-23T10:19:59Z",
+  "ends": "2027-01-05T07:21:31Z",
+  "as_of": "2026-12-31T07:22:36Z"
  },
  {
   "description": "Volcanic activity, Fuego, Guatemala. Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 06:00:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 06:06 UTC.",
@@ -1930,20 +1986,6 @@
   "starts": "2026-12-31T02:15:57Z",
   "ends": "2027-01-01T02:16:11Z",
   "as_of": "2026-12-31T02:16:20Z"
- },
- {
-  "description": "Volcanic activity, Purace, Colombia. Volcanic activity has been reported for Purace in Colombia, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 01:18:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 01:26 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=409d912b-de63-4d08-8fc9-f9202eeee3fc",
-  "latitude": 2.32,
-  "longitude": -76.4,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Purace, Colombia",
-  "details": "Volcanic activity has been reported for Purace in Colombia, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 01:18:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-23T10:19:59Z",
-  "ends": "2027-01-05T01:26:07Z",
-  "as_of": "2026-12-31T01:26:46Z"
  },
  {
   "description": "Avalanche, Ladakh and Jammu and Kashmir, India. India National Disaster Management Authority has issued an Avalanche warning for December 30, 2026 10:11:47 UTC through December 31, 2026 12:00:00 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-30 16:21 UTC.",
