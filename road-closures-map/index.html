@@ -200,7 +200,8 @@ const makeMap=async(s,rows,lines,shown,open,themed,mode,S_,spots,moved)=>{
  const{EsriMap,MapView,GraphicsLayer,Graphic,Extent,watch,TileLayer}=await lib;
  const wgs={wkid:4326},web={wkid:102100};
  // Esri's Dark Gray Canvas: the base has the roads, the reference layer has the names. If it is down, the plain dark map stays.
- const canvas=n=>TileLayer?[new TileLayer({url:`https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_${n}/MapServer`,maxScale:0})]:[],BASE=!!TileLayer;
+ // The effect lifts the roads, which are faint in the original, without changing the dark ground much.
+ const CANVAS='https://services.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_',canvas=n=>TileLayer?[new TileLayer({url:CANVAS+n+'/MapServer',tileServers:[CANVAS+n+'/MapServer'],maxScale:0,effect:n==='Base'?'brightness(170%) contrast(190%) brightness(56%)':null})]:[],BASE=!!TileLayer;
  const states=new GraphicsLayer(),shade=new GraphicsLayer(),borders=new GraphicsLayer(),counties=new GraphicsLayer({minScale:7000000}),roads=new GraphicsLayer(),ring=new GraphicsLayer(),pins=new GraphicsLayer();
  const home=new Extent({xmin:-125,ymin:24,xmax:-66.5,ymax:50,spatialReference:wgs});
  const view=new MapView({container:'view',map:new EsriMap({layers:[states,...canvas('Base'),shade,...(BASE?[]:[counties]),borders,...canvas('Reference'),roads,ring,pins]}),spatialReference:{wkid:102100},
