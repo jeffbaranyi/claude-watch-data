@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T20:53:36Z",
- "rows": 8361,
- "adverse": 896,
+ "updated": "2026-12-31T21:53:31Z",
+ "rows": 8344,
+ "adverse": 809,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,25 +22,25 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 203,
-   "adverse": 203,
-   "records_read": 1214,
+   "segments": 192,
+   "adverse": 192,
+   "records_read": 1203,
    "adverse_not_drawn": 2,
    "left_out": {
-    "status or route not readable": 8,
+    "status or route not readable": 6,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
-    "neighbors too far apart to join": 20
+    "neighbors too far apart to join": 15
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 48
+   "checkpoints_shown_as_points": 50
   },
   "Colorado": {
    "status": "partial",
    "note": "Only segments with a condition worth reporting are listed.",
-   "segments": 15,
-   "adverse": 15,
-   "records_read": 15,
+   "segments": 16,
+   "adverse": 16,
+   "records_read": 16,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 336,
-   "adverse": 1,
-   "records_read": 336,
+   "segments": 339,
+   "adverse": 2,
+   "records_read": 339,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -174,9 +174,9 @@
   "Nebraska": {
    "status": "full",
    "note": "",
-   "segments": 444,
+   "segments": 445,
    "adverse": 0,
-   "records_read": 444,
+   "records_read": 445,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 100,
+   "segments": 93,
    "adverse": 0,
-   "records_read": 543,
+   "records_read": 544,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 443
+    "no report given": 451
    },
    "no_line": []
   },
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 275,
+   "adverse": 257,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -247,7 +247,7 @@
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
    "segments": 79,
-   "adverse": 62,
+   "adverse": 64,
    "records_read": 88,
    "adverse_not_drawn": 8,
    "left_out": {
@@ -283,7 +283,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 78,
+   "adverse": 27,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -314,9 +314,9 @@
   "Virginia": {
    "status": "partial",
    "note": "Only roads with a problem are listed. County-wide ratings of secondary roads are left out.",
-   "segments": 50,
-   "adverse": 50,
-   "records_read": 50,
+   "segments": 46,
+   "adverse": 46,
+   "records_read": 46,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -365,11 +365,11 @@
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
    "segments": 261,
-   "adverse": 76,
-   "records_read": 356,
-   "adverse_not_drawn": 34,
+   "adverse": 69,
+   "records_read": 354,
+   "adverse_not_drawn": 30,
    "left_out": {
-    "no line could be drawn": 95,
+    "no line could be drawn": 93,
     "same as a one-direction row": 3
    },
    "no_line": [
@@ -414,8 +414,6 @@
     "US 189: between I-80 and WY 412",
     "US 191: between Mile Marker 12, Yellowstone Rd and Farson",
     "US 191: between Farson and WY 351",
-    "WY 28: between WY 372 and Farson",
-    "WY 28: between Farson and the Fremont/Sublette Cty Line",
     "US 30: between Opal and I-80, Granger Jct",
     "WY 374: between I-80 and US 30",
     "US 26/89: between Jackson and the S Boundary of Grand Teton Nat'l Park",

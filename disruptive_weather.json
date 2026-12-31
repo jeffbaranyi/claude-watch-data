@@ -54,7 +54,7 @@
   "longitude": -110.5055
  },
  {
-  "description": "Flood Warning from NWS Mount Holly NJ: Cumberland, NJ; Salem, NJ; Essex, NJ; Morris, NJ; and 1 more area. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
+  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Passaic, NJ; Morris, NJ; Cumberland, NJ; and 1 more area. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.8478&lon=-74.3259",
   "latitude": 40.8478,
   "longitude": -74.3259
@@ -114,16 +114,16 @@
   "longitude": -120.2142
  },
  {
+  "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. Starts 2027-01-01 13:00 (UTC-08:00), until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
+  "latitude": 33.6162,
+  "longitude": -116.6251
+ },
+ {
   "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
   "longitude": -119.1611
- },
- {
-  "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. Starts 2027-01-01 16:00 (UTC-08:00), until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
-  "latitude": 33.6162,
-  "longitude": -116.6251
  },
  {
   "description": "Blizzard Warning from NWS Reno NV: Greater Lake Tahoe Area; Mono. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
@@ -172,11 +172,5 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.8269&lon=-118.3410",
   "latitude": 36.8269,
   "longitude": -118.341
- },
- {
-  "description": "High Wind Warning from NWS San Diego CA: Apple and Lucerne Valleys. In effect now, until 2026-12-31 13:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.5432&lon=-117.0201",
-  "latitude": 34.5432,
-  "longitude": -117.0201
  }
 ]

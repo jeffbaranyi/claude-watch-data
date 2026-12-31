@@ -182,20 +182,6 @@
   "as_of": "2026-12-31T15:30:00Z"
  },
  {
-  "description": "Deadly drone strike, Lgov, Kursk region, Russia. The regional governor said Ukrainian strikes killed 18 people and wounded 40 before the New Year ceasefire, hitting a grocery store and a police station among other targets. As of 2026-12-31 01:04 UTC.",
-  "url": "https://www.malaymail.com/news/world/2026/12/31/us-brokered-new-year-ceasefire-begins-as-russia-ukraine-trade-blame-for-deadly-strikes/249020",
-  "latitude": 51.6893,
-  "longitude": 35.2845,
-  "category": "Conflict",
-  "priority": "High",
-  "title": "Deadly drone strike",
-  "place": "Lgov, Kursk region, Russia",
-  "details": "The regional governor said Ukrainian strikes killed 18 people and wounded 40 before the New Year ceasefire, hitting a grocery store and a police station among other targets.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-31T01:04:00Z"
- },
- {
   "description": "Flight and airspace limits after US strikes, Havana, Cuba. US airlines remain barred from eastern Cuba airspace until 2 p.m. Eastern on January 1. Reuters reported some flights to Havana have returned since Monday’s US strikes, but American Airlines does not plan to resume until January 2. As of 2026-12-30 21:07 UTC.",
   "url": "https://www.thecontrail.org/cuba-miami-airspace-rumors-faa-special-operations-reroutes-dec-2026/",
   "latitude": 23.133,
@@ -224,18 +210,18 @@
   "as_of": "2026-12-31"
  },
  {
-  "description": "Evacuation orders and warnings for burn scar areas, Hurst and Sunset burn scars, Los Angeles, CA. The city ordered evacuation of 217 especially vulnerable properties in the Palisades, Hurst and Sunset burn areas. Wider warnings began at 6 p.m. Wednesday. The marker is the city, not the burn scars. As of 2026-12-31 16:44 UTC.",
-  "url": "https://mynewsla.com/orange-county/2026/12/31/la-steps-up-storm-response-as-forecasters-warn-of-life-threatening-flooding-2/",
+  "description": "Evacuation orders and warnings for burn scar areas, Hurst and Sunset burn scars, Los Angeles, CA. The city ordered evacuation of more than 200 especially vulnerable properties in burn areas. Wider warnings cover the Palisades, Hurst and Sunset burn scars. The marker is the city, not the burn scars. As of 2026-12-31 20:45 UTC.",
+  "url": "https://patch.com/california/san-diego/worst-socal-storm-hits-tonight-county-county-guide-flooding-evacs-closures",
   "latitude": 34.0522,
   "longitude": -118.2437,
   "category": "Evacuation",
   "priority": "High",
   "title": "Evacuation orders and warnings for burn scar areas",
   "place": "Hurst and Sunset burn scars, Los Angeles, CA",
-  "details": "The city ordered evacuation of 217 especially vulnerable properties in the Palisades, Hurst and Sunset burn areas. Wider warnings began at 6 p.m. Wednesday. The marker is the city, not the burn scars.",
+  "details": "The city ordered evacuation of more than 200 especially vulnerable properties in burn areas. Wider warnings cover the Palisades, Hurst and Sunset burn scars. The marker is the city, not the burn scars.",
   "starts": "2026-12-31T02:00:00Z",
   "ends": "",
-  "as_of": "2026-12-31T16:44:00Z"
+  "as_of": "2026-12-31T20:45:00Z"
  },
  {
   "description": "Evacuation warnings for foothill areas, Sierra Madre, CA. Warnings for canyon areas near the Eaton Fire burn scar run from 8 a.m. Wednesday to 8 a.m. on January 2. As of 2026-12-29 19:08 UTC.",
@@ -406,20 +392,6 @@
   "as_of": "2026-12-31T11:30:00Z"
  },
  {
-  "description": "Tour bus crash, Tortum district, Erzurum province, Turkey. A tour bus bound for Georgia fell into a ravine at 2:24 a.m. local time on Thursday. The report said 23 people were killed and 26 injured, six of them critically. The marker is the district’s main town. As of 2026-12-31 08:03 UTC.",
-  "url": "https://bianet.org/haber/23-killed-as-georgia-bound-tour-bus-plunges-into-ravine-in-eastern-turkey-326797",
-  "latitude": 40.2889,
-  "longitude": 41.541,
-  "category": "Roads",
-  "priority": "High",
-  "title": "Tour bus crash",
-  "place": "Tortum district, Erzurum province, Turkey",
-  "details": "A tour bus bound for Georgia fell into a ravine at 2:24 a.m. local time on Thursday. The report said 23 people were killed and 26 injured, six of them critically. The marker is the district’s main town.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-31T08:03:00Z"
- },
- {
   "description": "Drone strike during ceasefire, Kharkiv, Ukraine. The mayor said a Russian drone hit a car on Thursday, killing a child and injuring the child’s father and a sibling. The strike came during the 48-hour New Year ceasefire. As of 2026-12-31 13:40 UTC.",
   "url": "https://www.ukrinform.net/rubric-ato/4200695-child-killed-in-russian-drone-strike-on-kharkiv-two-injured.html",
   "latitude": 49.9818,
@@ -504,7 +476,7 @@
   "as_of": "2026-12-31T10:01:16Z"
  },
  {
-  "description": "Flash flood probability watch, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Patía Medio, Río Telembí. Extreme on the international warning scale. As of 2026-12-31 15:40 UTC.",
+  "description": "Flash flood probability watch, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Patía Medio, Río Telembí; Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Naya - Yurumanguí, Río Patía Medio, Río San Juan del Micay, Río Telembí. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 20:10 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/15/40/02-b1531953105f486c7cae64fe26bd5f66.xml",
   "latitude": 8.742,
   "longitude": -75.0769,
@@ -512,10 +484,10 @@
   "priority": "High",
   "title": "Flash flood probability watch",
   "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Patía Medio, Río Telembí. Extreme on the international warning scale.",
+  "details": "Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Patía Medio, Río Telembí; Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Naya - Yurumanguí, Río Patía Medio, Río San Juan del Micay, Río Telembí. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T15:36:00Z",
-  "ends": "2026-12-31T21:36:00Z",
-  "as_of": "2026-12-31T15:40:02Z"
+  "ends": "2027-01-01T02:07:28Z",
+  "as_of": "2026-12-31T20:10:02Z"
  },
  {
   "description": "Forest fire warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Antioquia (Anzá, Apartadó, Belmira, Carepa, Caucasia, Chigorodó, Cáceres, Dabeiba, Ebéjico, Frontino, Heliconia, Ituango, Medellín, Murindó, Mutatá, Nechí, Olaya, San Jerónimo, San Pedro De Los Milagros, San Pedro De Urabá, Santa Fé De …. Extreme on the international warning scale. As of 2026-12-31 16:05 UTC.",
@@ -742,7 +714,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Mount Holly NJ: Cumberland, NJ; Salem, NJ; Essex, NJ; Morris, NJ; and 1 more area. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
+  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Passaic, NJ; Morris, NJ; Cumberland, NJ; and 1 more area. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.8478&lon=-74.3259",
   "latitude": 40.8478,
   "longitude": -74.3259,
@@ -750,7 +722,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Mount Holly NJ",
-  "details": "Cumberland, NJ; Salem, NJ; Essex, NJ; Morris, NJ; and 1 more area",
+  "details": "Essex, NJ; Passaic, NJ; Morris, NJ; Cumberland, NJ; and 1 more area",
   "starts": "",
   "ends": "2027-01-03T15:00:00Z",
   "as_of": ""
@@ -868,6 +840,20 @@
   "as_of": ""
  },
  {
+  "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. Starts 2027-01-01 13:00 (UTC-08:00), until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
+  "latitude": 33.6162,
+  "longitude": -116.6251,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS San Diego CA",
+  "details": "San Bernardino County Mountains; Riverside County Mountains",
+  "starts": "2027-01-01T21:00:00Z",
+  "ends": "2027-01-02T12:00:00Z",
+  "as_of": ""
+ },
+ {
   "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
@@ -879,20 +865,6 @@
   "details": "Northern Ventura County Mountains; Eastern San Gabriel Mountains",
   "starts": "",
   "ends": "2027-01-01T00:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. Starts 2027-01-01 16:00 (UTC-08:00), until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
-  "latitude": 33.6162,
-  "longitude": -116.6251,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS San Diego CA",
-  "details": "San Bernardino County Mountains; Riverside County Mountains",
-  "starts": "2027-01-02T00:00:00Z",
-  "ends": "2027-01-02T12:00:00Z",
   "as_of": ""
  },
  {
@@ -952,32 +924,18 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS San Diego CA: Apple and Lucerne Valleys. In effect now, until 2026-12-31 13:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.5432&lon=-117.0201",
-  "latitude": 34.5432,
-  "longitude": -117.0201,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "High Wind Warning",
-  "place": "NWS San Diego CA",
-  "details": "Apple and Lucerne Valleys",
-  "starts": "",
-  "ends": "2026-12-31T21:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "Ground delay program, San Diego International Airport (SAN). Arriving flights delayed 39 minutes on average, up to 1 hour and 45 minutes. Reason: wind. As of 2026-12-31 20:24 UTC.",
+  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind. As of 2026-12-31 21:24 UTC.",
   "url": "https://nasstatus.faa.gov/",
-  "latitude": 32.7336,
-  "longitude": -117.1831,
+  "latitude": 36.0719,
+  "longitude": -115.1634,
   "category": "Air travel",
   "priority": "Medium",
   "title": "Ground delay program",
-  "place": "San Diego International Airport (SAN)",
-  "details": "Arriving flights delayed 39 minutes on average, up to 1 hour and 45 minutes. Reason: wind.",
+  "place": "Harry Reid International Airport (LAS)",
+  "details": "Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T20:24:33Z"
+  "as_of": "2026-12-31T21:24:51Z"
  },
  {
   "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Electronic health records came back across the network on Thursday morning, 11 days after systems were taken offline. Pharmacy, imaging and laboratory systems are being reconnected in phases. As of 2026-12-31.",
@@ -994,18 +952,18 @@
   "as_of": "2026-12-31"
  },
  {
-  "description": "Nor’easter power outages, Massachusetts (shown at Haverhill). The state map showed 8,968 Massachusetts customers without power at 6:30 a.m. Thursday, most of them in Essex County. Boxford was hardest hit, with 56% out. As of 2026-12-31 11:30 UTC.",
-  "url": "https://www.yahoo.com/news/weather-news/articles/thousands-still-without-power-days-121210708.html",
+  "description": "Nor’easter power outages, Massachusetts and New Hampshire (shown at Haverhill, MA). About 9,000 customers in Massachusetts and 10,000 in New Hampshire were without power at 8 a.m. Thursday. Most of Massachusetts is expected back by New Year’s Day. Some New Hampshire communities may wait until Saturday or longer. As of 2026-12-31 13:19 UTC.",
+  "url": "https://www.nbcboston.com/news/local/thousands-still-in-the-dark-on-new-years-eve-see-which-towns-are-hardest-hit/4070607/",
   "latitude": 42.7762,
   "longitude": -71.0773,
   "category": "Power",
   "priority": "Medium",
   "title": "Nor’easter power outages",
-  "place": "Massachusetts (shown at Haverhill)",
-  "details": "The state map showed 8,968 Massachusetts customers without power at 6:30 a.m. Thursday, most of them in Essex County. Boxford was hardest hit, with 56% out.",
+  "place": "Massachusetts and New Hampshire (shown at Haverhill, MA)",
+  "details": "About 9,000 customers in Massachusetts and 10,000 in New Hampshire were without power at 8 a.m. Thursday. Most of Massachusetts is expected back by New Year’s Day. Some New Hampshire communities may wait until Saturday or longer.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T11:30:00Z"
+  "as_of": "2026-12-31T13:19:00Z"
  },
  {
   "description": "Yosemite National Park closure, Yosemite Valley, CA. The whole park is closed to visitors until 8 a.m. on January 1 because of the storm, unless extended. As of 2026-12-30.",
@@ -1260,7 +1218,7 @@
   "as_of": "2026-12-31T13:27:34Z"
  },
  {
-  "description": "Flash flood probability watch, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Dagua - Buenaventura - Bahía Málaga, Río Anchicayá, Río Chagüi, Río Guapi, Río Naya - Yurumanguí, Río Ovejas, Río Palacé, Río Patia Alto, Río Patía Bajo, Río Piendamo, Río Rosario, Río Saija, Río San Jorge, Río San Juan del Micay, Río …. Severe on the international warning scale. As of 2026-12-31 15:40 UTC.",
+  "description": "Flash flood probability watch, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Dagua - Buenaventura - Bahía Málaga, Río Anchicayá, Río Chagüi, Río Guapi, Río Naya - Yurumanguí, Río Ovejas, Río Palacé, Río Patia Alto, Río Patía Bajo, Río Piendamo, Río Rosario, Río Saija, Río San Jorge, Río San Juan del Micay, Río …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 20:10 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/15/40/02-9d45e3a358bfbc192178eea262d03380.xml",
   "latitude": 2.2088,
   "longitude": -78.3815,
@@ -1268,10 +1226,10 @@
   "priority": "Medium",
   "title": "Flash flood probability watch",
   "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Dagua - Buenaventura - Bahía Málaga, Río Anchicayá, Río Chagüi, Río Guapi, Río Naya - Yurumanguí, Río Ovejas, Río Palacé, Río Patia Alto, Río Patía Bajo, Río Piendamo, Río Rosario, Río Saija, Río San Jorge, Río San Juan del Micay, Río …. Severe on the international warning scale.",
+  "details": "Dagua - Buenaventura - Bahía Málaga, Río Anchicayá, Río Chagüi, Río Guapi, Río Naya - Yurumanguí, Río Ovejas, Río Palacé, Río Patia Alto, Río Patía Bajo, Río Piendamo, Río Rosario, Río Saija, Río San Jorge, Río San Juan del Micay, Río …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T15:36:00Z",
-  "ends": "2026-12-31T21:36:00Z",
-  "as_of": "2026-12-31T15:40:02Z"
+  "ends": "2027-01-01T02:07:28Z",
+  "as_of": "2026-12-31T20:10:02Z"
  },
  {
   "description": "Landslide warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Caldas (La Dorada, Samaná, Victoria), Cauca (Almaguer, Balboa, Bolívar, Buenos Aires, Caldono, Corinto, Jambaló, La Sierra, La Vega, Mercaderes, Miranda, Morales, Piendamó - Tunía, Popayán, Rosas, Santander De Quilichao, Silvia, Sotará …. Severe on the international warning scale. As of 2026-12-31 16:05 UTC.",
@@ -1300,6 +1258,20 @@
   "starts": "2026-12-31T16:00:00Z",
   "ends": "2027-01-01T16:00:00Z",
   "as_of": "2026-12-31T16:05:02Z"
+ },
+ {
+  "description": "Severe weather warning, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Pacific southern. Severe on the international warning scale. As of 2026-12-31 17:35 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/17/35/02-242acbb1a5108b7fd769a631c30b841e.xml",
+  "latitude": 2.681,
+  "longitude": -81.6099,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Severe weather warning",
+  "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
+  "details": "Pacific southern. Severe on the international warning scale.",
+  "starts": "2026-12-31T16:00:00Z",
+  "ends": "2027-01-01T16:00:00Z",
+  "as_of": "2026-12-31T17:35:02Z"
  },
  {
   "description": "Major Wind Related Impact, Czechia, Český hydrometeorologický ústav. Jihočeský kraj (Blatná, Český Krumlov, Kaplice, Prachatice, Strakonice, Vimperk); Plzeňský kraj (Blovice, Domažlice, Horažďovice, Horšovský Týn, Klatovy, Nepomuk, Plzeň, Přeštice, Rokycany, Stod, Sušice); Středočeský kraj (Hořovice …. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:19 UTC.",
@@ -1806,6 +1778,20 @@
   "as_of": "2026-12-31T16:39:30Z"
  },
  {
+  "description": "Volcanic activity, Karangetang, Indonesia. Volcanic activity has been reported for Karangetang in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 20:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 20:47 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=51c094e0-5db8-49ae-87d3-7d668cac9e68",
+  "latitude": 2.78,
+  "longitude": 125.4,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Karangetang, Indonesia",
+  "details": "Volcanic activity has been reported for Karangetang in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 20:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-28T16:59:59Z",
+  "ends": "2027-01-05T20:47:00Z",
+  "as_of": "2026-12-31T20:47:22Z"
+ },
+ {
   "description": "Wildfire, Red hill Buckland, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 08:57:03 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 20:01 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=4cb1041e-b9b0-4ee5-90fa-12d8736adcb3",
   "latitude": -42.4695,
@@ -1972,20 +1958,6 @@
   "starts": "2026-12-15T22:09:59Z",
   "ends": "2027-01-05T15:21:24Z",
   "as_of": "2026-12-31T15:21:50Z"
- },
- {
-  "description": "Volcanic activity, Karangetang, Indonesia. Volcanic activity has been reported for Karangetang in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 14:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 14:48 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=51c094e0-5db8-49ae-87d3-7d668cac9e68",
-  "latitude": 2.78,
-  "longitude": 125.4,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Karangetang, Indonesia",
-  "details": "Volcanic activity has been reported for Karangetang in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 14:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-28T16:59:59Z",
-  "ends": "2027-01-05T14:47:51Z",
-  "as_of": "2026-12-31T14:48:30Z"
  },
  {
   "description": "Landslide risk (computer model), Cordillera Oriental, E of Camargo, Chuquisaca, Bolivia. The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 02:53:03 UTC for Cordillera Oriental, E of Camargo, Chuquisaca, Bolivia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 14:23 UTC.",
@@ -2266,20 +2238,6 @@
   "starts": "2026-07-02T05:20:18Z",
   "ends": "",
   "as_of": "2026-12-18T18:53:02Z"
- },
- {
-  "description": "Drought, Europe. Reports indicate that drought conditions remain critical across much of Europe, with persistent rainfall deficits, depleted soil moisture, and vegetation stress affecting large portions of the continent. Potential impacts include reduced water availability … Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-17 20:39 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=96051513-97bc-427e-be08-e73f9335953a",
-  "latitude": 49.0287,
-  "longitude": 23.0877,
-  "category": "Drought",
-  "priority": "Medium",
-  "title": "Drought",
-  "place": "Europe",
-  "details": "Reports indicate that drought conditions remain critical across much of Europe, with persistent rainfall deficits, depleted soil moisture, and vegetation stress affecting large portions of the continent. Potential impacts include reduced water availability … Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area.",
-  "starts": "2026-08-25T20:54:30Z",
-  "ends": "",
-  "as_of": "2026-12-17T20:39:47Z"
  },
  {
   "description": "Middle East respiratory syndrome (MERS), China. On 18 December 2026, the National Disease Control and Prevention Administration of China notified the World Health Organization (WHO) of three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, in Urumqi … World Health Organization outbreak notice. The marker sits on the capital, Beijing. As of 2026-12-20 16:32 UTC.",
