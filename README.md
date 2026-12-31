@@ -18,6 +18,7 @@ Address pattern: `https://raw.githubusercontent.com/jeffbaranyi/claude-watch-dat
 | `disruptive_weather` | Large disruptive weather in the United States only |
 | `road_closures` | Full road closures due to weather, crashes, hazards or other short-term events, from state transportation departments |
 | `road_conditions` | Winter and other driving conditions by road segment, from state transportation departments. These are lines: `line_wkt` in the CSV, `geometry` in the JSON and GeoJSON |
+| `chain_controls` | California chain control checkpoints from Caltrans, with the current requirement at each. `active` says whether one is in effect |
 | `traffic_cameras` | Traffic camera locations, with the address of the updating picture or video |
 | `message_signs` | Location and current message of electronic highway signs |
 | `ski_cameras` | Cameras at US ski resorts, with the address of the picture or video. Not refreshed hourly |

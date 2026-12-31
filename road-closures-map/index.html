@@ -65,7 +65,7 @@ const KINDS=Object.entries({ // cause in closures.csv: colour, glyph path in a 2
  'Not stated':['#444f57','M5 12h14'],
  Seasonal:['#3b4a9c','M12 3v18M4.200 7.5l15.600 9M19.800 7.5l-15.600 9']}).map(([k,v])=>[k,null,...v]);
 // categories in conditions.json: label, colour on the light map, colour on the dark map; the first is the most severe
-const CK=[['Closed','#c4161c','#ff6058'],['Ice','#7a2fc4','#c39bff'],['Snow and slush','#1550c4','#6ea3ff'],['Frost','#3a9bd6','#a6e0ff'],['Flooding','#0a5a4a','#5fd3a8'],['High wind','#0f8a5f','#35d29a'],['Slick or covered','#d4700a','#ffb04a'],['Low visibility','#6d6a64','#c9c4ba'],['Other','#444f57','#dfe5e8']];
+const CK=[['Closed','#c4161c','#ff6058'],['Chains required','#a8268a','#ff93dc'],['Ice','#7a2fc4','#c39bff'],['Snow and slush','#1550c4','#6ea3ff'],['Frost','#3a9bd6','#a6e0ff'],['Flooding','#0a5a4a','#5fd3a8'],['High wind','#0f8a5f','#35d29a'],['Slick or covered','#d4700a','#ffb04a'],['Low visibility','#6d6a64','#c9c4ba'],['Other','#444f57','#dfe5e8']];
 const CMAP={Snow:'Snow and slush',Slush:'Snow and slush','Falling snow':'Snow and slush'};
 const LABEL={full:'Covered',partial:'Partial data',none:'No data',failed:'Not read in this update'};
 const el=(t,p={},...kids)=>{const e=document.createElement(t);for(const[k,v]of Object.entries(p))k in e&&!k.includes('-')?e[k]=v:e.setAttribute(k,v);e.append(...kids);return e};
@@ -80,8 +80,8 @@ const load=async(u,k)=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw
 const row=([d,url,la,lo,state,cause,road,dir,where,reason,details,starts,ends,upd,coord],id)=>{const D=x=>x?new Date(x):null,a=D(starts),e=D(ends),u=D(upd);
  const time=[a?`Listed since ${fmt(a)}`:'',e?`Listed end ${fmt(e)}`:'',u?`State record updated ${fmt(u)}`:''].filter(Boolean).join('. ');
  return{id,d,end:e,time,kind:KINDS.find(k=>k[0]===cause)||KINDS[5],url:/^https:\/\//.test(url)?url:'',lat:+la,lon:+lo,title:[road||'Road',dir].filter(Boolean).join(' '),state,where,reason,details,town:coord==='nearest town'}};
-const line=F=>([v,paths],i)=>{const g=n=>v[F.indexOf(n)]??'',u=g('source_updated')?new Date(g('source_updated')):null;
- return{id:'c'+i,d:[g('state'),g('road'),g('segment'),g('direction'),g('condition'),g('hazards'),g('category')].join(' '),kind:CK.find(k=>k[0]===(CMAP[g('category')]||g('category')))||CK[8],paths,title:[g('road')||'Road',g('direction')].filter(Boolean).join(' '),state:g('state'),where:g('segment'),reason:g('condition'),
+const line=F=>([v,paths,dot],i)=>{const g=n=>v[F.indexOf(n)]??'',u=g('source_updated')?new Date(g('source_updated')):null;
+ return{id:'c'+i,dot,d:[g('state'),g('road'),g('segment'),g('direction'),g('condition'),g('hazards'),g('category')].join(' '),kind:CK.find(k=>k[0]===(CMAP[g('category')]||g('category')))||CK.at(-1),paths,title:[g('road')||'Road',g('direction')].filter(Boolean).join(' '),state:g('state'),where:g('segment'),reason:g('condition'),
  facts:[['Visibility',g('visibility')],['Weather',g('weather')],['Wind',g('wind')],['Restriction',g('restriction')]].filter(x=>x[1]),old:g('over_48_hours_old')==='yes',time:u?`State report updated ${fmt(u)}`:'The state gives no time for this report',url:/^https:\/\//.test(g('source_url'))?g('source_url'):'',src:g('line_source'),miles:+g('length_miles')}};
 const over=r=>r.end&&r.end<new Date();
 
@@ -95,7 +95,7 @@ const start=async s0=>{
  matchMedia('(prefers-color-scheme:dark)').addEventListener('change',retheme);
  let rows,st,map=null,cond=null;
  try{[rows,st]=await Promise.all([load('closures.csv','text').then(t=>csv(t).filter(r=>r.length===15).map(row).filter(r=>isFinite(r.lat)&&isFinite(r.lon))),load('status.json','json')]);
-  cond=await load('conditions.json','json').then(c=>({...c,rows:c.lines.map(line(c.fields)).sort((a,b)=>CK.indexOf(a.kind)-CK.indexOf(b.kind)||a.state.localeCompare(b.state))})).catch(()=>null)}
+  cond=await load('conditions.json','json').then(c=>({...c,rows:[...c.lines,...(c.points??[]).map(([v,p])=>[v,[[p,p]],1])].map(line(c.fields)).sort((a,b)=>CK.indexOf(a.kind)-CK.indexOf(b.kind)||a.state.localeCompare(b.state))})).catch(()=>null)}
  catch{$('main').setAttribute('description','The latest closures could not be loaded. Reload the page to try again.');return}
  const isC=()=>s.tab==='cond',cur=()=>isC()?cond?.rows??[]:rows,S_=()=>(isC()&&cond?cond:st).states,upd=()=>new Date((isC()&&cond?cond:st).updated);
  const age=()=>{if(isC()&&!cond){$('stale').toggleAttribute('open',true);$('staleText').textContent='Road conditions could not be loaded. Reload the page to try again.';return}
@@ -104,7 +104,7 @@ const start=async s0=>{
  const shown=()=>cur().filter(r=>!s.off.includes((r.paths?'c:':'')+r.kind[0])&&r.d.toLowerCase().includes(s.q.trim().toLowerCase()));
  const close=()=>{$('detail')?.remove();$('cover')?.remove();$('main').selected=true;s.sel=null;map?.select(null)};
  const open=(r,go)=>{$('detail')?.remove();$('cover')?.remove();s.sel=r.d;
-  const body=r.paths?el('div',{id:'body'},...[r.where&&r.where[0].toUpperCase()+r.where.slice(1),`Condition reported by the state: ${r.reason}`,...r.facts.map(x=>`${x[0]}: ${x[1]}`),r.time+'.',r.old&&'This report is more than 48 hours old.',`About ${r.miles} miles. ${r.src==='state feed'?'Line from the state feed.':`The line is ${r.src}.`}`].filter(Boolean).map(t=>el('p',{},t))):el('div',{id:'body'},...[r.where&&r.where[0].toUpperCase()+r.where.slice(1),r.reason&&`Reason given by the state: ${r.reason}`,r.details].filter(Boolean).map(t=>el('p',{},t)));
+  const body=r.paths?el('div',{id:'body'},...[r.where&&r.where[0].toUpperCase()+r.where.slice(1),`Condition reported by the state: ${r.reason}`,...r.facts.map(x=>`${x[0]}: ${x[1]}`),r.time+'.',r.old&&'This report is more than 48 hours old.',r.dot?'A single checkpoint. How far along the road the condition runs is not known.':`About ${r.miles} miles. ${r.src==='state feed'?'Line from the state feed.':`The line is ${r.src}.`}`].filter(Boolean).map(t=>el('p',{},t))):el('div',{id:'body'},...[r.where&&r.where[0].toUpperCase()+r.where.slice(1),r.reason&&`Reason given by the state: ${r.reason}`,r.details].filter(Boolean).map(t=>el('p',{},t)));
   if(!r.paths){if(!r.reason&&r.kind[0]==='Not stated')body.append(el('p',{},'The state does not give a reason.'));if(r.time)body.append(el('p',{},r.time+'.'));
   if(over(r))body.append(el('p',{},'This end time has passed since the last update.'));
   body.append(el('p',{},`${r.lat.toFixed(5)}, ${r.lon.toFixed(5)}`,el('br'),r.town?'Approximate: the marker is on the nearest town the state lists, not on the closure.':'Point from the state feed. A closure can run some distance from it.'))}
@@ -119,7 +119,7 @@ const start=async s0=>{
   f.addEventListener('calciteFlowItemBack',e=>{e.preventDefault();close()});$('main').selected=false;f.selected=true;$('flow').append(f)};
  $('cov').addEventListener('click',cover);
  const draw=()=>{const v=shown(),R=cur();map?.show(v);
-  $('main').setAttribute('description',`${v.length===R.length?R.length:`${v.length} of ${R.length}`} ${isC()?'road segments with a problem':'closures'}. Updated ${fmt(upd())}.`);
+  $('main').setAttribute('description',`${v.length===R.length?R.length:`${v.length} of ${R.length}`} ${isC()?'road segments and checkpoints with a problem':'closures'}. Updated ${fmt(upd())}.`);
   $('none').hidden=v.length>0;$('none').textContent=R.length?'Nothing matches. Clear the search or turn a type back on.':isC()?(cond?'No road problems are reported right now.':''):'No short-term closures are listed right now.';
   $('list').replaceChildren(...v.slice(0,150).map(r=>{const p=pin(r.kind);p.slot='content-start';
    const i=el('calcite-list-item',{label:r.title,description:[r.state,r.where,r.reason||(r.kind[0]==='Not stated'?'Reason not stated':r.details),over(r)?'End time has passed':'',r.old?'Over 48 hours old':''].filter(Boolean).join(' · '),value:String(r.id)},p);
@@ -151,9 +151,10 @@ const makeMap=async(s,rows,lines,shown,open,themed,mode,S_)=>{
   const fill={type:'simple-fill',color:d?'#1d323c':'#fbfbf2',outline:{color:[0,0,0,0],width:0}};
   states.graphics.forEach(g=>g.symbol=fill);
   shade.graphics.forEach(g=>{const k=S_()[g.attributes.name]?.status;g.visible=!!k&&k!=='full';g.symbol={type:'simple-fill',style:k==='partial'?'backward-diagonal':'solid',color:k==='partial'?(d?'#7d8d95':'#8a8f92'):(d?'#58666d':'#9aa1a5'),outline:{color:[0,0,0,0],width:0}}});borders.graphics.forEach(g=>g.symbol={type:'simple-line',color:d?'#56707c':'#b58a63',width:.8});counties.graphics.forEach(g=>g.symbol={type:'simple-line',color:d?'#2b444f':'#e2d5c4',width:.5});
-  for(const r of lines)r.g.symbol=stroke(r,d,wide?3.2:1.8)};
+  for(const r of lines)r.g.symbol=r.dot?spot(r,d,wide?9:5):stroke(r,d,wide?3.2:1.8)};
  let wide=false;const stroke=(r,d,w)=>({type:'simple-line',color:[...(d?r.kind[2]:r.kind[1]).match(/\w\w/g).map(x=>parseInt(x,16)),r.old?.45:1],width:w,cap:'round',join:'round'});
- for(const r of lines)r.g=new Graphic({geometry:{type:'polyline',paths:r.paths,spatialReference:wgs}});
+ const spot=(r,d,size)=>({type:'simple-marker',size,color:stroke(r,d,1).color,outline:{color:d?'#0d1c24':'#fff',width:1}});
+ for(const r of lines)r.g=new Graphic({geometry:r.dot?{type:'point',longitude:r.paths[0][0][0],latitude:r.paths[0][0][1]}:{type:'polyline',paths:r.paths,spatialReference:wgs}});
  themed.push(paint);
  load('states.json','json').then(t=>{const poly=s=>new Graphic({attributes:{name:s.name},geometry:{type:'polygon',rings:s.rings,spatialReference:wgs}});states.addMany(t.map(poly));shade.addMany(t.map(poly));borders.addMany(t.map(s=>new Graphic({geometry:{type:'polyline',paths:s.rings,spatialReference:wgs}})));paint()}).catch(()=>{});
  let asked=false;watch(()=>view.scale,c=>{if(asked||!c||c>7000000)return;asked=true;
@@ -175,7 +176,7 @@ const makeMap=async(s,rows,lines,shown,open,themed,mode,S_)=>{
  watch(()=>view.scale<9000000,w=>{if(w!==wide){wide=w;paint()}},{initial:true});
  window.__view=view; // for debugging
  return{state(n){const g=states.graphics.find(g=>g.attributes.name===n);if(g)go(g.geometry.extent.expand(1.3))},shade(){paint()},show(v){pins.removeAll();roads.removeAll();const l=v.filter(r=>r.paths);roads.addMany(l.map(r=>r.g).reverse());pins.addMany(v.filter(r=>!r.paths).map(r=>r.g))},
-  select(r,move){ring.removeAll();if(!r)return;if(r.paths){const geometry=r.g.geometry;ring.addMany([new Graphic({geometry,symbol:{type:'simple-line',color:'#d6127e',width:11,cap:'round',join:'round'}}),new Graphic({geometry,symbol:{type:'simple-line',color:mode()?'#0d1c24':'#fff',width:7,cap:'round',join:'round'}}),new Graphic({geometry,symbol:stroke(r,mode(),4)})]);if(move)go(geometry.extent.expand(2.5));return}ring.add(new Graphic({geometry:at(r),symbol:{type:'simple-marker',size:32,color:[0,0,0,0],outline:{color:'#d6127e',width:4}}}));
+  select(r,move){ring.removeAll();if(!r)return;if(r.dot){const p=r.paths[0][0];ring.add(new Graphic({geometry:r.g.geometry,symbol:{type:'simple-marker',size:22,color:[0,0,0,0],outline:{color:'#d6127e',width:4}}}));if(move)go({center:p,scale:Math.min(view.scale,3000000)});return}if(r.paths){const geometry=r.g.geometry;ring.addMany([new Graphic({geometry,symbol:{type:'simple-line',color:'#d6127e',width:11,cap:'round',join:'round'}}),new Graphic({geometry,symbol:{type:'simple-line',color:mode()?'#0d1c24':'#fff',width:7,cap:'round',join:'round'}}),new Graphic({geometry,symbol:stroke(r,mode(),4)})]);if(move)go(geometry.extent.expand(2.5));return}ring.add(new Graphic({geometry:at(r),symbol:{type:'simple-marker',size:32,color:[0,0,0,0],outline:{color:'#d6127e',width:4}}}));
    if(move)go({center:[r.lon,r.lat],scale:Math.min(view.scale,6000000)})}}};
 const hot=window.claude?.hot;hot?.ready?hot.ready(start):start(hot?.data??{});
 </script></body></html>

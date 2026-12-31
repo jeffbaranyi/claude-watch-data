@@ -1,12 +1,12 @@
 [
  {
-  "description": "Flood Warning from NWS Tallahassee FL: Calhoun, FL; Jefferson, FL; Madison, FL; Taylor, FL; and 9 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Tallahassee FL: Calhoun, FL; Walton, FL; Washington, FL; Hamilton, FL; and 10 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-83.8589",
   "latitude": 30.2835,
   "longitude": -83.8589
  },
  {
-  "description": "Flood Warning from NWS Boston/Norton MA: New London, CT; Washington, RI; Kent, RI; Providence, RI; and 9 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Boston/Norton MA: New London, CT; Washington, RI; Middlesex, MA; Kent, RI; and 9 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=41.7496&lon=-71.4772",
   "latitude": 41.7496,
   "longitude": -71.4772
@@ -18,7 +18,7 @@
   "longitude": -77.3838
  },
  {
-  "description": "Flood Warning from NWS Jacksonville FL: Alachua, FL; Columbia, FL; Gilchrist, FL; Suwannee, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Jacksonville FL: Pierce, GA; Ware, GA; Brantley, GA; Columbia, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.4521&lon=-82.0355",
   "latitude": 30.4521,
   "longitude": -82.0355
@@ -78,6 +78,12 @@
   "longitude": -77.433
  },
  {
+  "description": "Winter Storm Warning from NWS Medford OR: Modoc County; Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=41.5425&lon=-121.8968",
+  "latitude": 41.5425,
+  "longitude": -121.8968
+ },
+ {
   "description": "Flood Warning from NWS Melbourne FL: Lake, FL; Volusia, FL; Seminole, FL; Brevard, FL. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=28.8249&lon=-81.2732",
   "latitude": 28.8249,
@@ -90,19 +96,13 @@
   "longitude": -79.0428
  },
  {
-  "description": "Winter Storm Warning from NWS Medford OR: Modoc County; Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=41.5425&lon=-121.8968",
-  "latitude": 41.5425,
-  "longitude": -121.8968
- },
- {
   "description": "Winter Storm Warning from NWS Las Vegas NV: Esmeralda and Central Nye County; White Mountains of Inyo County; Sheep Range; Spring Mountains-Red Rock Canyon. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.5764&lon=-116.9511",
   "latitude": 37.5764,
   "longitude": -116.9511
  },
  {
-  "description": "Winter Storm Warning from NWS Eureka CA: Southern Trinity; Northeastern Interior Mendocino; Northwestern and Central Trinity; Northeastern Trinity. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Eureka CA: Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity; Northeastern Interior Mendocino. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.3374&lon=-123.2788",
   "latitude": 40.3374,
   "longitude": -123.2788

@@ -1,12 +1,12 @@
 {
  "tables": {
   "global_watch": {
-   "updated": "2026-12-31T14:25:13Z",
-   "rows": 172,
+   "updated": "2026-12-31T15:25:33Z",
+   "rows": 171,
    "held": false
   },
   "disruptive_weather": {
-   "updated": "2026-12-31T14:24:52Z",
+   "updated": "2026-12-31T15:24:56Z",
    "rows": 30,
    "held": false
   },
@@ -26,8 +26,13 @@
    "held": false
   },
   "road_conditions": {
-   "updated": "2026-12-31T14:53:48Z",
-   "rows": 8041,
+   "updated": "2026-12-31T15:42:11Z",
+   "rows": 8211,
+   "held": false
+  },
+  "chain_controls": {
+   "updated": "2026-12-31T15:42:11Z",
+   "rows": 1008,
    "held": false
   },
   "ski_cameras": {

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T14:53:48Z",
- "rows": 8041,
- "adverse": 1531,
+ "updated": "2026-12-31T15:42:11Z",
+ "rows": 8211,
+ "adverse": 1818,
  "states": {
   "Alabama": {
    "status": "none",
@@ -20,8 +20,19 @@
    "note": "Winter conditions appear in the state map only during a storm. No open feed is up now."
   },
   "California": {
-   "status": "none",
-   "note": "California reports chain controls at checkpoints, which are points and not road segments."
+   "status": "partial",
+   "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
+   "segments": 219,
+   "adverse": 219,
+   "records_read": 1230,
+   "adverse_not_drawn": 2,
+   "left_out": {
+    "checkpoint has no usable position": 2,
+    "outside the state": 1,
+    "neighbors too far apart to join": 23
+   },
+   "no_line": [],
+   "checkpoints_shown_as_points": 52
   },
   "Colorado": {
    "status": "partial",
@@ -134,9 +145,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 511,
-   "adverse": 148,
-   "records_read": 511,
+   "segments": 455,
+   "adverse": 140,
+   "records_read": 455,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -194,12 +205,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 54,
-   "adverse": 1,
-   "records_read": 548,
+   "segments": 61,
+   "adverse": 2,
+   "records_read": 549,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 494
+    "no report given": 488
    },
    "no_line": []
   },
@@ -211,7 +222,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 487,
+   "adverse": 475,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -234,15 +245,15 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 77,
-   "adverse": 63,
-   "records_read": 92,
+   "segments": 81,
+   "adverse": 68,
+   "records_read": 94,
    "adverse_not_drawn": 12,
    "left_out": {
-    "report expired": 23,
+    "report expired": 21,
     "no line could be drawn": 12,
     "line did not match the report": 2,
-    "no report given": 3
+    "no report given": 1
    },
    "no_line": [
     "OR 140: Adel, milepost 28.03 to 28.03",
@@ -275,7 +286,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 155,
+   "adverse": 302,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -300,9 +311,9 @@
   "Virginia": {
    "status": "partial",
    "note": "Only roads with a problem are listed. County-wide ratings of secondary roads are left out.",
-   "segments": 87,
-   "adverse": 87,
-   "records_read": 87,
+   "segments": 83,
+   "adverse": 83,
+   "records_read": 83,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -335,7 +346,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 397,
+   "adverse": 339,
    "records_read": 1270,
    "adverse_not_drawn": 0,
    "left_out": {
@@ -351,7 +362,7 @@
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
    "segments": 260,
-   "adverse": 110,
+   "adverse": 107,
    "records_read": 355,
    "adverse_not_drawn": 48,
    "left_out": {
