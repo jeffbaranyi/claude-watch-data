@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Road closures map</title>
-<meta name="claude:search" content="An interactive map of full road closures across the United States caused by weather, crashes, hazards and other short-term events, gathered from state transportation department feeds. People filter by cause, search by road or place, and tap a marker or list entry for details. States with partial or no data are shaded so a blank area is not read as open roads. Built with the ArcGIS Maps SDK for JavaScript and Calcite. Also: 511 map, DOT closure dashboard.">
+<meta name="claude:search" content="An interactive map of full road closures across the United States caused by weather, crashes, hazards and other short-term events, gathered from state transportation department feeds. A second view draws current road conditions (ice, snow, frost, high wind, low visibility) as lines along the road. People filter by cause or condition, search by road or place, and tap a marker or list entry for details. States with partial or no data are shaded so a blank area is not read as open roads. Built with the ArcGIS Maps SDK for JavaScript and Calcite. Also: 511 map, DOT closure dashboard.">
 <link rel="stylesheet" href="calcite/main.css">
 <style>
 :root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#0d1c24)}
@@ -23,6 +23,8 @@ calcite-flow{height:100%;min-height:0}
 .pin{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--c);margin:4px}
 .pin svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 #kinds .pin{width:20px;height:20px;margin:0}#kinds .pin svg{width:13px;height:13px}
+#tab{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--calcite-color-border-input,#888)}#tab button{min-height:44px;border:0;background:none;color:inherit;font:inherit;cursor:pointer}#tab button[aria-pressed=true]{background:var(--calcite-color-brand,#007ac2);color:var(--calcite-color-foreground-1,#fff);font-weight:600}#tab button:focus-visible{outline:2px solid var(--calcite-color-brand,#007ac2);outline-offset:2px}
+.bar{display:block;width:20px;height:6px;border-radius:3px;background:var(--c)}calcite-list .bar{width:26px;margin:4px}
 #key{position:absolute;left:12px;bottom:32px;margin:0;padding:8px 12px;display:grid;gap:4px;font-size:14px;background:var(--calcite-color-foreground-1,Canvas);border:1px solid var(--calcite-color-border-2,#8886)}
 #key span{display:flex;gap:8px;align-items:center}#key i{width:22px;height:15px;border:1px solid #8a8f92;flex:none}
 #key .p{background:repeating-linear-gradient(135deg,#8a8f92 0 1.5px,transparent 1.5px 6px)}#key .n{background:#9aa1a5}
@@ -34,20 +36,21 @@ calcite-flow{height:100%;min-height:0}
 <calcite-flow-item id="main" heading="Road closures" description="Loading the latest closures…" selected>
 <div id="tools">
 <calcite-notice id="stale" kind="warning" icon="exclamation-mark-triangle" scale="s"><div slot="message" id="staleText"></div></calcite-notice>
+<div id="tab" role="group" aria-label="What to show"><button type="button" value="closures">Closures</button><button type="button" value="cond">Road conditions</button></div>
 <calcite-input-text id="q" icon="search" clearable placeholder="Search a road, state or place" label-text="" aria-label="Search a road, state or place" scale="l"></calcite-input-text>
-<div id="kinds" role="group" aria-label="Show or hide causes"></div>
+<div id="kinds" role="group" aria-label="Show or hide by type"></div>
 <calcite-button id="cov" appearance="outline" kind="neutral" width="full" scale="m">Which states are covered</calcite-button></div>
 <p id="none" hidden></p>
 <calcite-list id="list" label="Closures" selection-mode="none"></calcite-list>
 </calcite-flow-item></calcite-flow></div>
-<div id="map" role="region" aria-label="Map of road closures"><div id="view"></div>
+<div id="map" role="region" aria-label="Map of road closures and road conditions"><div id="view"></div>
 <div id="zoom"><calcite-action id="in" icon="plus" text="Zoom in" scale="l"></calcite-action><calcite-action id="out" icon="minus" text="Zoom out" scale="l"></calcite-action><calcite-action id="home" icon="home" text="Show the whole country" scale="l"></calcite-action></div>
 <p id="credit">Powered by Esri. Borders: US Census Bureau</p>
 <div id="key" aria-label="Map key"><span><i class="p"></i>Partial data</span><span><i class="n"></i>No data</span></div>
 <p id="note">Loading the map…</p></div>
 <link rel="modulepreload" href="vendor.js">
 <script type="module">
-// closures.csv and status.json are replaced every hour; this page only reads them.
+// closures.csv, status.json and conditions.json are replaced every hour; this page only reads them.
 // Calcite's icons and texts come from this page's own calcite/ folder: the host blocks fetches to other sites.
 // vendor.js holds the ArcGIS Maps SDK for JavaScript 5.2.13 and Calcite 5.2.2, bundled from Esri's npm packages.
 import{config,EsriMap,MapView,GraphicsLayer,Graphic,Extent,watch,setLocale,setAssetPath,defineCustomElements}from'./vendor.js';
@@ -61,9 +64,13 @@ const KINDS=Object.entries({ // cause in closures.csv: colour, glyph path in a 2
  'Short-term work':['#7a5a00','M12 3l6 17H6zM8.500 13h7M4 20h16'],
  'Not stated':['#444f57','M5 12h14'],
  Seasonal:['#3b4a9c','M12 3v18M4.200 7.5l15.600 9M19.800 7.5l-15.600 9']}).map(([k,v])=>[k,null,...v]);
+// categories in conditions.json: label, colour on the light map, colour on the dark map; the first is the most severe
+const CK=[['Closed','#c4161c','#ff6058'],['Ice','#7a2fc4','#c39bff'],['Snow and slush','#1550c4','#6ea3ff'],['Frost','#3a9bd6','#a6e0ff'],['Flooding','#0a5a4a','#5fd3a8'],['High wind','#0f8a5f','#35d29a'],['Slick or covered','#d4700a','#ffb04a'],['Low visibility','#6d6a64','#c9c4ba'],['Other','#444f57','#dfe5e8']];
+const CMAP={Snow:'Snow and slush',Slush:'Snow and slush','Falling snow':'Snow and slush'};
 const LABEL={full:'Covered',partial:'Partial data',none:'No data',failed:'Not read in this update'};
 const el=(t,p={},...kids)=>{const e=document.createElement(t);for(const[k,v]of Object.entries(p))k in e&&!k.includes('-')?e[k]=v:e.setAttribute(k,v);e.append(...kids);return e};
-const pin=k=>{const t=document.createElement('template');t.innerHTML=`<span class="pin" style="--c:${k[2]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${k[3]}"/></svg></span>`;return t.content.firstChild};
+const swatch=k=>el('span',{class:'bar',style:`--c:light-dark(${k[1]},${k[2]})`});
+const pin=k=>{if(k.length===3)return swatch(k);const t=document.createElement('template');t.innerHTML=`<span class="pin" style="--c:${k[2]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${k[3]}"/></svg></span>`;return t.content.firstChild};
 const fmt=d=>d.toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
 const csv=t=>{const out=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];
  if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
@@ -73,85 +80,102 @@ const load=async(u,k)=>{const r=await fetch(u,{cache:'no-cache'});if(!r.ok)throw
 const row=([d,url,la,lo,state,cause,road,dir,where,reason,details,starts,ends,upd,coord],id)=>{const D=x=>x?new Date(x):null,a=D(starts),e=D(ends),u=D(upd);
  const time=[a?`Listed since ${fmt(a)}`:'',e?`Listed end ${fmt(e)}`:'',u?`State record updated ${fmt(u)}`:''].filter(Boolean).join('. ');
  return{id,d,end:e,time,kind:KINDS.find(k=>k[0]===cause)||KINDS[5],url:/^https:\/\//.test(url)?url:'',lat:+la,lon:+lo,title:[road||'Road',dir].filter(Boolean).join(' '),state,where,reason,details,town:coord==='nearest town'}};
+const line=F=>([v,paths],i)=>{const g=n=>v[F.indexOf(n)]??'',u=g('source_updated')?new Date(g('source_updated')):null;
+ return{id:'c'+i,d:[g('state'),g('road'),g('segment'),g('direction'),g('condition'),g('hazards'),g('category')].join(' '),kind:CK.find(k=>k[0]===(CMAP[g('category')]||g('category')))||CK[8],paths,title:[g('road')||'Road',g('direction')].filter(Boolean).join(' '),state:g('state'),where:g('segment'),reason:g('condition'),
+ facts:[['Visibility',g('visibility')],['Weather',g('weather')],['Wind',g('wind')],['Restriction',g('restriction')]].filter(x=>x[1]),old:g('over_48_hours_old')==='yes',time:u?`State report updated ${fmt(u)}`:'The state gives no time for this report',url:/^https:\/\//.test(g('source_url'))?g('source_url'):'',src:g('line_source'),miles:+g('length_miles')}};
 const over=r=>r.end&&r.end<new Date();
 
 const start=async s0=>{
- const s={off:[],q:'',sel:null,view:null,...s0};
+ const s={off:[],q:'',sel:null,view:null,tab:'closures',...s0};
  window.claude?.hot?.snapshot?.(()=>s);
  const mode=()=>{const d=matchMedia('(prefers-color-scheme:dark)').matches,t=document.documentElement.dataset.theme,dark=t?t==='dark':d;document.body.classList.toggle('calcite-mode-dark',dark);return dark};
  mode();
  const themed=[mode];const retheme=()=>themed.forEach(f=>f());
  new MutationObserver(retheme).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
  matchMedia('(prefers-color-scheme:dark)').addEventListener('change',retheme);
- let rows,st,map=null;
- try{[rows,st]=await Promise.all([load('closures.csv','text').then(t=>csv(t).filter(r=>r.length===15).map(row).filter(r=>isFinite(r.lat)&&isFinite(r.lon))),load('status.json','json')])}
+ let rows,st,map=null,cond=null;
+ try{[rows,st]=await Promise.all([load('closures.csv','text').then(t=>csv(t).filter(r=>r.length===15).map(row).filter(r=>isFinite(r.lat)&&isFinite(r.lon))),load('status.json','json')]);
+  cond=await load('conditions.json','json').then(c=>({...c,rows:c.lines.map(line(c.fields)).sort((a,b)=>CK.indexOf(a.kind)-CK.indexOf(b.kind)||a.state.localeCompare(b.state))})).catch(()=>null)}
  catch{$('main').setAttribute('description','The latest closures could not be loaded. Reload the page to try again.');return}
- const up=new Date(st.updated),age=()=>{const h=(Date.now()-up)/36e5;const out=Object.keys(st.states).filter(k=>st.states[k].status==='failed');$('stale').toggleAttribute('open',h>=2||out.length>0);$('staleText').textContent=h>=2?`This data is ${Math.floor(h)} hours old. Check the state sites.`:`Could not be read in this update: ${out.join(', ')}.`};
+ const isC=()=>s.tab==='cond',cur=()=>isC()?cond?.rows??[]:rows,S_=()=>(isC()&&cond?cond:st).states,upd=()=>new Date((isC()&&cond?cond:st).updated);
+ const age=()=>{if(isC()&&!cond){$('stale').toggleAttribute('open',true);$('staleText').textContent='Road conditions could not be loaded. Reload the page to try again.';return}
+  const h=(Date.now()-upd())/36e5;const out=Object.keys(S_()).filter(k=>S_()[k].status==='failed');$('stale').toggleAttribute('open',h>=2||out.length>0);$('staleText').textContent=h>=2?`This data is ${Math.floor(h)} hours old. Check the state sites.`:`Could not be read in this update: ${out.join(', ')}.`};
  age();setInterval(age,6e4);
- const shown=()=>rows.filter(r=>!s.off.includes(r.kind[0])&&r.d.toLowerCase().includes(s.q.trim().toLowerCase()));
+ const shown=()=>cur().filter(r=>!s.off.includes((r.paths?'c:':'')+r.kind[0])&&r.d.toLowerCase().includes(s.q.trim().toLowerCase()));
  const close=()=>{$('detail')?.remove();$('cover')?.remove();$('main').selected=true;s.sel=null;map?.select(null)};
  const open=(r,go)=>{$('detail')?.remove();$('cover')?.remove();s.sel=r.d;
-  const body=el('div',{id:'body'},...[r.where&&r.where[0].toUpperCase()+r.where.slice(1),r.reason&&`Reason given by the state: ${r.reason}`,r.details].filter(Boolean).map(t=>el('p',{},t)));
-  if(!r.reason&&r.kind[0]==='Not stated')body.append(el('p',{},'The state does not give a reason.'));if(r.time)body.append(el('p',{},r.time+'.'));
+  const body=r.paths?el('div',{id:'body'},...[r.where&&r.where[0].toUpperCase()+r.where.slice(1),`Condition reported by the state: ${r.reason}`,...r.facts.map(x=>`${x[0]}: ${x[1]}`),r.time+'.',r.old&&'This report is more than 48 hours old.',`About ${r.miles} miles. ${r.src==='state feed'?'Line from the state feed.':`The line is ${r.src}.`}`].filter(Boolean).map(t=>el('p',{},t))):el('div',{id:'body'},...[r.where&&r.where[0].toUpperCase()+r.where.slice(1),r.reason&&`Reason given by the state: ${r.reason}`,r.details].filter(Boolean).map(t=>el('p',{},t)));
+  if(!r.paths){if(!r.reason&&r.kind[0]==='Not stated')body.append(el('p',{},'The state does not give a reason.'));if(r.time)body.append(el('p',{},r.time+'.'));
   if(over(r))body.append(el('p',{},'This end time has passed since the last update.'));
-  body.append(el('p',{},`${r.lat.toFixed(5)}, ${r.lon.toFixed(5)}`,el('br'),r.town?'Approximate: the marker is on the nearest town the state lists, not on the closure.':'Point from the state feed. A closure can run some distance from it.'));
+  body.append(el('p',{},`${r.lat.toFixed(5)}, ${r.lon.toFixed(5)}`,el('br'),r.town?'Approximate: the marker is on the nearest town the state lists, not on the closure.':'Point from the state feed. A closure can run some distance from it.'))}
   if(r.url)body.append(el('calcite-button',{href:r.url,target:'_blank',rel:'noopener','icon-end':'launch',scale:'l'},'Open the state site'));
   const f=el('calcite-flow-item',{id:'detail',heading:r.title,description:`${r.kind[0]} · ${r.state}`},body);
   f.addEventListener('calciteFlowItemBack',e=>{e.preventDefault();close()});
   $('main').selected=false;f.selected=true;$('flow').append(f);map?.select(r,go)};
- const cover=()=>{close();const S=Object.entries(st.states),f=el('calcite-flow-item',{id:'cover',heading:'State coverage',description:['full','partial','none','failed'].map(k=>[k,S.filter(x=>x[1].status===k).length]).filter(x=>x[1]).map(([k,n])=>`${n} ${LABEL[k].toLowerCase()}`).join(', ')});
-  f.append(el('p',{class:'pad'},'No markers does not prove that roads are open. In a covered state it means the state listed no short-term full closure in this update. Closures the state lists as long-term work are left out.'));
+ const cover=()=>{close();const S=Object.entries(S_()),f=el('calcite-flow-item',{id:'cover',heading:'State coverage',description:['full','partial','none','failed'].map(k=>[k,S.filter(x=>x[1].status===k).length]).filter(x=>x[1]).map(([k,n])=>`${n} ${LABEL[k].toLowerCase()}`).join(', ')});
+  f.append(el('p',{class:'pad'},isC()?'No lines does not prove that roads are clear. In a covered state it means the state reported no problem on its listed roads in this update. Wet roads and frost advisories are in the table but not on this map.':'No markers does not prove that roads are open. In a covered state it means the state listed no short-term full closure in this update. Closures the state lists as long-term work are left out.'));
   for(const k of['failed','none','partial','full']){const v=S.filter(x=>x[1].status===k);if(!v.length)continue;
-   f.append(el('calcite-list',{label:LABEL[k],'selection-mode':'none'},el('calcite-list-item-group',{heading:`${LABEL[k]} (${v.length})`},...v.map(([n,c])=>{const i=el('calcite-list-item',{label:n,description:[c.closures!=null?`${c.closures} short-term closure${c.closures===1?'':'s'} listed.`:'',c.note].filter(Boolean).join(' ')});i.addEventListener('calciteListItemSelect',()=>map?.state(n));return i}))))}
+   f.append(el('calcite-list',{label:LABEL[k],'selection-mode':'none'},el('calcite-list-item-group',{heading:`${LABEL[k]} (${v.length})`},...v.map(([n,c])=>{const i=el('calcite-list-item',{label:n,description:[c.segments?`${c.segments} road segments read, ${c.adverse} with a problem on the map.`:'',c.not_drawn?`${c.not_drawn} report${c.not_drawn===1?'':'s'} of a problem could not be drawn.`:'',c.closures!=null?`${c.closures} short-term closure${c.closures===1?'':'s'} listed.`:'',c.note].filter(Boolean).join(' ')});i.addEventListener('calciteListItemSelect',()=>map?.state(n));return i}))))}
   f.addEventListener('calciteFlowItemBack',e=>{e.preventDefault();close()});$('main').selected=false;f.selected=true;$('flow').append(f)};
  $('cov').addEventListener('click',cover);
- const draw=()=>{const v=shown();map?.show(v);
-  $('main').setAttribute('description',`${v.length===rows.length?rows.length:`${v.length} of ${rows.length}`} closures. Updated ${fmt(up)}.`);
-  $('none').hidden=v.length>0;$('none').textContent=rows.length?'Nothing matches. Clear the search or turn a cause back on.':'No short-term closures are listed right now.';
-  $('list').replaceChildren(...v.map(r=>{const p=pin(r.kind);p.slot='content-start';
-   const i=el('calcite-list-item',{label:r.title,description:[r.state,r.where,r.reason||(r.kind[0]==='Not stated'?'Reason not stated':r.details),over(r)?'End time has passed':''].filter(Boolean).join(' · '),value:String(r.id)},p);
-   i.addEventListener('calciteListItemSelect',()=>open(r,true));return i}))};
- $('kinds').replaceChildren(...KINDS.filter(k=>rows.some(r=>r.kind===k)).map(k=>{const p=pin(k);p.slot='image';
-  const n=rows.filter(r=>r.kind===k).length,c=el('calcite-chip',{value:k[0],label:`${k[0]}, ${n}`,scale:'l',role:'button',tabindex:'0'},p,`${k[0]} ${n}`);
-  const show=()=>{const off=s.off.includes(k[0]);c.classList.toggle('off',off);c.setAttribute('aria-pressed',!off)};show();
-  const flip=()=>{s.off=s.off.includes(k[0])?s.off.filter(x=>x!==k[0]):[...s.off,k[0]];show();draw()};
+ const draw=()=>{const v=shown(),R=cur();map?.show(v);
+  $('main').setAttribute('description',`${v.length===R.length?R.length:`${v.length} of ${R.length}`} ${isC()?'road segments with a problem':'closures'}. Updated ${fmt(upd())}.`);
+  $('none').hidden=v.length>0;$('none').textContent=R.length?'Nothing matches. Clear the search or turn a type back on.':isC()?(cond?'No road problems are reported right now.':''):'No short-term closures are listed right now.';
+  $('list').replaceChildren(...v.slice(0,150).map(r=>{const p=pin(r.kind);p.slot='content-start';
+   const i=el('calcite-list-item',{label:r.title,description:[r.state,r.where,r.reason||(r.kind[0]==='Not stated'?'Reason not stated':r.details),over(r)?'End time has passed':'',r.old?'Over 48 hours old':''].filter(Boolean).join(' · '),value:String(r.id)},p);
+   i.addEventListener('calciteListItemSelect',()=>open(r,true));return i}));
+  if(v.length>150)$('list').append(el('calcite-list-item',{label:`${v.length-150} more on the map`,description:'Search a road, state or place to list them.'}))};
+ const chips=()=>$('kinds').replaceChildren(...(isC()?CK:KINDS).filter(k=>cur().some(r=>r.kind===k)).map(k=>{const p=pin(k);p.slot='image';const key=(isC()?'c:':'')+k[0];
+  const n=cur().filter(r=>r.kind===k).length,c=el('calcite-chip',{value:k[0],label:`${k[0]}, ${n}`,scale:'l',role:'button',tabindex:'0'},p,`${k[0]} ${n}`);
+  const show=()=>{const off=s.off.includes(key);c.classList.toggle('off',off);c.setAttribute('aria-pressed',!off)};show();
+  const flip=()=>{s.off=s.off.includes(key)?s.off.filter(x=>x!==key):[...s.off,key];show();draw()};
   c.addEventListener('click',flip);c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}});return c}));
  $('q').setAttribute('value',s.q);$('q').addEventListener('calciteInputTextInput',e=>{s.q=e.target.value;draw()});
- draw();
- const was=rows.find(r=>r.d===s.sel);if(was)open(was,false);
- try{map=await makeMap(s,rows,open,themed,mode,st);map.show(shown());if(s.sel)map.select(rows.find(r=>r.d===s.sel),false);$('note').remove()}
+ const turn=()=>{for(const b of $('tab').children)b.setAttribute('aria-pressed',b.value===s.tab);$('main').heading=isC()?'Road conditions':'Road closures';$('list').label=isC()?'Road conditions':'Closures';$('q').value=s.q;chips();age();draw();map?.shade(S_())};
+ for(const b of $('tab').children)b.addEventListener('click',()=>{if(b.value===s.tab)return;close();s.tab=b.value;turn()});
+ turn();
+ const was=cur().find(r=>r.d===s.sel);if(was)open(was,false);
+ try{map=await makeMap(s,rows,cond?.rows??[],shown,open,themed,mode,S_);map.show(shown());if(s.sel)map.select(cur().find(r=>r.d===s.sel),false);$('note').remove()}
  catch(e){console.error(e);$('note').textContent='The map could not load in this browser. The list still works.'}
 };
 
-const makeMap=async(s,rows,open,themed,mode,st)=>{
+const makeMap=async(s,rows,lines,shown,open,themed,mode,S_)=>{
  config.assetsPath=new URL('assets',document.baseURI).href;setLocale('en');
  const wgs={wkid:4326};
- const states=new GraphicsLayer(),shade=new GraphicsLayer(),borders=new GraphicsLayer(),counties=new GraphicsLayer({minScale:7000000}),ring=new GraphicsLayer(),pins=new GraphicsLayer();
+ const states=new GraphicsLayer(),shade=new GraphicsLayer(),borders=new GraphicsLayer(),counties=new GraphicsLayer({minScale:7000000}),roads=new GraphicsLayer(),ring=new GraphicsLayer(),pins=new GraphicsLayer();
  const home=new Extent({xmin:-125,ymin:24,xmax:-66.5,ymax:50,spatialReference:wgs});
- const view=new MapView({container:'view',map:new EsriMap({layers:[states,shade,counties,borders,ring,pins]}),spatialReference:{wkid:102100},
+ const view=new MapView({container:'view',map:new EsriMap({layers:[states,shade,counties,borders,roads,ring,pins]}),spatialReference:{wkid:102100},
   ...(s.view?{center:s.view.c,scale:s.view.s}:{extent:home}),constraints:{minScale:150000000,maxScale:300000,rotationEnabled:false},
   ui:{components:[]},popupEnabled:false,background:{color:'#bfe3ee'}});
  const paint=()=>{const d=mode();view.background={color:d?'#0d1c24':'#bfe3ee'};
   const fill={type:'simple-fill',color:d?'#1d323c':'#fbfbf2',outline:{color:[0,0,0,0],width:0}};
   states.graphics.forEach(g=>g.symbol=fill);
-  shade.graphics.forEach(g=>{const k=st.states[g.attributes.name].status;g.symbol={type:'simple-fill',style:k==='partial'?'backward-diagonal':'solid',color:k==='partial'?(d?'#7d8d95':'#8a8f92'):(d?'#58666d':'#9aa1a5'),outline:{color:[0,0,0,0],width:0}}});borders.graphics.forEach(g=>g.symbol={type:'simple-line',color:d?'#56707c':'#b58a63',width:.8});counties.graphics.forEach(g=>g.symbol={type:'simple-line',color:d?'#2b444f':'#e2d5c4',width:.5})};
+  shade.graphics.forEach(g=>{const k=S_()[g.attributes.name]?.status;g.visible=!!k&&k!=='full';g.symbol={type:'simple-fill',style:k==='partial'?'backward-diagonal':'solid',color:k==='partial'?(d?'#7d8d95':'#8a8f92'):(d?'#58666d':'#9aa1a5'),outline:{color:[0,0,0,0],width:0}}});borders.graphics.forEach(g=>g.symbol={type:'simple-line',color:d?'#56707c':'#b58a63',width:.8});counties.graphics.forEach(g=>g.symbol={type:'simple-line',color:d?'#2b444f':'#e2d5c4',width:.5});
+  for(const r of lines)r.g.symbol=stroke(r,d,wide?3.2:1.8)};
+ let wide=false;const stroke=(r,d,w)=>({type:'simple-line',color:[...(d?r.kind[2]:r.kind[1]).match(/\w\w/g).map(x=>parseInt(x,16)),r.old?.45:1],width:w,cap:'round',join:'round'});
+ for(const r of lines)r.g=new Graphic({geometry:{type:'polyline',paths:r.paths,spatialReference:wgs}});
  themed.push(paint);
- load('states.json','json').then(t=>{const poly=s=>new Graphic({attributes:{name:s.name},geometry:{type:'polygon',rings:s.rings,spatialReference:wgs}});states.addMany(t.map(poly));shade.addMany(t.filter(s=>st.states[s.name]&&st.states[s.name].status!=='full').map(poly));borders.addMany(t.map(s=>new Graphic({geometry:{type:'polyline',paths:s.rings,spatialReference:wgs}})));paint()}).catch(()=>{});
+ load('states.json','json').then(t=>{const poly=s=>new Graphic({attributes:{name:s.name},geometry:{type:'polygon',rings:s.rings,spatialReference:wgs}});states.addMany(t.map(poly));shade.addMany(t.map(poly));borders.addMany(t.map(s=>new Graphic({geometry:{type:'polyline',paths:s.rings,spatialReference:wgs}})));paint()}).catch(()=>{});
  let asked=false;watch(()=>view.scale,c=>{if(asked||!c||c>7000000)return;asked=true;
   load('counties.json','json').then(t=>{counties.add(new Graphic({geometry:{type:'polyline',paths:t,spatialReference:wgs}}));paint()}).catch(()=>{asked=false})},{initial:true});
+ // a tap picks the nearest line within a finger's width, the most severe one first when they overlap
+ const near=e=>{const p=view.toMap(e);if(!p)return;const x=p.longitude,y=p.latitude,c=Math.cos(y*Math.PI/180),t=view.resolution*c*(e.pointerType==='mouse'?7:16)/111320;let best=null,bd=t;
+  for(const r of shown())if(r.paths)for(const q of r.paths)for(let i=1;i<q.length;i++){const ax=(q[i-1][0]-x)*c,ay=q[i-1][1]-y,bx=(q[i][0]-x)*c,by=q[i][1]-y,dx=bx-ax,dy=by-ay,l=dx*dx+dy*dy,k=l?Math.max(0,Math.min(1,-(ax*dx+ay*dy)/l)):0,d=Math.hypot(ax+k*dx,ay+k*dy);if(d<bd-1e-9){bd=d;best=r}}
+  return best};
  const at=r=>({type:'point',longitude:r.lon,latitude:r.lat});
  for(const r of rows){const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" viewBox="0 0 28 28"><circle cx="14" cy="14" r="13" fill="${r.kind[2]}" stroke="#fff" stroke-width="2"/><path transform="translate(5.6 5.6) scale(.7)" d="${r.kind[3]}" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   r.g=new Graphic({geometry:at(r),attributes:{id:r.id},symbol:{type:'picture-marker',url:'data:image/svg+xml;base64,'+btoa(svg),width:'21px',height:'21px'}});r.g.symbol.width=r.g.symbol.height=20}
- view.on('click',async e=>{const h=await view.hitTest(e,{include:pins});const g=h.results[0]?.graphic;if(g)open(rows[rows.findIndex(r=>r.id===g.attributes.id)],false)});
- view.on('pointer-move',async e=>{if(e.pointerType!=='mouse')return;const h=await view.hitTest(e,{include:pins});$('view').style.cursor=h.results.length?'pointer':''});
+ view.on('click',async e=>{if(s.tab==='cond'){const r=near(e);if(r)open(r,false);return}const h=await view.hitTest(e,{include:pins});const g=h.results[0]?.graphic;if(g)open(rows[rows.findIndex(r=>r.id===g.attributes.id)],false)});
+ view.on('pointer-move',async e=>{if(e.pointerType!=='mouse')return;if(s.tab==='cond'){$('view').style.cursor=near(e)?'pointer':'';return}const h=await view.hitTest(e,{include:pins});$('view').style.cursor=h.results.length?'pointer':''});
  const calm=()=>({animate:!matchMedia('(prefers-reduced-motion:reduce)').matches});
  const go=(t)=>view.goTo(t,calm()).catch(()=>{});
  $('in').addEventListener('click',()=>go({scale:view.scale/2}));$('out').addEventListener('click',()=>go({scale:view.scale*2}));$('home').addEventListener('click',()=>go(home));
  await view.when();
  watch(()=>view.stationary&&[view.center?.longitude,view.center?.latitude,view.scale],v=>{if(v&&v[2])s.view={c:[v[0],v[1]],s:v[2]}});
+ watch(()=>view.scale<9000000,w=>{if(w!==wide){wide=w;paint()}},{initial:true});
  window.__view=view; // for debugging
- return{state(n){const g=states.graphics.find(g=>g.attributes.name===n);if(g)go(g.geometry.extent.expand(1.3))},show(v){pins.removeAll();pins.addMany(v.map(r=>r.g))},
-  select(r,move){ring.removeAll();if(!r)return;ring.add(new Graphic({geometry:at(r),symbol:{type:'simple-marker',size:32,color:[0,0,0,0],outline:{color:'#d6127e',width:4}}}));
+ return{state(n){const g=states.graphics.find(g=>g.attributes.name===n);if(g)go(g.geometry.extent.expand(1.3))},shade(){paint()},show(v){pins.removeAll();roads.removeAll();const l=v.filter(r=>r.paths);roads.addMany(l.map(r=>r.g).reverse());pins.addMany(v.filter(r=>!r.paths).map(r=>r.g))},
+  select(r,move){ring.removeAll();if(!r)return;if(r.paths){const geometry=r.g.geometry;ring.addMany([new Graphic({geometry,symbol:{type:'simple-line',color:'#d6127e',width:11,cap:'round',join:'round'}}),new Graphic({geometry,symbol:{type:'simple-line',color:mode()?'#0d1c24':'#fff',width:7,cap:'round',join:'round'}}),new Graphic({geometry,symbol:stroke(r,mode(),4)})]);if(move)go(geometry.extent.expand(2.5));return}ring.add(new Graphic({geometry:at(r),symbol:{type:'simple-marker',size:32,color:[0,0,0,0],outline:{color:'#d6127e',width:4}}}));
    if(move)go({center:[r.lon,r.lat],scale:Math.min(view.scale,6000000)})}}};
 const hot=window.claude?.hot;hot?.ready?hot.ready(start):start(hot?.data??{});
 </script></body></html>
