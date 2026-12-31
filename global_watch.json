@@ -196,20 +196,6 @@
   "as_of": "2026-12-31T01:04:00Z"
  },
  {
-  "description": "Airstrike on port city, Mocha, Yemen. The Houthi health ministry said a Saudi airstrike on Monday killed 37 people. A Saudi-backed official said armed Houthis were the target and denied targeting civilians. Reuters could not verify the figures. As of 2026-12-30 08:09 UTC.",
-  "url": "https://3news.com/news/world/houthis-saudi-red-sea-ports-evacuate-jazan-tanker",
-  "latitude": 13.3181,
-  "longitude": 43.2499,
-  "category": "Conflict",
-  "priority": "High",
-  "title": "Airstrike on port city",
-  "place": "Mocha, Yemen",
-  "details": "The Houthi health ministry said a Saudi airstrike on Monday killed 37 people. A Saudi-backed official said armed Houthis were the target and denied targeting civilians. Reuters could not verify the figures.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-30T08:09:00Z"
- },
- {
   "description": "Flight and airspace limits after US strikes, Havana, Cuba. US airlines remain barred from eastern Cuba airspace until 2 p.m. Eastern on January 1. Reuters reported some flights to Havana have returned since Monday’s US strikes, but American Airlines does not plan to resume until January 2. As of 2026-12-30 21:07 UTC.",
   "url": "https://www.thecontrail.org/cuba-miami-airspace-rumors-faa-special-operations-reroutes-dec-2026/",
   "latitude": 23.133,
@@ -280,34 +266,6 @@
   "as_of": "2026-12-31T19:06:00Z"
  },
  {
-  "description": "Tanker hit by projectile at refinery, Jazan, Saudi Arabia. UK Maritime Trade Operations said a projectile struck a tanker at the Aramco refinery early Wednesday, with the crew safe. The Houthis later said they had attacked Jazan port and set a tanker on fire. The Saudi-led coalition said a Houthi projectile landed in the province. As of 2026-12-30.",
-  "url": "https://www.hurriyetdailynews.com/houthis-claim-attacks-on-saudi-ports-power-plant-and-airport-231218",
-  "latitude": 16.8892,
-  "longitude": 42.5511,
-  "category": "Conflict",
-  "priority": "High",
-  "title": "Tanker hit by projectile at refinery",
-  "place": "Jazan, Saudi Arabia",
-  "details": "UK Maritime Trade Operations said a projectile struck a tanker at the Aramco refinery early Wednesday, with the crew safe. The Houthis later said they had attacked Jazan port and set a tanker on fire. The Saudi-led coalition said a Houthi projectile landed in the province.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-30"
- },
- {
-  "description": "Airstrike on a vehicle, Al Dalea province, Yemen. A Houthi-run health ministry spokesman said a Saudi airstrike killed 12 people in a vehicle on Wednesday, Reuters reported. Saudi Arabia had no immediate comment. The exact location was not given, so the marker is the provincial capital. As of 2026-12-30.",
-  "url": "https://whtc.com/2026/12/30/saudi-airstrike-kills-12-people-in-yemen-houthi-health-ministry-says/",
-  "latitude": 13.6957,
-  "longitude": 44.7314,
-  "category": "Conflict",
-  "priority": "High",
-  "title": "Airstrike on a vehicle",
-  "place": "Al Dalea province, Yemen",
-  "details": "A Houthi-run health ministry spokesman said a Saudi airstrike killed 12 people in a vehicle on Wednesday, Reuters reported. Saudi Arabia had no immediate comment. The exact location was not given, so the marker is the provincial capital.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-30"
- },
- {
   "description": "Attack threat to Red Sea ports, Saudi Red Sea ports (shown at Jeddah). The Houthis called for the evacuation of seven Saudi Red Sea ports and warned ships that do not comply. On Wednesday they said they had attacked Jeddah and Jazan ports, a Riyadh power station and Abha airport. Saudi Arabia had not confirmed those claims. As of 2026-12-30.",
   "url": "https://www.jpost.com/middle-east/article-919848",
   "latitude": 21.4901,
@@ -322,29 +280,15 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Vehicle carrier on fire after attack, Off Fujairah, United Arab Emirates. UK Maritime Trade Operations said an unidentified projectile hit a vessel about five nautical miles east of Fujairah on Wednesday and started a fire. Early reports said the crew was evacuated. No one was confirmed as responsible. The marker is the port city. As of 2026-12-31.",
-  "url": "https://www.bairdmaritime.com/security/incidents/yt-victory-fujairah-projectile-strike",
-  "latitude": 25.1164,
-  "longitude": 56.3414,
-  "category": "Conflict",
-  "priority": "High",
-  "title": "Vehicle carrier on fire after attack",
-  "place": "Off Fujairah, United Arab Emirates",
-  "details": "UK Maritime Trade Operations said an unidentified projectile hit a vessel about five nautical miles east of Fujairah on Wednesday and started a fire. Early reports said the crew was evacuated. No one was confirmed as responsible. The marker is the port city.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-31"
- },
- {
-  "description": "Rose Parade postponed by storm, Pasadena, CA. The January 1 Rose Parade was postponed because of the storm. Pasadena’s mayor said it is planned for Saturday morning, but organizers have not confirmed that and plan an update at noon Pacific on Thursday. The Rose Bowl game is still set for 5 p.m. Friday. As of 2026-12-31.",
-  "url": "https://abc7chicago.com/post/138th-rose-parade-will-not-take-place-new-years-day-planned-due-storm-bowl-going-forward-scheduled/20208780/",
+  "description": "Rose Parade postponed by storm, Pasadena, CA. The January 1 Rose Parade was postponed because of the storm. Pasadena’s mayor said it is planned for 8 a.m. Saturday, but organizers have not confirmed that and moved their update to 1 p.m. Pacific on Thursday. The Rose Bowl game is still set for 5 p.m. Friday. As of 2026-12-31.",
+  "url": "https://southpasadenan.com/rose-parade-saturday-is-still-not-confirmed-announcement-pushed-back-to-1-p-m-today/",
   "latitude": 34.1478,
   "longitude": -118.1445,
   "category": "Crowds",
   "priority": "High",
   "title": "Rose Parade postponed by storm",
   "place": "Pasadena, CA",
-  "details": "The January 1 Rose Parade was postponed because of the storm. Pasadena’s mayor said it is planned for Saturday morning, but organizers have not confirmed that and plan an update at noon Pacific on Thursday. The Rose Bowl game is still set for 5 p.m. Friday.",
+  "details": "The January 1 Rose Parade was postponed because of the storm. Pasadena’s mayor said it is planned for 8 a.m. Saturday, but organizers have not confirmed that and moved their update to 1 p.m. Pacific on Thursday. The Rose Bowl game is still set for 5 p.m. Friday.",
   "starts": "",
   "ends": "",
   "as_of": "2026-12-31"
@@ -364,8 +308,8 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Evacuation warnings for flood-prone areas, Ventura County, CA (shown at Ventura). Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon. Parts of Simi Valley near the Sandy Fire burn area were added. As of 2026-12-31 01:55 UTC.",
-  "url": "https://www.yahoo.com/news/weather-news/articles/authorities-add-evacuation-warnings-ventura-015553189.html",
+  "description": "Evacuation warnings for flood-prone areas, Ventura County, CA (shown at Ventura). Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon. Parts of Simi Valley near the Sandy Fire burn area were added. As of 2026-12-31 19:30 UTC.",
+  "url": "https://www.yahoo.com/news/weather-news/articles/live-storm-coverage-latest-evacuation-135527124.html",
   "latitude": 34.2783,
   "longitude": -119.2932,
   "category": "Evacuation",
@@ -375,35 +319,7 @@
   "details": "Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon. Parts of Simi Valley near the Sandy Fire burn area were added.",
   "starts": "2026-12-31T02:00:00Z",
   "ends": "",
-  "as_of": "2026-12-31T01:55:00Z"
- },
- {
-  "description": "Missile intercepted near capital, Riyadh, Saudi Arabia. The Saudi-led coalition said it destroyed a Houthi ballistic missile fired at Riyadh early Thursday, after the Houthis told people to leave Al Majdoul Tower. No casualties or major damage were reported. As of 2026-12-31 05:46 UTC.",
-  "url": "https://3news.com/news/world/riyadh-explosion-al-majdoul-tower-houthi-missile",
-  "latitude": 24.6877,
-  "longitude": 46.7219,
-  "category": "Conflict",
-  "priority": "High",
-  "title": "Missile intercepted near capital",
-  "place": "Riyadh, Saudi Arabia",
-  "details": "The Saudi-led coalition said it destroyed a Houthi ballistic missile fired at Riyadh early Thursday, after the Houthis told people to leave Al Majdoul Tower. No casualties or major damage were reported.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-31T05:46:00Z"
- },
- {
-  "description": "Drone strike on a hotel, Gedaref, Sudan. Three people were killed, including an Al Jazeera camera operator, and 18 injured at the Al Rabwa Hotel. The Sudan Doctors Network blamed the paramilitary Rapid Support Forces. As of 2026-12-31.",
-  "url": "https://www.radiotamazuj.org/en/news/article/al-jazeera-cameraman-among-three-killed-in-rsf-drone-strike-in-gedaref",
-  "latitude": 14.0349,
-  "longitude": 35.3834,
-  "category": "Conflict",
-  "priority": "High",
-  "title": "Drone strike on a hotel",
-  "place": "Gedaref, Sudan",
-  "details": "Three people were killed, including an Al Jazeera camera operator, and 18 injured at the Al Rabwa Hotel. The Sudan Doctors Network blamed the paramilitary Rapid Support Forces.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-31"
+  "as_of": "2026-12-31T19:30:00Z"
  },
  {
   "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2026-12-31 17:00 UTC.",
@@ -460,20 +376,6 @@
   "starts": "",
   "ends": "",
   "as_of": "2026-12-31T08:12:00Z"
- },
- {
-  "description": "Missile strike on a neighborhood, Taiz, Yemen. The Taiz governorate said a missile killed at least one person and wounded 52 on Wednesday, and blamed the Houthis, who have not claimed it. As of 2026-12-30 21:55 UTC.",
-  "url": "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-dozens-wounded-houthi-missile-attack-taiz-local",
-  "latitude": 13.5795,
-  "longitude": 44.0209,
-  "category": "Conflict",
-  "priority": "High",
-  "title": "Missile strike on a neighborhood",
-  "place": "Taiz, Yemen",
-  "details": "The Taiz governorate said a missile killed at least one person and wounded 52 on Wednesday, and blamed the Houthis, who have not claimed it.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-30T21:55:00Z"
  },
  {
   "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2026-12-31 17:00 UTC.",
@@ -558,6 +460,20 @@
   "starts": "",
   "ends": "",
   "as_of": "2026-12-31T14:50:00Z"
+ },
+ {
+  "description": "Evacuation order for a debris flow, Camarillo, CA. Ventura County ordered evacuation of Marissa Lane in Camarillo Heights and a small area across Mission Drive at about 10 a.m. Thursday, after mud and debris flowed onto Mission Drive. Part of Mission Drive is closed. As of 2026-12-31 19:30 UTC.",
+  "url": "https://www.yahoo.com/news/weather-news/articles/live-storm-coverage-latest-evacuation-135527124.html",
+  "latitude": 34.2164,
+  "longitude": -119.0376,
+  "category": "Evacuation",
+  "priority": "High",
+  "title": "Evacuation order for a debris flow",
+  "place": "Camarillo, CA",
+  "details": "Ventura County ordered evacuation of Marissa Lane in Camarillo Heights and a small area across Mission Drive at about 10 a.m. Thursday, after mud and debris flowed onto Mission Drive. Part of Mission Drive is closed.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-31T19:30:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2026-12-31 05:50 UTC.",
@@ -742,7 +658,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Jacksonville FL: Brantley, GA; Pierce, GA; Ware, GA; Columbia, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Jacksonville FL: Pierce, GA; Ware, GA; Brantley, GA; Columbia, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.4521&lon=-82.0355",
   "latitude": 30.4521,
   "longitude": -82.0355,
@@ -750,7 +666,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Jacksonville FL",
-  "details": "Brantley, GA; Pierce, GA; Ware, GA; Columbia, FL; and 7 more areas",
+  "details": "Pierce, GA; Ware, GA; Brantley, GA; Columbia, FL; and 7 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -882,20 +798,6 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Eureka CA: Southern Trinity; Northeastern Interior Mendocino; Northwestern and Central Trinity; Northeastern Trinity. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.3374&lon=-123.2788",
-  "latitude": 40.3374,
-  "longitude": -123.2788,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Eureka CA",
-  "details": "Southern Trinity; Northeastern Interior Mendocino; Northwestern and Central Trinity; Northeastern Trinity",
-  "starts": "",
-  "ends": "2027-01-01T12:00:00Z",
-  "as_of": ""
- },
- {
   "description": "Flood Warning from NWS Melbourne FL: Lake, FL; Volusia, FL; Seminole, FL; Brevard, FL. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=28.8249&lon=-81.2732",
   "latitude": 28.8249,
@@ -1022,6 +924,20 @@
   "as_of": ""
  },
  {
+  "description": "Winter Storm Warning from NWS Tucson AZ: White Mountains of Graham and Greenlee Counties including Hannagan Meadow. Starts 2027-01-02 00:00 (UTC-07:00), until 2027-01-03 05:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.4088&lon=-109.5100",
+  "latitude": 33.4088,
+  "longitude": -109.51,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS Tucson AZ",
+  "details": "White Mountains of Graham and Greenlee Counties including Hannagan Meadow",
+  "starts": "2027-01-02T07:00:00Z",
+  "ends": "2027-01-03T12:00:00Z",
+  "as_of": ""
+ },
+ {
   "description": "High Wind Warning from NWS Anchorage AK: Atka and Adak. In effect now, until 2026-12-31 19:00 (UTC-09:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=52.1822&lon=-174.2902",
   "latitude": 52.1822,
@@ -1050,7 +966,7 @@
   "as_of": ""
  },
  {
-  "description": "Ground delay program, San Diego International Airport (SAN). Arriving flights delayed 39 minutes on average, up to 1 hour and 45 minutes. Reason: wind. As of 2026-12-31 19:24 UTC.",
+  "description": "Ground delay program, San Diego International Airport (SAN). Arriving flights delayed 39 minutes on average, up to 1 hour and 45 minutes. Reason: wind. As of 2026-12-31 20:24 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 32.7336,
   "longitude": -117.1831,
@@ -1061,7 +977,7 @@
   "details": "Arriving flights delayed 39 minutes on average, up to 1 hour and 45 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T19:24:30Z"
+  "as_of": "2026-12-31T20:24:33Z"
  },
  {
   "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Electronic health records came back across the network on Thursday morning, 11 days after systems were taken offline. Pharmacy, imaging and laboratory systems are being reconnected in phases. As of 2026-12-31.",
@@ -1232,8 +1148,8 @@
   "as_of": "2026-12-31T18:47:01Z"
  },
  {
-  "description": "Winter storm, Canada, Meteorological Service of Canada. Postville - Makkovik. Severe on the international warning scale. As of 2026-12-31 14:53 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/ca-msc-xx/2026/12/31/14/53/44-1235f60d2fadb2fb2f4c49788091bb25.xml",
+  "description": "Winter storm, Canada, Meteorological Service of Canada. Postville - Makkovik. Severe on the international warning scale. As of 2026-12-31 19:49 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/ca-msc-xx/2026/12/31/19/49/07-b4887b5aa5a572764ec92c958c955c2c.xml",
   "latitude": 54.8395,
   "longitude": -59.251,
   "category": "Winter",
@@ -1241,9 +1157,9 @@
   "title": "Winter storm",
   "place": "Canada, Meteorological Service of Canada",
   "details": "Postville - Makkovik. Severe on the international warning scale.",
-  "starts": "2026-12-31T14:47:00Z",
-  "ends": "2027-01-01T06:53:44Z",
-  "as_of": "2026-12-31T14:53:44Z"
+  "starts": "2026-12-31T19:47:00Z",
+  "ends": "2027-01-01T11:49:07Z",
+  "as_of": "2026-12-31T19:49:07Z"
  },
  {
   "description": "Heavy snowfall, Switzerland, MeteoSwiss, Bundesamt für Meteorologie und Klimatologie. Lötschental - Naters; Jogne - Haute-Gruyere; Aletschgebiet; Sion - Crans-Montana; Val d'Entremont - Val Ferret; Conthey - Fully; Pays-d'Enhaut; Martigny - Verbier; Lauterbrunnen-Wilderswil; Adelboden-Kandersteg; Arolla; Val d'Hérens; Bex - …. Severe on the international warning scale. 24 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 10:04 UTC.",
@@ -1778,20 +1694,6 @@
   "as_of": "2026-12-31T14:31:04Z"
  },
  {
-  "description": "Heavy Rain, Solomon Islands, Meteorological Service. All Provinces. Severe on the international warning scale. As of 2026-12-31 08:09 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/sb-sims-en/2026/12/31/08/09/12-a3ed895b3087fe3dcb340018f7ab5964.xml",
-  "latitude": -9.1229,
-  "longitude": 162.0562,
-  "category": "Storm",
-  "priority": "Medium",
-  "title": "Heavy Rain",
-  "place": "Solomon Islands, Meteorological Service",
-  "details": "All Provinces. Severe on the international warning scale.",
-  "starts": "2026-12-31T08:09:12Z",
-  "ends": "2026-12-31T20:05:00Z",
-  "as_of": "2026-12-31T08:09:12Z"
- },
- {
   "description": "Heavy Rain, Seychelles, Seychelles Meteorological Authority. Amirantes, Alphonse and Coetivy Island; Aldabra,Assumption,Cosmoledo and Farquhar Island; Mahe,Praslin,La Digue,Silhouette,Bird&Denis Island. Severe on the international warning scale. As of 2026-12-31 06:25 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/sc-meteo-en/2026/12/31/06/25/00-d1f3e54420e7b35dd841e5f78ba5c111.xml",
   "latitude": -9.6946,
@@ -1904,6 +1806,76 @@
   "as_of": "2026-12-31T16:39:30Z"
  },
  {
+  "description": "Wildfire, Red hill Buckland, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 08:57:03 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 20:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=4cb1041e-b9b0-4ee5-90fa-12d8736adcb3",
+  "latitude": -42.4695,
+  "longitude": 147.8449,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "Red hill Buckland, Tasmania, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 08:57:03 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-07T04:57:02Z",
+  "ends": "2027-01-01T20:00:15Z",
+  "as_of": "2026-12-31T20:01:20Z"
+ },
+ {
+  "description": "Wildfire, Palana road Emita, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 08:57:00 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 20:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0a19fa1d-1374-4245-9be1-8ebf0b60d6dc",
+  "latitude": -39.8559,
+  "longitude": 147.9455,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "Palana road Emita, Tasmania, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 08:57:00 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-11-23T12:56:59Z",
+  "ends": "2027-01-01T20:00:15Z",
+  "as_of": "2026-12-31T20:01:20Z"
+ },
+ {
+  "description": "Wildfire, F2612290118 Swan Reach, South Australia, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 20:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=33e9ea3d-31ab-4a51-8307-e731aa33af6c",
+  "latitude": -34.5542,
+  "longitude": 139.6703,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "F2612290118 Swan Reach, South Australia, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-29T08:29:59Z",
+  "ends": "2027-01-01T20:00:15Z",
+  "as_of": "2026-12-31T20:01:05Z"
+ },
+ {
+  "description": "Wildfire, Prossers road Underwood, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 08:57:00 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 20:00 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a66ec91a-7c54-49d8-8666-05eab2c53686",
+  "latitude": -41.3701,
+  "longitude": 147.1935,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "Prossers road Underwood, Tasmania, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 08:57:00 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-22T12:56:59Z",
+  "ends": "2027-01-01T20:00:15Z",
+  "as_of": "2026-12-31T20:00:56Z"
+ },
+ {
+  "description": "Volcanic activity, Reventador, Ecuador. Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 19:43:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 19:51 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=957ad764-796d-4a28-8b77-caeb5a20a81f",
+  "latitude": -0.077,
+  "longitude": -77.656,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Reventador, Ecuador",
+  "details": "Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 19:43:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-29T10:09:59Z",
+  "ends": "2027-01-05T19:51:30Z",
+  "as_of": "2026-12-31T19:51:52Z"
+ },
+ {
   "description": "Volcanic activity, Ibu, Indonesia. Volcanic activity has been reported for Ibu in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 18:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 18:42 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=5a60c3e2-15fc-4068-b86f-ff57e1f4093c",
   "latitude": 1.488,
@@ -1972,62 +1944,6 @@
   "starts": "2026-12-22T22:59:59Z",
   "ends": "2027-01-05T16:05:57Z",
   "as_of": "2026-12-31T16:06:13Z"
- },
- {
-  "description": "Wildfire, Red hill Buckland, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 04:57:15 UTC through January 01, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 16:01 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=4cb1041e-b9b0-4ee5-90fa-12d8736adcb3",
-  "latitude": -42.4695,
-  "longitude": 147.8449,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "Red hill Buckland, Tasmania, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 04:57:15 UTC through January 01, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-07T04:57:02Z",
-  "ends": "2027-01-01T16:00:15Z",
-  "as_of": "2026-12-31T16:01:28Z"
- },
- {
-  "description": "Wildfire, Palana road Emita, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 04:57:11 UTC through January 01, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 16:01 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0a19fa1d-1374-4245-9be1-8ebf0b60d6dc",
-  "latitude": -39.8559,
-  "longitude": 147.9455,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "Palana road Emita, Tasmania, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 04:57:11 UTC through January 01, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-11-23T12:56:59Z",
-  "ends": "2027-01-01T16:00:15Z",
-  "as_of": "2026-12-31T16:01:17Z"
- },
- {
-  "description": "Wildfire, F2612290118 Swan Reach, South Australia, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 01, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 16:01 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=12b84ca8-77ac-4c3f-b690-f41e963bfd3e",
-  "latitude": -34.5542,
-  "longitude": 139.6703,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "F2612290118 Swan Reach, South Australia, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 01, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-29T08:29:59Z",
-  "ends": "2027-01-01T16:00:15Z",
-  "as_of": "2026-12-31T16:01:07Z"
- },
- {
-  "description": "Wildfire, Prossers road Underwood, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 04:57:11 UTC through January 01, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 16:00 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a66ec91a-7c54-49d8-8666-05eab2c53686",
-  "latitude": -41.3701,
-  "longitude": 147.1935,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "Prossers road Underwood, Tasmania, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 04:57:11 UTC through January 01, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-22T12:56:59Z",
-  "ends": "2027-01-01T16:00:15Z",
-  "as_of": "2026-12-31T16:00:43Z"
  },
  {
   "description": "Volcanic activity, Santa Maria, Guatemala. Volcanic activity has been reported for Santa Maria in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 15:37:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 15:42 UTC.",
@@ -2140,20 +2056,6 @@
   "starts": "2026-12-30T14:15:29Z",
   "ends": "2027-01-01T02:52:48Z",
   "as_of": "2026-12-31T14:23:17Z"
- },
- {
-  "description": "Volcanic activity, Reventador, Ecuador. Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 13:55:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 13:59 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=957ad764-796d-4a28-8b77-caeb5a20a81f",
-  "latitude": -0.077,
-  "longitude": -77.656,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Reventador, Ecuador",
-  "details": "Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 13:55:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-29T10:09:59Z",
-  "ends": "2027-01-05T13:59:21Z",
-  "as_of": "2026-12-31T13:59:36Z"
  },
  {
   "description": "Flood, S of Narathiwat, Thailand. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 03:15:54 UTC through January 01, 2027, 03:16:09 UTC for S of Narathiwat, Thailand. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 03:16 UTC.",

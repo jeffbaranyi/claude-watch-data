@@ -1,43 +1,43 @@
 {
  "tables": {
   "global_watch": {
-   "updated": "2026-12-31T19:25:18Z",
-   "rows": 177,
+   "updated": "2026-12-31T20:25:07Z",
+   "rows": 170,
    "held": false
   },
   "disruptive_weather": {
-   "updated": "2026-12-31T19:24:53Z",
+   "updated": "2026-12-31T20:24:46Z",
    "rows": 30,
    "held": false
   },
   "road_closures": {
-   "updated": "2026-12-31T19:53:28Z",
+   "updated": "2026-12-31T20:53:36Z",
    "rows": 110,
    "held": false
   },
   "traffic_cameras": {
-   "updated": "2026-12-31T19:53:28Z",
-   "rows": 34607,
+   "updated": "2026-12-31T20:53:36Z",
+   "rows": 34606,
    "held": false
   },
   "message_signs": {
-   "updated": "2026-12-31T19:53:28Z",
-   "rows": 5239,
+   "updated": "2026-12-31T20:53:36Z",
+   "rows": 5264,
    "held": false
   },
   "incidents": {
-   "updated": "2026-12-31T19:54:16Z",
-   "rows": 399,
+   "updated": "2026-12-31T20:53:46Z",
+   "rows": 419,
    "held": false
   },
   "road_conditions": {
-   "updated": "2026-12-31T19:53:28Z",
-   "rows": 8381,
+   "updated": "2026-12-31T20:53:36Z",
+   "rows": 8361,
    "held": false
   },
   "chain_controls": {
-   "updated": "2026-12-31T19:53:28Z",
-   "rows": 1004,
+   "updated": "2026-12-31T20:53:36Z",
+   "rows": 1000,
    "held": false
   },
   "ski_cameras": {

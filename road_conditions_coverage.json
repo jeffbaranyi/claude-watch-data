@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T19:53:28Z",
- "rows": 8381,
- "adverse": 980,
+ "updated": "2026-12-31T20:53:36Z",
+ "rows": 8361,
+ "adverse": 896,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,25 +22,25 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 214,
-   "adverse": 214,
-   "records_read": 1225,
+   "segments": 203,
+   "adverse": 203,
+   "records_read": 1214,
    "adverse_not_drawn": 2,
    "left_out": {
-    "status or route not readable": 4,
+    "status or route not readable": 8,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
     "neighbors too far apart to join": 20
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 44
+   "checkpoints_shown_as_points": 48
   },
   "Colorado": {
    "status": "partial",
    "note": "Only segments with a condition worth reporting are listed.",
-   "segments": 10,
-   "adverse": 10,
-   "records_read": 10,
+   "segments": 15,
+   "adverse": 15,
+   "records_read": 15,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 346,
-   "adverse": 3,
-   "records_read": 346,
+   "segments": 336,
+   "adverse": 1,
+   "records_read": 336,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -196,9 +196,9 @@
   "New Mexico": {
    "status": "partial",
    "note": "Only segments with a condition worth reporting are listed.",
-   "segments": 9,
-   "adverse": 9,
-   "records_read": 9,
+   "segments": 4,
+   "adverse": 4,
+   "records_read": 4,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -208,10 +208,10 @@
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
    "segments": 100,
    "adverse": 0,
-   "records_read": 546,
+   "records_read": 543,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 446
+    "no report given": 443
    },
    "no_line": []
   },
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 329,
+   "adverse": 275,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -246,17 +246,16 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 78,
-   "adverse": 61,
+   "segments": 79,
+   "adverse": 62,
    "records_read": 88,
-   "adverse_not_drawn": 9,
+   "adverse_not_drawn": 8,
    "left_out": {
     "report expired": 23,
-    "no line could be drawn": 10,
+    "no line could be drawn": 9,
     "line did not match the report": 2
    },
    "no_line": [
-    "OR 140: Adel, milepost 28.03 to 28.03",
     "OR 3: Flora, milepost 15.72 to 15.72",
     "OR 35: Parkdale, milepost 68 to 83.55",
     "OR 82: Minam Summit, milepost 33 to 33",
@@ -284,7 +283,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 81,
+   "adverse": 78,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -302,7 +301,7 @@
    "status": "full",
    "note": "",
    "segments": 280,
-   "adverse": 78,
+   "adverse": 80,
    "records_read": 280,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -366,9 +365,9 @@
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
    "segments": 261,
-   "adverse": 93,
+   "adverse": 76,
    "records_read": 356,
-   "adverse_not_drawn": 38,
+   "adverse_not_drawn": 34,
    "left_out": {
     "no line could be drawn": 95,
     "same as a one-direction row": 3
