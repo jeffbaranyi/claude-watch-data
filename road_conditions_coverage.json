@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T15:56:25Z",
- "rows": 8503,
- "adverse": 1621,
+ "updated": "2026-12-31T16:53:35Z",
+ "rows": 8429,
+ "adverse": 1428,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,18 +22,18 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 221,
-   "adverse": 221,
-   "records_read": 1232,
+   "segments": 218,
+   "adverse": 218,
+   "records_read": 1229,
    "adverse_not_drawn": 2,
    "left_out": {
-    "status or route not readable": 1,
+    "status or route not readable": 4,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
     "neighbors too far apart to join": 23
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 51
+   "checkpoints_shown_as_points": 50
   },
   "Colorado": {
    "status": "partial",
@@ -146,11 +146,13 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 463,
-   "adverse": 143,
-   "records_read": 463,
+   "segments": 405,
+   "adverse": 73,
+   "records_read": 405,
    "adverse_not_drawn": 0,
-   "left_out": {},
+   "left_out": {
+    "wording not recognised": 6
+   },
    "no_line": []
   },
   "Mississippi": {
@@ -206,12 +208,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 70,
+   "segments": 66,
    "adverse": 2,
-   "records_read": 545,
+   "records_read": 543,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 475
+    "no report given": 477
    },
    "no_line": []
   },
@@ -223,7 +225,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 469,
+   "adverse": 463,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -287,7 +289,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 304,
+   "adverse": 264,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -318,9 +320,9 @@
   "Virginia": {
    "status": "partial",
    "note": "Only roads with a problem are listed. County-wide ratings of secondary roads are left out.",
-   "segments": 76,
-   "adverse": 76,
-   "records_read": 76,
+   "segments": 68,
+   "adverse": 68,
+   "records_read": 68,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -353,7 +355,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 70,
+   "adverse": 6,
    "records_read": 1270,
    "adverse_not_drawn": 0,
    "left_out": {
@@ -368,12 +370,12 @@
   "Wyoming": {
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
-   "segments": 260,
-   "adverse": 107,
-   "records_read": 355,
-   "adverse_not_drawn": 48,
+   "segments": 259,
+   "adverse": 105,
+   "records_read": 356,
+   "adverse_not_drawn": 47,
    "left_out": {
-    "no line could be drawn": 95,
+    "no line could be drawn": 97,
     "same as a one-direction row": 3
    },
    "no_line": [
@@ -417,6 +419,8 @@
     "WY 89: between the Utah State Line and Sage Jct",
     "WY 89: between Border Jct and the Idaho State Line",
     "US 189: between I-80 and WY 412",
+    "US 191: between Mile Marker 12, Yellowstone Rd and Farson",
+    "US 191: between Farson and WY 351",
     "WY 28: between WY 372 and Farson",
     "WY 28: between Farson and the Fremont/Sublette Cty Line",
     "US 30: between Opal and I-80, Granger Jct",
