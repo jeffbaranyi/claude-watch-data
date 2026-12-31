@@ -120,7 +120,7 @@
   "longitude": -120.2142
  },
  {
-  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Ventura, CA; San Luis Obispo, CA. In effect now, until 2026-12-31 06:30 (UTC-08:00).",
+  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: San Luis Obispo, CA; Ventura, CA. In effect now, until 2026-12-31 06:30 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.4456&lon=-119.1077",
   "latitude": 34.4456,
   "longitude": -119.1077
