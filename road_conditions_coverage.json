@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T17:53:30Z",
- "rows": 8391,
- "adverse": 1219,
+ "updated": "2026-12-31T18:53:39Z",
+ "rows": 8366,
+ "adverse": 1083,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,9 +22,9 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 216,
-   "adverse": 216,
-   "records_read": 1227,
+   "segments": 218,
+   "adverse": 218,
+   "records_read": 1229,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 4,
@@ -33,14 +33,14 @@
     "neighbors too far apart to join": 23
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 50
+   "checkpoints_shown_as_points": 47
   },
   "Colorado": {
    "status": "partial",
    "note": "Only segments with a condition worth reporting are listed.",
-   "segments": 12,
+   "segments": 10,
    "adverse": 10,
-   "records_read": 12,
+   "records_read": 10,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 380,
-   "adverse": 47,
-   "records_read": 380,
+   "segments": 358,
+   "adverse": 15,
+   "records_read": 358,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 66,
+   "segments": 68,
    "adverse": 1,
-   "records_read": 543,
+   "records_read": 544,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 477
+    "no report given": 476
    },
    "no_line": []
   },
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 428,
+   "adverse": 372,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -247,9 +247,9 @@
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
    "segments": 79,
-   "adverse": 61,
+   "adverse": 62,
    "records_read": 90,
-   "adverse_not_drawn": 10,
+   "adverse_not_drawn": 9,
    "left_out": {
     "report expired": 21,
     "no line could be drawn": 10,
@@ -285,7 +285,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 148,
+   "adverse": 110,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -316,9 +316,9 @@
   "Virginia": {
    "status": "partial",
    "note": "Only roads with a problem are listed. County-wide ratings of secondary roads are left out.",
-   "segments": 57,
-   "adverse": 57,
-   "records_read": 57,
+   "segments": 52,
+   "adverse": 52,
+   "records_read": 52,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -351,7 +351,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 3,
+   "adverse": 1,
    "records_read": 1270,
    "adverse_not_drawn": 0,
    "left_out": {
@@ -367,9 +367,9 @@
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
    "segments": 259,
-   "adverse": 110,
+   "adverse": 104,
    "records_read": 356,
-   "adverse_not_drawn": 45,
+   "adverse_not_drawn": 44,
    "left_out": {
     "no line could be drawn": 97,
     "same as a one-direction row": 3

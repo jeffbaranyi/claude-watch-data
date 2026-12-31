@@ -84,6 +84,20 @@
   "as_of": ""
  },
  {
+  "description": "Ground stop, San Diego International Airport (SAN). Reason: wind. Expected to end 11:15 am PST. As of 2026-12-31 18:25 UTC.",
+  "url": "https://nasstatus.faa.gov/",
+  "latitude": 32.7336,
+  "longitude": -117.1831,
+  "category": "Air travel",
+  "priority": "High",
+  "title": "Ground stop",
+  "place": "San Diego International Airport (SAN)",
+  "details": "Reason: wind. Expected to end 11:15 am PST.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-31T18:25:13Z"
+ },
+ {
   "description": "Magnitude 6.0 earthquake, 144 km S of Boyolangu, Indonesia. Reported by the US Geological Survey. As of 2026-12-31 02:17 UTC.",
   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
   "latitude": -9.4194,
@@ -140,8 +154,8 @@
   "as_of": "2026-12-29T23:42:00Z"
  },
  {
-  "description": "Evacuation warning for a burn scar area, Pacific Palisades, CA. The warning covers the Palisades Fire burn scar area from 6 p.m. Wednesday. City officials expect it to last until at least 8 a.m. on January 2. As of 2026-12-30 13:00 UTC.",
-  "url": "https://laist.com/news/climate-environment/socal-storm-nye-el-nino-rain",
+  "description": "Evacuation warning for a burn scar area, Pacific Palisades, CA. The warning covers the Palisades Fire burn scar area from 6 p.m. Wednesday. City officials expect it to last until at least 8 a.m. on January 2. As of 2026-12-31 16:44 UTC.",
+  "url": "https://mynewsla.com/orange-county/2026/12/31/la-steps-up-storm-response-as-forecasters-warn-of-life-threatening-flooding-2/",
   "latitude": 34.0481,
   "longitude": -118.5265,
   "category": "Evacuation",
@@ -151,7 +165,7 @@
   "details": "The warning covers the Palisades Fire burn scar area from 6 p.m. Wednesday. City officials expect it to last until at least 8 a.m. on January 2.",
   "starts": "2026-12-31T02:00:00Z",
   "ends": "",
-  "as_of": "2026-12-30T13:00:00Z"
+  "as_of": "2026-12-31T16:44:00Z"
  },
  {
   "description": "Evacuation warning for a burn scar area, Altadena, CA. The warning covers foothill zones near the Eaton Fire burn scar, not all of Altadena, from 6 p.m. Wednesday. The debris-flow forecast and orders for especially vulnerable properties run through 8 a.m. on January 2. As of 2026-12-29 21:14 UTC.",
@@ -252,18 +266,18 @@
   "as_of": "2026-12-31"
  },
  {
-  "description": "Evacuation orders and warnings for burn scar areas, Hurst and Sunset burn scars, Los Angeles, CA. About 200 especially vulnerable properties in the Palisades, Hurst and Sunset burn areas were ordered to evacuate. Wider warnings began at 6 p.m. Wednesday. The marker is the city, not the burn scars. As of 2026-12-30 16:03 UTC.",
-  "url": "https://www.pbs.org/newshour/nation/watch-live-los-angeles-officials-give-update-on-new-years-eve-weather-as-powerful-storm-rolls-in",
+  "description": "Evacuation orders and warnings for burn scar areas, Hurst and Sunset burn scars, Los Angeles, CA. The city ordered evacuation of 217 especially vulnerable properties in the Palisades, Hurst and Sunset burn areas. Wider warnings began at 6 p.m. Wednesday. The marker is the city, not the burn scars. As of 2026-12-31 16:44 UTC.",
+  "url": "https://mynewsla.com/orange-county/2026/12/31/la-steps-up-storm-response-as-forecasters-warn-of-life-threatening-flooding-2/",
   "latitude": 34.0522,
   "longitude": -118.2437,
   "category": "Evacuation",
   "priority": "High",
   "title": "Evacuation orders and warnings for burn scar areas",
   "place": "Hurst and Sunset burn scars, Los Angeles, CA",
-  "details": "About 200 especially vulnerable properties in the Palisades, Hurst and Sunset burn areas were ordered to evacuate. Wider warnings began at 6 p.m. Wednesday. The marker is the city, not the burn scars.",
+  "details": "The city ordered evacuation of 217 especially vulnerable properties in the Palisades, Hurst and Sunset burn areas. Wider warnings began at 6 p.m. Wednesday. The marker is the city, not the burn scars.",
   "starts": "2026-12-31T02:00:00Z",
   "ends": "",
-  "as_of": "2026-12-30T16:03:00Z"
+  "as_of": "2026-12-31T16:44:00Z"
  },
  {
   "description": "Evacuation warnings for foothill areas, Sierra Madre, CA. Warnings for canyon areas near the Eaton Fire burn scar run from 8 a.m. Wednesday to 8 a.m. on January 2. As of 2026-12-29 19:08 UTC.",
@@ -420,7 +434,7 @@
   "as_of": "2026-12-31"
  },
  {
-  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2026-12-31 16:00 UTC.",
+  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2026-12-31 17:00 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 37.1305,
   "longitude": -121.6544,
@@ -431,7 +445,7 @@
   "details": "Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T16:00:00Z"
+  "as_of": "2026-12-31T17:00:00Z"
  },
  {
   "description": "Nor’easter power outages, Virginia (shown at Richmond). Thousands of customers were still without power late Wednesday. Appalachian Power moved its goal of restoring 90% of those affected by the storm to 6 p.m. Thursday. As of 2026-12-31 03:00 UTC.",
@@ -490,7 +504,7 @@
   "as_of": "2026-12-30T21:55:00Z"
  },
  {
-  "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2026-12-31 16:00 UTC.",
+  "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2026-12-31 17:00 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 35.18,
   "longitude": -120.7318,
@@ -501,7 +515,7 @@
   "details": "San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T16:00:00Z"
+  "as_of": "2026-12-31T17:00:00Z"
  },
  {
   "description": "Avalanche buried a village, Gurez valley, Bandipora district, Indian-administered Kashmir. An avalanche buried a village. India’s earth sciences minister, Jitendra Singh, said on Thursday that at least 65 people were killed. Bad weather is slowing the recovery of bodies. The marker is the district’s main town, not the village. As of 2026-12-31 11:30 UTC.",
@@ -558,6 +572,20 @@
   "starts": "2026-12-31T16:00:00Z",
   "ends": "",
   "as_of": "2026-12-31T16:45:00Z"
+ },
+ {
+  "description": "Naval mines reported in shipping lanes, Southern Red Sea (shown at Hodeidah, Yemen). The Saudi-led coalition said on Thursday that the Houthis have begun laying drifting mines on international shipping routes, and that its navy removed 26. No independent confirmation or Houthi response was reported. The marker is a port city, not a mine location. As of 2026-12-31 14:50 UTC.",
+  "url": "https://cyprus-mail.com/2026/12/31/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-in-southern-red-sea",
+  "latitude": 14.7978,
+  "longitude": 42.9545,
+  "category": "Conflict",
+  "priority": "High",
+  "title": "Naval mines reported in shipping lanes",
+  "place": "Southern Red Sea (shown at Hodeidah, Yemen)",
+  "details": "The Saudi-led coalition said on Thursday that the Houthis have begun laying drifting mines on international shipping routes, and that its navy removed 26. No independent confirmation or Houthi response was reported. The marker is a port city, not a mine location.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-31T14:50:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2026-12-31 05:50 UTC.",
@@ -656,6 +684,20 @@
   "starts": "2026-12-30T03:00:00Z",
   "ends": "2027-01-01T03:00:00Z",
   "as_of": "2026-12-29T23:38:20Z"
+ },
+ {
+  "description": "Red wind warning, Germany. Schwarzwald-Baar-Kreis; Kreis Emmendingen; Kreis Lörrach; Kreis Freudenstadt; Kreis Breisgau-Hochschwarzwald und Stadt Freiburg; Ortenaukreis; Kreis Waldshut; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-31 18:12 UTC.",
+  "url": "https://meteoalarm.org/en/live/region/DE",
+  "latitude": 52.5244,
+  "longitude": 13.4105,
+  "category": "Wind",
+  "priority": "High",
+  "title": "Red wind warning",
+  "place": "Germany",
+  "details": "Schwarzwald-Baar-Kreis; Kreis Emmendingen; Kreis Lörrach; Kreis Freudenstadt; Kreis Breisgau-Hochschwarzwald und Stadt Freiburg; Ortenaukreis; Kreis Waldshut; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
+  "starts": "2027-01-01T11:00:00Z",
+  "ends": "2027-01-02T03:00:00Z",
+  "as_of": "2026-12-31T18:12:00Z"
  },
  {
   "description": "Food crisis, South Sudan. Severe acute malnutrition has been reported in South Sudan according to the provided IPC analysis. Reports indicate that approximately 2.16 million children aged 6–59 months are suffering or expected to suffer from acute malnutrition by June 2027, including … Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-29 20:17 UTC.",
@@ -770,7 +812,7 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS Phoenix AZ: Parker Valley; Kofa; Yuma; Central La Paz; and 4 more areas. Starts 2027-01-01 13:00 (UTC-08:00), until 2027-01-01 22:00 (UTC-08:00).",
+  "description": "High Wind Warning from NWS Phoenix AZ: Parker Valley; Kofa; Yuma; Central La Paz; and 4 more areas. Starts 2027-01-01 14:00 (UTC-07:00), until 2027-01-01 23:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=33.2172&lon=-114.0280",
   "latitude": 33.2172,
   "longitude": -114.028,
@@ -798,34 +840,6 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Antelope Valley; Northern Ventura County Mountains; Eastern San Gabriel Mountains; Santa Susana Mountains; and 4 more areas. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.4617&lon=-118.2964",
-  "latitude": 34.4617,
-  "longitude": -118.2964,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "High Wind Warning",
-  "place": "NWS Los Angeles/Oxnard CA",
-  "details": "Antelope Valley; Northern Ventura County Mountains; Eastern San Gabriel Mountains; Santa Susana Mountains; and 4 more areas",
-  "starts": "",
-  "ends": "2027-01-01T00:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "Winter Storm Warning from NWS Pocatello ID: Centennial Mountains/Island Park; Beaverhead/Lemhi Highlands; Big Hole Mountains; Marsh and Arbon Highlands; and 3 more areas. In effect now, until 2027-01-01 05:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=42.9895&lon=-111.7470",
-  "latitude": 42.9895,
-  "longitude": -111.747,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Pocatello ID",
-  "details": "Centennial Mountains/Island Park; Beaverhead/Lemhi Highlands; Big Hole Mountains; Marsh and Arbon Highlands; and 3 more areas",
-  "starts": "",
-  "ends": "2027-01-01T12:00:00Z",
-  "as_of": ""
- },
- {
   "description": "Winter Storm Warning from NWS Sacramento CA: Western Shasta County Mountains Above 3000 ft; Eastern Shasta County Mountains and Southern Cascades Above 3000 ft; Burney Basin; Tehama County Coast Range Above 3000 ft; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.6578&lon=-121.7702",
   "latitude": 40.6578,
@@ -840,21 +854,7 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS Cheyenne WY: Central Laramie Range and Southwest Platte County; South Laramie Range; South Laramie Range Foothills; North Snowy Range Foothills; and 2 more areas. In effect now, until 2026-12-31 11:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=41.8778&lon=-105.2243",
-  "latitude": 41.8778,
-  "longitude": -105.2243,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "High Wind Warning",
-  "place": "NWS Cheyenne WY",
-  "details": "Central Laramie Range and Southwest Platte County; South Laramie Range; South Laramie Range Foothills; North Snowy Range Foothills; and 2 more areas",
-  "starts": "",
-  "ends": "2026-12-31T18:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains West; Yellowstone National Park; Wind River Mountains East; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Yellowstone National Park; Jackson Hole; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055,
@@ -862,7 +862,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Riverton WY",
-  "details": "Jackson Hole; Wind River Mountains West; Yellowstone National Park; Wind River Mountains East; and 2 more areas",
+  "details": "Wind River Mountains East; Yellowstone National Park; Jackson Hole; Teton and Gros Ventre Mountains; and 2 more areas",
   "starts": "",
   "ends": "2027-01-01T18:00:00Z",
   "as_of": ""
@@ -896,6 +896,20 @@
   "as_of": ""
  },
  {
+  "description": "Winter Storm Warning from NWS Pocatello ID: Marsh and Arbon Highlands; Bear River Range; Blackfoot Mountains; Caribou Range. In effect now, until 2027-01-01 05:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=42.9895&lon=-111.7470",
+  "latitude": 42.9895,
+  "longitude": -111.747,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS Pocatello ID",
+  "details": "Marsh and Arbon Highlands; Bear River Range; Blackfoot Mountains; Caribou Range",
+  "starts": "",
+  "ends": "2027-01-01T12:00:00Z",
+  "as_of": ""
+ },
+ {
   "description": "Winter Storm Warning from NWS Eureka CA: Southern Trinity; Northeastern Interior Mendocino; Northwestern and Central Trinity; Northeastern Trinity. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.3374&lon=-123.2788",
   "latitude": 40.3374,
@@ -905,20 +919,6 @@
   "title": "Winter Storm Warning",
   "place": "NWS Eureka CA",
   "details": "Southern Trinity; Northeastern Interior Mendocino; Northwestern and Central Trinity; Northeastern Trinity",
-  "starts": "",
-  "ends": "2027-01-01T12:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "Winter Storm Warning from NWS Medford OR: Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County; Modoc County. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=41.5425&lon=-121.8968",
-  "latitude": 41.5425,
-  "longitude": -121.8968,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Medford OR",
-  "details": "Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County; Modoc County",
   "starts": "",
   "ends": "2027-01-01T12:00:00Z",
   "as_of": ""
@@ -980,17 +980,17 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Great Falls MT: Ruby Mountains and Southern Beaverhead Mountains; Gallatin and Madison County Mountains and Centennial Mountains. In effect now, until 2026-12-31 11:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=44.8223&lon=-112.6561",
-  "latitude": 44.8223,
-  "longitude": -112.6561,
-  "category": "Winter",
+  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
+  "latitude": 34.7342,
+  "longitude": -119.1611,
+  "category": "Wind",
   "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Great Falls MT",
-  "details": "Ruby Mountains and Southern Beaverhead Mountains; Gallatin and Madison County Mountains and Centennial Mountains",
+  "title": "High Wind Warning",
+  "place": "NWS Los Angeles/Oxnard CA",
+  "details": "Northern Ventura County Mountains; Eastern San Gabriel Mountains",
   "starts": "",
-  "ends": "2026-12-31T18:00:00Z",
+  "ends": "2027-01-01T00:00:00Z",
   "as_of": ""
  },
  {
@@ -1047,20 +1047,6 @@
   "details": "Apple and Lucerne Valleys",
   "starts": "",
   "ends": "2026-12-31T21:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "Winter Storm Warning from NWS Billings MT: Absaroka/Beartooth Mountains. In effect now, until 2026-12-31 17:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=45.2539&lon=-110.0918",
-  "latitude": 45.2539,
-  "longitude": -110.0918,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Billings MT",
-  "details": "Absaroka/Beartooth Mountains",
-  "starts": "",
-  "ends": "2027-01-01T00:00:00Z",
   "as_of": ""
  },
  {
@@ -1512,20 +1498,6 @@
   "as_of": "2026-12-29T12:48:00Z"
  },
  {
-  "description": "Severe weather warning, Iran (Islamic Republic of), Iran Meteorological Organization. دوشنبه ۱۴۰۵/۱۰/۰۷: جنوب آذربایجان غربی، کردستان، کرمانشاه، لرستان، ایلام، شمال خوزستان، سه‌شنبه ۱۴۰۵/۱۰/۰۸: شرق لرستان، شمال شرق خوزستان، چهارمحال و بختیاری، ارتفاعات غرب اصفهان و ارتفاعات شمال البرز و تهران، چهارشنبه ۱۴۰۵/۱۰/۰۹: جنوب …. Issued in the local language as “بارش شدید برف، در نواحی گرمسیر بارش شدید باران با رعد و برق، وزش باد شدید موقت و پدیده مه”. Severe on the international warning scale. As of 2026-12-27 11:24 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/ir-irimo-fa/2026/12/27/11/24/21-6cd55e0a1dbae50605eaf03cebd9188b.xml",
-  "latitude": 34.5366,
-  "longitude": 48.266,
-  "category": "Storm",
-  "priority": "Medium",
-  "title": "Severe weather warning",
-  "place": "Iran (Islamic Republic of), Iran Meteorological Organization",
-  "details": "دوشنبه ۱۴۰۵/۱۰/۰۷: جنوب آذربایجان غربی، کردستان، کرمانشاه، لرستان، ایلام، شمال خوزستان، سه‌شنبه ۱۴۰۵/۱۰/۰۸: شرق لرستان، شمال شرق خوزستان، چهارمحال و بختیاری، ارتفاعات غرب اصفهان و ارتفاعات شمال البرز و تهران، چهارشنبه ۱۴۰۵/۱۰/۰۹: جنوب …. Issued in the local language as “بارش شدید برف، در نواحی گرمسیر بارش شدید باران با رعد و برق، وزش باد شدید موقت و پدیده مه”. Severe on the international warning scale.",
-  "starts": "2026-12-27T20:30:00Z",
-  "ends": "2026-12-31T17:30:00Z",
-  "as_of": "2026-12-27T11:24:21Z"
- },
- {
   "description": "Orange Snow-ice Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Piemonte; Valle d'Aosta. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:59 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2026/12/31/10/59/53-12a82e04a849e8bf9dc12fb92544e32c.xml",
   "latitude": 45.061,
@@ -1848,7 +1820,7 @@
   "as_of": "2026-12-31T16:39:30Z"
  },
  {
-  "description": "Orange wind warning, Germany. Erzgebirgskreis; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis Ostallgäu; Kreis Bad Tölz-Wolfratshausen; Kreis Traunstein; Kreis Oberallgäu; Kreis und Stadt Rosenheim; Schwarzwald-Baar-Kreis; Kreis …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-31 16:14 UTC.",
+  "description": "Orange wind warning, Germany. Erzgebirgskreis; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis Ostallgäu; Kreis Bad Tölz-Wolfratshausen; Kreis Traunstein; Kreis Oberallgäu; Kreis und Stadt Rosenheim; Schwarzwald-Baar-Kreis; Kreis …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-31 18:12 UTC.",
   "url": "https://meteoalarm.org/en/live/region/DE",
   "latitude": 52.5244,
   "longitude": 13.4105,
@@ -1858,11 +1830,11 @@
   "place": "Germany",
   "details": "Erzgebirgskreis; Kreis Miesbach; Kreis Garmisch-Partenkirchen; Kreis Berchtesgadener Land; Kreis Ostallgäu; Kreis Bad Tölz-Wolfratshausen; Kreis Traunstein; Kreis Oberallgäu; Kreis und Stadt Rosenheim; Schwarzwald-Baar-Kreis; Kreis …. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
   "starts": "2026-12-30T13:14:00Z",
-  "ends": "2027-01-01T16:00:00Z",
-  "as_of": "2026-12-31T16:14:00Z"
+  "ends": "2027-01-02T05:00:00Z",
+  "as_of": "2026-12-31T18:12:00Z"
  },
  {
-  "description": "Orange thunderstorm warning, Germany. Kreis Herford; Kreis Minden-Lübbecke; Kreis Gütersloh; Kreis Lippe. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-31 16:33 UTC.",
+  "description": "Orange thunderstorm warning, Germany. Kreis Celle; Kreis Nienburg (Weser); Heidekreis; Kreis Uelzen; Kreis Gifhorn; Region Hannover. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2026-12-31 17:18 UTC.",
   "url": "https://meteoalarm.org/en/live/region/DE",
   "latitude": 52.5244,
   "longitude": 13.4105,
@@ -1870,10 +1842,24 @@
   "priority": "Medium",
   "title": "Orange thunderstorm warning",
   "place": "Germany",
-  "details": "Kreis Herford; Kreis Minden-Lübbecke; Kreis Gütersloh; Kreis Lippe. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
-  "starts": "2026-12-31T16:33:00Z",
-  "ends": "2026-12-31T17:45:00Z",
-  "as_of": "2026-12-31T16:33:00Z"
+  "details": "Kreis Celle; Kreis Nienburg (Weser); Heidekreis; Kreis Uelzen; Kreis Gifhorn; Region Hannover. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
+  "starts": "2026-12-31T17:18:00Z",
+  "ends": "2026-12-31T18:30:00Z",
+  "as_of": "2026-12-31T17:18:00Z"
+ },
+ {
+  "description": "Volcanic activity, Fuego, Guatemala. Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 17:48:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 17:59 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=d47c3a21-14a7-47aa-aea7-02c62ca2f758",
+  "latitude": 14.473,
+  "longitude": -90.88,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Fuego, Guatemala",
+  "details": "Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 17:48:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2025-12-17T01:59:59Z",
+  "ends": "2027-01-05T17:59:00Z",
+  "as_of": "2026-12-31T17:59:21Z"
  },
  {
   "description": "Volcanic activity, Nevados de Chillán, Chile. Volcanic activity has been reported for Nevados de Chillán in Chile, by the Buenos Aires Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 16:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 16:48 UTC.",
@@ -2114,20 +2100,6 @@
   "as_of": "2026-12-31T13:54:43Z"
  },
  {
-  "description": "Volcanic activity, Fuego, Guatemala. Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 11:55:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 12:10 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=d47c3a21-14a7-47aa-aea7-02c62ca2f758",
-  "latitude": 14.473,
-  "longitude": -90.88,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Fuego, Guatemala",
-  "details": "Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 11:55:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2025-12-17T01:59:59Z",
-  "ends": "2027-01-05T12:06:47Z",
-  "as_of": "2026-12-31T12:10:13Z"
- },
- {
   "description": "Flood, S of Narathiwat, Thailand. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 03:15:54 UTC through January 01, 2027, 03:16:09 UTC for S of Narathiwat, Thailand. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 03:16 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a5d73766-fd50-49cf-b589-ea404959fca5",
   "latitude": 6.1792,
@@ -2224,20 +2196,6 @@
   "starts": "2026-12-29T09:29:59Z",
   "ends": "2027-01-04T10:16:14Z",
   "as_of": "2026-12-30T10:16:29Z"
- },
- {
-  "description": "Flood, Ulverston, United Kingdom. United Kingdom of Great Britain and Northern Ireland Met Office has issued a Flood Warning for December 29, 2026, 18:07:54 UTC through December 31, 2026, 18:07:54 UTC for Dragley Beck from Dragley Beck Bridge on Well Lane downstream to South Ulverston … Listed at Warning level by the Pacific Disaster Center. As of 2026-12-29 18:18 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=932c7de9-0299-4e16-9b0a-67355cd30dba",
-  "latitude": 54.1902,
-  "longitude": -3.0797,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood",
-  "place": "Ulverston, United Kingdom",
-  "details": "United Kingdom of Great Britain and Northern Ireland Met Office has issued a Flood Warning for December 29, 2026, 18:07:54 UTC through December 31, 2026, 18:07:54 UTC for Dragley Beck from Dragley Beck Bridge on Well Lane downstream to South Ulverston … Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-29T18:07:53Z",
-  "ends": "2026-12-31T18:07:53Z",
-  "as_of": "2026-12-29T18:18:20Z"
  },
  {
   "description": "Volcanic activity, Mayon, Philippines. Volcanic activity has been reported for Mayon in Philippines, by the Tokyo Volcanic Ash Advisory Centre (VAAC) on December 28, 2026, 17:05:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-28 17:10 UTC.",
