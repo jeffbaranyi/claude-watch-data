@@ -107,7 +107,7 @@ const R=6378137,num=n=>n.toLocaleString('en-US');
 const said=r=>r.message?r.message.replaceAll(' // ',' | ').replaceAll(' / ',' '):{'see picture':'See the picture of the sign',blank:'Blank'}[r.status]??'No data from the sign';
 const device=(t,F)=>(v,i)=>{const g=n=>v[F.indexOf(n)]??'',lat=+g('latitude'),lon=+g('longitude'),img=link(g(t==='cam'?'image_url':'sign_image_url')),vid=link(g('video_url'));
  const o={id:t+i,dev:t,lat,lon,x:R*lon*Math.PI/180,y:R*Math.log(Math.tan(Math.PI/4+lat*Math.PI/360)),state:g('state'),title:g('name')||g('road')||'Unnamed',road:g('road'),dir:g('direction'),img,url:link(g('url'))||(/^https?:/.test(g('url'))?g('url'):'')};
- if(t==='cam')Object.assign(o,{kind:CAMS[img?0:1],late:!!g('late'),stream:/^https:.*\.m3u8(\?|$)/i.test(vid)?vid:'',page:!img&&!/\.m3u8(\?|$)/i.test(vid)?vid:'',line:img?o.dir:'Video only'});
+ if(t==='cam')Object.assign(o,{kind:CAMS[img?0:1],late:!!g('late'),placed:!!g('placed'),stream:/^https:.*\.m3u8(\?|$)/i.test(vid)?vid:'',page:!img&&!/\.m3u8(\?|$)/i.test(vid)?vid:'',line:img?o.dir:'Video only'});
  else{Object.assign(o,{message:g('message'),status:g('status'),how:g('message_source')});o.kind=SIGNS[o.message?0:o.status==='see picture'?1:o.status==='blank'?2:3];o.line=said(o)}
  o.d=[o.title,o.road,o.dir,o.state,o.message].join(' ');o.key=[t,o.title,lat,lon,img].join('|');return o};
 const picture=(r,what)=>{const cap=el('figcaption',{role:'status'}),img=el('img',{alt:`${what}: ${r.title}`,referrerPolicy:'no-referrer',decoding:'async',hidden:true}),host=new URL(r.img).hostname;let slow;
@@ -153,7 +153,7 @@ const start=async s0=>{
   else{if(r.message)for(const g of r.message.split(' // '))b.append(el('div',{class:'sign'},g.split(' / ').join('\n')));
    else P(r.status==='see picture'?'The state publishes this sign only as a picture, and its text could not be read with certainty.':r.status==='blank'?'The sign was blank at the last check.':'The state had no data from this sign at the last check.');
    P(`Checked ${fmt(upd())}. The sign may have changed since then.`);if(r.how==='read from the sign picture')P('A program read this text from the state’s picture of the sign.');else if(r.how&&r.how!=='state text')P(`Source of the text: ${r.how}.`);if(r.img)pic('Sign picture')}
-  P(`${r.lat.toFixed(5)}, ${r.lon.toFixed(5)}`);if(r.url)btn('Open the state site',{href:r.url,appearance:'solid',...out});
+  P(`${r.lat.toFixed(5)}, ${r.lon.toFixed(5)}`,...(r.placed?[el('br'),'Approximate: the state gives a mile marker, not coordinates, so the marker is on the highway at that mile.']:[]));if(r.url)btn('Open the state site',{href:r.url,appearance:'solid',...out});
   const f=el('calcite-flow-item',{id:'detail',heading:r.title,description:[r.dev==='cam'?'Camera':'Message sign',r.state,r.dir].filter(Boolean).join(' · ')},b);
   const by=cur().filter(x=>x!==r&&x.lat===r.lat&&x.lon===r.lon);if(by.length)f.append(el('calcite-list',{label:'Also at this spot','selection-mode':'none'},el('calcite-list-item-group',{heading:`Also at this spot (${by.length})`},...by.slice(0,40).map(x=>item(x,false,back)))));
   push(f,back);map?.select(r,go)};
