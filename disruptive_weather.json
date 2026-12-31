@@ -54,16 +54,16 @@
   "longitude": -121.7702
  },
  {
+  "description": "High Wind Warning from NWS Cheyenne WY: Central Laramie Range and Southwest Platte County; South Laramie Range; South Laramie Range Foothills; North Snowy Range Foothills; and 2 more areas. In effect now, until 2026-12-31 11:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=41.8778&lon=-105.2243",
+  "latitude": 41.8778,
+  "longitude": -105.2243
+ },
+ {
   "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains West; Yellowstone National Park; Wind River Mountains East; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055
- },
- {
-  "description": "High Wind Warning from NWS Cheyenne WY: Converse County Lower Elevations; North Snowy Range Foothills; Central Laramie Range and Southwest Platte County; South Laramie Range; and 1 more area. In effect now, until 2026-12-31 11:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=41.8778&lon=-105.2243",
-  "latitude": 41.8778,
-  "longitude": -105.2243
  },
  {
   "description": "Flood Warning from NWS Newport/Morehead City NC: Craven, NC; Lenoir, NC; Pitt, NC; Greene, NC; and 1 more area. In effect now, until further notice.",
@@ -72,7 +72,7 @@
   "longitude": -77.433
  },
  {
-  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ; Cumberland, NJ; and 1 more area. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Passaic, NJ; Morris, NJ; Cumberland, NJ; and 1 more area. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.8478&lon=-74.3259",
   "latitude": 40.8478,
   "longitude": -74.3259
@@ -120,7 +120,7 @@
   "longitude": -120.2142
  },
  {
-  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: San Luis Obispo, CA; Ventura, CA. In effect now, until 2026-12-31 06:30 (UTC-08:00).",
+  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Ventura, CA; San Luis Obispo, CA. In effect now, until 2026-12-31 10:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.4456&lon=-119.1077",
   "latitude": 34.4456,
   "longitude": -119.1077
@@ -150,6 +150,24 @@
   "longitude": -119.1611
  },
  {
+  "description": "Flash Flood Warning from NWS San Francisco CA: Monterey, CA. In effect now, until 2026-12-31 09:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=36.2529&lon=-121.7054",
+  "latitude": 36.2529,
+  "longitude": -121.7054
+ },
+ {
+  "description": "High Wind Warning from NWS Anchorage AK: Atka and Adak. Starts 2026-12-31 07:00 (UTC-09:00), until 2026-12-31 19:00 (UTC-09:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=52.1822&lon=-174.2902",
+  "latitude": 52.1822,
+  "longitude": -174.2902
+ },
+ {
+  "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-01 09:00 (UTC-09:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=57.1845&lon=-170.2791",
+  "latitude": 57.1845,
+  "longitude": -170.2791
+ },
+ {
   "description": "Blizzard Warning from NWS Las Vegas NV: Eastern Sierra Slopes of Inyo County. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.8269&lon=-118.3410",
   "latitude": 36.8269,
@@ -166,23 +184,5 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=45.2539&lon=-110.0918",
   "latitude": 45.2539,
   "longitude": -110.0918
- },
- {
-  "description": "Flash Flood Warning from NWS San Francisco CA: Monterey, CA. In effect now, until 2026-12-31 09:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=36.2529&lon=-121.7054",
-  "latitude": 36.2529,
-  "longitude": -121.7054
- },
- {
-  "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-01 09:00 (UTC-09:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=57.1845&lon=-170.2791",
-  "latitude": 57.1845,
-  "longitude": -170.2791
- },
- {
-  "description": "High Wind Warning from NWS Anchorage AK: Atka and Adak. Starts 2026-12-31 07:00 (UTC-09:00), until 2026-12-31 19:00 (UTC-09:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=52.1822&lon=-174.2902",
-  "latitude": 52.1822,
-  "longitude": -174.2902
  }
 ]

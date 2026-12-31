@@ -6,6 +6,7 @@ Disruptive events worldwide and US road conditions, refreshed about once an hour
 
 - Global watch: https://jeffbaranyi.github.io/claude-watch-data/watch-map/
 - Road closures: https://jeffbaranyi.github.io/claude-watch-data/road-closures-map/
+- Traffic cameras and message signs: https://jeffbaranyi.github.io/claude-watch-data/cameras-map/
 
 ## Tables
 

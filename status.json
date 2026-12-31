@@ -1,12 +1,12 @@
 {
  "tables": {
   "global_watch": {
-   "updated": "2026-12-31T12:25:26Z",
-   "rows": 168,
+   "updated": "2026-12-31T13:25:26Z",
+   "rows": 169,
    "held": false
   },
   "disruptive_weather": {
-   "updated": "2026-12-31T12:24:54Z",
+   "updated": "2026-12-31T13:24:57Z",
    "rows": 31,
    "held": false
   },
