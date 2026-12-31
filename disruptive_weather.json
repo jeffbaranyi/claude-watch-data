@@ -12,7 +12,7 @@
   "longitude": -82.0355
  },
  {
-  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Antelope Valley; San Luis Obispo County Interior Valleys; Northern Ventura County Mountains; Eastern San Gabriel Mountains; and 10 more areas. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
+  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains; San Luis Obispo County Interior Valleys; Antelope Valley; and 10 more areas. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
   "longitude": -119.1611
@@ -24,7 +24,7 @@
   "longitude": -113.4263
  },
  {
-  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Norfolk, MA; Kent, RI; Providence, RI; and 9 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Boston/Norton MA: New London, CT; Washington, RI; Kent, RI; Providence, RI; and 9 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=41.7496&lon=-71.4772",
   "latitude": 41.7496,
   "longitude": -71.4772
@@ -48,7 +48,7 @@
   "longitude": -118.8599
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains East; Yellowstone National Park; Wind River Mountains West; and 2 more areas. In effect now, until 2026-12-31 23:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Jackson Hole; Wind River Mountains East; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2026-12-31 23:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055
@@ -72,7 +72,7 @@
   "longitude": -116.7096
  },
  {
-  "description": "Flood Warning from NWS Wilmington NC: Florence, SC; Marion, SC; Pender, NC; Robeson, NC. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Wilmington NC: Robeson, NC; Pender, NC; Florence, SC; Marion, SC. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
   "latitude": 34.6096,
   "longitude": -79.0428
@@ -90,7 +90,7 @@
   "longitude": -120.5471
  },
  {
-  "description": "Winter Storm Warning from NWS Eureka CA: Northeastern Interior Mendocino; Northwestern and Central Trinity; Northeastern Trinity; Southern Trinity. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Eureka CA: Northeastern Interior Mendocino; Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity. In effect now, until 2027-01-01 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.3374&lon=-123.2788",
   "latitude": 40.3374,
   "longitude": -123.2788
@@ -144,7 +144,7 @@
   "longitude": -118.6987
  },
  {
-  "description": "Flash Flood Warning from NWS San Francisco CA: Monterey, CA. In effect now, until 2026-12-30 20:45 (UTC-08:00).",
+  "description": "Flash Flood Warning from NWS San Francisco CA: Monterey, CA. In effect now, until 2026-12-30 23:45 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.2529&lon=-121.7054",
   "latitude": 36.2529,
   "longitude": -121.7054

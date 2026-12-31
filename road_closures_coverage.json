@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-31T03:53:32Z",
+ "updated": "2026-12-31T04:53:40Z",
  "rows": 122,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 176,
+   "records_read": 178,
    "left_out": {
     "long-term": 1
    },
@@ -41,8 +41,8 @@
   "California": {
    "status": "full",
    "note": "",
-   "closures": 28,
-   "records_read": 4729,
+   "closures": 27,
+   "records_read": 4826,
    "left_out": {
     "long-term": 4
    },
@@ -51,8 +51,8 @@
   "Colorado": {
    "status": "full",
    "note": "",
-   "closures": 12,
-   "records_read": 287,
+   "closures": 11,
+   "records_read": 286,
    "left_out": {
     "future": 1,
     "long-term": 2
@@ -63,7 +63,7 @@
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every Connecticut closure.",
    "closures": 1,
-   "records_read": 116,
+   "records_read": 117,
    "left_out": {
     "long-term": 9,
     "date in the text does not match": 1
@@ -91,8 +91,8 @@
   "Georgia": {
    "status": "full",
    "note": "",
-   "closures": 5,
-   "records_read": 53,
+   "closures": 6,
+   "records_read": 56,
    "left_out": {
     "long-term": 17,
     "future": 5
@@ -114,7 +114,7 @@
    "status": "partial",
    "note": "Planned road work only. The state publishes no open feed of weather, flood or crash closures, so those are missing here.",
    "closures": 0,
-   "records_read": 822,
+   "records_read": 821,
    "left_out": {
     "long-term": 24
    },
@@ -156,7 +156,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 111,
+   "records_read": 114,
    "left_out": {
     "long-term": 14,
     "future": 2
@@ -175,7 +175,7 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 334,
+   "records_read": 333,
    "left_out": {
     "future": 21,
     "long-term": 16,
@@ -197,7 +197,7 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 91,
+   "records_read": 93,
    "left_out": {
     "long-term": 2
    },
@@ -217,7 +217,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 107,
+   "records_read": 104,
    "left_out": {
     "long-term": 17,
     "future": 3
@@ -228,7 +228,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 576,
+   "records_read": 583,
    "left_out": {
     "long-term": 5
    },
@@ -259,7 +259,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 28,
+   "records_read": 29,
    "left_out": {
     "long-term": 3
    },
@@ -308,8 +308,8 @@
   "New Mexico": {
    "status": "full",
    "note": "",
-   "closures": 2,
-   "records_read": 96,
+   "closures": 1,
+   "records_read": 95,
    "left_out": {
     "ended": 1,
     "long-term": 2
@@ -319,10 +319,10 @@
   "New York": {
    "status": "full",
    "note": "",
-   "closures": 4,
-   "records_read": 1091,
+   "closures": 6,
+   "records_read": 1101,
    "left_out": {
-    "long-term": 15,
+    "long-term": 17,
     "future": 13,
     "ended": 1
    },
@@ -395,7 +395,7 @@
    "status": "full",
    "note": "",
    "closures": 4,
-   "records_read": 69,
+   "records_read": 71,
    "left_out": {
     "long-term": 16,
     "ended": 1
@@ -426,7 +426,7 @@
    "status": "full",
    "note": "",
    "closures": 26,
-   "records_read": 153,
+   "records_read": 155,
    "left_out": {
     "long-term": 21
    },
@@ -436,7 +436,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 81,
+   "records_read": 83,
    "left_out": {
     "long-term": 2
    },
@@ -446,7 +446,7 @@
    "status": "full",
    "note": "",
    "closures": 5,
-   "records_read": 76,
+   "records_read": 77,
    "left_out": {
     "future": 3
    },
