@@ -25,6 +25,11 @@
    "rows": 5222,
    "held": false
   },
+  "incidents": {
+   "updated": "2026-12-31T16:36:48Z",
+   "rows": 410,
+   "held": false
+  },
   "road_conditions": {
    "updated": "2026-12-31T15:56:25Z",
    "rows": 8503,

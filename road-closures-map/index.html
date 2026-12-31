@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Road closures map</title>
-<meta name="claude:search" content="An interactive map of full road closures across the United States caused by weather, crashes, hazards and other short-term events, gathered from state transportation department feeds. A second view draws current road conditions (ice, snow, frost, high wind, low visibility) as lines along the road, a third shows state traffic cameras and a fourth the text on electronic message signs. People filter by cause or condition, search by road or place, and tap a marker or list entry for details. States with partial or no data are shaded so a blank area is not read as open roads. Built with the ArcGIS Maps SDK for JavaScript and Calcite. Also: 511 map, DOT closure dashboard.">
+<meta name="claude:search" content="An interactive map of full road closures across the United States caused by weather, crashes, hazards and other short-term events, gathered from state transportation department feeds. A second view draws current road conditions (ice, snow, frost, high wind, low visibility) as lines along the road, others show current traffic incidents and alerts (crashes, stopped vehicles, hazards, flooding), state traffic cameras and the text on electronic message signs. People filter by cause or condition, search by road or place, and tap a marker or list entry for details. States with partial or no data are shaded so a blank area is not read as open roads. Built with the ArcGIS Maps SDK for JavaScript and Calcite. Also: 511 map, DOT closure dashboard.">
 <link rel="stylesheet" href="calcite/main.css">
 <style>
 :root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#0d1c24)}
@@ -23,7 +23,7 @@ calcite-flow{height:100%;min-height:0}
 .pin{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--c);margin:4px}
 .pin svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 #kinds .pin{width:20px;height:20px;margin:0}#kinds .pin svg{width:13px;height:13px}
-#tab{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--calcite-color-border-input,#888);border:1px solid var(--calcite-color-border-input,#888)}#tab button{min-height:44px;border:0;background:var(--calcite-color-foreground-1,Canvas);color:inherit;font:inherit;cursor:pointer}#tab button[aria-pressed=true]{background:var(--calcite-color-brand,#007ac2);color:var(--calcite-color-foreground-1,#fff);font-weight:600}#tab button:focus-visible{outline:2px solid var(--calcite-color-brand,#007ac2);outline-offset:2px}
+#tab button:last-child:nth-child(3n+2){grid-column:span 2}#tab{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--calcite-color-border-input,#888);border:1px solid var(--calcite-color-border-input,#888)}#tab button{min-height:44px;border:0;background:var(--calcite-color-foreground-1,Canvas);color:inherit;font:inherit;cursor:pointer}#tab button[aria-pressed=true]{background:var(--calcite-color-brand,#007ac2);color:var(--calcite-color-foreground-1,#fff);font-weight:600}#tab button:focus-visible{outline:2px solid var(--calcite-color-brand,#007ac2);outline-offset:2px}
 .bar{display:block;width:20px;height:6px;border-radius:3px;background:var(--c)}calcite-list .bar{width:26px;margin:4px}
 #key{position:absolute;left:12px;bottom:32px;margin:0;padding:8px 12px;display:grid;gap:4px;font-size:14px;background:var(--calcite-color-foreground-1,Canvas);border:1px solid var(--calcite-color-border-2,#8886)}
 #key span{display:flex;gap:8px;align-items:center}#key i{width:22px;height:15px;border:1px solid #8a8f92;flex:none}
@@ -40,20 +40,20 @@ calcite-flow{height:100%;min-height:0}
 <calcite-flow-item id="main" heading="Road closures" description="Loading the latest closures…" selected>
 <div id="tools">
 <calcite-notice id="stale" kind="warning" icon="exclamation-mark-triangle" scale="s"><div slot="message" id="staleText"></div></calcite-notice>
-<div id="tab" role="group" aria-label="What to show"><button type="button" value="closures">Closures</button><button type="button" value="cond">Road conditions</button><button type="button" value="cam">Traffic cameras</button><button type="button" value="sign">Message signs</button></div>
+<div id="tab" role="group" aria-label="What to show"><button type="button" value="closures">Closures</button><button type="button" value="inc">Incidents</button><button type="button" value="cond">Conditions</button><button type="button" value="cam">Cameras</button><button type="button" value="sign">Signs</button></div>
 <calcite-input-text id="q" icon="search" clearable placeholder="Search a road, state or place" aria-label="Search a road, state or place" scale="l"></calcite-input-text>
 <div id="kinds" role="group" aria-label="Show or hide by type"></div>
 <calcite-button id="cov" appearance="outline" kind="neutral" width="full" scale="m">Which states are covered</calcite-button></div>
 <p id="none" hidden></p>
 <calcite-list id="list" label="Closures" selection-mode="none"></calcite-list>
 </calcite-flow-item></calcite-flow></div>
-<div id="map" role="region" aria-label="Map of road closures, road conditions, traffic cameras and message signs"><div id="view"></div>
+<div id="map" role="region" aria-label="Map of road closures, incidents, road conditions, traffic cameras and message signs"><div id="view"></div>
 <div id="zoom"><calcite-action id="in" icon="plus" text="Zoom in" scale="l"></calcite-action><calcite-action id="out" icon="minus" text="Zoom out" scale="l"></calcite-action><calcite-action id="home" icon="home" text="Show the whole country" scale="l"></calcite-action></div>
 <p id="credit">Powered by Esri. Borders: US Census Bureau</p>
 <div id="key" aria-label="Map key"><span><i class="p"></i>Partial data</span><span><i class="n"></i>No data</span></div>
 <p id="note">Loading the map…</p></div>
 <script type="module">
-// closures.csv, status.json, conditions.json, cameras.json and signs.json are replaced every hour; this page only reads them.
+// closures.csv, status.json, incidents.json, conditions.json, cameras.json and signs.json are replaced every hour; this page only reads them.
 // The same page runs in two places. On the public GitHub site (WEB) it loads the ArcGIS Maps SDK from Esri, draws the
 // Dark Gray Canvas basemap and shows state camera pictures. The private host blocks every other site, so there it uses
 // vendor.js (ArcGIS Maps SDK for JavaScript 5.2.13 and Calcite 5.2.2, bundled from Esri's npm packages) with no basemap.
@@ -83,7 +83,9 @@ const CK=[['Closed','#c4161c','#ff6058'],['Chains required','#a8268a','#ff93dc']
 const CAMD='M3 8h4l2-3h6l2 3h4v11H3zM12 10a3.200 3.200 0 1 0 0 6.400 3.200 3.200 0 0 0 0-6.400',BOARD='M3 5h18v10H3zM8 15v5M16 15v5';
 const CAMS=[['Picture',null,'#0b6e8f',CAMD],['Video only',null,'#6a3a9c','M3 6h12v12H3zM15 11l6-4v10l-6-4']];
 const SIGNS=[['Showing a message',null,'#b8480a',BOARD+'M7 9h10M7 12h6'],['Picture only',null,'#8b3a8f',BOARD+'M7 12l3-3 3 3 2-2 2 2'],['Blank',null,'#59656c',BOARD],['No data',null,'#444f57',BOARD+'M9.500 8l5 4M14.500 8l-5 4']];
-const TABS={closures:{h:'Road closures',pre:'',k:KINDS,n:'closures'},cond:{h:'Road conditions',pre:'c:',k:CK,n:'road segments and checkpoints with a problem'},cam:{h:'Traffic cameras',pre:'cam:',k:CAMS,n:'cameras',file:'cameras.json'},sign:{h:'Message signs',pre:'sign:',k:SIGNS,n:'signs',file:'signs.json'}};
+const INC=Object.entries({Crash:KINDS[2].slice(2),'Stopped vehicle':['#5b4bb0','M4 15v-3l2-5h12l2 5v3zM4 15h16v3H4zM7 18v1.500M17 18v1.500'],Hazard:KINDS[1].slice(2),Weather:KINDS[0].slice(2),
+ 'Police or fire activity':['#1f4e9e','M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z'],'Special event':KINDS[3].slice(2),Delays:['#7a5a00','M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16M12 8v4l3 2'],'Other incident':['#444f57','M12 5v9M12 18v.5']}).map(([k,v])=>[k,null,...v]);
+const TABS={closures:{h:'Road closures',pre:'',k:KINDS,n:'closures'},inc:{h:'Incidents and alerts',pre:'inc:',k:INC,n:'incidents and alerts',file:'incidents.json'},cond:{h:'Road conditions',pre:'c:',k:CK,n:'road segments and checkpoints with a problem'},cam:{h:'Traffic cameras',pre:'cam:',k:CAMS,n:'cameras',file:'cameras.json'},sign:{h:'Message signs',pre:'sign:',k:SIGNS,n:'signs',file:'signs.json'}};
 const CMAP={Snow:'Snow and slush',Slush:'Snow and slush','Falling snow':'Snow and slush'};
 const LABEL={full:'Covered',partial:'Partial data',none:'No data',failed:'Not read in this update'};
 const el=(t,p={},...kids)=>{const e=document.createElement(t);for(const[k,v]of Object.entries(p))k in e&&!k.includes('-')?e[k]=v:e.setAttribute(k,v);e.append(...kids);return e};
@@ -105,8 +107,12 @@ const line=F=>([v,paths,dot],i)=>{const g=n=>v[F.indexOf(n)]??'',u=g('source_upd
 const link=u=>{u=(u||'').replace(/^(?:%20|\s)+/,'');try{const x=new URL(u);return/^https?:$/.test(x.protocol)&&(x.pathname.length>1||x.search)?u:''}catch{return''}};
 const R=6378137,num=n=>n.toLocaleString('en-US');
 const said=r=>r.message?r.message.replaceAll(' // ',' | ').replaceAll(' / ',' '):{'see picture':'See the picture of the sign',blank:'Blank'}[r.status]??'No data from the sign';
-const device=(t,F)=>(v,i)=>{const g=n=>v[F.indexOf(n)]??'',lat=+g('latitude'),lon=+g('longitude'),img=link(g(t==='cam'?'image_url':'sign_image_url')),vid=link(g('video_url'));
- const o={id:t+i,dev:t,lat,lon,x:R*lon*Math.PI/180,y:R*Math.log(Math.tan(Math.PI/4+lat*Math.PI/360)),state:g('state'),title:g('name')||g('road')||'Unnamed',road:g('road'),dir:g('direction'),img,url:link(g('url'))||(/^https?:/.test(g('url'))?g('url'):'')};
+const XY=(lat,lon)=>({lat,lon,x:R*lon*Math.PI/180,y:R*Math.log(Math.tan(Math.PI/4+lat*Math.PI/360))});
+const incident=(g,i)=>{const T=(k,t)=>g(k)?`${t} ${fmt(new Date(g(k)))}`:'',road=[g('road'),g('road')&&g('direction')].filter(Boolean).join(' '),o={id:'inc'+i,dev:'inc',...XY(+g('latitude'),+g('longitude')),state:g('state'),kind:INC.find(k=>k[0]===g('type'))||INC.at(-1),title:[g('title'),road].filter(Boolean).join(', '),closed:g('road_closed')==='yes',where:g('location'),impact:g('impact'),details:g('details'),end:g('ends')?new Date(g('ends')):null,
+  time:[T('starts','Listed since'),T('ends','Listed end'),T('source_updated','State record updated')].filter(Boolean).join('. ')||'The state gives no time',placed:g('coordinates').startsWith('placed'),url:link(g('url'))||(/^https:/.test(g('url'))?g('url'):'')};
+ o.line=[o.closed?'Road closed':'',o.where||o.details||o.impact].filter(Boolean).join(' · ');o.d=[g('description'),g('type'),o.state].join(' ');o.key=['inc',g('type'),o.title,o.lat,o.lon].join('|');return o};
+const device=(t,F)=>(v,i)=>{const g=n=>v[F.indexOf(n)]??'';if(t==='inc')return incident(g,i);const lat=+g('latitude'),lon=+g('longitude'),img=link(g(t==='cam'?'image_url':'sign_image_url')),vid=link(g('video_url'));
+ const o={id:t+i,dev:t,...XY(lat,lon),state:g('state'),title:g('name')||g('road')||'Unnamed',road:g('road'),dir:g('direction'),img,url:link(g('url'))||(/^https?:/.test(g('url'))?g('url'):'')};
  if(t==='cam')Object.assign(o,{kind:CAMS[img?0:1],late:!!g('late'),placed:!!g('placed'),stream:/^https:.*\.m3u8(\?|$)/i.test(vid)?vid:'',page:!img&&!/\.m3u8(\?|$)/i.test(vid)?vid:'',line:img?o.dir:'Video only'});
  else{Object.assign(o,{message:g('message'),status:g('status'),how:g('message_source')});o.kind=SIGNS[o.message?0:o.status==='see picture'?1:o.status==='blank'?2:3];o.line=said(o)}
  o.d=[o.title,o.road,o.dir,o.state,o.message].join(' ');o.key=[t,o.title,lat,lon,img].join('|');return o};
@@ -145,7 +151,9 @@ const start=async s0=>{
  const openDevice=(r,go,back)=>{clear();s.sel=kid(r);const b=el('div',{id:'body'}),P=(...t)=>b.append(el('p',{},...t)),out={target:'_blank',rel:'noopener noreferrer','icon-end':'launch'};
   const btn=(t,o={},f)=>{const x=el('calcite-button',{scale:'l',appearance:'outline',...o},t);if(f)x.addEventListener('click',()=>f(x));b.append(x)};
   const pic=what=>{if(WEB){const p=picture(r,what);b.append(p.fig);btn('Reload picture',{},p.again)}else P('This private copy can’t show pictures from state sites. Open the picture on its own, or use the public map.');btn('Open picture alone',{href:r.img,...out});if(!WEB)btn('Open the public map',{href:PUBLIC,...out})};
-  if(r.dev==='cam'){if(r.img){pic('Camera picture');P(r.late?'This camera may be stuck: its last picture was more than a day behind the newest one in the same state list.':'Look for a time printed on the picture. Not every state gives one.')}
+  const cap1=t=>t[0].toUpperCase()+t.slice(1);
+  if(r.dev==='inc'){if(r.where)P(cap1(r.where));if(r.closed)P('The state lists the road as closed.');if(r.impact)P(`Impact: ${r.impact}`);if(r.details)P(cap1(r.details));P(r.time+'.');if(over(r))P('This end time has passed since the last update.')}
+  else if(r.dev==='cam'){if(r.img){pic('Camera picture');P(r.late?'This camera may be stuck: its last picture was more than a day behind the newest one in the same state list.':'Look for a time printed on the picture. Not every state gives one.')}
    else P(r.page?'This state publishes live video for this camera, not still pictures. It opens on the state’s own page.':r.stream?'This state publishes live video for this camera, not still pictures.':'The state list gives no picture or video that can be opened.');
    if(r.page)btn('Open the live video',{href:r.page,...out});
    if(r.stream){if(WEB&&document.createElement('video').canPlayType('application/vnd.apple.mpegurl'))btn('Play live video',{},x=>{const cap=el('figcaption',{role:'status'},'Loading the video…'),v=el('video',{controls:true,muted:true,playsInline:true,autoplay:true});v.onplaying=()=>cap.textContent='';v.onerror=()=>{v.remove();cap.textContent='The video can’t be played here. The camera may be off, or the state may allow it only on its own site.'};v.src=r.stream;x.replaceWith(el('figure',{},v,cap))});
@@ -154,7 +162,7 @@ const start=async s0=>{
    else P(r.status==='see picture'?'The state publishes this sign only as a picture, and its text could not be read with certainty.':r.status==='blank'?'The sign was blank at the last check.':'The state had no data from this sign at the last check.');
    P(`Checked ${fmt(upd())}. The sign may have changed since then.`);if(r.how==='read from the sign picture')P('A program read this text from the state’s picture of the sign.');else if(r.how&&r.how!=='state text')P(`Source of the text: ${r.how}.`);if(r.img)pic('Sign picture')}
   P(`${r.lat.toFixed(5)}, ${r.lon.toFixed(5)}`,...(r.placed?[el('br'),'Approximate: the state gives a mile marker, not coordinates, so the marker is on the highway at that mile.']:[]));if(r.url)btn('Open the state site',{href:r.url,appearance:'solid',...out});
-  const f=el('calcite-flow-item',{id:'detail',heading:r.title,description:[r.dev==='cam'?'Camera':'Message sign',r.state,r.dir].filter(Boolean).join(' · ')},b);
+  const f=el('calcite-flow-item',{id:'detail',heading:r.title,description:[r.dev==='inc'?r.kind[0]:r.dev==='cam'?'Camera':'Message sign',r.state,r.dir].filter(Boolean).join(' · ')},b);
   const by=cur().filter(x=>x!==r&&x.lat===r.lat&&x.lon===r.lon);if(by.length)f.append(el('calcite-list',{label:'Also at this spot','selection-mode':'none'},el('calcite-list-item-group',{heading:`Also at this spot (${by.length})`},...by.slice(0,40).map(x=>item(x,false,back)))));
   push(f,back);map?.select(r,go)};
  const spot=v=>{clear();s.sel=null;map?.select(v[0],false);push(el('calcite-flow-item',{id:'spot',heading:`${v.length} at this spot`,description:v[0].state},el('calcite-list',{label:'At this spot','selection-mode':'none'},...v.map(r=>item(r,false,()=>spot(v))))))};
@@ -167,9 +175,9 @@ const start=async s0=>{
   const f=el('calcite-flow-item',{id:'detail',heading:r.title,description:`${r.kind[0]} · ${r.state}`},body);
   push(f);map?.select(r,go)};
  const cover=()=>{close();const S=Object.entries(S_()),f=el('calcite-flow-item',{id:'cover',heading:'State coverage',description:['full','partial','none','failed'].map(k=>[k,S.filter(x=>x[1].status===k).length]).filter(x=>x[1]).map(([k,n])=>`${n} ${LABEL[k].toLowerCase()}`).join(', ')});
-  f.append(el('p',{class:'pad'},isD()?`An empty area does not mean a state has no ${T_().n}. It can mean that the state shares no open list. A few in uncovered states come from a neighboring state’s list.`:isC()?'No lines does not prove that roads are clear. In a covered state it means the state reported no problem on its listed roads in this update. Wet roads and frost advisories are in the table but not on this map.':'No markers does not prove that roads are open. In a covered state it means the state listed no short-term full closure in this update. Closures the state lists as long-term work are left out.'));
+  f.append(el('p',{class:'pad'},s.tab==='inc'?'An empty area does not mean that nothing is happening. States differ in what they share, and some share no open list. Planned road work is left out.':isD()?`An empty area does not mean a state has no ${T_().n}. It can mean that the state shares no open list. A few in uncovered states come from a neighboring state’s list.`:isC()?'No lines does not prove that roads are clear. In a covered state it means the state reported no problem on its listed roads in this update. Wet roads and frost advisories are in the table but not on this map.':'No markers does not prove that roads are open. In a covered state it means the state listed no short-term full closure in this update. Closures the state lists as long-term work are left out.'));
   for(const k of['failed','none','partial','full']){const v=S.filter(x=>x[1].status===k);if(!v.length)continue;
-   f.append(el('calcite-list',{label:LABEL[k],'selection-mode':'none'},el('calcite-list-item-group',{heading:`${LABEL[k]} (${v.length})`},...v.map(([n,c])=>{const i=el('calcite-list-item',{label:n,description:[c.segments?`${c.segments} road segments read, ${c.adverse} with a problem on the map.`:'',c.not_drawn?`${c.not_drawn} report${c.not_drawn===1?'':'s'} of a problem could not be drawn.`:'',c.devices!=null?`${num(c.devices)} ${T_().n} on this map.`:'',c.closures!=null?`${c.closures} short-term closure${c.closures===1?'':'s'} listed.`:'',c.note].filter(Boolean).join(' ')});i.addEventListener('calciteListItemSelect',()=>map?.state(n));return i}))))}
+   f.append(el('calcite-list',{label:LABEL[k],'selection-mode':'none'},el('calcite-list-item-group',{heading:`${LABEL[k]} (${v.length})`},...v.map(([n,c])=>{const i=el('calcite-list-item',{label:n,description:[c.segments?`${c.segments} road segments read, ${c.adverse} with a problem on the map.`:'',c.not_drawn?`${c.not_drawn} report${c.not_drawn===1?'':'s'} of a problem could not be drawn.`:'',c.incidents!=null?`${num(c.incidents)} listed now.`:'',c.devices!=null?`${num(c.devices)} ${T_().n} on this map.`:'',c.closures!=null?`${c.closures} short-term closure${c.closures===1?'':'s'} listed.`:'',c.note].filter(Boolean).join(' ')});i.addEventListener('calciteListItemSelect',()=>map?.state(n));return i}))))}
   push(f)};
  $('cov').addEventListener('click',cover);
  const more=(label,description)=>$('list').append(el('calcite-list-item',{label,description}));
@@ -237,7 +245,7 @@ const makeMap=async(s,rows,lines,shown,open,themed,mode,S_,spots,moved)=>{
  // Cameras and signs are grouped on a 54-pixel grid, so only a few hundred markers are ever drawn.
  let all=null,groups=[];const group=()=>{if(!all||!view.extent)return;const e=view.extent,size=54*view.resolution,m=size*2,cells=new Map();
   for(const r of all){if(r.x<e.xmin-m||r.x>e.xmax+m||r.y<e.ymin-m||r.y>e.ymax+m)continue;const k=Math.floor(r.x/size)+','+Math.floor(r.y/size);cells.has(k)?cells.get(k).push(r):cells.set(k,[r])}
-  groups=[...cells.values()];pins.removeAll();pins.addMany(groups.map((v,i)=>{let x=0,y=0;for(const r of v){x+=r.x;y+=r.y}return new Graphic({geometry:{type:'point',x:x/v.length,y:y/v.length,spatialReference:web},attributes:{i},symbol:v.length===1?icon(v[0].kind):bubble(v.length,v[0].dev==='cam'?'#0b6e8f':'#b8480a')})}))};
+  groups=[...cells.values()];pins.removeAll();pins.addMany(groups.map((v,i)=>{let x=0,y=0;for(const r of v){x+=r.x;y+=r.y}return new Graphic({geometry:{type:'point',x:x/v.length,y:y/v.length,spatialReference:web},attributes:{i},symbol:v.length===1?icon(v[0].kind):bubble(v.length,{cam:'#0b6e8f',inc:'#c4161c'}[v[0].dev]??'#b8480a')})}))};
  const span=v=>{let a=1/0,b=-1/0,c=1/0,d=-1/0;for(const r of v){a=Math.min(a,r.x);b=Math.max(b,r.x);c=Math.min(c,r.y);d=Math.max(d,r.y)}return{xmin:a,xmax:b,ymin:c,ymax:d}};
  const fit=v=>{const b=span(v),p=Math.max((b.xmax-b.xmin)*.15,(b.ymax-b.ymin)*.15,400);return go(new Extent({xmin:b.xmin-p,xmax:b.xmax+p,ymin:b.ymin-p,ymax:b.ymax+p,spatialReference:web}))};
  await view.when();
@@ -247,6 +255,6 @@ const makeMap=async(s,rows,lines,shown,open,themed,mode,S_,spots,moved)=>{
  window.__view=view;window.__groups=()=>groups; // for debugging
  return{state(n){const g=states.graphics.find(g=>g.attributes.name===n);if(g)go(g.geometry.extent.expand(1.3))},shade(){paint()},box:()=>view.extent,fit,show(v,dev){pins.removeAll();all=dev?v:null;if(dev){roads.removeAll();group();return}roads.removeAll();const l=v.filter(r=>r.paths);roads.addMany(l.map(r=>r.g).reverse());pins.addMany(v.filter(r=>!r.paths).map(r=>r.g))},
   select(r,move){ring.removeAll();if(!r)return;if(r.dot){const p=r.paths[0][0];ring.add(new Graphic({geometry:r.g.geometry,symbol:{type:'simple-marker',size:22,color:[0,0,0,0],outline:{color:'#d6127e',width:4}}}));if(move)go({center:p,scale:Math.min(view.scale,3000000)});return}if(r.paths){const geometry=r.g.geometry;ring.addMany([new Graphic({geometry,symbol:{type:'simple-line',color:'#d6127e',width:11,cap:'round',join:'round'}}),new Graphic({geometry,symbol:{type:'simple-line',color:mode()?'#0d1c24':'#fff',width:7,cap:'round',join:'round'}}),new Graphic({geometry,symbol:stroke(r,mode(),4)})]);if(move)go(geometry.extent.expand(2.5));return}ring.add(new Graphic({geometry:at(r),symbol:{type:'simple-marker',size:32,color:[0,0,0,0],outline:{color:'#d6127e',width:4}}}));
-   if(move)go({center:[r.lon,r.lat],scale:Math.min(view.scale,r.dev?150000:6000000)})}}};
+   if(move)go({center:[r.lon,r.lat],scale:Math.min(view.scale,r.dev==='inc'?500000:r.dev?150000:6000000)})}}};
 if(!WEB)await lib;const hot=window.claude?.hot;hot?.ready?hot.ready(start):start(hot?.data??{});
 </script></body></html>
