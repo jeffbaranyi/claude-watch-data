@@ -25,6 +25,11 @@
    "rows": 4988,
    "held": false
   },
+  "road_conditions": {
+   "updated": "2026-12-31T14:53:48Z",
+   "rows": 8041,
+   "held": false
+  },
   "ski_cameras": {
    "updated": "2026-12-31T14:14:09Z",
    "rows": 320,

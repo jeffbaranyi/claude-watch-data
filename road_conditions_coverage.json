@@ -1,0 +1,460 @@
+{
+ "updated": "2026-12-31T14:53:48Z",
+ "rows": 8041,
+ "adverse": 1531,
+ "states": {
+  "Alabama": {
+   "status": "none",
+   "note": "No open feed of road conditions was found."
+  },
+  "Alaska": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "Arizona": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "Arkansas": {
+   "status": "none",
+   "note": "Winter conditions appear in the state map only during a storm. No open feed is up now."
+  },
+  "California": {
+   "status": "none",
+   "note": "California reports chain controls at checkpoints, which are points and not road segments."
+  },
+  "Colorado": {
+   "status": "partial",
+   "note": "Only segments with a condition worth reporting are listed.",
+   "segments": 9,
+   "adverse": 7,
+   "records_read": 9,
+   "adverse_not_drawn": 0,
+   "left_out": {},
+   "no_line": []
+  },
+  "Connecticut": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "Delaware": {
+   "status": "none",
+   "note": "Delaware posts snow totals and plow locations, not road conditions."
+  },
+  "Florida": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "Georgia": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "Hawaii": {
+   "status": "none",
+   "note": "No open feed of road conditions was found."
+  },
+  "Idaho": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "Illinois": {
+   "status": "full",
+   "note": "",
+   "segments": 409,
+   "adverse": 0,
+   "records_read": 410,
+   "adverse_not_drawn": 0,
+   "left_out": {
+    "no line could be drawn": 1
+   },
+   "no_line": [
+    "State-maintained highways: Amboy (Bureau) maintenance section"
+   ]
+  },
+  "Indiana": {
+   "status": "partial",
+   "note": "The layer had no reports in this run.",
+   "segments": 0,
+   "adverse": 0,
+   "records_read": 0,
+   "adverse_not_drawn": 0,
+   "left_out": {},
+   "no_line": []
+  },
+  "Iowa": {
+   "status": "full",
+   "note": "",
+   "segments": 638,
+   "adverse": 16,
+   "records_read": 638,
+   "adverse_not_drawn": 0,
+   "left_out": {},
+   "no_line": []
+  },
+  "Kansas": {
+   "status": "partial",
+   "note": "The layer had no reports in this run.",
+   "segments": 0,
+   "adverse": 0,
+   "records_read": 0,
+   "adverse_not_drawn": 0,
+   "left_out": {},
+   "no_line": []
+  },
+  "Kentucky": {
+   "status": "none",
+   "note": "No open feed of road conditions was found."
+  },
+  "Louisiana": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "Maine": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "Maryland": {
+   "status": "none",
+   "note": "Maryland lists conditions by maintenance shop, with no road lines."
+  },
+  "Massachusetts": {
+   "status": "partial",
+   "note": "The layer had no reports in this run.",
+   "segments": 0,
+   "adverse": 0,
+   "records_read": 0,
+   "adverse_not_drawn": 0,
+   "left_out": {},
+   "no_line": []
+  },
+  "Michigan": {
+   "status": "none",
+   "note": "No open feed of road conditions was found."
+  },
+  "Minnesota": {
+   "status": "full",
+   "note": "",
+   "segments": 511,
+   "adverse": 148,
+   "records_read": 511,
+   "adverse_not_drawn": 0,
+   "left_out": {},
+   "no_line": []
+  },
+  "Mississippi": {
+   "status": "none",
+   "note": "No open feed of road conditions was found."
+  },
+  "Missouri": {
+   "status": "full",
+   "note": "",
+   "segments": 1164,
+   "adverse": 0,
+   "records_read": 1164,
+   "adverse_not_drawn": 0,
+   "left_out": {},
+   "no_line": []
+  },
+  "Montana": {
+   "status": "none",
+   "note": "Montana draws conditions only inside a private map style. No open feed was found."
+  },
+  "Nebraska": {
+   "status": "full",
+   "note": "",
+   "segments": 444,
+   "adverse": 0,
+   "records_read": 444,
+   "adverse_not_drawn": 0,
+   "left_out": {},
+   "no_line": []
+  },
+  "Nevada": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "New Hampshire": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "New Jersey": {
+   "status": "none",
+   "note": "No open feed of road conditions was found."
+  },
+  "New Mexico": {
+   "status": "partial",
+   "note": "Only segments with a condition worth reporting are listed.",
+   "segments": 9,
+   "adverse": 9,
+   "records_read": 9,
+   "adverse_not_drawn": 0,
+   "left_out": {},
+   "no_line": []
+  },
+  "New York": {
+   "status": "partial",
+   "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
+   "segments": 54,
+   "adverse": 1,
+   "records_read": 548,
+   "adverse_not_drawn": 0,
+   "left_out": {
+    "no report given": 494
+   },
+   "no_line": []
+  },
+  "North Carolina": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "North Dakota": {
+   "status": "full",
+   "note": "",
+   "segments": 749,
+   "adverse": 487,
+   "records_read": 749,
+   "adverse_not_drawn": 0,
+   "left_out": {},
+   "no_line": []
+  },
+  "Ohio": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "Oklahoma": {
+   "status": "full",
+   "note": "",
+   "segments": 1205,
+   "adverse": 0,
+   "records_read": 1205,
+   "adverse_not_drawn": 0,
+   "left_out": {},
+   "no_line": []
+  },
+  "Oregon": {
+   "status": "partial",
+   "note": "Mountain passes and problem spots only, as the state reports them.",
+   "segments": 77,
+   "adverse": 63,
+   "records_read": 92,
+   "adverse_not_drawn": 12,
+   "left_out": {
+    "report expired": 23,
+    "no line could be drawn": 12,
+    "line did not match the report": 2,
+    "no report given": 3
+   },
+   "no_line": [
+    "OR 140: Adel, milepost 28.03 to 28.03",
+    "OR 3: Flora, milepost 15.72 to 15.72",
+    "OR 35: Parkdale, milepost 68 to 83.55",
+    "OR 82: Minam Summit, milepost 33 to 33",
+    "OR 82: Enterprise, milepost 63.95 to 63.95",
+    "US 197: The Dalles, milepost 3.6 to 3.6",
+    "US 197: Maupin, milepost 45.09 to 45.09",
+    "US 20: Burns, milepost 132.51 to 132.51",
+    "US 20: Drinkwater Summit, milepost 174.4 to 184.7",
+    "US 395: Lakeview, milepost 142.64 to 142.64",
+    "US 97: Moro, milepost 17.96 to 17.96",
+    "US 97: Shaniko, milepost 56.04 to 56.04"
+   ]
+  },
+  "Pennsylvania": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "Rhode Island": {
+   "status": "none",
+   "note": "No open feed of road conditions was found."
+  },
+  "South Carolina": {
+   "status": "none",
+   "note": "No open feed of road conditions was found."
+  },
+  "South Dakota": {
+   "status": "full",
+   "note": "",
+   "segments": 875,
+   "adverse": 155,
+   "records_read": 875,
+   "adverse_not_drawn": 0,
+   "left_out": {},
+   "no_line": []
+  },
+  "Tennessee": {
+   "status": "none",
+   "note": "No open feed of road conditions was found."
+  },
+  "Texas": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "Utah": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "Vermont": {
+   "status": "none",
+   "note": "The state 511 site needs a developer key, so its conditions are not included."
+  },
+  "Virginia": {
+   "status": "partial",
+   "note": "Only roads with a problem are listed. County-wide ratings of secondary roads are left out.",
+   "segments": 87,
+   "adverse": 87,
+   "records_read": 87,
+   "adverse_not_drawn": 0,
+   "left_out": {},
+   "no_line": []
+  },
+  "Washington": {
+   "status": "partial",
+   "note": "Only weather alerts drawn as lines. Mountain pass reports are points and are not included.",
+   "segments": 0,
+   "adverse": 0,
+   "records_read": 0,
+   "adverse_not_drawn": 0,
+   "left_out": {},
+   "no_line": []
+  },
+  "West Virginia": {
+   "status": "full",
+   "note": "",
+   "segments": 283,
+   "adverse": 51,
+   "records_read": 284,
+   "adverse_not_drawn": 1,
+   "left_out": {
+    "no line could be drawn": 1
+   },
+   "no_line": [
+    "US-219: from Mile Marker 0.0 to Mile Marker 0.05"
+   ]
+  },
+  "Wisconsin": {
+   "status": "full",
+   "note": "",
+   "segments": 1267,
+   "adverse": 397,
+   "records_read": 1270,
+   "adverse_not_drawn": 0,
+   "left_out": {
+    "no line could be drawn": 3
+   },
+   "no_line": [
+    "STH 182: Price County line to STH 47",
+    "STH 64: STH 73 to Medford",
+    "USH 141: S. jct. USH 8 to Betters Ct."
+   ]
+  },
+  "Wyoming": {
+   "status": "partial",
+   "note": "Segments whose named ends could not be placed on the state highway map are left out.",
+   "segments": 260,
+   "adverse": 110,
+   "records_read": 355,
+   "adverse_not_drawn": 48,
+   "left_out": {
+    "no line could be drawn": 95,
+    "same as a one-direction row": 3
+   },
+   "no_line": [
+    "WY 70: between WY 789 and Mile Marker 22",
+    "Cheyenne Service Road: between Archer Interchange and WY 217",
+    "WY 210: between Cheyenne and Mile Marker 16, County Rd 109, Table Mtn Rd",
+    "WY 211: between WY 219, Yellowstone Rd and Jordan Road",
+    "WY 212: between I-25, Cheyenne and East Four Mile Rd",
+    "WY 212: between College Dr and WY 219, Yellowstone Rd",
+    "WY 222: between WY 225, Otto Rd and WY 211, Horse Creek Rd",
+    "WY 225: between I-80, Otto Rd and Cheyenne",
+    "WY 72: between I-80 and Hanna Jct",
+    "US 287: between Mile Marker 413, 4 miles north of Tie Siding and Laramie",
+    "US 30/287: between Rock River and Divided Highway at Mile Marker 290",
+    "WY 12: between WY 130 and Mandel Lane",
+    "WY 130: between Mirror Lake and Green Rock",
+    "WY 130: between Green Rock and Centennial",
+    "WY 130: between Centennial and WY 130/230",
+    "WY 71: between Rawlins and End of State Route",
+    "WY 130: between I-80, Walcott Jct and WY 230",
+    "WY 130: between WY 230 and Mile Marker 48, Eastbound Closure Gate",
+    "WY 230: between WY 130 and Riverside",
+    "WY 230: between Riverside and the Colorado State Line",
+    "Casper Service Road: between WY 259 and Ormsby Road",
+    "WY 251: between WY 258, Wyoming Blvd and End of State Route",
+    "WY 257: between WY 220 and Robertson Road",
+    "WY 257: between Robertson Road and US 20/26",
+    "Chugwater Service Road: between Laramie County Line and WY 321",
+    "WY 321: between Chugwater and I-25",
+    "WY 196: between I-25 and Kaycee",
+    "WY 196: between Kaycee and Beaver Creek",
+    "WY 270: between Manville and US 18/85",
+    "WY 387: between Midwest and Pine Tree Jct",
+    "WY 487: between the South Jct WY 77 and the North Jct WY 77",
+    "US 26: between I-25, Dwyer Jct and Guernsey",
+    "WY 319: between I-25 / US 26/87 and US 18/20",
+    "WY 320: between Wheatland and Grey Rocks Closure Gate",
+    "WY 320: between Grey Rocks Closure Gate and US 26",
+    "WY 238: between US 89 and Afton",
+    "WY 232: between Cokeville and Button Flat",
+    "WY 89: between the Utah State Line and Sage Jct",
+    "WY 89: between Border Jct and the Idaho State Line",
+    "US 189: between I-80 and WY 412",
+    "WY 28: between WY 372 and Farson",
+    "WY 28: between Farson and the Fremont/Sublette Cty Line",
+    "US 30: between Opal and I-80, Granger Jct",
+    "WY 374: between I-80 and US 30",
+    "US 26/89: between Jackson and the S Boundary of Grand Teton Nat'l Park",
+    "US 26/89: between the S Boundary of Grand Teton Nat'l Park and Airport Junction Road",
+    "US 26/89: between Airport Junction Road and Moose",
+    "US 26/89: between Moran Jct and the E Boundary of Grand Teton Nat'l Park",
+    "US 89/191/287: between Flagg Ranch and the S Boundary of Yellowstone Nat'l Park",
+    "US 30: between Kemmerer and Opal",
+    "WY 233: between Kemmerer and End of State Route",
+    "WY 350: between Big Piney and End of State Route",
+    "WY 410: between Mountain View and End of State Route",
+    "WY 352: between US 191 and Bridger Teton Nat'l Forest",
+    "WY 353: between US 191 and End of State Route",
+    "US 191: between Mile Marker 502, Southbound Closure Gate and I-80",
+    "US 16: between Hunter Ranger Station and Buffalo",
+    "WY 196: between Beaver Creek and Buffalo",
+    "US 14: between Elk View and Steamboat Rock",
+    "US 14: between Steamboat Rock and Dayton School",
+    "US 14 A: between the Sheridan/Big Horn County Line and Bear Lodge",
+    "WY 50: between Gillette and Mile Marker 12, Clarkelen Rd Closure Gate",
+    "WY 50: between Mile Marker 12, Clarkelen Rd Closure Gate and Pine Tree Junction",
+    "WY 59: between US 14/16 and Mile Marker 126, Northbound Closure Gate",
+    "WY 24: between Hulett and the east side of Bear Lodge",
+    "US 16 Bypass: between Mile Marker 247 and Mile Marker 249",
+    "WY 450: between Newcastle and WY 116",
+    "US 16: between Canyon Creek Rd and Sheep Mountain Rd",
+    "US 16: between Sheep Mountain Rd and Hunter Ranger Station",
+    "WY 387: between Pine Tree Jct and Wright",
+    "WY 194: between Story and End of State Route",
+    "WY 335: between US 87 and Red Grade Rd",
+    "WY 336: between Sheridan and Dutch Creek Rd",
+    "WY 338: between Sheridan and the Montana State Line",
+    "WY 340: between Story and North Piney Creek",
+    "I 90 Business: between Sundance and South Dakota State Line",
+    "WY 24: between the east side of Bear Lodge and the South Dakota State Line",
+    "US 14/16/20: between the Big Horn County Line and 4 miles west of Greybull",
+    "US 14/16/20/310 / WY 789: between Greybull and 4 miles west of Greybull",
+    "US 14/16/20: between the E Gate of Yellowstone Nat'l Park and Pahaska",
+    "US 14/16/20: between Pahaska and the Shoshone National Forest Boundary",
+    "US 14/16/20: between the Shoshone National Forest Boundary and Cody",
+    "US 14/16/20: between Cody and the Big Horn County Line",
+    "US 26/287: between the E Boundary of Grand Teton Nat'l Park and Lava Mountain Lodge",
+    "US 26/287: between Dubois and Diversion Dam Jct",
+    "US 287 / WY 789: between Lander and Diversion Dam Jct",
+    "WY 131: between Lander and Sinks Canyon State Park",
+    "US 14 A: between Powell and the West Jct US 310 / WY 789",
+    "US 14 A: between Lovell and 22 miles east of Lovell",
+    "US 14 A: between 22 miles east of Lovell and the Sheridan/Big Horn County Line",
+    "US 310 / WY 789: between 4 miles west of Greybull and Lovell",
+    "US 310 / WY 789: between Lovell and the West Jct US 310 / WY 789",
+    "US 310 / WY 789: between US 310 / WY 789 and the Montana State Line",
+    "US 26: between Diversion Dam Jct and Riverton",
+    "WY 136: between WY 135 and Gas Hills"
+   ]
+  }
+ }
+}
