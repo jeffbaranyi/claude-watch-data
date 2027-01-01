@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T11:53:46Z",
- "rows": 8380,
- "adverse": 1629,
+ "updated": "2027-01-01T12:53:49Z",
+ "rows": 8379,
+ "adverse": 1658,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,9 +22,9 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 181,
-   "adverse": 181,
-   "records_read": 1192,
+   "segments": 182,
+   "adverse": 182,
+   "records_read": 1193,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 9,
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 454,
-   "adverse": 77,
-   "records_read": 454,
+   "segments": 462,
+   "adverse": 84,
+   "records_read": 462,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 408,
+   "adverse": 372,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -246,20 +246,18 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 80,
-   "adverse": 59,
-   "records_read": 92,
-   "adverse_not_drawn": 12,
+   "segments": 70,
+   "adverse": 53,
+   "records_read": 90,
+   "adverse_not_drawn": 8,
    "left_out": {
     "report expired": 26,
-    "no line could be drawn": 12,
-    "line did not match the report": 2
+    "no report given": 11,
+    "line did not match the report": 2,
+    "no line could be drawn": 9
    },
    "no_line": [
-    "OR 3: Flora, milepost 15.72 to 15.72",
     "OR 35: Parkdale, milepost 68 to 83.55",
-    "OR 82: Minam Summit, milepost 33 to 33",
-    "OR 82: Enterprise, milepost 63.95 to 63.95",
     "OR 86: Halfway Hill, milepost 47.24 to 47.24",
     "US 197: The Dalles, milepost 3.6 to 3.6",
     "US 197: Maupin, milepost 45.09 to 45.09",
@@ -286,7 +284,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 316,
+   "adverse": 432,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -304,7 +302,7 @@
    "status": "full",
    "note": "",
    "segments": 280,
-   "adverse": 86,
+   "adverse": 90,
    "records_read": 280,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -352,7 +350,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 369,
+   "adverse": 311,
    "records_read": 1270,
    "adverse_not_drawn": 1,
    "left_out": {
@@ -368,9 +366,9 @@
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
    "segments": 259,
-   "adverse": 79,
+   "adverse": 80,
    "records_read": 354,
-   "adverse_not_drawn": 41,
+   "adverse_not_drawn": 37,
    "left_out": {
     "no line could be drawn": 95,
     "same as a one-direction row": 1

@@ -1,6 +1,6 @@
 [
  {
-  "description": "Flood Warning from NWS Tallahassee FL: Hamilton, FL; Madison, FL; Brooks, GA; Lowndes, GA; and 10 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Tallahassee FL: Hamilton, FL; Madison, FL; Suwannee, FL; Brooks, GA; and 10 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-83.8589",
   "latitude": 30.2835,
   "longitude": -83.8589
@@ -18,7 +18,7 @@
   "longitude": -83.0111
  },
  {
-  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Bristol, MA; Plymouth, MA; Worcester, MA; and 6 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Norfolk, MA; Bristol, MA; Plymouth, MA; and 6 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=41.7496&lon=-71.4772",
   "latitude": 41.7496,
   "longitude": -71.4772
@@ -28,6 +28,12 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.0511&lon=-121.2641",
   "latitude": 40.0511,
   "longitude": -121.2641
+ },
+ {
+  "description": "Flood Warning from NWS Wakefield VA: Southampton, VA; Sussex, VA; Charles City, VA; New Kent, VA; and 4 more areas. In effect now, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=36.9322&lon=-77.3475",
+  "latitude": 36.9322,
+  "longitude": -77.3475
  },
  {
   "description": "High Wind Warning from NWS Phoenix AZ: Parker Valley; Kofa; Yuma; Central La Paz; and 4 more areas. Starts 2027-01-01 14:00 (UTC-07:00), until 2027-01-01 23:00 (UTC-07:00).",
@@ -42,12 +48,6 @@
   "longitude": -115.3765
  },
  {
-  "description": "Flood Warning from NWS Wakefield VA: Charles City, VA; New Kent, VA; Amelia, VA; Chesterfield, VA; and 4 more areas. In effect now, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=36.9322&lon=-77.3475",
-  "latitude": 36.9322,
-  "longitude": -77.3475
- },
- {
   "description": "Winter Storm Warning from NWS Hanford CA: Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.7902&lon=-118.8599",
   "latitude": 36.7902,
@@ -60,7 +60,7 @@
   "longitude": -110.5055
  },
  {
-  "description": "Winter Storm Warning from NWS Las Vegas NV: Sheep Range; Spring Mountains-Red Rock Canyon; Eastern Sierra Slopes of Inyo County; Esmeralda and Central Nye County; and 1 more area. In effect now in some areas, later in others, until 2027-01-02 16:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Las Vegas NV: Sheep Range; Spring Mountains-Red Rock Canyon; Esmeralda and Central Nye County; Eastern Sierra Slopes of Inyo County; and 1 more area. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.5764&lon=-116.9511",
   "latitude": 37.5764,
   "longitude": -116.9511
@@ -72,22 +72,16 @@
   "longitude": -77.433
  },
  {
-  "description": "Winter Storm Warning from NWS Pocatello ID: Marsh and Arbon Highlands; Bear River Range; Blackfoot Mountains; Caribou Range. In effect now, until 2027-01-01 05:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=42.9895&lon=-111.7470",
-  "latitude": 42.9895,
-  "longitude": -111.747
+  "description": "Flood Warning from NWS Wilmington NC: Robeson, NC; Pender, NC; Florence, SC; Marion, SC. In effect now, until 2027-01-04 19:00 (UTC-05:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
+  "latitude": 34.6096,
+  "longitude": -79.0428
  },
  {
   "description": "Flood Warning from NWS Melbourne FL: Lake, FL; Volusia, FL; Seminole, FL; Brevard, FL. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=28.8249&lon=-81.2732",
   "latitude": 28.8249,
   "longitude": -81.2732
- },
- {
-  "description": "Flood Warning from NWS Wilmington NC: Robeson, NC; Florence, SC; Marion, SC; Pender, NC. In effect now, until 2027-01-04 19:00 (UTC-05:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
-  "latitude": 34.6096,
-  "longitude": -79.0428
  },
  {
   "description": "Winter Storm Warning from NWS Flagstaff AZ: Western Mogollon Rim; Eastern Mogollon Rim; White Mountains; Kaibab Plateau. Starts 2027-01-02 00:00 (UTC-07:00), until 2027-01-03 05:00 (UTC-07:00).",
@@ -108,16 +102,28 @@
   "longitude": -112.064
  },
  {
-  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
+  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Passaic, NJ; Morris, NJ. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.9031&lon=-74.2866",
   "latitude": 40.9031,
   "longitude": -74.2866
  },
  {
-  "description": "Winter Storm Warning from NWS Salt Lake City UT: Southern Mountains; Bryce Canyon Country. Starts 2027-01-01 20:00 (UTC-07:00), until 2027-01-02 23:00 (UTC-07:00).",
+  "description": "Severe Thunderstorm Warning from NWS Los Angeles/Oxnard CA: San Luis Obispo, CA; Santa Barbara, CA. In effect now, until 2027-01-01 05:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.5760&lon=-120.4254",
+  "latitude": 34.576,
+  "longitude": -120.4254
+ },
+ {
+  "description": "Winter Storm Warning from NWS Salt Lake City UT: Bryce Canyon Country; Southern Mountains. Starts 2027-01-01 20:00 (UTC-07:00), until 2027-01-02 23:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.9584&lon=-112.2709",
   "latitude": 37.9584,
   "longitude": -112.2709
+ },
+ {
+  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: San Luis Obispo, CA; Santa Barbara, CA. In effect now, until 2027-01-01 07:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.6687&lon=-120.3671",
+  "latitude": 34.6687,
+  "longitude": -120.3671
  },
  {
   "description": "Winter Storm Warning from NWS Albuquerque NM: Tusas Mountains Including Chama; Southwest Mountains. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",
@@ -136,18 +142,6 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
   "longitude": -119.1611
- },
- {
-  "description": "Tornado Warning from NWS Los Angeles/Oxnard CA: Santa Barbara, CA. In effect now, until 2027-01-01 04:15 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.8363&lon=-120.3048",
-  "latitude": 34.8363,
-  "longitude": -120.3048
- },
- {
-  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Santa Barbara, CA. In effect now, until 2027-01-01 07:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.6687&lon=-120.3671",
-  "latitude": 34.6687,
-  "longitude": -120.3671
  },
  {
   "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-01 09:00 (UTC-09:00).",
