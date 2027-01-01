@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T09:53:28Z",
- "rows": 8393,
- "adverse": 1190,
+ "updated": "2027-01-01T10:53:31Z",
+ "rows": 8394,
+ "adverse": 1561,
  "states": {
   "Alabama": {
    "status": "none",
@@ -27,13 +27,13 @@
    "records_read": 1192,
    "adverse_not_drawn": 2,
    "left_out": {
-    "status or route not readable": 7,
+    "status or route not readable": 8,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
     "neighbors too far apart to join": 9
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 45
+   "checkpoints_shown_as_points": 44
   },
   "Colorado": {
    "status": "partial",
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 469,
-   "adverse": 91,
-   "records_read": 469,
+   "segments": 470,
+   "adverse": 87,
+   "records_read": 470,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 260,
+   "adverse": 320,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -282,7 +282,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 32,
+   "adverse": 149,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -300,7 +300,7 @@
    "status": "full",
    "note": "",
    "segments": 280,
-   "adverse": 72,
+   "adverse": 86,
    "records_read": 280,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -348,9 +348,9 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 368,
+   "adverse": 548,
    "records_read": 1270,
-   "adverse_not_drawn": 0,
+   "adverse_not_drawn": 1,
    "left_out": {
     "no line could be drawn": 3
    },
@@ -364,9 +364,9 @@
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
    "segments": 259,
-   "adverse": 75,
+   "adverse": 79,
    "records_read": 354,
-   "adverse_not_drawn": 38,
+   "adverse_not_drawn": 39,
    "left_out": {
     "no line could be drawn": 95,
     "same as a one-direction row": 1

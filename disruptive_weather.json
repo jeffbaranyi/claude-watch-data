@@ -138,6 +138,12 @@
   "longitude": -119.1611
  },
  {
+  "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-01 09:00 (UTC-09:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=57.1845&lon=-170.2791",
+  "latitude": 57.1845,
+  "longitude": -170.2791
+ },
+ {
   "description": "Winter Storm Warning from NWS Tucson AZ: White Mountains of Graham and Greenlee Counties including Hannagan Meadow. Starts 2027-01-02 00:00 (UTC-07:00), until 2027-01-03 05:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=33.4088&lon=-109.5100",
   "latitude": 33.4088,
@@ -160,11 +166,5 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.8269&lon=-118.3410",
   "latitude": 36.8269,
   "longitude": -118.341
- },
- {
-  "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-01 09:00 (UTC-09:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=57.1845&lon=-170.2791",
-  "latitude": 57.1845,
-  "longitude": -170.2791
  }
 ]

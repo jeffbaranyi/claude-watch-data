@@ -14,20 +14,6 @@
   "as_of": ""
  },
  {
-  "description": "Blizzard Warning from NWS Las Vegas NV: Eastern Sierra Slopes of Inyo County. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=36.8269&lon=-118.3410",
-  "latitude": 36.8269,
-  "longitude": -118.341,
-  "category": "Winter",
-  "priority": "High",
-  "title": "Blizzard Warning",
-  "place": "NWS Las Vegas NV",
-  "details": "Eastern Sierra Slopes of Inyo County",
-  "starts": "",
-  "ends": "2027-01-02T12:00:00Z",
-  "as_of": ""
- },
- {
   "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-01 09:00 (UTC-09:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=57.1845&lon=-170.2791",
   "latitude": 57.1845,
@@ -42,7 +28,21 @@
   "as_of": ""
  },
  {
-  "description": "Airport closed, Idaho Falls Regional Airport (IDA). FAA notice: !IDA 01/008 IDA AD AP CLSD EXC 15MIN \rPPR 118.5 2701010323-2701011400 Reopens Jan 01 at 14:00 UTC. As of 2027-01-01 09:25 UTC.",
+  "description": "Blizzard Warning from NWS Las Vegas NV: Eastern Sierra Slopes of Inyo County. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=36.8269&lon=-118.3410",
+  "latitude": 36.8269,
+  "longitude": -118.341,
+  "category": "Winter",
+  "priority": "High",
+  "title": "Blizzard Warning",
+  "place": "NWS Las Vegas NV",
+  "details": "Eastern Sierra Slopes of Inyo County",
+  "starts": "",
+  "ends": "2027-01-02T12:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Airport closed, Idaho Falls Regional Airport (IDA). FAA notice: !IDA 01/008 IDA AD AP CLSD EXC 15MIN \rPPR 118.5 2701010323-2701011400 Reopens Jan 01 at 14:00 UTC. As of 2027-01-01 10:24 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 43.5208,
   "longitude": -112.0661,
@@ -53,7 +53,7 @@
   "details": "FAA notice: !IDA 01/008 IDA AD AP CLSD EXC 15MIN \rPPR 118.5 2701010323-2701011400 Reopens Jan 01 at 14:00 UTC.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T09:25:30Z"
+  "as_of": "2027-01-01T10:24:54Z"
  },
  {
   "description": "Demonstrations and street closures near the Capitol, Washington, DC. Police plan to close Pennsylvania Avenue NW from 3rd Street to Constitution Avenue and ban parking nearby from 6 a.m. to 8 p.m. Constitution Avenue and 3rd Street may also close from 10 a.m. to 5 p.m. Times can change. As of 2026-12-29.",
@@ -238,7 +238,7 @@
   "as_of": "2027-01-01T04:45:00Z"
  },
  {
-  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2027-01-01 07:38 UTC.",
+  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2027-01-01 09:47 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 37.1305,
   "longitude": -121.6544,
@@ -249,7 +249,7 @@
   "details": "Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T07:38:00Z"
+  "as_of": "2027-01-01T09:47:00Z"
  },
  {
   "description": "Nor’easter power outages, West Virginia (shown at Charleston). FirstEnergy, which owns Mon Power, had 21,000 West Virginia customers without power on Thursday, and Appalachian Power had about 2,600. Mon Power hopes to have most of its customers back by midnight Saturday. As of 2026-12-31 22:40 UTC.",
@@ -280,7 +280,7 @@
   "as_of": "2026-12-31T08:12:00Z"
  },
  {
-  "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2027-01-01 07:38 UTC.",
+  "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2027-01-01 09:47 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 35.18,
   "longitude": -120.7318,
@@ -291,21 +291,21 @@
   "details": "San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T07:38:00Z"
+  "as_of": "2027-01-01T09:47:00Z"
  },
  {
-  "description": "Avalanche buried a village, Gurez valley, Bandipora district, Indian-administered Kashmir. An avalanche buried a village in the Gurez valley. The army said 30 bodies were recovered, 26 people were missing and 107 were rescued. A federal minister had put the toll at 65 or more. The marker is the district’s main town, not the village. As of 2027-01-01 05:48 UTC.",
-  "url": "https://thekashmirhorizon.com/2027/01/01/army-intensifies-avalanche-rescue-operations-in-gurez-107-rescued-30-bodies-recovered-26-missing/",
+  "description": "Avalanche buried a village, Gurez valley, Bandipora district, Indian-administered Kashmir. An avalanche buried a village in the Gurez valley. At least 41 bodies had been recovered by Friday, per India Today, and the army said 107 people were rescued. Earlier counts listed about 25 missing. The marker is the district’s main town, not the village. As of 2027-01-01 09:28 UTC.",
+  "url": "https://watchers.news/2027/01/01/gurez-valley-avalanche-kashmir/",
   "latitude": 34.4173,
   "longitude": 74.6431,
   "category": "Landslide",
   "priority": "High",
   "title": "Avalanche buried a village",
   "place": "Gurez valley, Bandipora district, Indian-administered Kashmir",
-  "details": "An avalanche buried a village in the Gurez valley. The army said 30 bodies were recovered, 26 people were missing and 107 were rescued. A federal minister had put the toll at 65 or more. The marker is the district’s main town, not the village.",
+  "details": "An avalanche buried a village in the Gurez valley. At least 41 bodies had been recovered by Friday, per India Today, and the army said 107 people were rescued. Earlier counts listed about 25 missing. The marker is the district’s main town, not the village.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T05:48:00Z"
+  "as_of": "2027-01-01T09:28:00Z"
  },
  {
   "description": "Drone strike during ceasefire, Kharkiv, Ukraine. The mayor said a Russian drone hit a car on Thursday, killing a child and injuring the child’s father and a sibling. The strike came during the 48-hour New Year ceasefire. As of 2026-12-31 13:40 UTC.",
@@ -1078,18 +1078,18 @@
   "as_of": "2027-01-01T06:43:00Z"
  },
  {
-  "description": "Stormwarning, Austria, Zentralanstalt für Meteorologie und Geodynamik. Spittal an der Drau; Innsbruck (Land); Schwaz; Imst; Landeck; Bludenz; Reutte; Bregenz; Feldkirch; Dornbirn; Innsbruck (Stadt). Severe on the international warning scale. 11 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 08:50 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/at-zamg-en/2027/01/01/08/50/09-b8de9aa72ca4aaf81054cac53e435af8.xml",
-  "latitude": 46.8987,
-  "longitude": 13.2715,
+  "description": "Stormwarning, Austria, Zentralanstalt für Meteorologie und Geodynamik. Innsbruck (Land); Schwaz; Imst; Landeck; Bludenz; Reutte; Bregenz; Feldkirch; Dornbirn; Innsbruck (Stadt). Severe on the international warning scale. 10 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 09:31 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/at-zamg-en/2027/01/01/09/31/06-ef79436b440b35de43b84fad683a4972.xml",
+  "latitude": 47.201,
+  "longitude": 11.3437,
   "category": "Storm",
   "priority": "Medium",
   "title": "Stormwarning",
   "place": "Austria, Zentralanstalt für Meteorologie und Geodynamik",
-  "details": "Spittal an der Drau; Innsbruck (Land); Schwaz; Imst; Landeck; Bludenz; Reutte; Bregenz; Feldkirch; Dornbirn; Innsbruck (Stadt). Severe on the international warning scale. 11 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Innsbruck (Land); Schwaz; Imst; Landeck; Bludenz; Reutte; Bregenz; Feldkirch; Dornbirn; Innsbruck (Stadt). Severe on the international warning scale. 10 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2027-01-01T14:00:00Z",
   "ends": "2027-01-02T02:00:00Z",
-  "as_of": "2027-01-01T08:50:15Z"
+  "as_of": "2027-01-01T09:31:07Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Pilbara District. Severe on the international warning scale. As of 2027-01-01 04:30 UTC.",
@@ -1176,8 +1176,8 @@
   "as_of": "2027-01-01T06:05:00Z"
  },
  {
-  "description": "Wind, Belarus, State institution 'Republican center for hydrometeorology, control of radioactive contamination and environmental monitoring'. Brest Region; Mogilev Region; Grodno Region. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 18:47 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/by-belhydromet-en/2026/12/31/09/17/01-cd0114b96e5a1f3206ca1fba04059bf5.xml",
+  "description": "Wind, Belarus, State institution 'Republican center for hydrometeorology, control of radioactive contamination and environmental monitoring'. Brest Region; Mogilev Region; Grodno Region. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 09:17 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/by-belhydromet-en/2027/01/01/09/17/02-b7ef507ed4f49815b66ec7f67330aeec.xml",
   "latitude": 52.3637,
   "longitude": 25.4312,
   "category": "Wind",
@@ -1187,35 +1187,7 @@
   "details": "Brest Region; Mogilev Region; Grodno Region. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T18:00:00Z",
   "ends": "2027-01-02T18:00:00Z",
-  "as_of": "2026-12-31T18:47:01Z"
- },
- {
-  "description": "Winter storm, Canada, Meteorological Service of Canada. Postville - Makkovik. Severe on the international warning scale. As of 2027-01-01 02:14 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/ca-msc-xx/2027/01/01/02/14/21-167053a19af856d9548999d552045103.xml",
-  "latitude": 54.8395,
-  "longitude": -59.251,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter storm",
-  "place": "Canada, Meteorological Service of Canada",
-  "details": "Postville - Makkovik. Severe on the international warning scale.",
-  "starts": "2027-01-01T02:11:00Z",
-  "ends": "2027-01-01T14:02:21Z",
-  "as_of": "2027-01-01T02:14:21Z"
- },
- {
-  "description": "Heavy snowfall, Switzerland, MeteoSwiss, Bundesamt für Meteorologie und Klimatologie. Lötschental - Naters; Jogne - Haute-Gruyere; Aletschgebiet; Sion - Crans-Montana; Val d'Entremont - Val Ferret; Conthey - Fully; Pays-d'Enhaut; Martigny - Verbier; Lauterbrunnen-Wilderswil; Adelboden-Kandersteg; Arolla; Val d'Hérens; Bex - …. Severe on the international warning scale. 24 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 10:04 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/ch-meteoswiss-de/2026/12/30/10/04/19-993afdb92d797894f498f57e0738e062.xml",
-  "latitude": 46.3792,
-  "longitude": 7.8364,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Heavy snowfall",
-  "place": "Switzerland, MeteoSwiss, Bundesamt für Meteorologie und Klimatologie",
-  "details": "Lötschental - Naters; Jogne - Haute-Gruyere; Aletschgebiet; Sion - Crans-Montana; Val d'Entremont - Val Ferret; Conthey - Fully; Pays-d'Enhaut; Martigny - Verbier; Lauterbrunnen-Wilderswil; Adelboden-Kandersteg; Arolla; Val d'Hérens; Bex - …. Severe on the international warning scale. 24 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-30T23:00:00Z",
-  "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2026-12-30T10:04:19Z"
+  "as_of": "2027-01-01T09:17:02Z"
  },
  {
   "description": "Strong gale, Switzerland, MeteoSwiss, Bundesamt für Meteorologie und Klimatologie. Burgdorf-Limpachtal; Langnau-Eggiwil; Sarnen-Lungern; Wohlen-Albis; Lötschental - Naters; Schangnau-Sigriswil; Pfungen-Hettlingen; Entlebuch; Huttwil-Willisau; Bern-Sense; Oberes Mattertal; Einsiedeln-Wägital; Albulatal; Broye …. Severe on the international warning scale. 101 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:06 UTC.",
@@ -1230,6 +1202,20 @@
   "starts": "2027-01-01T11:00:00Z",
   "ends": "2027-01-02T07:00:00Z",
   "as_of": "2026-12-31T10:06:06Z"
+ },
+ {
+  "description": "Heavy snowfall, Switzerland, MeteoSwiss, Bundesamt für Meteorologie und Klimatologie. Lötschental - Naters; Jogne - Haute-Gruyere; Aletschgebiet; Sion - Crans-Montana; Val d'Entremont - Val Ferret; Conthey - Fully; Pays-d'Enhaut; Martigny - Verbier; Lauterbrunnen-Wilderswil; Adelboden-Kandersteg; Arolla; Val d'Hérens; Bex - …. Severe on the international warning scale. 24 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 09:27 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/ch-meteoswiss-de/2027/01/01/09/27/06-81842c6583243a732109a574be8bbfcd.xml",
+  "latitude": 46.3792,
+  "longitude": 7.8364,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Heavy snowfall",
+  "place": "Switzerland, MeteoSwiss, Bundesamt für Meteorologie und Klimatologie",
+  "details": "Lötschental - Naters; Jogne - Haute-Gruyere; Aletschgebiet; Sion - Crans-Montana; Val d'Entremont - Val Ferret; Conthey - Fully; Pays-d'Enhaut; Martigny - Verbier; Lauterbrunnen-Wilderswil; Adelboden-Kandersteg; Arolla; Val d'Hérens; Bex - …. Severe on the international warning scale. 24 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2026-12-30T23:00:00Z",
+  "ends": "2027-01-02T23:00:00Z",
+  "as_of": "2027-01-01T09:27:06Z"
  },
  {
   "description": "Low temperature, China, China Meteorological Administration. Boshan District. Severe on the international warning scale. As of 2026-12-31 03:34 UTC.",
@@ -1316,18 +1302,32 @@
   "as_of": "2026-12-31T17:35:02Z"
  },
  {
-  "description": "Major Wind Related Impact, Czechia, Český hydrometeorologický ústav. Jihočeský kraj (Blatná, Český Krumlov, Kaplice, Prachatice, Strakonice, Vimperk); Plzeňský kraj (Blovice, Domažlice, Horažďovice, Horšovský Týn, Klatovy, Nepomuk, Plzeň, Přeštice, Rokycany, Stod, Sušice); Středočeský kraj (Hořovice …. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:19 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/cz-chmi-cs/2026/12/31/10/19/12-c3fc8beb5f408bc8ef11eceb0a02ed38.xml",
-  "latitude": 48.7653,
-  "longitude": 14.1973,
+  "description": "Major Wind Related Impact, Czechia, Český hydrometeorologický ústav. Karlovarský kraj; Jihočeský kraj (Blatná, Český Krumlov, Kaplice, Prachatice, Strakonice, Vimperk); Plzeňský kraj; Středočeský kraj (Hořovice, Příbram, Rakovník); Olomoucký kraj (Jeseník); Moravskoslezský kraj (Bruntál, Frenštát pod …. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 09:54 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/cz-chmi-cs/2027/01/01/09/54/26-27b6b6781bed6999d98a1dfb05e0c3df.xml",
+  "latitude": 50.1799,
+  "longitude": 13.0132,
   "category": "Wind",
   "priority": "Medium",
   "title": "Major Wind Related Impact",
   "place": "Czechia, Český hydrometeorologický ústav",
-  "details": "Jihočeský kraj (Blatná, Český Krumlov, Kaplice, Prachatice, Strakonice, Vimperk); Plzeňský kraj (Blovice, Domažlice, Horažďovice, Horšovský Týn, Klatovy, Nepomuk, Plzeň, Přeštice, Rokycany, Stod, Sušice); Středočeský kraj (Hořovice …. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-01T19:00:00Z",
+  "details": "Karlovarský kraj; Jihočeský kraj (Blatná, Český Krumlov, Kaplice, Prachatice, Strakonice, Vimperk); Plzeňský kraj; Středočeský kraj (Hořovice, Příbram, Rakovník); Olomoucký kraj (Jeseník); Moravskoslezský kraj (Bruntál, Frenštát pod …. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T18:00:00Z",
   "ends": "2027-01-02T11:59:59Z",
-  "as_of": "2026-12-31T10:19:12Z"
+  "as_of": "2027-01-01T09:54:26Z"
+ },
+ {
+  "description": "Major Snow Related Impact, Czechia, Český hydrometeorologický ústav. Královéhradecký kraj (Trutnov, Vrchlabí); Liberecký kraj (Jilemnice, Tanvald). Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 09:54 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/cz-chmi-cs/2027/01/01/09/54/26-b65abc81d22311ca8a203e1b8c8bab7e.xml",
+  "latitude": 50.59,
+  "longitude": 15.8945,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Major Snow Related Impact",
+  "place": "Czechia, Český hydrometeorologický ústav",
+  "details": "Královéhradecký kraj (Trutnov, Vrchlabí); Liberecký kraj (Jilemnice, Tanvald). Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T18:00:00Z",
+  "ends": "2027-01-02T13:59:59Z",
+  "as_of": "2027-01-01T09:54:26Z"
  },
  {
   "description": "Hurricane-force gusts, Germany, German Meteorological Office. Gemeinde Hinterzarten; Stadt Triberg im Schwarzwald; Stadt Oppenau; Gemeinde Schönwald im Schwarzwald; Gemeinde Schonach im Schwarzwald; Gemeinde Glottertal; Gemeinde Ibach; Gemeinde Sasbach; Gemeinde Lenzkirch; Gemeinde Sasbachwalden …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 18:12 UTC.",
@@ -1344,18 +1344,46 @@
   "as_of": "2026-12-31T18:12:00Z"
  },
  {
-  "description": "Violent storm gusts, Germany, German Meteorological Office. Gemeinde Schliersee; Gemeinde Rottach-Egern; Gemeinde Brannenburg; Gemeinde Aschau i. Chiemgau; Gemeinde Unterwössen; Gemeinde Kreuth; gemeindefreies Gebiet Ettaler Forst; Gemeinde Schneizlreuth; Gemeinde Fischbachau; Gemeinde Ramsau b …. Severe on the international warning scale. As of 2026-12-31 18:12 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/de-dwd-en/2026/12/31/18/12/00-4c2bca7c03e74cbca764dcc1a51777cc.xml",
-  "latitude": 47.5905,
-  "longitude": 11.3905,
+  "description": "Violent storm gusts, Germany, German Meteorological Office. Große Kreisstadt Eichstätt; Mitgliedsgemeinde in Verwaltungsgemeinschaft Egweil; Gemeinde Dollnstein; Mitgliedsgemeinde in Verwaltungsgemeinschaft Wörth; Gemeinde Denkendorf; Gemeinde Gaimersheim; Gemeinde Buttenwiesen; Mitgliedsgemeinde …. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 09:39 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/de-dwd-en/2027/01/01/09/39/00-50aa8724e0afdb32158ed4b38624d78a.xml",
+  "latitude": 48.4889,
+  "longitude": 11.5609,
   "category": "Wind",
   "priority": "Medium",
   "title": "Violent storm gusts",
   "place": "Germany, German Meteorological Office",
-  "details": "Gemeinde Schliersee; Gemeinde Rottach-Egern; Gemeinde Brannenburg; Gemeinde Aschau i. Chiemgau; Gemeinde Unterwössen; Gemeinde Kreuth; gemeindefreies Gebiet Ettaler Forst; Gemeinde Schneizlreuth; Gemeinde Fischbachau; Gemeinde Ramsau b …. Severe on the international warning scale.",
+  "details": "Große Kreisstadt Eichstätt; Mitgliedsgemeinde in Verwaltungsgemeinschaft Egweil; Gemeinde Dollnstein; Mitgliedsgemeinde in Verwaltungsgemeinschaft Wörth; Gemeinde Denkendorf; Gemeinde Gaimersheim; Gemeinde Buttenwiesen; Mitgliedsgemeinde …. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2027-01-01T11:00:00Z",
-  "ends": "2027-01-01T14:00:00Z",
-  "as_of": "2026-12-31T18:12:00Z"
+  "ends": "2027-01-02T05:00:00Z",
+  "as_of": "2027-01-01T09:39:00Z"
+ },
+ {
+  "description": "Heavy snow drifts, Germany, German Meteorological Office. Gemeinde Hinterzarten; Stadt Triberg im Schwarzwald; Stadt Oppenau; Gemeinde Schönwald im Schwarzwald; Gemeinde Schonach im Schwarzwald; Gemeinde Glottertal; Gemeinde Ibach; Gemeinde Sasbach; Gemeinde Lenzkirch; Gemeinde Sasbachwalden …. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 09:46 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/de-dwd-en/2027/01/01/09/11/00-24afeac4d4487cf9621af9bc77fde04a.xml",
+  "latitude": 47.898,
+  "longitude": 8.0526,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Heavy snow drifts",
+  "place": "Germany, German Meteorological Office",
+  "details": "Gemeinde Hinterzarten; Stadt Triberg im Schwarzwald; Stadt Oppenau; Gemeinde Schönwald im Schwarzwald; Gemeinde Schonach im Schwarzwald; Gemeinde Glottertal; Gemeinde Ibach; Gemeinde Sasbach; Gemeinde Lenzkirch; Gemeinde Sasbachwalden …. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T17:00:00Z",
+  "ends": "2027-01-02T11:00:00Z",
+  "as_of": "2027-01-01T09:46:00Z"
+ },
+ {
+  "description": "Heavy snowfall, Germany, German Meteorological Office. Stadt Hirschberg; Stadt Wasungen; Gemeinde Dermbach; Stadt Zella-Mehlis; Stadt Bad Blankenburg; Gemeinde Rhönblick; Gemeinde Empfertshausen; Gemeinde Kaltennordheim; Gemeinde Geratal; Gemeinde Großbreitenbach; Gemeinde Cursdorf; Stadt Bad …. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 09:46 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/de-dwd-en/2027/01/01/09/33/00-ea12292c7fe5f19132f32d1c094a3737.xml",
+  "latitude": 50.5919,
+  "longitude": 11.0769,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Heavy snowfall",
+  "place": "Germany, German Meteorological Office",
+  "details": "Stadt Hirschberg; Stadt Wasungen; Gemeinde Dermbach; Stadt Zella-Mehlis; Stadt Bad Blankenburg; Gemeinde Rhönblick; Gemeinde Empfertshausen; Gemeinde Kaltennordheim; Gemeinde Geratal; Gemeinde Großbreitenbach; Gemeinde Cursdorf; Stadt Bad …. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T14:00:00Z",
+  "ends": "2027-01-02T08:00:00Z",
+  "as_of": "2027-01-01T09:46:00Z"
  },
  {
   "description": "Rain and thunderstorms, Ecuador, Instituto Nacional de Meteorología e Hidrología (INAMHI). Ecuador. Issued as “lluvia tormenta eléctrica”. Severe on the international warning scale. As of 2026-12-27 22:37 UTC.",
@@ -1442,22 +1470,22 @@
   "as_of": "2026-12-31T18:00:13Z"
  },
  {
-  "description": "Severe wind warning, France, Meteo-France. Calvados; Aube; Eure-et-Loir; Ille-et-Vilaine; Jura; Yvelines; Loiret; Orne; Bas-Rhin; Haut-Rhin; Seine-Maritime; Yonne; Seine-Saint-Denis; Ardennes; Charente-Maritime; Eure; Indre-et-Loire; Essonne; Val-d'Oise; Saône-et-Loire; Paris …. Severe on the international warning scale. As of 2027-01-01 05:01 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/05/01/21-5c86a41853892ae312a7d58609aab111.xml",
+  "description": "Severe wind warning, France, Meteo-France. Calvados; Aube; Eure-et-Loir; Ille-et-Vilaine; Jura; Yvelines; Loiret; Orne; Puy-de-Dôme; Bas-Rhin; Haut-Rhin; Seine-Maritime; Yonne; Seine-Saint-Denis; Ardennes; Charente-Maritime; Eure; Indre-et-Loire; Essonne; Val-d'Oise …. Severe on the international warning scale. As of 2027-01-01 09:13 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/09/13/52-37364abd20095e6b59a0e2227f373484.xml",
   "latitude": 47.4195,
   "longitude": 4.766,
   "category": "Wind",
   "priority": "Medium",
   "title": "Severe wind warning",
   "place": "France, Meteo-France",
-  "details": "Calvados; Aube; Eure-et-Loir; Ille-et-Vilaine; Jura; Yvelines; Loiret; Orne; Bas-Rhin; Haut-Rhin; Seine-Maritime; Yonne; Seine-Saint-Denis; Ardennes; Charente-Maritime; Eure; Indre-et-Loire; Essonne; Val-d'Oise; Saône-et-Loire; Paris …. Severe on the international warning scale.",
-  "starts": "2027-01-01T05:01:11Z",
+  "details": "Calvados; Aube; Eure-et-Loir; Ille-et-Vilaine; Jura; Yvelines; Loiret; Orne; Puy-de-Dôme; Bas-Rhin; Haut-Rhin; Seine-Maritime; Yonne; Seine-Saint-Denis; Ardennes; Charente-Maritime; Eure; Indre-et-Loire; Essonne; Val-d'Oise …. Severe on the international warning scale.",
+  "starts": "2027-01-01T09:13:42Z",
   "ends": "2027-01-01T23:00:00Z",
-  "as_of": "2027-01-01T05:01:21Z"
+  "as_of": "2027-01-01T09:13:52Z"
  },
  {
-  "description": "Severe rain-flood warning, France, Meteo-France. Cantal; Landes; Lot-et-Garonne; Corrèze; Dordogne; Gironde; Lot. Severe on the international warning scale. As of 2027-01-01 05:01 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/05/01/39-20013503b3d93327f001286475a7c036.xml",
+  "description": "Severe rain-flood warning, France, Meteo-France. Cantal; Landes; Lot-et-Garonne; Corrèze; Dordogne; Gironde; Lot. Severe on the international warning scale. As of 2027-01-01 09:14 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/09/14/13-f137b923665d5acb34beb15eda735f8c.xml",
   "latitude": 44.8205,
   "longitude": -0.5766,
   "category": "Flood",
@@ -1467,11 +1495,25 @@
   "details": "Cantal; Landes; Lot-et-Garonne; Corrèze; Dordogne; Gironde; Lot. Severe on the international warning scale.",
   "starts": "2027-01-01T23:00:00Z",
   "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2027-01-01T05:01:39Z"
+  "as_of": "2027-01-01T09:14:13Z"
  },
  {
-  "description": "Severe snow-ice warning, France, Meteo-France. Alpes-de-Haute-Provence; Hautes Alpes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2027-01-01 05:01 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/05/01/41-1c51e46ba8eb4ade816bd50a904e5359.xml",
+  "description": "Severe flooding warning, France, Meteo-France. Corrèze; Dordogne; Lot. Severe on the international warning scale. As of 2027-01-01 09:14 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/09/14/17-f78d4c1b70309be4c62f634a6d5c763b.xml",
+  "latitude": 45.1063,
+  "longitude": 0.7444,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Severe flooding warning",
+  "place": "France, Meteo-France",
+  "details": "Corrèze; Dordogne; Lot. Severe on the international warning scale.",
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T23:00:00Z",
+  "as_of": "2027-01-01T09:14:17Z"
+ },
+ {
+  "description": "Severe snow-ice warning, France, Meteo-France. Alpes-de-Haute-Provence; Hautes Alpes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2027-01-01 09:14 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/09/14/20-74ee3a155c7bcc1581c73df2f6a2a277.xml",
   "latitude": 45.2494,
   "longitude": 5.5934,
   "category": "Winter",
@@ -1481,21 +1523,21 @@
   "details": "Alpes-de-Haute-Provence; Hautes Alpes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale.",
   "starts": "2027-01-01T23:00:00Z",
   "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2027-01-01T05:01:41Z"
+  "as_of": "2027-01-01T09:14:20Z"
  },
  {
-  "description": "Severe avalanches warning, France, Meteo-France. Hautes Alpes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2027-01-01 05:01 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/05/01/43-288caba2671e431148c56b9b261f87a4.xml",
+  "description": "Severe avalanches warning, France, Meteo-France. Alpes-de-Haute-Provence; Hautes Alpes; Alpes-Maritimes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2027-01-01 09:14 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/09/14/24-ee95702eb75bbcaaeeaf05f57ce586e2.xml",
   "latitude": 45.2494,
   "longitude": 5.5934,
   "category": "Landslide",
   "priority": "Medium",
   "title": "Severe avalanches warning",
   "place": "France, Meteo-France",
-  "details": "Hautes Alpes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale.",
+  "details": "Alpes-de-Haute-Provence; Hautes Alpes; Alpes-Maritimes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale.",
   "starts": "2027-01-01T23:00:00Z",
   "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2027-01-01T05:01:43Z"
+  "as_of": "2027-01-01T09:14:24Z"
  },
  {
   "description": "Orange rain warning, Croatia, Državni hidrometeorološki zavod (DHMZ). Primorsko-goranska. Severe on the international warning scale. As of 2026-12-31 12:00 UTC.",
@@ -1638,6 +1680,34 @@
   "as_of": "2027-01-01T08:35:30Z"
  },
  {
+  "description": "Condiciones ventosas, Panama, IMHPA - Instituto de Meteorología e Hidrología de Panama. Litoral Pacífico y el caribe oriental. Severe on the international warning scale. As of 2027-01-01 09:47 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/pa-imhpa-es/2027/01/01/09/47/49-8171054c8f0b00c0fff7889d7ed7314d.xml",
+  "latitude": 8.4476,
+  "longitude": -79.8503,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Condiciones ventosas",
+  "place": "Panama, IMHPA - Instituto de Meteorología e Hidrología de Panama",
+  "details": "Litoral Pacífico y el caribe oriental. Severe on the international warning scale.",
+  "starts": "2026-12-30T17:45:00Z",
+  "ends": "2027-01-04T04:59:00Z",
+  "as_of": "2027-01-01T09:47:49Z"
+ },
+ {
+  "description": "Vientos y oleajes en el pacifico, Panama, IMHPA - Instituto de Meteorología e Hidrología de Panama. Litoral del Pacífico panameño. Severe on the international warning scale. As of 2027-01-01 10:07 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/pa-imhpa-es/2027/01/01/10/07/55-4fef4c5b2e36ab51f63372ce54db8a05.xml",
+  "latitude": 8.0259,
+  "longitude": -80.5114,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Vientos y oleajes en el pacifico",
+  "place": "Panama, IMHPA - Instituto de Meteorología e Hidrología de Panama",
+  "details": "Litoral del Pacífico panameño. Severe on the international warning scale.",
+  "starts": "2026-12-30T16:00:00Z",
+  "ends": "2027-01-04T04:59:00Z",
+  "as_of": "2027-01-01T10:07:55Z"
+ },
+ {
   "description": "Orange Wind warning, Poland, Institute of Meteorology and Water Management. Dolnośląskie Province Kłodzki County; Małopolskie Province Nowosądecki County; Małopolskie Province Nowotarski County; Opolskie Province Nyski County; Podkarpackie Province Sanocki County; Podkarpackie Province Bieszczadzki County …. Severe on the international warning scale. 32 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 05:04 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/pl-imgw-xx/2027/01/01/05/04/00-e4deffcd93755ad60a099de419c1efaa.xml",
   "latitude": 50.3731,
@@ -1750,7 +1820,7 @@
   "as_of": "2027-01-01T07:24:03Z"
  },
  {
-  "description": "Avalanches, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. Krasnodar Krai; Karachay-Cherkess Republic; Kabardino-Balkar Republic; Republic of North Ossetia-Alania; Republic of Adygea. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 08:23 UTC.",
+  "description": "Avalanches, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. Krasnodar Krai; Karachay-Cherkess Republic; Kabardino-Balkar Republic; Republic of North Ossetia-Alania; Republic of Adygea; Republic of Ingushetia. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 09:50 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/ru-roshydromet-en/2027/01/01/08/23/13-24fcd6cfafe209ac1c680d1673312e4b.xml",
   "latitude": 45.3042,
   "longitude": 39.4592,
@@ -1758,10 +1828,24 @@
   "priority": "Medium",
   "title": "Avalanches",
   "place": "Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring",
-  "details": "Krasnodar Krai; Karachay-Cherkess Republic; Kabardino-Balkar Republic; Republic of North Ossetia-Alania; Republic of Adygea. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Krasnodar Krai; Karachay-Cherkess Republic; Kabardino-Balkar Republic; Republic of North Ossetia-Alania; Republic of Adygea; Republic of Ingushetia. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2027-01-01T08:00:00Z",
   "ends": "2027-01-04T15:00:00Z",
-  "as_of": "2027-01-01T08:23:13Z"
+  "as_of": "2027-01-01T09:50:49Z"
+ },
+ {
+  "description": "Avalanches, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. Chechen Republic. Severe on the international warning scale. As of 2027-01-01 09:52 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/ru-roshydromet-en/2027/01/01/09/52/22-19694286fc3b4fa7aea77c673ac6af59.xml",
+  "latitude": 43.3121,
+  "longitude": 45.759,
+  "category": "Landslide",
+  "priority": "Medium",
+  "title": "Avalanches",
+  "place": "Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring",
+  "details": "Chechen Republic. Severe on the international warning scale.",
+  "starts": "2027-01-01T09:00:00Z",
+  "ends": "2027-01-02T15:00:00Z",
+  "as_of": "2027-01-01T09:52:22Z"
  },
  {
   "description": "Severe Snow Avalanches Warning, Slovenia, National Meteorological Service. Slovenia / North-West. Severe on the international warning scale. As of 2026-12-31 10:08 UTC.",
@@ -1804,6 +1888,20 @@
   "starts": "2027-01-01T17:00:00Z",
   "ends": "2027-01-02T11:00:00Z",
   "as_of": "2026-12-31T22:39:21Z"
+ },
+ {
+  "description": "Volcanic activity, Sangay, Ecuador. Volcanic activity has been reported for Sangay in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 09:37:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 09:41 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=58b5d34c-29f6-4541-8d68-aaa47076b1d8",
+  "latitude": -2.005,
+  "longitude": -78.341,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Sangay, Ecuador",
+  "details": "Volcanic activity has been reported for Sangay in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 09:37:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-22T22:59:59Z",
+  "ends": "2027-01-06T09:41:28Z",
+  "as_of": "2027-01-01T09:41:49Z"
  },
  {
   "description": "Volcanic activity, Dukono, Indonesia. Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 09:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 09:20 UTC.",
@@ -2044,18 +2142,18 @@
   "as_of": "2027-01-01T04:01:25Z"
  },
  {
-  "description": "Volcanic activity, Sangay, Ecuador. Volcanic activity has been reported for Sangay in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 03:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 03:47 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=58b5d34c-29f6-4541-8d68-aaa47076b1d8",
-  "latitude": -2.005,
-  "longitude": -78.341,
-  "category": "Volcano",
+  "description": "Winter Storm, Postville to Makkovik, Canada. Meteorological Service of Canada has issued a Winter Storm warning for January 01, 2027 02:11:00 UTC through January 01, 2027 14:02:21 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 03:53 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=ad6e6534-4de9-4298-9f5e-1e5ce377312f",
+  "latitude": 54.8435,
+  "longitude": -59.1908,
+  "category": "Winter",
   "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Sangay, Ecuador",
-  "details": "Volcanic activity has been reported for Sangay in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 03:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-22T22:59:59Z",
-  "ends": "2027-01-06T03:47:24Z",
-  "as_of": "2027-01-01T03:47:37Z"
+  "title": "Winter Storm",
+  "place": "Postville to Makkovik, Canada",
+  "details": "Meteorological Service of Canada has issued a Winter Storm warning for January 01, 2027 02:11:00 UTC through January 01, 2027 14:02:21 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-31T05:59:59Z",
+  "ends": "2027-01-01T14:02:20Z",
+  "as_of": "2027-01-01T03:53:56Z"
  },
  {
   "description": "Flood, NE of Palu, Sulawesi Tengah, Indonesia. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for January 01, 2027, 03:45:58 UTC through January 02, 2027, 03:46:17 UTC for NE of Palu, Sulawesi Tengah, Indonesia. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 03:46 UTC.",
