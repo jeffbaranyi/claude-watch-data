@@ -1,6 +1,6 @@
 [
  {
-  "description": "Flash Flood Warning from NWS San Diego CA: San Bernardino, CA; Orange, CA; Riverside, CA; San Diego, CA. In effect now, until 2027-01-01 15:15 (UTC-08:00).",
+  "description": "Flash Flood Warning from NWS San Diego CA: Riverside, CA; San Diego, CA; San Bernardino, CA; Orange, CA. In effect now, until 2027-01-01 16:15 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=33.9392&lon=-117.3736",
   "latitude": 33.9392,
   "longitude": -117.3736,
@@ -8,13 +8,13 @@
   "priority": "High",
   "title": "Flash Flood Warning",
   "place": "NWS San Diego CA",
-  "details": "San Bernardino, CA; Orange, CA; Riverside, CA; San Diego, CA",
+  "details": "Riverside, CA; San Diego, CA; San Bernardino, CA; Orange, CA",
   "starts": "",
-  "ends": "2027-01-01T23:15:00Z",
+  "ends": "2027-01-02T00:15:00Z",
   "as_of": ""
  },
  {
-  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Los Angeles, CA; Ventura, CA. In effect now, until 2027-01-01 13:45 (UTC-08:00).",
+  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Los Angeles, CA; Ventura, CA. In effect now, until 2027-01-01 14:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.0781&lon=-118.2117",
   "latitude": 34.0781,
   "longitude": -118.2117,
@@ -24,21 +24,35 @@
   "place": "NWS Los Angeles/Oxnard CA",
   "details": "Los Angeles, CA; Ventura, CA",
   "starts": "",
-  "ends": "2027-01-01T21:45:00Z",
+  "ends": "2027-01-01T22:00:00Z",
   "as_of": ""
  },
  {
-  "description": "Tornado Warning from NWS San Diego CA: Riverside, CA. In effect now, until 2027-01-01 11:30 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6897&lon=-117.1939",
-  "latitude": 33.6897,
-  "longitude": -117.1939,
-  "category": "Tornado",
+  "description": "Flash Flood Emergency from NWS San Diego CA: San Bernardino, CA. In effect now, until 2027-01-01 14:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.1588&lon=-117.0662",
+  "latitude": 34.1588,
+  "longitude": -117.0662,
+  "category": "Flood",
   "priority": "High",
-  "title": "Tornado Warning",
+  "title": "Flash Flood Emergency",
   "place": "NWS San Diego CA",
-  "details": "Riverside, CA",
+  "details": "San Bernardino, CA",
   "starts": "",
-  "ends": "2027-01-01T19:30:00Z",
+  "ends": "2027-01-01T22:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Flash Flood Warning from NWS Las Vegas NV: Inyo, CA. In effect now, until 2027-01-01 14:30 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=36.2869&lon=-116.9453",
+  "latitude": 36.2869,
+  "longitude": -116.9453,
+  "category": "Flood",
+  "priority": "High",
+  "title": "Flash Flood Warning",
+  "place": "NWS Las Vegas NV",
+  "details": "Inyo, CA",
+  "starts": "",
+  "ends": "2027-01-01T22:30:00Z",
   "as_of": ""
  },
  {
@@ -54,48 +68,6 @@
   "starts": "",
   "ends": "2027-01-02T01:00:00Z",
   "as_of": ""
- },
- {
-  "description": "Flash Flood Warning from NWS Las Vegas NV: Inyo, CA. In effect now, until 2027-01-01 12:30 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=36.2869&lon=-116.9453",
-  "latitude": 36.2869,
-  "longitude": -116.9453,
-  "category": "Flood",
-  "priority": "High",
-  "title": "Flash Flood Warning",
-  "place": "NWS Las Vegas NV",
-  "details": "Inyo, CA",
-  "starts": "",
-  "ends": "2027-01-01T20:30:00Z",
-  "as_of": ""
- },
- {
-  "description": "Ground stop, Bozeman, Gallatin Field (BZN). Reason: low ceilings. Expected to end 12:45 pm MST. As of 2027-01-01 19:25 UTC.",
-  "url": "https://nasstatus.faa.gov/",
-  "latitude": 45.7881,
-  "longitude": -111.1608,
-  "category": "Air travel",
-  "priority": "High",
-  "title": "Ground stop",
-  "place": "Bozeman, Gallatin Field (BZN)",
-  "details": "Reason: low ceilings. Expected to end 12:45 pm MST.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2027-01-01T19:25:29Z"
- },
- {
-  "description": "Ground stop, San Diego International Airport (SAN). Reason: thunderstorms. Expected to end 12:30 pm PST. As of 2027-01-01 19:25 UTC.",
-  "url": "https://nasstatus.faa.gov/",
-  "latitude": 32.7336,
-  "longitude": -117.1831,
-  "category": "Air travel",
-  "priority": "High",
-  "title": "Ground stop",
-  "place": "San Diego International Airport (SAN)",
-  "details": "Reason: thunderstorms. Expected to end 12:30 pm PST.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2027-01-01T19:25:29Z"
  },
  {
   "description": "Demonstrations and street closures near the Capitol, Washington, DC. Police plan to close Pennsylvania Avenue NW from 3rd Street to Constitution Avenue and ban parking nearby from 6 a.m. to 8 p.m. Constitution Avenue and 3rd Street may also close from 10 a.m. to 5 p.m. Times can change. As of 2026-12-29.",
@@ -378,48 +350,6 @@
   "as_of": "2027-01-01T19:13:00Z"
  },
  {
-  "description": "Tornado confirmed, Altadena, CA. The National Weather Service confirmed that a tornado with its lowest rating and winds of at least 75 mph hit Altadena on Thursday. Trees were downed, part of a roof was torn off and a trailer was destroyed. As of 2027-01-01 02:52 UTC.",
-  "url": "https://www.yahoo.com/news/weather-news/articles/tornado-hits-la-powerful-storm-025216253.html",
-  "latitude": 34.1897,
-  "longitude": -118.1312,
-  "category": "Infrastructure",
-  "priority": "High",
-  "title": "Tornado confirmed",
-  "place": "Altadena, CA",
-  "details": "The National Weather Service confirmed that a tornado with its lowest rating and winds of at least 75 mph hit Altadena on Thursday. Trees were downed, part of a roof was torn off and a trailer was destroyed.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2027-01-01T02:52:00Z"
- },
- {
-  "description": "Explosions reported, cause unconfirmed, Bandar Abbas and Qeshm Island, Iran. Blasts were reported around Bandar Abbas and Qeshm Island, and near Isfahan, at about 2:20 a.m. local time on Friday. US Central Command denied any military activity and Iranian authorities denied any attack. The regional governor reported no casualties or damage. As of 2027-01-01 12:16 UTC.",
-  "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
-  "latitude": 27.1865,
-  "longitude": 56.2808,
-  "category": "Conflict",
-  "priority": "High",
-  "title": "Explosions reported, cause unconfirmed",
-  "place": "Bandar Abbas and Qeshm Island, Iran",
-  "details": "Blasts were reported around Bandar Abbas and Qeshm Island, and near Isfahan, at about 2:20 a.m. local time on Friday. US Central Command denied any military activity and Iranian authorities denied any attack. The regional governor reported no casualties or damage.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2027-01-01T12:16:00Z"
- },
- {
-  "description": "Tanker explosion reported, Off Sohar, Oman. A tanker reported on December 31 that an unknown projectile struck or detonated nearby, about nine nautical miles north of Sohar, according to the UK maritime agency UKMTO. No casualties were reported. The marker is the town, not the ship. As of 2026-12-31 22:56 UTC.",
-  "url": "https://gulfnews.com/world/mena/us-iran-war-7-things-uae-residents-need-to-know-today-jan-1-2027-1.500802207",
-  "latitude": 24.3474,
-  "longitude": 56.7094,
-  "category": "Conflict",
-  "priority": "High",
-  "title": "Tanker explosion reported",
-  "place": "Off Sohar, Oman",
-  "details": "A tanker reported on December 31 that an unknown projectile struck or detonated nearby, about nine nautical miles north of Sohar, according to the UK maritime agency UKMTO. No casualties were reported. The marker is the town, not the ship.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-31T22:56:00Z"
- },
- {
   "description": "Israeli strikes reported, Gaza Strip (shown at Gaza City). Israeli attacks killed at least 20 Palestinians overnight and on Friday, according to Al Jazeera, which cites medical sources and witnesses. Seven people from one family were killed by shelling in Gaza City. As of 2027-01-01.",
   "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
   "latitude": 31.5016,
@@ -476,7 +406,7 @@
   "as_of": "2027-01-01T12:32:00Z"
  },
  {
-  "description": "Tornado confirmed, Ventura County, CA (shown at Oxnard). The National Weather Service confirmed that an EF0 tornado hit Oxnard at about 6:18 a.m. Friday and lasted about a minute. It damaged homes at the Oxnard Shores mobile home park. As of 2027-01-01 19:09 UTC.",
+  "description": "Tornado confirmed, Ventura County, CA (shown at Oxnard). The National Weather Service confirmed that an EF0 tornado hit Oxnard at about 6:18 a.m. Friday and lasted about a minute. It damaged homes at the Oxnard Shores mobile home park. As of 2027-01-01 20:24 UTC.",
   "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
   "latitude": 34.1975,
   "longitude": -119.177,
@@ -487,7 +417,7 @@
   "details": "The National Weather Service confirmed that an EF0 tornado hit Oxnard at about 6:18 a.m. Friday and lasted about a minute. It damaged homes at the Oxnard Shores mobile home park.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T19:09:00Z"
+  "as_of": "2027-01-01T20:24:00Z"
  },
  {
   "description": "Attack on army base, Pamplona, Colombia. A vehicle carrying explosives was used to attack an army base in Pamplona on Friday, killing two civilians and injuring three civilians and a soldier. The Army and the president blamed the ELN guerrilla group. As of 2027-01-01 15:15 UTC.",
@@ -504,21 +434,7 @@
   "as_of": "2027-01-01T15:15:00Z"
  },
  {
-  "description": "Cars submerged in flooded streets, South Los Angeles and East Hollywood, CA (shown at Los Angeles). Cars were submerged on flooded streets on Friday morning in South Los Angeles, on the 3400 block of West 71st Street, and in East Hollywood, on the 900 block of North Oxford Avenue. As of 2027-01-01 19:09 UTC.",
-  "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
-  "latitude": 34.0522,
-  "longitude": -118.2437,
-  "category": "Roads",
-  "priority": "High",
-  "title": "Cars submerged in flooded streets",
-  "place": "South Los Angeles and East Hollywood, CA (shown at Los Angeles)",
-  "details": "Cars were submerged on flooded streets on Friday morning in South Los Angeles, on the 3400 block of West 71st Street, and in East Hollywood, on the 900 block of North Oxford Avenue.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2027-01-01T19:09:00Z"
- },
- {
-  "description": "Truck explosion, East 10th Street, East Village, New York City (shown at the city). A parked box truck exploded in Manhattan’s East Village at about 11:30 a.m. Friday, hurting eight people, two of them severely, and breaking windows in five buildings. Law enforcement sources said it appeared accidental. The fire department is still investigating. As of 2027-01-01 18:42 UTC.",
+  "description": "Truck explosion, East 10th Street, East Village, New York City (shown at the city). A propane tank exploded inside a parked box truck in Manhattan’s East Village at about 11:30 a.m. Friday, hurting eight people, two of them severely, and breaking windows in five buildings. Police said preliminary findings point to an accident. As of 2027-01-01 20:15 UTC.",
   "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
   "latitude": 40.7143,
   "longitude": -74.006,
@@ -526,10 +442,10 @@
   "priority": "High",
   "title": "Truck explosion",
   "place": "East 10th Street, East Village, New York City (shown at the city)",
-  "details": "A parked box truck exploded in Manhattan’s East Village at about 11:30 a.m. Friday, hurting eight people, two of them severely, and breaking windows in five buildings. Law enforcement sources said it appeared accidental. The fire department is still investigating.",
+  "details": "A propane tank exploded inside a parked box truck in Manhattan’s East Village at about 11:30 a.m. Friday, hurting eight people, two of them severely, and breaking windows in five buildings. Police said preliminary findings point to an accident.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T18:42:00Z"
+  "as_of": "2027-01-01T20:15:00Z"
  },
  {
   "description": "UK embassy staff withdrawn, Tehran, Iran. The UK Foreign Office said on Friday that it has temporarily withdrawn its staff from Iran as a precaution because of the security situation. The embassy continues to operate remotely. As of 2027-01-01 18:49 UTC.",
@@ -544,6 +460,34 @@
   "starts": "",
   "ends": "",
   "as_of": "2027-01-01T18:49:00Z"
+ },
+ {
+  "description": "Highway washed out, State Route 74 west of Lake Elsinore, CA (shown at the city). State Route 74 was closed in both directions from Grand Avenue to near Main Divide because the roadway washed out, Caltrans said on Friday morning. As of 2027-01-01 19:44 UTC.",
+  "url": "https://mynewsla.com/riverside/2027/01/01/heavy-rain-snow-tornado-warnings-greet-2027-in-riverside-county/",
+  "latitude": 33.6681,
+  "longitude": -117.3273,
+  "category": "Roads",
+  "priority": "High",
+  "title": "Highway washed out",
+  "place": "State Route 74 west of Lake Elsinore, CA (shown at the city)",
+  "details": "State Route 74 was closed in both directions from Grand Avenue to near Main Divide because the roadway washed out, Caltrans said on Friday morning.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-01T19:44:00Z"
+ },
+ {
+  "description": "Freeways closed by flooding, 5 and 110 freeways, Los Angeles County, CA (shown at Commerce). The 5 Freeway was closed in both directions at Atlantic Boulevard near East Los Angeles, and State Route 110 was closed at Fair Oaks Avenue in South Pasadena, late on Friday morning. As of 2027-01-01 19:26 UTC.",
+  "url": "https://www.cbsnews.com/losangeles/news/massive-storm-ramps-up-in-southern-california-jan-1/",
+  "latitude": 34.0006,
+  "longitude": -118.1598,
+  "category": "Roads",
+  "priority": "High",
+  "title": "Freeways closed by flooding",
+  "place": "5 and 110 freeways, Los Angeles County, CA (shown at Commerce)",
+  "details": "The 5 Freeway was closed in both directions at Atlantic Boulevard near East Los Angeles, and State Route 110 was closed at Fair Oaks Avenue in South Pasadena, late on Friday morning.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-01T19:26:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2027-01-01 04:30 UTC.",
@@ -644,6 +588,20 @@
   "as_of": "2026-12-27T22:43:40Z"
  },
  {
+  "description": "Extreme rain-flood warning, France, Meteo-France. Landes; Gironde. Extreme on the international warning scale. As of 2027-01-01 19:03 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/19/03/08-941345782773d300c99cc6939631907a.xml",
+  "latitude": 44.8205,
+  "longitude": -0.5766,
+  "category": "Flood",
+  "priority": "High",
+  "title": "Extreme rain-flood warning",
+  "place": "France, Meteo-France",
+  "details": "Landes; Gironde. Extreme on the international warning scale.",
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T23:00:00Z",
+  "as_of": "2027-01-01T19:03:08Z"
+ },
+ {
   "description": "Wind, Kazakhstan, Kazhydromet. Alakol district (Jetısu oblysy). Extreme on the international warning scale. As of 2027-01-01 07:17 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/kz-kazhydromet-en/2027/01/01/07/17/01-9312d9a145472b9e5e2c5c0f6dccda38.xml",
   "latitude": 46.2413,
@@ -670,20 +628,6 @@
   "starts": "2027-01-01T12:00:00Z",
   "ends": "2027-01-02T12:00:00Z",
   "as_of": "2027-01-01T12:00:00Z"
- },
- {
-  "description": "Red rain-flood warning, France. Landes; Gironde. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area. As of 2027-01-01 19:03 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/FR",
-  "latitude": 48.8534,
-  "longitude": 2.3488,
-  "category": "Flood",
-  "priority": "High",
-  "title": "Red rain-flood warning",
-  "place": "France",
-  "details": "Landes; Gironde. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area.",
-  "starts": "2027-01-01T19:02:33Z",
-  "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2027-01-01T19:03:08Z"
  },
  {
   "description": "Food crisis, South Sudan. Severe acute malnutrition has been reported in South Sudan according to the provided IPC analysis. Reports indicate that approximately 2.16 million children aged 6–59 months are suffering or expected to suffer from acute malnutrition by June 2027, including … Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-29 20:17 UTC.",
@@ -726,20 +670,6 @@
   "starts": "2026-04-27T03:43:53Z",
   "ends": "2027-12-29T03:42:52Z",
   "as_of": "2026-12-22T23:48:36Z"
- },
- {
-  "description": "Ebola, Democratic Republic of the Congo and Uganda. Ebola has been reported in the eastern Democratic Republic of Congo and Uganda. Reports indicate that at least 13,068 people have been affected and at least 6,499 people have died. Active transmission continues across 68 health zones in eight provinces … Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-18 19:31 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=206373ce-f605-4103-b03e-0dafebfd3a2b",
-  "latitude": 1.5372,
-  "longitude": 28.6723,
-  "category": "Health",
-  "priority": "High",
-  "title": "Ebola",
-  "place": "Democratic Republic of the Congo and Uganda",
-  "details": "Ebola has been reported in the eastern Democratic Republic of Congo and Uganda. Reports indicate that at least 13,068 people have been affected and at least 6,499 people have died. Active transmission continues across 68 health zones in eight provinces … Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area.",
-  "starts": "2026-05-15T19:51:21Z",
-  "ends": "",
-  "as_of": "2026-12-18T19:31:57Z"
  },
  {
   "description": "Flood Warning from NWS Tallahassee FL: Jefferson, FL; Madison, FL; Taylor, FL; Dixie, FL; and 10 more areas. In effect now in some areas, later in others, until further notice.",
@@ -798,17 +728,31 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Sacramento CA: Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50; Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft; Tehama County Coast Range Above 3000 ft; and 6 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.0511&lon=-121.2641",
-  "latitude": 40.0511,
-  "longitude": -121.2641,
+  "description": "Flood Warning from NWS Boston/Norton MA: Kent, RI; Providence, RI; Middlesex, MA; Bristol, MA; and 5 more areas. In effect now, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=42.2231&lon=-71.3061",
+  "latitude": 42.2231,
+  "longitude": -71.3061,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood Warning",
+  "place": "NWS Boston/Norton MA",
+  "details": "Kent, RI; Providence, RI; Middlesex, MA; Bristol, MA; and 5 more areas",
+  "starts": "",
+  "ends": "",
+  "as_of": ""
+ },
+ {
+  "description": "Winter Storm Warning from NWS Elko NV: White Pine County; Northwestern Nye County; Northeastern Nye County; Northern Elko County; and 4 more areas. In effect now, until 2027-01-02 22:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
+  "latitude": 40.5818,
+  "longitude": -115.3765,
   "category": "Winter",
   "priority": "Medium",
   "title": "Winter Storm Warning",
-  "place": "NWS Sacramento CA",
-  "details": "Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50; Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft; Tehama County Coast Range Above 3000 ft; and 6 more areas",
+  "place": "NWS Elko NV",
+  "details": "White Pine County; Northwestern Nye County; Northeastern Nye County; Northern Elko County; and 4 more areas",
   "starts": "",
-  "ends": "2027-01-02T12:00:00Z",
+  "ends": "2027-01-03T06:00:00Z",
   "as_of": ""
  },
  {
@@ -826,31 +770,31 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Elko NV: White Pine County; Northwestern Nye County; Northeastern Nye County; Southern Lander County and Southern Eureka County; and 4 more areas. In effect now, until 2027-01-02 22:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
-  "latitude": 40.5818,
-  "longitude": -115.3765,
+  "description": "Winter Storm Warning from NWS Sacramento CA: Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft; Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.0511&lon=-121.2641",
+  "latitude": 40.0511,
+  "longitude": -121.2641,
   "category": "Winter",
   "priority": "Medium",
   "title": "Winter Storm Warning",
-  "place": "NWS Elko NV",
-  "details": "White Pine County; Northwestern Nye County; Northeastern Nye County; Southern Lander County and Southern Eureka County; and 4 more areas",
+  "place": "NWS Sacramento CA",
+  "details": "Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft; Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50; and 3 more areas",
   "starts": "",
-  "ends": "2027-01-03T06:00:00Z",
+  "ends": "2027-01-02T12:00:00Z",
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Wakefield VA: Amelia, VA; Chesterfield, VA; Powhatan, VA; Charles City, VA; and 3 more areas. In effect now, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=37.4225&lon=-77.0223",
-  "latitude": 37.4225,
-  "longitude": -77.0223,
-  "category": "Flood",
+  "description": "Winter Storm Warning from NWS Fairbanks AK: Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; Baldwin Peninsula; and 3 more areas. In effect now in some areas, later in others, until 2027-01-04 03:00 (UTC-09:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=65.8321&lon=-161.5579",
+  "latitude": 65.8321,
+  "longitude": -161.5579,
+  "category": "Winter",
   "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Wakefield VA",
-  "details": "Amelia, VA; Chesterfield, VA; Powhatan, VA; Charles City, VA; and 3 more areas",
+  "title": "Winter Storm Warning",
+  "place": "NWS Fairbanks AK",
+  "details": "Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; Baldwin Peninsula; and 3 more areas",
   "starts": "",
-  "ends": "",
+  "ends": "2027-01-04T12:00:00Z",
   "as_of": ""
  },
  {
@@ -865,6 +809,20 @@
   "details": "Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; and 3 more areas",
   "starts": "",
   "ends": "2027-01-02T12:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Flood Warning from NWS Wakefield VA: Amelia, VA; Chesterfield, VA; Powhatan, VA; Charles City, VA; and 3 more areas. In effect now, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.4225&lon=-77.0223",
+  "latitude": 37.4225,
+  "longitude": -77.0223,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood Warning",
+  "place": "NWS Wakefield VA",
+  "details": "Amelia, VA; Chesterfield, VA; Powhatan, VA; Charles City, VA; and 3 more areas",
+  "starts": "",
+  "ends": "",
   "as_of": ""
  },
  {
@@ -966,31 +924,17 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Worcester, MA; Kent, RI; Providence, RI. In effect now, until 2027-01-02 19:00 (UTC-05:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=42.3832&lon=-71.3779",
-  "latitude": 42.3832,
-  "longitude": -71.3779,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Boston/Norton MA",
-  "details": "Middlesex, MA; Worcester, MA; Kent, RI; Providence, RI",
-  "starts": "",
-  "ends": "2027-01-03T00:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "Winter Storm Warning from NWS Medford OR: South Central Siskiyou County; North Central and Southeast Siskiyou County; Western Siskiyou County. Starts 2027-01-02 19:00 (UTC-08:00), until 2027-01-04 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=41.2704&lon=-122.1846",
-  "latitude": 41.2704,
-  "longitude": -122.1846,
+  "description": "Winter Storm Warning from NWS Eureka CA: Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity. Starts 2027-01-02 16:00 (UTC-08:00), until 2027-01-03 22:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.8143&lon=-123.1391",
+  "latitude": 40.8143,
+  "longitude": -123.1391,
   "category": "Winter",
   "priority": "Medium",
   "title": "Winter Storm Warning",
-  "place": "NWS Medford OR",
-  "details": "South Central Siskiyou County; North Central and Southeast Siskiyou County; Western Siskiyou County",
-  "starts": "2027-01-03T03:00:00Z",
-  "ends": "2027-01-04T12:00:00Z",
+  "place": "NWS Eureka CA",
+  "details": "Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity",
+  "starts": "2027-01-03T00:00:00Z",
+  "ends": "2027-01-04T06:00:00Z",
   "as_of": ""
  },
  {
@@ -1008,6 +952,20 @@
   "as_of": ""
  },
  {
+  "description": "Winter Storm Warning from NWS Medford OR: South Central Siskiyou County; North Central and Southeast Siskiyou County; Western Siskiyou County. Starts 2027-01-02 19:00 (UTC-08:00), until 2027-01-04 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=41.2704&lon=-122.1846",
+  "latitude": 41.2704,
+  "longitude": -122.1846,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS Medford OR",
+  "details": "South Central Siskiyou County; North Central and Southeast Siskiyou County; Western Siskiyou County",
+  "starts": "2027-01-03T03:00:00Z",
+  "ends": "2027-01-04T12:00:00Z",
+  "as_of": ""
+ },
+ {
   "description": "Winter Storm Warning from NWS Reno NV: Greater Lake Tahoe Area; Mono; Greater Reno-Carson City-Minden Area. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=38.9481&lon=-119.9683",
   "latitude": 38.9481,
@@ -1019,6 +977,20 @@
   "details": "Greater Lake Tahoe Area; Mono; Greater Reno-Carson City-Minden Area",
   "starts": "",
   "ends": "2027-01-02T12:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "High Wind Warning from NWS Medford OR: South Central Oregon Coast; Curry County Coast. Starts 2027-01-02 16:00 (UTC-08:00), until 2027-01-03 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=43.1857&lon=-124.1573",
+  "latitude": 43.1857,
+  "longitude": -124.1573,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "High Wind Warning",
+  "place": "NWS Medford OR",
+  "details": "South Central Oregon Coast; Curry County Coast",
+  "starts": "2027-01-03T00:00:00Z",
+  "ends": "2027-01-03T12:00:00Z",
   "as_of": ""
  },
  {
@@ -1061,20 +1033,6 @@
   "details": "Tusas Mountains Including Chama; Southwest Mountains",
   "starts": "2027-01-02T12:00:00Z",
   "ends": "2027-01-03T15:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "Winter Storm Warning from NWS Fairbanks AK: Lower Yukon and Innoko Valleys; Middle Yukon Valley. In effect now in some areas, later in others, until 2027-01-04 03:00 (UTC-09:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=63.0676&lon=-158.3318",
-  "latitude": 63.0676,
-  "longitude": -158.3318,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Fairbanks AK",
-  "details": "Lower Yukon and Innoko Valleys; Middle Yukon Valley",
-  "starts": "",
-  "ends": "2027-01-04T12:00:00Z",
   "as_of": ""
  },
  {
@@ -1162,7 +1120,7 @@
   "as_of": ""
  },
  {
-  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 4 hours and 34 minutes on average, up to 15 hours and 3 minutes. Reason: wind. As of 2027-01-01 19:25 UTC.",
+  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 4 hours and 34 minutes on average, up to 15 hours and 3 minutes. Reason: wind. As of 2027-01-01 20:25 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 36.0719,
   "longitude": -115.1634,
@@ -1173,7 +1131,7 @@
   "details": "Arriving flights delayed 4 hours and 34 minutes on average, up to 15 hours and 3 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T19:25:29Z"
+  "as_of": "2027-01-01T20:25:27Z"
  },
  {
   "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Electronic health records came back across the network on Thursday morning, 11 days after systems were taken offline. Pharmacy, imaging and laboratory systems are being reconnected in phases. As of 2026-12-31.",
@@ -1232,7 +1190,7 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Rose Parade and Rose Bowl moved by storm, Pasadena, CA. The Rose Bowl game has been moved to 1 p.m. on Saturday, January 2, because of the weather. The Rose Parade was already moved to Saturday morning. As of 2027-01-01 19:09 UTC.",
+  "description": "Rose Parade and Rose Bowl moved by storm, Pasadena, CA. The Rose Bowl game has been moved to 1 p.m. on Saturday, January 2, because of the weather. The Rose Parade was already moved to Saturday morning. As of 2027-01-01 20:24 UTC.",
   "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
   "latitude": 34.1478,
   "longitude": -118.1445,
@@ -1243,7 +1201,7 @@
   "details": "The Rose Bowl game has been moved to 1 p.m. on Saturday, January 2, because of the weather. The Rose Parade was already moved to Saturday morning.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T19:09:00Z"
+  "as_of": "2027-01-01T20:24:00Z"
  },
  {
   "description": "Sinkhole with exposed gas line, Moorpark, CA. A sinkhole on Wicks Road affected seven homes and exposed a gas line. Residents were told to shelter in place, and the road is closed indefinitely. As of 2027-01-01 19:13 UTC.",
@@ -1258,20 +1216,6 @@
   "starts": "",
   "ends": "",
   "as_of": "2027-01-01T19:13:00Z"
- },
- {
-  "description": "Explosion at a New Year’s bonfire, Montataire, France. An explosion while a New Year’s bonfire was being lit injured about 20 people, six of them seriously, the Oise prefecture said. No one had died. No official cause was given. As of 2027-01-01 06:43 UTC.",
-  "url": "https://imazpress.com/france-monde/explosion-oise-nouvel-an",
-  "latitude": 49.259,
-  "longitude": 2.4378,
-  "category": "Fire and hazmat",
-  "priority": "Medium",
-  "title": "Explosion at a New Year’s bonfire",
-  "place": "Montataire, France",
-  "details": "An explosion while a New Year’s bonfire was being lit injured about 20 people, six of them seriously, the Oise prefecture said. No one had died. No official cause was given.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2027-01-01T06:43:00Z"
  },
  {
   "description": "Airport security staff strike, Barcelona, Spain. Staff who run the security checkpoints at El Prat airport are striking on January 1. Queues were reported at the checkpoints. Minimum services were set at 90% on earlier strike days. As of 2026-12-31 23:58 UTC.",
@@ -1650,6 +1594,76 @@
   "starts": "2027-01-01T23:00:00Z",
   "ends": "2027-01-02T13:59:59Z",
   "as_of": "2027-01-01T10:24:01Z"
+ },
+ {
+  "description": "Severe wind warning, France, Meteo-France. Aube; Jura; Bas-Rhin; Haut-Rhin; Ardennes; Vosges; Doubs; Marne; Haute-Marne; Moselle; Haute-Saône; Territoire de Belfort; Meuse; Meurthe-et-Moselle. Severe on the international warning scale. As of 2027-01-01 19:02 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/19/02/43-df87d06bd5403d9ed536736aacc2eeeb.xml",
+  "latitude": 48.9454,
+  "longitude": 4.2367,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Severe wind warning",
+  "place": "France, Meteo-France",
+  "details": "Aube; Jura; Bas-Rhin; Haut-Rhin; Ardennes; Vosges; Doubs; Marne; Haute-Marne; Moselle; Haute-Saône; Territoire de Belfort; Meuse; Meurthe-et-Moselle. Severe on the international warning scale.",
+  "starts": "2027-01-01T19:02:33Z",
+  "ends": "2027-01-01T23:00:00Z",
+  "as_of": "2027-01-01T19:02:43Z"
+ },
+ {
+  "description": "Severe rain-flood warning, France, Meteo-France. Cantal; Lot-et-Garonne; Corrèze; Dordogne; Lot. Severe on the international warning scale. As of 2027-01-01 19:03 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/19/03/09-f43f1f3e108677c691e7c5be83610ade.xml",
+  "latitude": 45.1063,
+  "longitude": 0.7444,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Severe rain-flood warning",
+  "place": "France, Meteo-France",
+  "details": "Cantal; Lot-et-Garonne; Corrèze; Dordogne; Lot. Severe on the international warning scale.",
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T23:00:00Z",
+  "as_of": "2027-01-01T19:03:09Z"
+ },
+ {
+  "description": "Severe flooding warning, France, Meteo-France. Corrèze; Dordogne; Lot. Severe on the international warning scale. As of 2027-01-01 19:03 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/19/03/15-f66b5d600dddb726c877f7086d1481b5.xml",
+  "latitude": 45.1063,
+  "longitude": 0.7444,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Severe flooding warning",
+  "place": "France, Meteo-France",
+  "details": "Corrèze; Dordogne; Lot. Severe on the international warning scale.",
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T23:00:00Z",
+  "as_of": "2027-01-01T19:03:15Z"
+ },
+ {
+  "description": "Severe snow-ice warning, France, Meteo-France. Alpes-de-Haute-Provence; Hautes Alpes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2027-01-01 19:03 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/19/03/18-39caae9416edb1b3c65d9ff1176a85dd.xml",
+  "latitude": 45.2494,
+  "longitude": 5.5934,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Severe snow-ice warning",
+  "place": "France, Meteo-France",
+  "details": "Alpes-de-Haute-Provence; Hautes Alpes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale.",
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T23:00:00Z",
+  "as_of": "2027-01-01T19:03:18Z"
+ },
+ {
+  "description": "Severe avalanches warning, France, Meteo-France. Alpes-de-Haute-Provence; Hautes Alpes; Alpes-Maritimes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2027-01-01 19:03 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/19/03/23-3497973a9ba0dd4c698dc9e85ac3c129.xml",
+  "latitude": 45.2494,
+  "longitude": 5.5934,
+  "category": "Landslide",
+  "priority": "Medium",
+  "title": "Severe avalanches warning",
+  "place": "France, Meteo-France",
+  "details": "Alpes-de-Haute-Provence; Hautes Alpes; Alpes-Maritimes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale.",
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T23:00:00Z",
+  "as_of": "2027-01-01T19:03:23Z"
  },
  {
   "description": "Orange wind warning, Croatia, Državni hidrometeorološki zavod (DHMZ). South Dalmatia region; Ličko-senjska; Karlovačka; Zadarska; Šibensko-kninska; Primorsko-goranska. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 13:01 UTC.",
@@ -2044,7 +2058,7 @@
   "as_of": "2027-01-01T14:57:59Z"
  },
  {
-  "description": "Moderate rains, Saudi Arabia, National Center for Meteorology. Riyadh region - Ad Duwadimi : The entire; Riyadh region - Al Rayn : The entire governorate; Riyadh region - Al Quwayiyah : The entire; Riyadh region - Afif : The entire governorate; Bahah region - Al Bahah : The entire governorate; Bahah …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 18:32 UTC.",
+  "description": "Moderate rains, Saudi Arabia, National Center for Meteorology. Riyadh region - Ad Duwadimi : The entire; Riyadh region - Al Rayn : The entire governorate; Riyadh region - Al Quwayiyah : The entire; Riyadh region - Afif : The entire governorate; Madinah region - Al Hinakiyah : The entire; Madinah …. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 18:32 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/sa-ncm-en/2027/01/01/18/32/05-35ed0e17434dfbd672828323609c700a.xml",
   "latitude": 23.3018,
   "longitude": 44.4228,
@@ -2052,13 +2066,13 @@
   "priority": "Medium",
   "title": "Moderate rains",
   "place": "Saudi Arabia, National Center for Meteorology",
-  "details": "Riyadh region - Ad Duwadimi : The entire; Riyadh region - Al Rayn : The entire governorate; Riyadh region - Al Quwayiyah : The entire; Riyadh region - Afif : The entire governorate; Bahah region - Al Bahah : The entire governorate; Bahah …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Riyadh region - Ad Duwadimi : The entire; Riyadh region - Al Rayn : The entire governorate; Riyadh region - Al Quwayiyah : The entire; Riyadh region - Afif : The entire governorate; Madinah region - Al Hinakiyah : The entire; Madinah …. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2027-01-02T10:00:00Z",
   "ends": "2027-01-02T20:00:00Z",
   "as_of": "2027-01-01T18:32:05Z"
  },
  {
-  "description": "Moderate rains, Saudi Arabia, National Center for Meteorology. Makkah region - Adam : The entire governorate; Makkah region - Al Lith : The entire governorate; Makkah region - Maysan : The entire governorate; Makkah region - Makkah Al Mukarramah : The entire; Bahah region - Hajrah : The entire …. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 18:30 UTC.",
+  "description": "Moderate rains, Saudi Arabia, National Center for Meteorology. Makkah region - Adam : The entire governorate; Makkah region - Al Lith : The entire governorate; Makkah region - Maysan : The entire governorate; Makkah region - Rabigh : The entire governorate; Makkah region - Al Jumum : The entire …. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 18:30 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/sa-ncm-en/2027/01/01/18/19/05-4cb4b02ee9c9c47a74034e86f195ad7.xml",
   "latitude": 20.4243,
   "longitude": 40.3305,
@@ -2066,7 +2080,7 @@
   "priority": "Medium",
   "title": "Moderate rains",
   "place": "Saudi Arabia, National Center for Meteorology",
-  "details": "Makkah region - Adam : The entire governorate; Makkah region - Al Lith : The entire governorate; Makkah region - Maysan : The entire governorate; Makkah region - Makkah Al Mukarramah : The entire; Bahah region - Hajrah : The entire …. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Makkah region - Adam : The entire governorate; Makkah region - Al Lith : The entire governorate; Makkah region - Maysan : The entire governorate; Makkah region - Rabigh : The entire governorate; Makkah region - Al Jumum : The entire …. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2027-01-02T08:00:00Z",
   "ends": "2027-01-02T20:00:00Z",
   "as_of": "2027-01-01T18:30:16Z"
@@ -2114,76 +2128,6 @@
   "as_of": "2026-12-31T22:39:21Z"
  },
  {
-  "description": "Orange wind warning, France. Aube; Jura; Bas-Rhin; Haut-Rhin; Ardennes; Vosges; Doubs; Marne; Haute-Marne; Moselle; Haute-Saône; Territoire de Belfort; Meuse; Meurthe-et-Moselle. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area. As of 2027-01-01 19:02 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/FR",
-  "latitude": 48.8534,
-  "longitude": 2.3488,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Orange wind warning",
-  "place": "France",
-  "details": "Aube; Jura; Bas-Rhin; Haut-Rhin; Ardennes; Vosges; Doubs; Marne; Haute-Marne; Moselle; Haute-Saône; Territoire de Belfort; Meuse; Meurthe-et-Moselle. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area.",
-  "starts": "2027-01-01T19:02:33Z",
-  "ends": "2027-01-01T23:00:00Z",
-  "as_of": "2027-01-01T19:02:43Z"
- },
- {
-  "description": "Orange rain-flood warning, France. Cantal; Lot-et-Garonne; Corrèze; Dordogne; Lot. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area. As of 2027-01-01 19:03 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/FR",
-  "latitude": 48.8534,
-  "longitude": 2.3488,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Orange rain-flood warning",
-  "place": "France",
-  "details": "Cantal; Lot-et-Garonne; Corrèze; Dordogne; Lot. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area.",
-  "starts": "2027-01-01T19:02:33Z",
-  "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2027-01-01T19:03:09Z"
- },
- {
-  "description": "Orange flooding warning, France. Corrèze; Dordogne; Lot. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area. As of 2027-01-01 19:03 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/FR",
-  "latitude": 48.8534,
-  "longitude": 2.3488,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Orange flooding warning",
-  "place": "France",
-  "details": "Corrèze; Dordogne; Lot. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area.",
-  "starts": "2027-01-01T19:02:33Z",
-  "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2027-01-01T19:03:15Z"
- },
- {
-  "description": "Orange snow-ice warning, France. Alpes-de-Haute-Provence; Hautes Alpes; Isère; Savoie; Haute-Savoie. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area. As of 2027-01-01 19:03 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/FR",
-  "latitude": 48.8534,
-  "longitude": 2.3488,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Orange snow-ice warning",
-  "place": "France",
-  "details": "Alpes-de-Haute-Provence; Hautes Alpes; Isère; Savoie; Haute-Savoie. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area.",
-  "starts": "2027-01-01T19:02:33Z",
-  "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2027-01-01T19:03:18Z"
- },
- {
-  "description": "Orange avalanches warning, France. Alpes-de-Haute-Provence; Hautes Alpes; Alpes-Maritimes; Isère; Savoie; Haute-Savoie. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area. As of 2027-01-01 19:03 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/FR",
-  "latitude": 48.8534,
-  "longitude": 2.3488,
-  "category": "Landslide",
-  "priority": "Medium",
-  "title": "Orange avalanches warning",
-  "place": "France",
-  "details": "Alpes-de-Haute-Provence; Hautes Alpes; Alpes-Maritimes; Isère; Savoie; Haute-Savoie. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area.",
-  "starts": "2027-01-01T19:02:33Z",
-  "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2027-01-01T19:03:23Z"
- },
- {
   "description": "Orange snow-ice warning, Serbia. Western Serbia; Southwestern Serbia. The source gives area names without coordinates, so the marker sits on the capital, Belgrade, not on the warned area. As of 2027-01-01 18:30 UTC.",
   "url": "https://meteoalarm.org/en/live/region/RS",
   "latitude": 44.804,
@@ -2196,6 +2140,62 @@
   "starts": "2027-01-03T23:00:00Z",
   "ends": "2027-01-04T22:59:59Z",
   "as_of": "2027-01-01T18:30:05Z"
+ },
+ {
+  "description": "Wildfire, Red hill Buckland, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 08:57:04 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 20:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=4cb1041e-b9b0-4ee5-90fa-12d8736adcb3",
+  "latitude": -42.4695,
+  "longitude": 147.8449,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "Red hill Buckland, Tasmania, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 08:57:04 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-07T04:57:02Z",
+  "ends": "2027-01-02T20:00:15Z",
+  "as_of": "2027-01-01T20:01:30Z"
+ },
+ {
+  "description": "Wildfire, F2612290118 Swan Reach, South Australia, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 20:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=eac81324-b412-4796-8e82-48ad556a47b2",
+  "latitude": -34.5542,
+  "longitude": 139.6703,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "F2612290118 Swan Reach, South Australia, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-29T08:29:59Z",
+  "ends": "2027-01-02T20:00:15Z",
+  "as_of": "2027-01-01T20:01:17Z"
+ },
+ {
+  "description": "Wildfire, Palana road Emita, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 08:57:00 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 20:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0a19fa1d-1374-4245-9be1-8ebf0b60d6dc",
+  "latitude": -39.8559,
+  "longitude": 147.9455,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "Palana road Emita, Tasmania, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 08:57:00 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-11-23T12:56:59Z",
+  "ends": "2027-01-02T20:00:15Z",
+  "as_of": "2027-01-01T20:01:09Z"
+ },
+ {
+  "description": "Wildfire, Prossers road Underwood, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 08:57:00 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 20:00 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a66ec91a-7c54-49d8-8666-05eab2c53686",
+  "latitude": -41.3701,
+  "longitude": 147.1935,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "Prossers road Underwood, Tasmania, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 08:57:00 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-22T12:56:59Z",
+  "ends": "2027-01-02T20:00:15Z",
+  "as_of": "2027-01-01T20:00:57Z"
  },
  {
   "description": "Volcanic activity, Reventador, Ecuador. Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 19:18:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 19:21 UTC.",
@@ -2280,62 +2280,6 @@
   "starts": "2025-12-17T06:39:59Z",
   "ends": "2027-01-06T16:35:25Z",
   "as_of": "2027-01-01T16:35:53Z"
- },
- {
-  "description": "Wildfire, F2612290118 Swan Reach, South Australia, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 02, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 16:01 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=38105110-e34b-4e83-96e6-6730e3a40027",
-  "latitude": -34.5542,
-  "longitude": 139.6703,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "F2612290118 Swan Reach, South Australia, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 02, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-29T08:29:59Z",
-  "ends": "2027-01-02T16:00:15Z",
-  "as_of": "2027-01-01T16:01:52Z"
- },
- {
-  "description": "Wildfire, Red hill Buckland, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 04:57:04 UTC through January 02, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 16:01 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=4cb1041e-b9b0-4ee5-90fa-12d8736adcb3",
-  "latitude": -42.4695,
-  "longitude": 147.8449,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "Red hill Buckland, Tasmania, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 04:57:04 UTC through January 02, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-07T04:57:02Z",
-  "ends": "2027-01-02T16:00:15Z",
-  "as_of": "2027-01-01T16:01:14Z"
- },
- {
-  "description": "Wildfire, Palana road Emita, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 04:57:00 UTC through January 02, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 16:01 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0a19fa1d-1374-4245-9be1-8ebf0b60d6dc",
-  "latitude": -39.8559,
-  "longitude": 147.9455,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "Palana road Emita, Tasmania, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 04:57:00 UTC through January 02, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-11-23T12:56:59Z",
-  "ends": "2027-01-02T16:00:15Z",
-  "as_of": "2027-01-01T16:01:13Z"
- },
- {
-  "description": "Wildfire, Prossers road Underwood, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 04:57:00 UTC through January 02, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 16:01 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a66ec91a-7c54-49d8-8666-05eab2c53686",
-  "latitude": -41.3701,
-  "longitude": 147.1935,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "Prossers road Underwood, Tasmania, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 04:57:00 UTC through January 02, 2027 16:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-22T12:56:59Z",
-  "ends": "2027-01-02T16:00:15Z",
-  "as_of": "2027-01-01T16:01:01Z"
  },
  {
   "description": "Volcanic activity, Nevados de Chillán, Chile. Volcanic activity has been reported for Nevados de Chillán in Chile, by the Buenos Aires Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 15:45:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 15:50 UTC.",
@@ -2658,6 +2602,20 @@
   "starts": "2026-12-26T08:32:34Z",
   "ends": "2027-01-07T09:33:25Z",
   "as_of": "2026-12-28T09:48:14Z"
+ },
+ {
+  "description": "Flood, South Hayling and South Eastoke, United Kingdom. United Kingdom of Great Britain and Northern Ireland Met Office has issued a Flood Warning for December 25, 2026, 16:30:27 UTC through January 04, 2027, 16:30:27 UTC for South Hayling and South Eastoke seafront, including Eastoke corner near the nature … Listed at Warning level by the Pacific Disaster Center. As of 2026-12-25 16:48 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8a594f66-c842-4b37-96af-37d389001ede",
+  "latitude": 50.784,
+  "longitude": -0.9616,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood",
+  "place": "South Hayling and South Eastoke, United Kingdom",
+  "details": "United Kingdom of Great Britain and Northern Ireland Met Office has issued a Flood Warning for December 25, 2026, 16:30:27 UTC through January 04, 2027, 16:30:27 UTC for South Hayling and South Eastoke seafront, including Eastoke corner near the nature … Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-23T16:11:34Z",
+  "ends": "2027-01-04T16:30:26Z",
+  "as_of": "2026-12-25T16:48:07Z"
  },
  {
   "description": "Extreme Heat, Malawi, Sudan, and South Sudan. Extreme heat is forecast across parts of Zimbabwe, Mozambique, southern Zambia, Malawi, southern Sudan, and northern South Sudan. High and above-average temperatures are expected to persist, potentially resulting in prolonged heat exposure across affected … Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-24 18:16 UTC.",

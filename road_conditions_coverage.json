@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T19:53:37Z",
- "rows": 8300,
- "adverse": 916,
+ "updated": "2027-01-01T20:53:39Z",
+ "rows": 8255,
+ "adverse": 843,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,9 +22,9 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 216,
-   "adverse": 216,
-   "records_read": 1227,
+   "segments": 222,
+   "adverse": 222,
+   "records_read": 1233,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 8,
@@ -33,18 +33,16 @@
     "neighbors too far apart to join": 15
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 36
+   "checkpoints_shown_as_points": 35
   },
   "Colorado": {
    "status": "partial",
    "note": "Only segments with a condition worth reporting are listed.",
-   "segments": 8,
-   "adverse": 8,
-   "records_read": 8,
+   "segments": 4,
+   "adverse": 4,
+   "records_read": 4,
    "adverse_not_drawn": 0,
-   "left_out": {
-    "wording not recognised": 4
-   },
+   "left_out": {},
    "no_line": []
   },
   "Connecticut": {
@@ -148,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 346,
-   "adverse": 22,
-   "records_read": 346,
+   "segments": 336,
+   "adverse": 11,
+   "records_read": 336,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -208,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 38,
+   "segments": 0,
    "adverse": 0,
-   "records_read": 525,
+   "records_read": 523,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 487
+    "no report given": 523
    },
    "no_line": []
   },
@@ -225,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 196,
+   "adverse": 175,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -249,14 +247,14 @@
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
    "segments": 75,
-   "adverse": 65,
-   "records_read": 91,
+   "adverse": 66,
+   "records_read": 90,
    "adverse_not_drawn": 9,
    "left_out": {
-    "report expired": 26,
+    "report expired": 27,
     "no line could be drawn": 11,
     "line did not match the report": 2,
-    "no report given": 5
+    "no report given": 4
    },
    "no_line": [
     "OR 3: Flora, milepost 15.72 to 15.72",
@@ -288,7 +286,7 @@
    "status": "full",
    "note": "",
    "segments": 873,
-   "adverse": 266,
+   "adverse": 247,
    "records_read": 873,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -369,10 +367,10 @@
   "Wyoming": {
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
-   "segments": 260,
-   "adverse": 69,
-   "records_read": 353,
-   "adverse_not_drawn": 30,
+   "segments": 261,
+   "adverse": 44,
+   "records_read": 354,
+   "adverse_not_drawn": 25,
    "left_out": {
     "no line could be drawn": 93,
     "same as a one-direction row": 1
