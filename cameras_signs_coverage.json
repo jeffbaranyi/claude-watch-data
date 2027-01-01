@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T04:53:41Z",
+ "updated": "2027-01-01T05:53:52Z",
  "cameras": {
   "Alabama": {
    "status": "read",
-   "rows": 618,
+   "rows": 621,
    "left_out": {}
   },
   "Arkansas": {
@@ -39,9 +39,9 @@
   },
   "Delaware": {
    "status": "read",
-   "rows": 380,
+   "rows": 378,
    "left_out": {
-    "off": 2
+    "off": 4
    }
   },
   "Georgia": {
@@ -63,9 +63,9 @@
   },
   "Maryland": {
    "status": "read",
-   "rows": 497,
+   "rows": 496,
    "left_out": {
-    "offline": 57
+    "offline": 58
    }
   },
   "Michigan": {
@@ -77,7 +77,7 @@
   },
   "Missouri": {
    "status": "read",
-   "rows": 1044,
+   "rows": 1047,
    "left_out": {
     "no usable coordinates": 42
    }
@@ -127,7 +127,7 @@
   },
   "South Carolina": {
    "status": "read",
-   "rows": 802,
+   "rows": 801,
    "left_out": {}
   },
   "Virginia": {
@@ -158,17 +158,17 @@
   },
   "Iowa": {
    "status": "read",
-   "rows": 1069,
+   "rows": 1068,
    "left_out": {
-    "no picture or video link": 1,
+    "no picture or video link": 2,
     "picture does not exist": 164
    }
   },
   "Indiana": {
    "status": "read",
-   "rows": 784,
+   "rows": 742,
    "left_out": {
-    "no picture or video link": 7
+    "no picture or video link": 49
    }
   },
   "Kansas": {
@@ -182,9 +182,9 @@
   },
   "Nebraska": {
    "status": "read",
-   "rows": 905,
+   "rows": 902,
    "left_out": {
-    "no picture or video link": 12,
+    "no picture or video link": 15,
     "picture does not exist": 186
    }
   },
@@ -291,7 +291,7 @@
   },
   "Colorado": {
    "status": "read",
-   "rows": 172,
+   "rows": 162,
    "left_out": {}
   },
   "Minnesota": {
@@ -301,7 +301,7 @@
   },
   "New York": {
    "status": "read",
-   "rows": 591,
+   "rows": 593,
    "left_out": {}
   },
   "Delaware": {
@@ -311,7 +311,7 @@
   },
   "Illinois": {
    "status": "read",
-   "rows": 154,
+   "rows": 153,
    "left_out": {}
   },
   "Maryland": {
@@ -364,7 +364,7 @@
   },
   "Virginia": {
    "status": "read",
-   "rows": 249,
+   "rows": 245,
    "left_out": {}
   },
   "West Virginia": {

@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T04:53:41Z",
- "rows": 8350,
- "adverse": 868,
+ "updated": "2027-01-01T05:53:53Z",
+ "rows": 8309,
+ "adverse": 1068,
  "states": {
   "Alabama": {
    "status": "none",
@@ -30,10 +30,10 @@
     "status or route not readable": 7,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
-    "neighbors too far apart to join": 9
+    "neighbors too far apart to join": 8
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 47
+   "checkpoints_shown_as_points": 46
   },
   "Colorado": {
    "status": "partial",
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 427,
-   "adverse": 18,
-   "records_read": 427,
+   "segments": 424,
+   "adverse": 28,
+   "records_read": 424,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 38,
+   "segments": 0,
    "adverse": 0,
    "records_read": 525,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 487
+    "no report given": 525
    },
    "no_line": []
   },
@@ -350,7 +350,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 111,
+   "adverse": 299,
    "records_read": 1270,
    "adverse_not_drawn": 0,
    "left_out": {
@@ -366,7 +366,7 @@
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
    "segments": 259,
-   "adverse": 62,
+   "adverse": 64,
    "records_read": 354,
    "adverse_not_drawn": 34,
    "left_out": {

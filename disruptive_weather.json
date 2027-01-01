@@ -1,12 +1,12 @@
 [
  {
-  "description": "Flood Warning from NWS Tallahassee FL: Hamilton, FL; Madison, FL; Suwannee, FL; Brooks, GA; and 10 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Tallahassee FL: Hamilton, FL; Madison, FL; Suwannee, FL; Dixie, FL; and 10 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-83.8589",
   "latitude": 30.2835,
   "longitude": -83.8589
  },
  {
-  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; and 8 more areas. In effect now in some areas, later in others, until 2027-01-02 09:00 (UTC-08:00).",
+  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; and 8 more areas. In effect now, until 2027-01-02 09:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.5430&lon=-119.0936",
   "latitude": 34.543,
   "longitude": -119.0936
@@ -30,7 +30,7 @@
   "longitude": -115.3765
  },
  {
-  "description": "Flood Warning from NWS Wakefield VA: Greensville, VA; Sussex, VA; Southampton, VA; Amelia, VA; and 4 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Wakefield VA: Amelia, VA; Chesterfield, VA; Powhatan, VA; Southampton, VA; and 4 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.9322&lon=-77.3475",
   "latitude": 36.9322,
   "longitude": -77.3475
@@ -54,7 +54,7 @@
   "longitude": -118.8599
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Yellowstone National Park; Jackson Hole; Wind River Mountains West; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055
@@ -96,13 +96,13 @@
   "longitude": -111.7689
  },
  {
-  "description": "High Wind Warning from NWS Tucson AZ: Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak. Starts 2027-01-01 16:00 (UTC-07:00), until 2027-01-02 02:00 (UTC-07:00).",
+  "description": "High Wind Warning from NWS Tucson AZ: Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak; Western Pima County Including Ajo/Organ Pipe Cactus National Monument. Starts 2027-01-01 16:00 (UTC-07:00), until 2027-01-02 02:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=32.1434&lon=-112.0640",
   "latitude": 32.1434,
   "longitude": -112.064
  },
  {
-  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Passaic, NJ; Morris, NJ. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
+  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.9031&lon=-74.2866",
   "latitude": 40.9031,
   "longitude": -74.2866

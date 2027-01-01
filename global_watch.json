@@ -70,7 +70,7 @@
   "as_of": ""
  },
  {
-  "description": "Airport closed, Idaho Falls Regional Airport (IDA). FAA notice: !IDA 01/008 IDA AD AP CLSD EXC 15MIN \rPPR 118.5 2701010323-2701011400 Reopens Jan 01 at 14:00 UTC. As of 2027-01-01 04:25 UTC.",
+  "description": "Airport closed, Idaho Falls Regional Airport (IDA). FAA notice: !IDA 01/008 IDA AD AP CLSD EXC 15MIN \rPPR 118.5 2701010323-2701011400 Reopens Jan 01 at 14:00 UTC. As of 2027-01-01 05:24 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 43.5208,
   "longitude": -112.0661,
@@ -81,7 +81,7 @@
   "details": "FAA notice: !IDA 01/008 IDA AD AP CLSD EXC 15MIN \rPPR 118.5 2701010323-2701011400 Reopens Jan 01 at 14:00 UTC.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T04:25:48Z"
+  "as_of": "2027-01-01T05:24:32Z"
  },
  {
   "description": "Demonstrations and street closures near the Capitol, Washington, DC. Police plan to close Pennsylvania Avenue NW from 3rd Street to Constitution Avenue and ban parking nearby from 6 a.m. to 8 p.m. Constitution Avenue and 3rd Street may also close from 10 a.m. to 5 p.m. Times can change. As of 2026-12-29.",
@@ -168,7 +168,7 @@
   "as_of": "2026-12-31T23:45:00Z"
  },
  {
-  "description": "Flight and airspace limits after US strikes, Havana, Cuba. US airlines remain barred from eastern Cuba airspace until 2 p.m. Eastern on January 1. The US Embassy said Cuba’s international airports are open and more flights are returning. American Airlines plans to resume Havana flights on January 2. As of 2027-01-01 01:22 UTC.",
+  "description": "Flight and airspace limits after US strikes, Havana, Cuba. US airlines remain barred from part of eastern Cuba’s airspace until 2 p.m. Eastern on January 1. Southwest has canceled Havana flights through January 4. American planned to resume them on January 2. As of 2027-01-01 04:07 UTC.",
   "url": "https://www.thecontrail.org/cuba-miami-airspace-rumors-faa-special-operations-reroutes-dec-2026/",
   "latitude": 23.133,
   "longitude": -82.383,
@@ -176,10 +176,10 @@
   "priority": "High",
   "title": "Flight and airspace limits after US strikes",
   "place": "Havana, Cuba",
-  "details": "US airlines remain barred from eastern Cuba airspace until 2 p.m. Eastern on January 1. The US Embassy said Cuba’s international airports are open and more flights are returning. American Airlines plans to resume Havana flights on January 2.",
+  "details": "US airlines remain barred from part of eastern Cuba’s airspace until 2 p.m. Eastern on January 1. Southwest has canceled Havana flights through January 4. American planned to resume them on January 2.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T01:22:00Z"
+  "as_of": "2027-01-01T04:07:00Z"
  },
  {
   "description": "Volcano evacuations and curfew, Canlaon City, Negros, Philippines. Kanlaon Volcano is at Alert Level 3 and Canlaon City has a curfew from 10 p.m. to 4 a.m. Reports on December 29 counted 5,344 people in evacuation centers. As of 2026-12-31.",
@@ -266,18 +266,18 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Evacuation warnings for flood-prone areas, Ventura County, CA (shown at Ventura). Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon. Parts of Simi Valley near the Sandy Fire burn area were added. As of 2027-01-01 02:00 UTC.",
+  "description": "Evacuation order and warnings for flooding, Ventura County, CA (shown at Ventura). The Ventura Beach RV Resort was ordered to evacuate at 6 p.m. Thursday because the Ventura River could flood. Warnings remain for Matilija Canyon, Oak View, Camp Chaffee, Camarillo Springs, Carlisle Canyon and parts of Simi Valley. As of 2027-01-01 04:45 UTC.",
   "url": "https://www.yahoo.com/news/weather-news/articles/live-storm-coverage-latest-evacuation-135527124.html",
   "latitude": 34.2783,
   "longitude": -119.2932,
   "category": "Evacuation",
   "priority": "High",
-  "title": "Evacuation warnings for flood-prone areas",
+  "title": "Evacuation order and warnings for flooding",
   "place": "Ventura County, CA (shown at Ventura)",
-  "details": "Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon. Parts of Simi Valley near the Sandy Fire burn area were added.",
+  "details": "The Ventura Beach RV Resort was ordered to evacuate at 6 p.m. Thursday because the Ventura River could flood. Warnings remain for Matilija Canyon, Oak View, Camp Chaffee, Camarillo Springs, Carlisle Canyon and parts of Simi Valley.",
   "starts": "2026-12-31T02:00:00Z",
   "ends": "",
-  "as_of": "2027-01-01T02:00:00Z"
+  "as_of": "2027-01-01T04:45:00Z"
  },
  {
   "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2027-01-01 02:17 UTC.",
@@ -392,7 +392,7 @@
   "as_of": "2026-12-31T14:50:00Z"
  },
  {
-  "description": "Evacuation orders for flooding and a debris flow, Camarillo, CA. The sheriff ordered evacuation along Lewis Road south of Camarillo for flood risk shortly after noon Thursday. An earlier order covers 14 homes on Marissa Lane and a small area nearby after a debris flow. Lewis Road is closed from Cawelti Road to University Drive. As of 2027-01-01 02:00 UTC.",
+  "description": "Evacuation orders for flooding and a debris flow, Camarillo, CA. The sheriff ordered evacuation along Lewis Road south of Camarillo for flood risk shortly after noon Thursday. An earlier order covers 14 homes on Marissa Lane and a small area nearby after a debris flow. Lewis Road is closed from Cawelti Road to University Drive. As of 2027-01-01 04:45 UTC.",
   "url": "https://www.yahoo.com/news/weather-news/articles/live-storm-coverage-latest-evacuation-135527124.html",
   "latitude": 34.2164,
   "longitude": -119.0376,
@@ -403,7 +403,7 @@
   "details": "The sheriff ordered evacuation along Lewis Road south of Camarillo for flood risk shortly after noon Thursday. An earlier order covers 14 homes on Marissa Lane and a small area nearby after a debris flow. Lewis Road is closed from Cawelti Road to University Drive.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T02:00:00Z"
+  "as_of": "2027-01-01T04:45:00Z"
  },
  {
   "description": "Tornado confirmed, Altadena, CA. The National Weather Service said an EF0 tornado, with winds up to about 75 mph, touched down at 12:15 p.m. Thursday. A trailer was damaged. As of 2027-01-01 03:48 UTC.",
@@ -448,7 +448,7 @@
   "as_of": "2027-01-01"
  },
  {
-  "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2026-12-31 05:50 UTC.",
+  "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 04:30 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2026/12/31/05/50/11-edb9a76b533cd7b7e732d50646721ccd.xml",
   "latitude": -17.4679,
   "longitude": 125.8155,
@@ -456,10 +456,10 @@
   "priority": "High",
   "title": "Extreme Heat",
   "place": "Australia, Bureau of Meteorology",
-  "details": "Western Australia: Kimberley District. Extreme on the international warning scale.",
+  "details": "Western Australia: Kimberley District. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T05:50:11Z",
-  "ends": "2027-01-01T05:50:11Z",
-  "as_of": "2026-12-31T05:50:11Z"
+  "ends": "2027-01-02T04:30:17Z",
+  "as_of": "2027-01-01T04:30:17Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Northern Territory: Daly and Tiwi Districts. Extreme on the international warning scale. As of 2027-01-01 03:56 UTC.",
@@ -588,7 +588,7 @@
   "as_of": "2026-12-18T19:31:57Z"
  },
  {
-  "description": "Flood Warning from NWS Tallahassee FL: Hamilton, FL; Madison, FL; Suwannee, FL; Brooks, GA; and 10 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Tallahassee FL: Hamilton, FL; Madison, FL; Suwannee, FL; Dixie, FL; and 10 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-83.8589",
   "latitude": 30.2835,
   "longitude": -83.8589,
@@ -596,13 +596,13 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Tallahassee FL",
-  "details": "Hamilton, FL; Madison, FL; Suwannee, FL; Brooks, GA; and 10 more areas",
+  "details": "Hamilton, FL; Madison, FL; Suwannee, FL; Dixie, FL; and 10 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; and 8 more areas. In effect now in some areas, later in others, until 2027-01-02 09:00 (UTC-08:00).",
+  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; and 8 more areas. In effect now, until 2027-01-02 09:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.5430&lon=-119.0936",
   "latitude": 34.543,
   "longitude": -119.0936,
@@ -658,7 +658,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Wakefield VA: Greensville, VA; Sussex, VA; Southampton, VA; Amelia, VA; and 4 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Wakefield VA: Amelia, VA; Chesterfield, VA; Powhatan, VA; Southampton, VA; and 4 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.9322&lon=-77.3475",
   "latitude": 36.9322,
   "longitude": -77.3475,
@@ -666,7 +666,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Wakefield VA",
-  "details": "Greensville, VA; Sussex, VA; Southampton, VA; Amelia, VA; and 4 more areas",
+  "details": "Amelia, VA; Chesterfield, VA; Powhatan, VA; Southampton, VA; and 4 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -700,7 +700,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Yellowstone National Park; Jackson Hole; Wind River Mountains West; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055,
@@ -708,7 +708,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Riverton WY",
-  "details": "Wind River Mountains East; Yellowstone National Park; Jackson Hole; Wind River Mountains West; and 2 more areas",
+  "details": "Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas",
   "starts": "",
   "ends": "2027-01-01T18:00:00Z",
   "as_of": ""
@@ -798,7 +798,7 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS Tucson AZ: Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak. Starts 2027-01-01 16:00 (UTC-07:00), until 2027-01-02 02:00 (UTC-07:00).",
+  "description": "High Wind Warning from NWS Tucson AZ: Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak; Western Pima County Including Ajo/Organ Pipe Cactus National Monument. Starts 2027-01-01 16:00 (UTC-07:00), until 2027-01-02 02:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=32.1434&lon=-112.0640",
   "latitude": 32.1434,
   "longitude": -112.064,
@@ -806,13 +806,13 @@
   "priority": "Medium",
   "title": "High Wind Warning",
   "place": "NWS Tucson AZ",
-  "details": "Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak",
+  "details": "Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak; Western Pima County Including Ajo/Organ Pipe Cactus National Monument",
   "starts": "2027-01-01T23:00:00Z",
   "ends": "2027-01-02T09:00:00Z",
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Passaic, NJ; Morris, NJ. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
+  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.9031&lon=-74.2866",
   "latitude": 40.9031,
   "longitude": -74.2866,
@@ -820,7 +820,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Mount Holly NJ",
-  "details": "Essex, NJ; Passaic, NJ; Morris, NJ",
+  "details": "Essex, NJ; Morris, NJ; Passaic, NJ",
   "starts": "",
   "ends": "2027-01-03T15:00:00Z",
   "as_of": ""
@@ -896,20 +896,6 @@
   "as_of": ""
  },
  {
-  "description": "Ground delay program, San Francisco, San Francisco International Airport (SFO). Arriving flights delayed 48 minutes on average, up to 1 hour and 59 minutes. Reason: low ceilings. As of 2027-01-01 04:25 UTC.",
-  "url": "https://nasstatus.faa.gov/",
-  "latitude": 37.6196,
-  "longitude": -122.3656,
-  "category": "Air travel",
-  "priority": "Medium",
-  "title": "Ground delay program",
-  "place": "San Francisco, San Francisco International Airport (SFO)",
-  "details": "Arriving flights delayed 48 minutes on average, up to 1 hour and 59 minutes. Reason: low ceilings.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2027-01-01T04:25:48Z"
- },
- {
   "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Electronic health records came back across the network on Thursday morning, 11 days after systems were taken offline. Pharmacy, imaging and laboratory systems are being reconnected in phases. As of 2026-12-31.",
   "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-restores-epic-systemwide-after-ai-enabled-cyberattack/",
   "latitude": 28.5383,
@@ -924,7 +910,7 @@
   "as_of": "2026-12-31"
  },
  {
-  "description": "Nor’easter power outages, Massachusetts and New Hampshire (shown at Haverhill, MA). About 9,000 customers in Massachusetts and 10,000 in New Hampshire were without power at 8 a.m. Thursday. Most of Massachusetts is expected back by New Year’s Day. Some New Hampshire communities may wait until Saturday or longer. As of 2026-12-31 13:19 UTC.",
+  "description": "Nor’easter power outages, Massachusetts and New Hampshire (shown at Haverhill, MA). About 1,600 Massachusetts customers were without power at 11 p.m. Thursday, down from about 9,000 that morning. About 7,000 were still out in New Hampshire, where some may wait until Saturday or longer. As of 2027-01-01 04:00 UTC.",
   "url": "https://www.nbcboston.com/news/local/thousands-still-in-the-dark-on-new-years-eve-see-which-towns-are-hardest-hit/4070607/",
   "latitude": 42.7762,
   "longitude": -71.0773,
@@ -932,10 +918,10 @@
   "priority": "Medium",
   "title": "Nor’easter power outages",
   "place": "Massachusetts and New Hampshire (shown at Haverhill, MA)",
-  "details": "About 9,000 customers in Massachusetts and 10,000 in New Hampshire were without power at 8 a.m. Thursday. Most of Massachusetts is expected back by New Year’s Day. Some New Hampshire communities may wait until Saturday or longer.",
+  "details": "About 1,600 Massachusetts customers were without power at 11 p.m. Thursday, down from about 9,000 that morning. About 7,000 were still out in New Hampshire, where some may wait until Saturday or longer.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T13:19:00Z"
+  "as_of": "2027-01-01T04:00:00Z"
  },
  {
   "description": "Yosemite National Park closure, Yosemite Valley, CA. The whole park is closed to visitors until 8 a.m. on January 1 because of the storm, unless extended. As of 2026-12-30.",
@@ -1008,7 +994,7 @@
   "as_of": "2026-12-31T19:06:00Z"
  },
  {
-  "description": "Sinkhole with exposed gas line, Moorpark, CA. A sinkhole on Wicks Road affected seven homes and exposed a gas line. Residents were told to shelter in place, and the road is closed indefinitely. As of 2027-01-01 02:00 UTC.",
+  "description": "Sinkhole with exposed gas line, Moorpark, CA. A sinkhole on Wicks Road affected seven homes and exposed a gas line. Residents were told to shelter in place, and the road is closed indefinitely. As of 2027-01-01 04:45 UTC.",
   "url": "https://www.yahoo.com/news/weather-news/articles/live-storm-coverage-latest-evacuation-135527124.html",
   "latitude": 34.2856,
   "longitude": -118.882,
@@ -1019,7 +1005,7 @@
   "details": "A sinkhole on Wicks Road affected seven homes and exposed a gas line. Residents were told to shelter in place, and the road is closed indefinitely.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T02:00:00Z"
+  "as_of": "2027-01-01T04:45:00Z"
  },
  {
   "description": "Explosion at New Year’s fireworks, Montataire, France. An explosion during a New Year’s Eve fireworks display injured about 20 people, according to local authorities. The cause was not known. As of 2027-01-01 03:24 UTC.",
@@ -1050,7 +1036,7 @@
   "as_of": "2026-12-31T13:14:12Z"
  },
  {
-  "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Pilbara and South East Coastal Districts. Severe on the international warning scale. As of 2026-12-31 05:50 UTC.",
+  "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Pilbara and South East Coastal Districts.; Western Australia: Pilbara District. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 04:30 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2026/12/31/05/50/11-edb9a76b533cd7b7e732d50646721ccd.xml",
   "latitude": -21.8584,
   "longitude": 118.801,
@@ -1058,10 +1044,10 @@
   "priority": "Medium",
   "title": "Extreme Heat",
   "place": "Australia, Bureau of Meteorology",
-  "details": "Western Australia: Pilbara and South East Coastal Districts. Severe on the international warning scale.",
+  "details": "Western Australia: Pilbara and South East Coastal Districts.; Western Australia: Pilbara District. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T05:50:11Z",
-  "ends": "2027-01-01T05:50:11Z",
-  "as_of": "2026-12-31T05:50:11Z"
+  "ends": "2027-01-02T04:30:17Z",
+  "as_of": "2027-01-01T04:30:17Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Queensland: Northern Goldfields and Upper Flinders, North Tropical Coast and Tablelands, Herbert and Lower Burdekin, Central Coast and Whitsundays, Capricornia, Central Highlands and Coalfields, Central West, Wide Bay and Burnett and …. Severe on the international warning scale. As of 2026-12-31 02:20 UTC.",
@@ -1400,8 +1386,8 @@
   "as_of": "2026-12-31T18:00:13Z"
  },
  {
-  "description": "Severe wind warning, France, Meteo-France. Calvados; Aube; Eure-et-Loir; Ille-et-Vilaine; Jura; Yvelines; Loiret; Orne; Bas-Rhin; Haut-Rhin; Seine-Maritime; Yonne; Seine-Saint-Denis; Ardennes; Charente-Maritime; Eure; Indre-et-Loire; Essonne; Val-d'Oise; Saône-et-Loire; Paris …. Severe on the international warning scale. As of 2026-12-31 15:05 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2026/12/31/15/05/40-16ddbf49e6ce516d12ef173ae481fcd4.xml",
+  "description": "Severe wind warning, France, Meteo-France. Calvados; Aube; Eure-et-Loir; Ille-et-Vilaine; Jura; Yvelines; Loiret; Orne; Bas-Rhin; Haut-Rhin; Seine-Maritime; Yonne; Seine-Saint-Denis; Ardennes; Charente-Maritime; Eure; Indre-et-Loire; Essonne; Val-d'Oise; Saône-et-Loire; Paris …. Severe on the international warning scale. As of 2027-01-01 05:01 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/05/01/21-5c86a41853892ae312a7d58609aab111.xml",
   "latitude": 47.4195,
   "longitude": 4.766,
   "category": "Wind",
@@ -1409,27 +1395,27 @@
   "title": "Severe wind warning",
   "place": "France, Meteo-France",
   "details": "Calvados; Aube; Eure-et-Loir; Ille-et-Vilaine; Jura; Yvelines; Loiret; Orne; Bas-Rhin; Haut-Rhin; Seine-Maritime; Yonne; Seine-Saint-Denis; Ardennes; Charente-Maritime; Eure; Indre-et-Loire; Essonne; Val-d'Oise; Saône-et-Loire; Paris …. Severe on the international warning scale.",
-  "starts": "2026-12-31T23:00:00Z",
+  "starts": "2027-01-01T05:01:11Z",
   "ends": "2027-01-01T23:00:00Z",
-  "as_of": "2026-12-31T15:05:40Z"
+  "as_of": "2027-01-01T05:01:21Z"
  },
  {
-  "description": "Severe rain-flood warning, France, Meteo-France. Cantal; Landes; Lot-et-Garonne; Corrèze; Dordogne; Gironde. Severe on the international warning scale. As of 2026-12-31 15:05 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2026/12/31/15/05/44-57aeac3f06d880c67785e664853772f4.xml",
+  "description": "Severe rain-flood warning, France, Meteo-France. Cantal; Landes; Lot-et-Garonne; Corrèze; Dordogne; Gironde; Lot. Severe on the international warning scale. As of 2027-01-01 05:01 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/05/01/39-20013503b3d93327f001286475a7c036.xml",
   "latitude": 44.8205,
   "longitude": -0.5766,
   "category": "Flood",
   "priority": "Medium",
   "title": "Severe rain-flood warning",
   "place": "France, Meteo-France",
-  "details": "Cantal; Landes; Lot-et-Garonne; Corrèze; Dordogne; Gironde. Severe on the international warning scale.",
-  "starts": "2026-12-31T23:00:00Z",
-  "ends": "2027-01-01T23:00:00Z",
-  "as_of": "2026-12-31T15:05:44Z"
+  "details": "Cantal; Landes; Lot-et-Garonne; Corrèze; Dordogne; Gironde; Lot. Severe on the international warning scale.",
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T23:00:00Z",
+  "as_of": "2027-01-01T05:01:39Z"
  },
  {
-  "description": "Severe snow-ice warning, France, Meteo-France. Alpes-de-Haute-Provence; Hautes Alpes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2026-12-31 15:05 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2026/12/31/15/05/49-c044bf45d155e50a05c86c61b43d4fcf.xml",
+  "description": "Severe snow-ice warning, France, Meteo-France. Alpes-de-Haute-Provence; Hautes Alpes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2027-01-01 05:01 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/05/01/41-1c51e46ba8eb4ade816bd50a904e5359.xml",
   "latitude": 45.2494,
   "longitude": 5.5934,
   "category": "Winter",
@@ -1437,13 +1423,13 @@
   "title": "Severe snow-ice warning",
   "place": "France, Meteo-France",
   "details": "Alpes-de-Haute-Provence; Hautes Alpes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale.",
-  "starts": "2026-12-31T23:00:00Z",
-  "ends": "2027-01-01T23:00:00Z",
-  "as_of": "2026-12-31T15:05:49Z"
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T23:00:00Z",
+  "as_of": "2027-01-01T05:01:41Z"
  },
  {
-  "description": "Severe avalanches warning, France, Meteo-France. Hautes Alpes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2026-12-31 15:05 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2026/12/31/15/05/51-9e90b581eaf2aebfad255cd3458c6373.xml",
+  "description": "Severe avalanches warning, France, Meteo-France. Hautes Alpes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2027-01-01 05:01 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/05/01/43-288caba2671e431148c56b9b261f87a4.xml",
   "latitude": 45.2494,
   "longitude": 5.5934,
   "category": "Landslide",
@@ -1451,9 +1437,9 @@
   "title": "Severe avalanches warning",
   "place": "France, Meteo-France",
   "details": "Hautes Alpes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale.",
-  "starts": "2026-12-31T23:00:00Z",
-  "ends": "2027-01-01T23:00:00Z",
-  "as_of": "2026-12-31T15:05:51Z"
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T23:00:00Z",
+  "as_of": "2027-01-01T05:01:43Z"
  },
  {
   "description": "Orange rain warning, Croatia, Državni hidrometeorološki zavod (DHMZ). Primorsko-goranska. Severe on the international warning scale. As of 2026-12-31 12:00 UTC.",
@@ -1482,6 +1468,20 @@
   "starts": "2027-01-01T23:00:00Z",
   "ends": "2027-01-02T22:59:59Z",
   "as_of": "2026-12-31T12:36:47Z"
+ },
+ {
+  "description": "Orange rain warning, Hungary, Hungarian Meteorological Service. Southern Transdanubia. Severe on the international warning scale. As of 2027-01-01 04:55 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/hu-met-xx/2027/01/01/04/55/34-a27cfae9b304503469b629eab62a4d9e.xml",
+  "latitude": 46.3343,
+  "longitude": 18.039,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Orange rain warning",
+  "place": "Hungary, Hungarian Meteorological Service",
+  "details": "Southern Transdanubia. Severe on the international warning scale.",
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T22:59:59Z",
+  "as_of": "2027-01-01T04:55:34Z"
  },
  {
   "description": "Orange Snow-ice Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Piemonte; Valle d'Aosta. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:59 UTC.",
@@ -1566,6 +1566,20 @@
   "starts": "2026-12-31T11:00:35Z",
   "ends": "2027-01-01T22:59:59Z",
   "as_of": "2026-12-31T10:51:12Z"
+ },
+ {
+  "description": "Orange Wind warning, Poland, Institute of Meteorology and Water Management. Dolnośląskie Province Kłodzki County; Małopolskie Province Nowosądecki County; Małopolskie Province Nowotarski County; Opolskie Province Nyski County; Podkarpackie Province Sanocki County; Podkarpackie Province Bieszczadzki County …. Severe on the international warning scale. 32 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 05:04 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/pl-imgw-xx/2027/01/01/05/04/00-e4deffcd93755ad60a099de419c1efaa.xml",
+  "latitude": 50.3731,
+  "longitude": 16.6145,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Orange Wind warning",
+  "place": "Poland, Institute of Meteorology and Water Management",
+  "details": "Dolnośląskie Province Kłodzki County; Małopolskie Province Nowosądecki County; Małopolskie Province Nowotarski County; Opolskie Province Nyski County; Podkarpackie Province Sanocki County; Podkarpackie Province Bieszczadzki County …. Severe on the international warning scale. 32 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T19:00:00Z",
+  "ends": "2027-01-02T08:00:00Z",
+  "as_of": "2027-01-01T05:04:00Z"
  },
  {
   "description": "Orange Coastal Event Warning, Portugal, Instituto Português do Mar e da Atmosfera, I.P.. Coimbra; Leiria; Lisboa; Aveiro; Porto; Braga; Viana do Castelo. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-29 12:13 UTC.",
@@ -1778,20 +1792,6 @@
   "as_of": "2026-12-31T10:08:50Z"
  },
  {
-  "description": "Severe rain warning, Slovakia, Slovenský hydrometeorologický ústav. Michalovce; Snina; Humenné; Sobrance. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:58 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/sk-shmu-sk/2026/12/31/10/58/45-ef25a667a07d4299cf35047113d40a44.xml",
-  "latitude": 48.6798,
-  "longitude": 21.9495,
-  "category": "Storm",
-  "priority": "Medium",
-  "title": "Severe rain warning",
-  "place": "Slovakia, Slovenský hydrometeorologický ústav",
-  "details": "Michalovce; Snina; Humenné; Sobrance. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-31T09:10:00Z",
-  "ends": "2027-01-01T06:00:00Z",
-  "as_of": "2026-12-31T10:58:45Z"
- },
- {
   "description": "Severe wind on mountains warning, Slovakia, Slovenský hydrometeorologický ústav. Liptovský Mikuláš; Brezno; Poprad; Banská Bystrica; Ružomberok. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 22:39 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/sk-shmu-sk/2026/12/31/22/39/21-9fab98613aa2919ac0f0104fb158b419.xml",
   "latitude": 49.0527,
@@ -1804,6 +1804,34 @@
   "starts": "2027-01-01T17:00:00Z",
   "ends": "2027-01-02T11:00:00Z",
   "as_of": "2026-12-31T22:39:21Z"
+ },
+ {
+  "description": "Volcanic activity, Nevados de Chillán, Chile. Volcanic activity has been reported for Nevados de Chillán in Chile, by the Buenos Aires Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 04:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 04:42 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=33fe3746-0214-4cd5-90b2-51326da22338",
+  "latitude": -36.863,
+  "longitude": -71.377,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Nevados de Chillán, Chile",
+  "details": "Volcanic activity has been reported for Nevados de Chillán in Chile, by the Buenos Aires Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 04:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-31T16:29:59Z",
+  "ends": "2027-01-06T04:42:00Z",
+  "as_of": "2027-01-01T04:42:15Z"
+ },
+ {
+  "description": "Volcanic activity, Semeru, Indonesia. Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 04:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 04:37 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8bc44d8d-2a40-4de6-bd85-d5b165c44241",
+  "latitude": -8.108,
+  "longitude": 112.92,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Semeru, Indonesia",
+  "details": "Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 04:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2025-12-17T06:39:59Z",
+  "ends": "2027-01-06T04:36:28Z",
+  "as_of": "2027-01-01T04:37:52Z"
  },
  {
   "description": "Flood, S of Kuala Terengganu, Trengganu, Malaysia. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for January 01, 2027, 04:15:53 UTC through January 02, 2027, 04:16:06 UTC for S of Kuala Terengganu, Trengganu, Malaysia. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 04:16 UTC.",
@@ -2142,32 +2170,18 @@
   "as_of": "2026-12-31T23:46:06Z"
  },
  {
-  "description": "Volcanic activity, Semeru, Indonesia. Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 22:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 22:42 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8bc44d8d-2a40-4de6-bd85-d5b165c44241",
-  "latitude": -8.108,
-  "longitude": 112.92,
-  "category": "Volcano",
+  "description": "Rain, Humenné, Michalovce, Sobrance, and Snina, Slovakia. Slovak Hydrometeorological Institute has issued a Rain warning for December 31, 2026 08:25:00 UTC through January 01, 2027 06:00:00 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 13:36 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=f88d073e-d2c7-4423-b24e-fc202281cfc4",
+  "latitude": 48.8386,
+  "longitude": 22.0905,
+  "category": "Storm",
   "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Semeru, Indonesia",
-  "details": "Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 22:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2025-12-17T06:39:59Z",
-  "ends": "2027-01-05T22:42:00Z",
-  "as_of": "2026-12-31T22:42:13Z"
- },
- {
-  "description": "Volcanic activity, Nevados de Chillán, Chile. Volcanic activity has been reported for Nevados de Chillán in Chile, by the Buenos Aires Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 22:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 22:41 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=33fe3746-0214-4cd5-90b2-51326da22338",
-  "latitude": -36.863,
-  "longitude": -71.377,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Nevados de Chillán, Chile",
-  "details": "Volcanic activity has been reported for Nevados de Chillán in Chile, by the Buenos Aires Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 22:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-31T16:29:59Z",
-  "ends": "2027-01-05T22:41:32Z",
-  "as_of": "2026-12-31T22:41:57Z"
+  "title": "Rain",
+  "place": "Humenné, Michalovce, Sobrance, and Snina, Slovakia",
+  "details": "Slovak Hydrometeorological Institute has issued a Rain warning for December 31, 2026 08:25:00 UTC through January 01, 2027 06:00:00 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-31T08:24:59Z",
+  "ends": "2027-01-01T05:59:59Z",
+  "as_of": "2026-12-31T13:36:52Z"
  },
  {
   "description": "Heat Wave, Northern Brazil. Brazil National Institute of Meteorology has issued a Heat Wave warning for December 30, 2026 03:00:00 UTC through January 05, 2027 02:59:00 UTC. Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-30 15:42 UTC.",
@@ -2366,7 +2380,7 @@
   "as_of": "2026-12-18T16:14:24Z"
  },
  {
-  "description": "Orange alert: drought, Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda. Medium impact for agricultural drought in 765904 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2026-12-31 05:57 UTC.",
+  "description": "Orange alert: drought, Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda. Medium impact for agricultural drought in 765904 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2027-01-01 05:17 UTC.",
   "url": "https://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450",
   "latitude": 8.351,
   "longitude": 31.169,
@@ -2377,10 +2391,10 @@
   "details": "Medium impact for agricultural drought in 765904 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area.",
   "starts": "2026-05-21T00:00:00Z",
   "ends": "",
-  "as_of": "2026-12-31T05:57:21Z"
+  "as_of": "2027-01-01T05:17:44Z"
  },
  {
-  "description": "Orange alert: drought, Aruba, Bolivia, Brazil, Colombia, Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela. Medium impact for agricultural drought in 3207231 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2026-12-31 05:57 UTC.",
+  "description": "Orange alert: drought, Aruba, Bolivia, Brazil, Colombia, Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela. Medium impact for agricultural drought in 3207231 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2027-01-01 05:17 UTC.",
   "url": "https://www.gdacs.org/report.aspx?eventtype=DR&eventid=1023877",
   "latitude": 9.161,
   "longitude": -79.547,
@@ -2391,10 +2405,10 @@
   "details": "Medium impact for agricultural drought in 3207231 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area.",
   "starts": "2026-04-21T00:00:00Z",
   "ends": "",
-  "as_of": "2026-12-31T05:57:06Z"
+  "as_of": "2027-01-01T05:17:10Z"
  },
  {
-  "description": "Orange alert: drought, Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam. Medium impact for agricultural drought in 860054 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2026-12-31 05:57 UTC.",
+  "description": "Orange alert: drought, Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam. Medium impact for agricultural drought in 860054 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2027-01-01 05:17 UTC.",
   "url": "https://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018545",
   "latitude": 13.746,
   "longitude": 107.999,
@@ -2405,7 +2419,7 @@
   "details": "Medium impact for agricultural drought in 860054 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area.",
   "starts": "2026-03-21T00:00:00Z",
   "ends": "",
-  "as_of": "2026-12-31T05:57:16Z"
+  "as_of": "2027-01-01T05:17:34Z"
  },
  {
   "description": "New Unrest, Kanlaon, Philippines. The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported intensifying seismicity at Kanlaon. A swarm of volcano-tectonic (VT) earthquakes beneath the E flank began at 2124 on 22 December and consisted of events with magnitudes of 2.5-4.3 … Weekly report for 24 December-30 December 2026. As of 2026-12-30 07:18 UTC.",
