@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:53:31Z",
+ "updated": "2027-01-01T11:53:46Z",
  "cameras": {
   "Alabama": {
    "status": "read",
@@ -39,9 +39,9 @@
   },
   "Delaware": {
    "status": "read",
-   "rows": 379,
+   "rows": 380,
    "left_out": {
-    "off": 3
+    "off": 2
    }
   },
   "Georgia": {
@@ -63,9 +63,9 @@
   },
   "Maryland": {
    "status": "read",
-   "rows": 494,
+   "rows": 495,
    "left_out": {
-    "offline": 60
+    "offline": 59
    }
   },
   "Michigan": {
@@ -158,33 +158,33 @@
   },
   "Iowa": {
    "status": "read",
-   "rows": 1069,
+   "rows": 1068,
    "left_out": {
-    "no picture or video link": 1,
+    "no picture or video link": 2,
     "picture does not exist": 164
    }
   },
   "Indiana": {
    "status": "read",
-   "rows": 770,
+   "rows": 741,
    "left_out": {
-    "no picture or video link": 21
+    "no picture or video link": 50
    }
   },
   "Kansas": {
    "status": "read",
-   "rows": 536,
+   "rows": 537,
    "left_out": {
     "no picture or video link": 13,
-    "the state shows a placeholder picture": 3,
+    "the state shows a placeholder picture": 2,
     "no usable coordinates": 52
    }
   },
   "Nebraska": {
    "status": "read",
-   "rows": 906,
+   "rows": 908,
    "left_out": {
-    "no picture or video link": 11,
+    "no picture or video link": 9,
     "picture does not exist": 186
    }
   },
@@ -298,12 +298,12 @@
   },
   "Minnesota": {
    "status": "read",
-   "rows": 49,
+   "rows": 131,
    "left_out": {}
   },
   "New York": {
    "status": "read",
-   "rows": 552,
+   "rows": 587,
    "left_out": {}
   },
   "Delaware": {
@@ -313,7 +313,7 @@
   },
   "Illinois": {
    "status": "read",
-   "rows": 153,
+   "rows": 151,
    "left_out": {}
   },
   "Maryland": {
@@ -366,7 +366,7 @@
   },
   "Virginia": {
    "status": "read",
-   "rows": 309,
+   "rows": 353,
    "left_out": {}
   },
   "West Virginia": {
@@ -391,7 +391,7 @@
   },
   "Nebraska": {
    "status": "read",
-   "rows": 56,
+   "rows": 55,
    "left_out": {}
   },
   "Massachusetts": {

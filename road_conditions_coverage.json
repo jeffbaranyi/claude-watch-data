@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T10:53:31Z",
- "rows": 8394,
- "adverse": 1561,
+ "updated": "2027-01-01T11:53:46Z",
+ "rows": 8380,
+ "adverse": 1629,
  "states": {
   "Alabama": {
    "status": "none",
@@ -27,13 +27,13 @@
    "records_read": 1192,
    "adverse_not_drawn": 2,
    "left_out": {
-    "status or route not readable": 8,
+    "status or route not readable": 9,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
     "neighbors too far apart to join": 9
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 44
+   "checkpoints_shown_as_points": 42
   },
   "Colorado": {
    "status": "partial",
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 470,
-   "adverse": 87,
-   "records_read": 470,
+   "segments": 454,
+   "adverse": 77,
+   "records_read": 454,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 320,
+   "adverse": 408,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -246,13 +246,13 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 78,
-   "adverse": 57,
-   "records_read": 86,
-   "adverse_not_drawn": 8,
+   "segments": 80,
+   "adverse": 59,
+   "records_read": 92,
+   "adverse_not_drawn": 12,
    "left_out": {
     "report expired": 26,
-    "no line could be drawn": 8,
+    "no line could be drawn": 12,
     "line did not match the report": 2
    },
    "no_line": [
@@ -261,9 +261,13 @@
     "OR 82: Minam Summit, milepost 33 to 33",
     "OR 82: Enterprise, milepost 63.95 to 63.95",
     "OR 86: Halfway Hill, milepost 47.24 to 47.24",
+    "US 197: The Dalles, milepost 3.6 to 3.6",
+    "US 197: Maupin, milepost 45.09 to 45.09",
     "US 20: Burns, milepost 132.51 to 132.51",
     "US 20: Drinkwater Summit, milepost 174.4 to 184.7",
-    "US 395: Lakeview, milepost 142.64 to 142.64"
+    "US 395: Lakeview, milepost 142.64 to 142.64",
+    "US 97: Moro, milepost 17.96 to 17.96",
+    "US 97: Shaniko, milepost 56.04 to 56.04"
    ]
   },
   "Pennsylvania": {
@@ -282,7 +286,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 149,
+   "adverse": 316,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -348,7 +352,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 548,
+   "adverse": 369,
    "records_read": 1270,
    "adverse_not_drawn": 1,
    "left_out": {
@@ -366,7 +370,7 @@
    "segments": 259,
    "adverse": 79,
    "records_read": 354,
-   "adverse_not_drawn": 39,
+   "adverse_not_drawn": 41,
    "left_out": {
     "no line could be drawn": 95,
     "same as a one-direction row": 1
