@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T12:53:49Z",
+ "updated": "2027-01-01T13:53:48Z",
  "cameras": {
   "Alabama": {
    "status": "read",
-   "rows": 619,
+   "rows": 618,
    "left_out": {}
   },
   "Arkansas": {
@@ -77,7 +77,7 @@
   },
   "Missouri": {
    "status": "read",
-   "rows": 1042,
+   "rows": 1045,
    "left_out": {
     "no usable coordinates": 42
    }
@@ -115,7 +115,7 @@
   },
   "Oklahoma": {
    "status": "read",
-   "rows": 510,
+   "rows": 507,
    "left_out": {}
   },
   "Oregon": {
@@ -158,17 +158,17 @@
   },
   "Iowa": {
    "status": "read",
-   "rows": 1068,
+   "rows": 1069,
    "left_out": {
-    "no picture or video link": 2,
+    "no picture or video link": 1,
     "picture does not exist": 164
    }
   },
   "Indiana": {
    "status": "read",
-   "rows": 739,
+   "rows": 737,
    "left_out": {
-    "no picture or video link": 52
+    "no picture or video link": 54
    }
   },
   "Kansas": {
@@ -182,18 +182,16 @@
   },
   "Nebraska": {
    "status": "read",
-   "rows": 907,
+   "rows": 910,
    "left_out": {
-    "no picture or video link": 10,
+    "no picture or video link": 7,
     "picture does not exist": 186
    }
   },
   "Massachusetts": {
    "status": "read",
-   "rows": 310,
-   "left_out": {
-    "the state shows a placeholder picture": 1
-   }
+   "rows": 311,
+   "left_out": {}
   },
   "Alaska": {
    "status": "none",
@@ -293,17 +291,17 @@
   },
   "Colorado": {
    "status": "read",
-   "rows": 164,
+   "rows": 162,
    "left_out": {}
   },
   "Minnesota": {
    "status": "read",
-   "rows": 135,
+   "rows": 136,
    "left_out": {}
   },
   "New York": {
    "status": "read",
-   "rows": 586,
+   "rows": 582,
    "left_out": {}
   },
   "Delaware": {
@@ -366,7 +364,7 @@
   },
   "Virginia": {
    "status": "read",
-   "rows": 357,
+   "rows": 350,
    "left_out": {}
   },
   "West Virginia": {

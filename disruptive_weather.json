@@ -66,10 +66,10 @@
   "longitude": -116.9511
  },
  {
-  "description": "Flood Warning from NWS Newport/Morehead City NC: Craven, NC; Lenoir, NC; Pitt, NC; Jones, NC; and 1 more area. In effect now, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=35.3710&lon=-77.4330",
-  "latitude": 35.371,
-  "longitude": -77.433
+  "description": "Flood Warning from NWS Newport/Morehead City NC: Jones, NC; Lenoir, NC; Pitt, NC; Greene, NC. In effect now, until 2027-01-04 07:00 (UTC-05:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=35.4838&lon=-77.6621",
+  "latitude": 35.4838,
+  "longitude": -77.6621
  },
  {
   "description": "Flood Warning from NWS Wilmington NC: Robeson, NC; Pender, NC; Florence, SC; Marion, SC. In effect now, until 2027-01-04 19:00 (UTC-05:00).",
@@ -108,16 +108,10 @@
   "longitude": -74.2866
  },
  {
-  "description": "Severe Thunderstorm Warning from NWS Los Angeles/Oxnard CA: San Luis Obispo, CA; Santa Barbara, CA. In effect now, until 2027-01-01 05:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.5760&lon=-120.4254",
-  "latitude": 34.576,
-  "longitude": -120.4254
- },
- {
-  "description": "Winter Storm Warning from NWS Salt Lake City UT: Bryce Canyon Country; Southern Mountains. Starts 2027-01-01 20:00 (UTC-07:00), until 2027-01-02 23:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=37.9584&lon=-112.2709",
-  "latitude": 37.9584,
-  "longitude": -112.2709
+  "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. Starts 2027-01-01 13:00 (UTC-08:00), until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
+  "latitude": 33.6162,
+  "longitude": -116.6251
  },
  {
   "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: San Luis Obispo, CA; Santa Barbara, CA. In effect now, until 2027-01-01 07:00 (UTC-08:00).",
@@ -126,22 +120,34 @@
   "longitude": -120.3671
  },
  {
+  "description": "Winter Storm Warning from NWS Salt Lake City UT: Bryce Canyon Country; Southern Mountains. Starts 2027-01-01 20:00 (UTC-07:00), until 2027-01-02 23:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.9584&lon=-112.2709",
+  "latitude": 37.9584,
+  "longitude": -112.2709
+ },
+ {
   "description": "Winter Storm Warning from NWS Albuquerque NM: Tusas Mountains Including Chama; Southwest Mountains. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.7058&lon=-106.2539",
   "latitude": 36.7058,
   "longitude": -106.2539
  },
  {
-  "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. Starts 2027-01-01 13:00 (UTC-08:00), until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
-  "latitude": 33.6162,
-  "longitude": -116.6251
- },
- {
   "description": "Winter Storm Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains. In effect now, until 2027-01-02 10:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
   "longitude": -119.1611
+ },
+ {
+  "description": "Severe Thunderstorm Warning from NWS Los Angeles/Oxnard CA: Santa Barbara, CA. In effect now, until 2027-01-01 06:45 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.6868&lon=-119.8487",
+  "latitude": 34.6868,
+  "longitude": -119.8487
+ },
+ {
+  "description": "Winter Storm Warning from NWS Fairbanks AK: Lower Yukon and Innoko Valleys. Starts 2027-01-01 09:00 (UTC-09:00), until 2027-01-04 03:00 (UTC-09:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=63.0676&lon=-158.3318",
+  "latitude": 63.0676,
+  "longitude": -158.3318
  },
  {
   "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-01 09:00 (UTC-09:00).",
