@@ -24,13 +24,13 @@
   "longitude": -82.0355
  },
  {
-  "description": "Flood Warning from NWS Wakefield VA: Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; Charles City, VA; and 6 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Wakefield VA: Greensville, VA; Sussex, VA; Southampton, VA; Amelia, VA; and 6 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.2483&lon=-77.3838",
   "latitude": 37.2483,
   "longitude": -77.3838
  },
  {
-  "description": "Winter Storm Warning from NWS Elko NV: Northern Elko County; Southwest Elko County; South Central Elko County; Southern Lander County and Southern Eureka County; and 4 more areas. In effect now, until 2027-01-02 22:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Elko NV: Southern Lander County and Southern Eureka County; Northern Elko County; Southwest Elko County; South Central Elko County; and 4 more areas. In effect now, until 2027-01-02 22:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
   "latitude": 40.5818,
   "longitude": -115.3765
@@ -54,10 +54,16 @@
   "longitude": -118.8599
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Yellowstone National Park; Jackson Hole; Wind River Mountains West; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055
+ },
+ {
+  "description": "Flood Warning from NWS Newport/Morehead City NC: Craven, NC; Lenoir, NC; Pitt, NC; Jones, NC; and 1 more area. In effect now, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=35.3710&lon=-77.4330",
+  "latitude": 35.371,
+  "longitude": -77.433
  },
  {
   "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ; Cumberland, NJ; and 1 more area. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
@@ -66,10 +72,10 @@
   "longitude": -74.3259
  },
  {
-  "description": "Flood Warning from NWS Newport/Morehead City NC: Jones, NC; Lenoir, NC; Greene, NC; Pitt, NC; and 1 more area. In effect now, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=35.3710&lon=-77.4330",
-  "latitude": 35.371,
-  "longitude": -77.433
+  "description": "Flood Warning from NWS Wilmington NC: Florence, SC; Marion, SC; Robeson, NC; Pender, NC. In effect now, until 2027-01-04 19:00 (UTC-05:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
+  "latitude": 34.6096,
+  "longitude": -79.0428
  },
  {
   "description": "Winter Storm Warning from NWS Las Vegas NV: Esmeralda and Central Nye County; Sheep Range; Spring Mountains-Red Rock Canyon; White Mountains of Inyo County. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
@@ -94,12 +100,6 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=28.8249&lon=-81.2732",
   "latitude": 28.8249,
   "longitude": -81.2732
- },
- {
-  "description": "Flood Warning from NWS Wilmington NC: Pender, NC; Robeson, NC; Florence, SC; Marion, SC. In effect now, until 2027-01-04 17:00 (UTC-05:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
-  "latitude": 34.6096,
-  "longitude": -79.0428
  },
  {
   "description": "Blizzard Warning from NWS Sacramento CA: Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50; Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
@@ -136,12 +136,6 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
   "longitude": -119.1611
- },
- {
-  "description": "Flash Flood Warning from NWS San Diego CA: Orange, CA. In effect now, until 2026-12-31 17:15 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.5928&lon=-117.6568",
-  "latitude": 33.5928,
-  "longitude": -117.6568
  },
  {
   "description": "Blizzard Warning from NWS Las Vegas NV: Eastern Sierra Slopes of Inyo County. In effect now, until 2027-01-02 04:00 (UTC-08:00).",

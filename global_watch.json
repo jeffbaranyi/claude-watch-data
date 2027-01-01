@@ -42,20 +42,6 @@
   "as_of": ""
  },
  {
-  "description": "Flash Flood Warning from NWS San Diego CA: Orange, CA. In effect now, until 2026-12-31 17:15 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.5928&lon=-117.6568",
-  "latitude": 33.5928,
-  "longitude": -117.6568,
-  "category": "Flood",
-  "priority": "High",
-  "title": "Flash Flood Warning",
-  "place": "NWS San Diego CA",
-  "details": "Orange, CA",
-  "starts": "",
-  "ends": "2027-01-01T01:15:00Z",
-  "as_of": ""
- },
- {
   "description": "Blizzard Warning from NWS Las Vegas NV: Eastern Sierra Slopes of Inyo County. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.8269&lon=-118.3410",
   "latitude": 36.8269,
@@ -182,7 +168,7 @@
   "as_of": "2026-12-31T23:45:00Z"
  },
  {
-  "description": "Flight and airspace limits after US strikes, Havana, Cuba. US airlines remain barred from eastern Cuba airspace until 2 p.m. Eastern on January 1. Reuters reported some flights to Havana have returned since Monday’s US strikes, but American Airlines does not plan to resume until January 2. As of 2026-12-31 22:45 UTC.",
+  "description": "Flight and airspace limits after US strikes, Havana, Cuba. US airlines remain barred from eastern Cuba airspace until 2 p.m. Eastern on January 1. The US Embassy said Cuba’s international airports are open and more flights are returning. American Airlines plans to resume Havana flights on January 2. As of 2027-01-01 01:22 UTC.",
   "url": "https://www.thecontrail.org/cuba-miami-airspace-rumors-faa-special-operations-reroutes-dec-2026/",
   "latitude": 23.133,
   "longitude": -82.383,
@@ -190,10 +176,10 @@
   "priority": "High",
   "title": "Flight and airspace limits after US strikes",
   "place": "Havana, Cuba",
-  "details": "US airlines remain barred from eastern Cuba airspace until 2 p.m. Eastern on January 1. Reuters reported some flights to Havana have returned since Monday’s US strikes, but American Airlines does not plan to resume until January 2.",
+  "details": "US airlines remain barred from eastern Cuba airspace until 2 p.m. Eastern on January 1. The US Embassy said Cuba’s international airports are open and more flights are returning. American Airlines plans to resume Havana flights on January 2.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T22:45:00Z"
+  "as_of": "2027-01-01T01:22:00Z"
  },
  {
   "description": "Volcano evacuations and curfew, Canlaon City, Negros, Philippines. Kanlaon Volcano is at Alert Level 3 and Canlaon City has a curfew from 10 p.m. to 4 a.m. Reports on December 29 counted 5,344 people in evacuation centers. As of 2026-12-31.",
@@ -210,18 +196,18 @@
   "as_of": "2026-12-31"
  },
  {
-  "description": "Evacuation orders and warnings for burn scar areas, Hurst and Sunset burn scars, Los Angeles, CA. The city ordered evacuation of more than 200 especially vulnerable properties in burn areas. Wider warnings cover the Palisades, Hurst and Sunset burn scars. The marker is the city, not the burn scars. As of 2026-12-31 21:52 UTC.",
-  "url": "https://patch.com/california/san-diego/worst-socal-storm-hits-tonight-county-county-guide-flooding-evacs-closures",
+  "description": "Evacuation orders and warnings for burn scar areas, Hurst and Sunset burn scars, Los Angeles, CA. The city ordered evacuation of 227 especially vulnerable properties. Warnings cover the Palisades, Hurst and Sunset burn scars, and Riverwood Ranch after flooding at Big Tujunga. The marker is the city, not the burn scars. As of 2026-12-31 22:44 UTC.",
+  "url": "https://mynewsla.com/business/2026/12/31/la-steps-up-storm-response-as-forecasters-warn-of-life-threatening-flooding-3/",
   "latitude": 34.0522,
   "longitude": -118.2437,
   "category": "Evacuation",
   "priority": "High",
   "title": "Evacuation orders and warnings for burn scar areas",
   "place": "Hurst and Sunset burn scars, Los Angeles, CA",
-  "details": "The city ordered evacuation of more than 200 especially vulnerable properties in burn areas. Wider warnings cover the Palisades, Hurst and Sunset burn scars. The marker is the city, not the burn scars.",
+  "details": "The city ordered evacuation of 227 especially vulnerable properties. Warnings cover the Palisades, Hurst and Sunset burn scars, and Riverwood Ranch after flooding at Big Tujunga. The marker is the city, not the burn scars.",
   "starts": "2026-12-31T02:00:00Z",
   "ends": "",
-  "as_of": "2026-12-31T21:52:00Z"
+  "as_of": "2026-12-31T22:44:00Z"
  },
  {
   "description": "Evacuation warnings for foothill areas, Sierra Madre, CA. Warnings for canyon areas near the Eaton Fire burn scar run from 8 a.m. Wednesday to 8 a.m. on January 2. As of 2026-12-29 19:08 UTC.",
@@ -280,7 +266,7 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Evacuation warnings for flood-prone areas, Ventura County, CA (shown at Ventura). Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon. Parts of Simi Valley near the Sandy Fire burn area were added. As of 2026-12-31 23:01 UTC.",
+  "description": "Evacuation warnings for flood-prone areas, Ventura County, CA (shown at Ventura). Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon. Parts of Simi Valley near the Sandy Fire burn area were added. As of 2027-01-01 01:11 UTC.",
   "url": "https://www.yahoo.com/news/weather-news/articles/live-storm-coverage-latest-evacuation-135527124.html",
   "latitude": 34.2783,
   "longitude": -119.2932,
@@ -291,7 +277,7 @@
   "details": "Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon. Parts of Simi Valley near the Sandy Fire burn area were added.",
   "starts": "2026-12-31T02:00:00Z",
   "ends": "",
-  "as_of": "2026-12-31T23:01:00Z"
+  "as_of": "2027-01-01T01:11:00Z"
  },
  {
   "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2027-01-01 00:05 UTC.",
@@ -322,18 +308,18 @@
   "as_of": "2026-12-31T15:00:00Z"
  },
  {
-  "description": "Nor’easter power outages, West Virginia (shown at Charleston). About 27,080 customers were without power at 7:53 a.m. Thursday, down from nearly 40,000 on Wednesday. FirstEnergy, which had most of them, is aiming to finish by midnight Saturday. As of 2026-12-31 12:53 UTC.",
-  "url": "https://wvmetronews.com/2026/12/31/nearly-a-billion-tons-the-water-weight-behind-wvs-destructive-snowstorm/",
+  "description": "Nor’easter power outages, West Virginia (shown at Charleston). Mon Power had about 20,000 customers without power at noon Thursday. It hopes to have most of them back by midnight Saturday. This is one utility, not a statewide total. As of 2026-12-31 18:40 UTC.",
+  "url": "https://wvmetronews.com/2026/12/31/mon-power-adds-1000-workers-to-power-restoration-efforts-helicopters-in-use/",
   "latitude": 38.3498,
   "longitude": -81.6326,
   "category": "Power",
   "priority": "High",
   "title": "Nor’easter power outages",
   "place": "West Virginia (shown at Charleston)",
-  "details": "About 27,080 customers were without power at 7:53 a.m. Thursday, down from nearly 40,000 on Wednesday. FirstEnergy, which had most of them, is aiming to finish by midnight Saturday.",
+  "details": "Mon Power had about 20,000 customers without power at noon Thursday. It hopes to have most of them back by midnight Saturday. This is one utility, not a statewide total.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T12:53:00Z"
+  "as_of": "2026-12-31T18:40:00Z"
  },
  {
   "description": "Ships on fire, reported by Iran, Strait of Hormuz (shown at Khasab, Oman). Iran’s army said 13 ships hit naval mines east of the strait over two nights, and seven of them caught fire late Wednesday into Thursday. The report has not been independently verified. Experts cited in it believe Iran is attacking ships with drones and missiles. As of 2026-12-31 08:12 UTC.",
@@ -420,7 +406,7 @@
   "as_of": "2026-12-31T14:50:00Z"
  },
  {
-  "description": "Evacuation orders for flooding and a debris flow, Camarillo, CA. The sheriff ordered evacuation along Lewis Road south of Camarillo for flood risk shortly after noon Thursday. An earlier order covers 14 homes on Marissa Lane and a small area nearby after a debris flow. Lewis Road is closed from Cawelti Road to University Drive. As of 2026-12-31 22:01 UTC.",
+  "description": "Evacuation orders for flooding and a debris flow, Camarillo, CA. The sheriff ordered evacuation along Lewis Road south of Camarillo for flood risk shortly after noon Thursday. An earlier order covers 14 homes on Marissa Lane and a small area nearby after a debris flow. Lewis Road is closed from Cawelti Road to University Drive. As of 2027-01-01 01:11 UTC.",
   "url": "https://www.yahoo.com/news/weather-news/articles/live-storm-coverage-latest-evacuation-135527124.html",
   "latitude": 34.2164,
   "longitude": -119.0376,
@@ -431,7 +417,7 @@
   "details": "The sheriff ordered evacuation along Lewis Road south of Camarillo for flood risk shortly after noon Thursday. An earlier order covers 14 homes on Marissa Lane and a small area nearby after a debris flow. Lewis Road is closed from Cawelti Road to University Drive.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T22:01:00Z"
+  "as_of": "2027-01-01T01:11:00Z"
  },
  {
   "description": "Tornado confirmed, Altadena, CA. The National Weather Service confirmed that an EF0 tornado, with winds up to about 75 mph, hit Altadena on Thursday. A trailer was damaged. As of 2027-01-01 00:20 UTC.",
@@ -446,6 +432,20 @@
   "starts": "",
   "ends": "",
   "as_of": "2027-01-01T00:20:00Z"
+ },
+ {
+  "description": "Explosions reported, cause unconfirmed, Bandar Abbas and Qeshm Island, Iran. Iranian state media reported several explosions around Bandar Abbas and Qeshm Island early Friday. US Central Command officials denied any US strikes, and the provincial governor’s office said the airport was not hit. No casualties were confirmed. As of 2026-12-31 23:36 UTC.",
+  "url": "https://www.yahoo.com/news/world/articles/explosions-reported-near-bandar-abbas-233600773.html",
+  "latitude": 27.1865,
+  "longitude": 56.2808,
+  "category": "Conflict",
+  "priority": "High",
+  "title": "Explosions reported, cause unconfirmed",
+  "place": "Bandar Abbas and Qeshm Island, Iran",
+  "details": "Iranian state media reported several explosions around Bandar Abbas and Qeshm Island early Friday. US Central Command officials denied any US strikes, and the provincial governor’s office said the airport was not hit. No casualties were confirmed.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-31T23:36:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2026-12-31 05:50 UTC.",
@@ -658,7 +658,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Wakefield VA: Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; Charles City, VA; and 6 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Wakefield VA: Greensville, VA; Sussex, VA; Southampton, VA; Amelia, VA; and 6 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.2483&lon=-77.3838",
   "latitude": 37.2483,
   "longitude": -77.3838,
@@ -666,13 +666,13 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Wakefield VA",
-  "details": "Chesterfield, VA; Dinwiddie, VA; City of Petersburg, VA; Charles City, VA; and 6 more areas",
+  "details": "Greensville, VA; Sussex, VA; Southampton, VA; Amelia, VA; and 6 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Elko NV: Northern Elko County; Southwest Elko County; South Central Elko County; Southern Lander County and Southern Eureka County; and 4 more areas. In effect now, until 2027-01-02 22:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Elko NV: Southern Lander County and Southern Eureka County; Northern Elko County; Southwest Elko County; South Central Elko County; and 4 more areas. In effect now, until 2027-01-02 22:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
   "latitude": 40.5818,
   "longitude": -115.3765,
@@ -680,7 +680,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Elko NV",
-  "details": "Northern Elko County; Southwest Elko County; South Central Elko County; Southern Lander County and Southern Eureka County; and 4 more areas",
+  "details": "Southern Lander County and Southern Eureka County; Northern Elko County; Southwest Elko County; South Central Elko County; and 4 more areas",
   "starts": "",
   "ends": "2027-01-03T06:00:00Z",
   "as_of": ""
@@ -714,7 +714,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Yellowstone National Park; Jackson Hole; Wind River Mountains West; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055,
@@ -722,9 +722,23 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Riverton WY",
-  "details": "Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas",
+  "details": "Wind River Mountains East; Yellowstone National Park; Jackson Hole; Wind River Mountains West; and 2 more areas",
   "starts": "",
   "ends": "2027-01-01T18:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Flood Warning from NWS Newport/Morehead City NC: Craven, NC; Lenoir, NC; Pitt, NC; Jones, NC; and 1 more area. In effect now, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=35.3710&lon=-77.4330",
+  "latitude": 35.371,
+  "longitude": -77.433,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood Warning",
+  "place": "NWS Newport/Morehead City NC",
+  "details": "Craven, NC; Lenoir, NC; Pitt, NC; Jones, NC; and 1 more area",
+  "starts": "",
+  "ends": "",
   "as_of": ""
  },
  {
@@ -742,17 +756,17 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Newport/Morehead City NC: Jones, NC; Lenoir, NC; Greene, NC; Pitt, NC; and 1 more area. In effect now, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=35.3710&lon=-77.4330",
-  "latitude": 35.371,
-  "longitude": -77.433,
+  "description": "Flood Warning from NWS Wilmington NC: Florence, SC; Marion, SC; Robeson, NC; Pender, NC. In effect now, until 2027-01-04 19:00 (UTC-05:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
+  "latitude": 34.6096,
+  "longitude": -79.0428,
   "category": "Flood",
   "priority": "Medium",
   "title": "Flood Warning",
-  "place": "NWS Newport/Morehead City NC",
-  "details": "Jones, NC; Lenoir, NC; Greene, NC; Pitt, NC; and 1 more area",
+  "place": "NWS Wilmington NC",
+  "details": "Florence, SC; Marion, SC; Robeson, NC; Pender, NC",
   "starts": "",
-  "ends": "",
+  "ends": "2027-01-05T00:00:00Z",
   "as_of": ""
  },
  {
@@ -809,20 +823,6 @@
   "details": "Lake, FL; Volusia, FL; Seminole, FL; Brevard, FL",
   "starts": "",
   "ends": "",
-  "as_of": ""
- },
- {
-  "description": "Flood Warning from NWS Wilmington NC: Pender, NC; Robeson, NC; Florence, SC; Marion, SC. In effect now, until 2027-01-04 17:00 (UTC-05:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
-  "latitude": 34.6096,
-  "longitude": -79.0428,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Wilmington NC",
-  "details": "Pender, NC; Robeson, NC; Florence, SC; Marion, SC",
-  "starts": "",
-  "ends": "2027-01-04T22:00:00Z",
   "as_of": ""
  },
  {
@@ -924,7 +924,7 @@
   "as_of": ""
  },
  {
-  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind. As of 2027-01-01 00:25 UTC.",
+  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind. As of 2027-01-01 01:25 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 36.0719,
   "longitude": -115.1634,
@@ -935,7 +935,21 @@
   "details": "Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T00:25:22Z"
+  "as_of": "2027-01-01T01:25:19Z"
+ },
+ {
+  "description": "Ground delay program, San Francisco, San Francisco International Airport (SFO). Arriving flights delayed 48 minutes on average, up to 1 hour and 59 minutes. Reason: low ceilings. As of 2027-01-01 01:25 UTC.",
+  "url": "https://nasstatus.faa.gov/",
+  "latitude": 37.6196,
+  "longitude": -122.3656,
+  "category": "Air travel",
+  "priority": "Medium",
+  "title": "Ground delay program",
+  "place": "San Francisco, San Francisco International Airport (SFO)",
+  "details": "Arriving flights delayed 48 minutes on average, up to 1 hour and 59 minutes. Reason: low ceilings.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-01T01:25:19Z"
  },
  {
   "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Electronic health records came back across the network on Thursday morning, 11 days after systems were taken offline. Pharmacy, imaging and laboratory systems are being reconnected in phases. As of 2026-12-31.",
@@ -1034,6 +1048,20 @@
   "starts": "",
   "ends": "",
   "as_of": "2026-12-31T19:06:00Z"
+ },
+ {
+  "description": "Sinkhole with exposed gas line, Moorpark, CA. A sinkhole on Wicks Road affected seven homes and exposed a gas line. Residents were told to shelter in place, and the road is closed indefinitely. As of 2027-01-01 01:11 UTC.",
+  "url": "https://www.yahoo.com/news/weather-news/articles/live-storm-coverage-latest-evacuation-135527124.html",
+  "latitude": 34.2856,
+  "longitude": -118.882,
+  "category": "Infrastructure",
+  "priority": "Medium",
+  "title": "Sinkhole with exposed gas line",
+  "place": "Moorpark, CA",
+  "details": "A sinkhole on Wicks Road affected seven homes and exposed a gas line. Residents were told to shelter in place, and the road is closed indefinitely.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-01T01:11:00Z"
  },
  {
   "description": "Stormwarning, Austria, Zentralanstalt für Meteorologie und Geodynamik. Spittal an der Drau; Innsbruck (Land); Schwaz; Imst; Landeck; Bludenz; Reutte; Bregenz; Feldkirch; Dornbirn; Innsbruck (Stadt). Severe on the international warning scale. 11 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 13:14 UTC.",
@@ -1778,15 +1806,15 @@
   "as_of": "2026-12-31T10:08:50Z"
  },
  {
-  "description": "Severe rain warning, Slovakia, Slovenský hydrometeorologický ústav. Liptovský Mikuláš; Brezno; Michalovce; Banská Bystrica; Snina; Humenné; Ružomberok; Sobrance. Severe on the international warning scale. 8 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:58 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/sk-shmu-sk/2026/12/31/10/58/45-3a630252f9ceaccf510fdc8cba0359f9.xml",
-  "latitude": 49.0527,
-  "longitude": 19.707,
+  "description": "Severe rain warning, Slovakia, Slovenský hydrometeorologický ústav. Michalovce; Snina; Humenné; Sobrance. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:58 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/sk-shmu-sk/2026/12/31/10/58/45-ef25a667a07d4299cf35047113d40a44.xml",
+  "latitude": 48.6798,
+  "longitude": 21.9495,
   "category": "Storm",
   "priority": "Medium",
   "title": "Severe rain warning",
   "place": "Slovakia, Slovenský hydrometeorologický ústav",
-  "details": "Liptovský Mikuláš; Brezno; Michalovce; Banská Bystrica; Snina; Humenné; Ružomberok; Sobrance. Severe on the international warning scale. 8 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Michalovce; Snina; Humenné; Sobrance. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T09:10:00Z",
   "ends": "2027-01-01T06:00:00Z",
   "as_of": "2026-12-31T10:58:45Z"
@@ -1804,6 +1832,20 @@
   "starts": "2027-01-01T17:00:00Z",
   "ends": "2027-01-02T11:00:00Z",
   "as_of": "2026-12-31T22:39:21Z"
+ },
+ {
+  "description": "Volcanic activity, Ibu, Indonesia. Volcanic activity has been reported for Ibu in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 00:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 00:46 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=5a60c3e2-15fc-4068-b86f-ff57e1f4093c",
+  "latitude": 1.488,
+  "longitude": 127.63,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Ibu, Indonesia",
+  "details": "Volcanic activity has been reported for Ibu in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 00:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-01-07T23:39:59Z",
+  "ends": "2027-01-06T00:46:08Z",
+  "as_of": "2027-01-01T00:46:33Z"
  },
  {
   "description": "Wildfire, Red hill Buckland, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 12:57:04 UTC through January 02, 2027 00:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 00:01 UTC.",
@@ -1972,20 +2014,6 @@
   "starts": "2026-12-29T10:09:59Z",
   "ends": "2027-01-05T19:51:30Z",
   "as_of": "2026-12-31T19:51:52Z"
- },
- {
-  "description": "Volcanic activity, Ibu, Indonesia. Volcanic activity has been reported for Ibu in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 18:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 18:42 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=5a60c3e2-15fc-4068-b86f-ff57e1f4093c",
-  "latitude": 1.488,
-  "longitude": 127.63,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Ibu, Indonesia",
-  "details": "Volcanic activity has been reported for Ibu in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 18:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-01-07T23:39:59Z",
-  "ends": "2027-01-05T18:41:58Z",
-  "as_of": "2026-12-31T18:42:19Z"
  },
  {
   "description": "Landslide risk (computer model), Cordillera Oriental, E of Camargo, Chuquisaca, Bolivia. The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 02:53:03 UTC for Cordillera Oriental, E of Camargo, Chuquisaca, Bolivia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 14:23 UTC.",
