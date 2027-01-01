@@ -24,6 +24,12 @@
   "longitude": -71.4772
  },
  {
+  "description": "High Wind Warning from NWS Phoenix AZ: Parker Valley; Kofa; Yuma; Central La Paz; and 4 more areas. Starts 2027-01-01 14:00 (UTC-07:00), until 2027-01-01 23:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.2172&lon=-114.0280",
+  "latitude": 33.2172,
+  "longitude": -114.028
+ },
+ {
   "description": "Winter Storm Warning from NWS Elko NV: Northern Elko County; Southwest Elko County; South Central Elko County; Southern Lander County and Southern Eureka County; and 4 more areas. In effect now, until 2027-01-02 22:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
   "latitude": 40.5818,
@@ -36,10 +42,10 @@
   "longitude": -77.3475
  },
  {
-  "description": "High Wind Warning from NWS Phoenix AZ: Parker Valley; Kofa; Yuma; Central La Paz; and 4 more areas. Starts 2027-01-01 14:00 (UTC-07:00), until 2027-01-01 23:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.2172&lon=-114.0280",
-  "latitude": 33.2172,
-  "longitude": -114.028
+  "description": "Winter Storm Warning from NWS Sacramento CA: Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft; Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.6578&lon=-121.7702",
+  "latitude": 40.6578,
+  "longitude": -121.7702
  },
  {
   "description": "Blizzard Warning from NWS Hanford CA: Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
@@ -48,13 +54,7 @@
   "longitude": -118.8599
  },
  {
-  "description": "Winter Storm Warning from NWS Sacramento CA: Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft; Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.6578&lon=-121.7702",
-  "latitude": 40.6578,
-  "longitude": -121.7702
- },
- {
-  "description": "Winter Storm Warning from NWS Riverton WY: Yellowstone National Park; Teton and Gros Ventre Mountains; Salt River and Wyoming Ranges; Wind River Mountains East; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Yellowstone National Park; Teton and Gros Ventre Mountains; Salt River and Wyoming Ranges; Wind River Mountains West; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055
@@ -96,6 +96,12 @@
   "longitude": -111.7689
  },
  {
+  "description": "Blizzard Warning from NWS Sacramento CA: Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50; Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=38.7350&lon=-120.2142",
+  "latitude": 38.735,
+  "longitude": -120.2142
+ },
+ {
   "description": "High Wind Warning from NWS Tucson AZ: Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak; Western Pima County Including Ajo/Organ Pipe Cactus National Monument. Starts 2027-01-01 16:00 (UTC-07:00), until 2027-01-02 02:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=32.1434&lon=-112.0640",
   "latitude": 32.1434,
@@ -108,10 +114,10 @@
   "longitude": -74.2866
  },
  {
-  "description": "Blizzard Warning from NWS Sacramento CA: Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50; Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=38.7350&lon=-120.2142",
-  "latitude": 38.735,
-  "longitude": -120.2142
+  "description": "Winter Storm Warning from NWS Albuquerque NM: Tusas Mountains Including Chama; Southwest Mountains. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=36.7058&lon=-106.2539",
+  "latitude": 36.7058,
+  "longitude": -106.2539
  },
  {
   "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. Starts 2027-01-01 13:00 (UTC-08:00), until 2027-01-02 04:00 (UTC-08:00).",
@@ -138,16 +144,22 @@
   "longitude": -119.1611
  },
  {
-  "description": "Winter Storm Warning from NWS Grand Junction CO: Southwest San Juan Mountains. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=37.5205&lon=-107.6597",
-  "latitude": 37.5205,
-  "longitude": -107.6597
- },
- {
   "description": "Winter Storm Warning from NWS Salt Lake City UT: Southern Mountains. Starts 2027-01-01 20:00 (UTC-07:00), until 2027-01-02 23:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.9584&lon=-112.2709",
   "latitude": 37.9584,
   "longitude": -112.2709
+ },
+ {
+  "description": "Winter Storm Warning from NWS Pueblo CO: Eastern San Juan Mountains Above 10000 Ft. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.4272&lon=-106.7002",
+  "latitude": 37.4272,
+  "longitude": -106.7002
+ },
+ {
+  "description": "Winter Storm Warning from NWS Grand Junction CO: Southwest San Juan Mountains. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.5205&lon=-107.6597",
+  "latitude": 37.5205,
+  "longitude": -107.6597
  },
  {
   "description": "Winter Storm Warning from NWS Tucson AZ: White Mountains of Graham and Greenlee Counties including Hannagan Meadow. Starts 2027-01-02 00:00 (UTC-07:00), until 2027-01-03 05:00 (UTC-07:00).",

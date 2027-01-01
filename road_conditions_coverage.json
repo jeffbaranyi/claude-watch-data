@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T06:53:48Z",
- "rows": 8368,
- "adverse": 1013,
+ "updated": "2027-01-01T07:54:00Z",
+ "rows": 8358,
+ "adverse": 1300,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,18 +22,18 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 185,
-   "adverse": 185,
-   "records_read": 1196,
+   "segments": 178,
+   "adverse": 178,
+   "records_read": 1189,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 7,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
-    "neighbors too far apart to join": 8
+    "neighbors too far apart to join": 9
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 45
+   "checkpoints_shown_as_points": 46
   },
   "Colorado": {
    "status": "partial",
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 441,
-   "adverse": 48,
-   "records_read": 441,
+   "segments": 438,
+   "adverse": 70,
+   "records_read": 438,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -246,9 +246,9 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 77,
-   "adverse": 56,
-   "records_read": 85,
+   "segments": 78,
+   "adverse": 57,
+   "records_read": 86,
    "adverse_not_drawn": 8,
    "left_out": {
     "report expired": 26,
@@ -348,9 +348,9 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 216,
+   "adverse": 488,
    "records_read": 1270,
-   "adverse_not_drawn": 0,
+   "adverse_not_drawn": 1,
    "left_out": {
     "no line could be drawn": 3
    },
@@ -363,9 +363,9 @@
   "Wyoming": {
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
-   "segments": 259,
-   "adverse": 62,
-   "records_read": 354,
+   "segments": 258,
+   "adverse": 61,
+   "records_read": 353,
    "adverse_not_drawn": 35,
    "left_out": {
     "no line could be drawn": 95,
