@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T23:53:46Z",
- "rows": 8351,
- "adverse": 742,
+ "updated": "2027-01-01T00:53:51Z",
+ "rows": 8356,
+ "adverse": 743,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,9 +22,9 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 184,
-   "adverse": 184,
-   "records_read": 1195,
+   "segments": 186,
+   "adverse": 186,
+   "records_read": 1197,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 6,
@@ -33,7 +33,7 @@
     "neighbors too far apart to join": 12
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 50
+   "checkpoints_shown_as_points": 49
   },
   "Colorado": {
    "status": "partial",
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 354,
+   "segments": 372,
    "adverse": 2,
-   "records_read": 354,
+   "records_read": 372,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 100,
+   "segments": 87,
    "adverse": 0,
-   "records_read": 543,
+   "records_read": 549,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 443
+    "no report given": 462
    },
    "no_line": []
   },
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 249,
+   "adverse": 244,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -281,7 +281,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 9,
+   "adverse": 20,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -347,7 +347,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 13,
+   "adverse": 8,
    "records_read": 1270,
    "adverse_not_drawn": 0,
    "left_out": {
@@ -362,13 +362,13 @@
   "Wyoming": {
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
-   "segments": 260,
-   "adverse": 58,
-   "records_read": 355,
-   "adverse_not_drawn": 31,
+   "segments": 258,
+   "adverse": 56,
+   "records_read": 353,
+   "adverse_not_drawn": 30,
    "left_out": {
     "no line could be drawn": 95,
-    "same as a one-direction row": 3
+    "same as a one-direction row": 1
    },
    "no_line": [
     "WY 70: between WY 789 and Mile Marker 22",

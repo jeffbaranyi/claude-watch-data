@@ -56,20 +56,6 @@
   "as_of": ""
  },
  {
-  "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-01 09:00 (UTC-09:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=57.1845&lon=-170.2791",
-  "latitude": 57.1845,
-  "longitude": -170.2791,
-  "category": "Winter",
-  "priority": "High",
-  "title": "Blizzard Warning",
-  "place": "NWS Anchorage AK",
-  "details": "Pribilof Islands",
-  "starts": "",
-  "ends": "2027-01-01T18:00:00Z",
-  "as_of": ""
- },
- {
   "description": "Blizzard Warning from NWS Las Vegas NV: Eastern Sierra Slopes of Inyo County. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.8269&lon=-118.3410",
   "latitude": 36.8269,
@@ -81,6 +67,20 @@
   "details": "Eastern Sierra Slopes of Inyo County",
   "starts": "",
   "ends": "2027-01-02T12:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-01 09:00 (UTC-09:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=57.1845&lon=-170.2791",
+  "latitude": 57.1845,
+  "longitude": -170.2791,
+  "category": "Winter",
+  "priority": "High",
+  "title": "Blizzard Warning",
+  "place": "NWS Anchorage AK",
+  "details": "Pribilof Islands",
+  "starts": "",
+  "ends": "2027-01-01T18:00:00Z",
   "as_of": ""
  },
  {
@@ -168,7 +168,7 @@
   "as_of": "2026-12-29T21:14:00Z"
  },
  {
-  "description": "State of emergency over cyberattacks, Wyoming (statewide, shown at Cheyenne). The governor declared an emergency on December 28. The state said Thursday morning that systems were still being recovered in stages while security checks and the investigation continue. As of 2026-12-31 15:30 UTC.",
+  "description": "State of emergency over cyberattacks, Wyoming (statewide, shown at Cheyenne). The governor declared an emergency on December 28. The state said Thursday afternoon that systems were still being restored in phases while security reviews continue. As of 2026-12-31 23:45 UTC.",
   "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update",
   "latitude": 41.14,
   "longitude": -104.8203,
@@ -176,10 +176,10 @@
   "priority": "High",
   "title": "State of emergency over cyberattacks",
   "place": "Wyoming (statewide, shown at Cheyenne)",
-  "details": "The governor declared an emergency on December 28. The state said Thursday morning that systems were still being recovered in stages while security checks and the investigation continue.",
+  "details": "The governor declared an emergency on December 28. The state said Thursday afternoon that systems were still being restored in phases while security reviews continue.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T15:30:00Z"
+  "as_of": "2026-12-31T23:45:00Z"
  },
  {
   "description": "Flight and airspace limits after US strikes, Havana, Cuba. US airlines remain barred from eastern Cuba airspace until 2 p.m. Eastern on January 1. Reuters reported some flights to Havana have returned since Monday’s US strikes, but American Airlines does not plan to resume until January 2. As of 2026-12-31 22:45 UTC.",
@@ -294,7 +294,7 @@
   "as_of": "2026-12-31T23:01:00Z"
  },
  {
-  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2026-12-31 21:56 UTC.",
+  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2027-01-01 00:05 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 37.1305,
   "longitude": -121.6544,
@@ -305,7 +305,7 @@
   "details": "Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T21:56:00Z"
+  "as_of": "2027-01-01T00:05:00Z"
  },
  {
   "description": "Nor’easter power outages, Virginia (shown at Richmond). Appalachian Power had 14,954 Virginia customers out at 10 a.m. Thursday. It aims to restore 90% of those affected by the storm by 6 p.m. This is one utility, not a statewide total. As of 2026-12-31 15:00 UTC.",
@@ -350,7 +350,7 @@
   "as_of": "2026-12-31T08:12:00Z"
  },
  {
-  "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2026-12-31 21:56 UTC.",
+  "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2027-01-01 00:05 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 35.18,
   "longitude": -120.7318,
@@ -361,7 +361,7 @@
   "details": "San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T21:56:00Z"
+  "as_of": "2027-01-01T00:05:00Z"
  },
  {
   "description": "Avalanche buried a village, Gurez valley, Bandipora district, Indian-administered Kashmir. An avalanche buried a village. India’s earth sciences minister, Jitendra Singh, said on Thursday that at least 65 people were killed. Bad weather is slowing the recovery of bodies. The marker is the district’s main town, not the village. As of 2026-12-31 11:30 UTC.",
@@ -392,18 +392,18 @@
   "as_of": "2026-12-31T13:40:00Z"
  },
  {
-  "description": "Evacuation warning for a burn scar area, Trabuco Creek, Bell Canyon and Hot Springs Canyon, CA (shown at Trabuco Canyon). Orange County issued a voluntary evacuation warning from 8 a.m. Thursday for canyons near the Airport Fire burn scar. It could become mandatory with little notice. As of 2026-12-31 16:45 UTC.",
-  "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
+  "description": "Evacuation order for a burn scar area, Trabuco Creek, Bell Canyon and Hot Springs Canyon, CA (shown at Trabuco Canyon). Orange County made evacuation mandatory at 3 p.m. Thursday for Trabuco Creek, Hot Springs Canyon and Bell Canyon, near the Airport Fire burn scar. A flood watch runs through 8 a.m. Saturday. As of 2026-12-31 23:54 UTC.",
+  "url": "https://mynewsla.com/orange-county/2026/12/31/mandatory-evacuations-ordered-for-three-orange-county-canyon-areas-2/",
   "latitude": 33.6625,
   "longitude": -117.5903,
   "category": "Evacuation",
   "priority": "High",
-  "title": "Evacuation warning for a burn scar area",
+  "title": "Evacuation order for a burn scar area",
   "place": "Trabuco Creek, Bell Canyon and Hot Springs Canyon, CA (shown at Trabuco Canyon)",
-  "details": "Orange County issued a voluntary evacuation warning from 8 a.m. Thursday for canyons near the Airport Fire burn scar. It could become mandatory with little notice.",
-  "starts": "2026-12-31T16:00:00Z",
+  "details": "Orange County made evacuation mandatory at 3 p.m. Thursday for Trabuco Creek, Hot Springs Canyon and Bell Canyon, near the Airport Fire burn scar. A flood watch runs through 8 a.m. Saturday.",
+  "starts": "2026-12-31T23:00:00Z",
   "ends": "",
-  "as_of": "2026-12-31T16:45:00Z"
+  "as_of": "2026-12-31T23:54:00Z"
  },
  {
   "description": "Naval mines reported in shipping lanes, Southern Red Sea (shown at Hodeidah, Yemen). The Saudi-led coalition said on Thursday that the Houthis have begun laying drifting mines on international shipping routes, and that its navy removed 26. No independent confirmation or Houthi response was reported. The marker is a port city, not a mine location. As of 2026-12-31 14:50 UTC.",
@@ -434,18 +434,18 @@
   "as_of": "2026-12-31T22:01:00Z"
  },
  {
-  "description": "Possible tornado under investigation, Altadena, CA. Strong winds damaged a trailer on Thursday. A National Weather Service meteorologist said a tornado was likely, but it is not confirmed and a survey team was sent. No injuries had been officially reported. As of 2026-12-31 22:46 UTC.",
-  "url": "https://www.ksbw.com/article/nws-possible-tornado-damage-southern-california/74825133",
+  "description": "Tornado confirmed, Altadena, CA. The National Weather Service confirmed that an EF0 tornado, with winds up to about 75 mph, hit Altadena on Thursday. A trailer was damaged. As of 2027-01-01 00:20 UTC.",
+  "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
   "latitude": 34.1897,
   "longitude": -118.1312,
   "category": "Infrastructure",
   "priority": "High",
-  "title": "Possible tornado under investigation",
+  "title": "Tornado confirmed",
   "place": "Altadena, CA",
-  "details": "Strong winds damaged a trailer on Thursday. A National Weather Service meteorologist said a tornado was likely, but it is not confirmed and a survey team was sent. No injuries had been officially reported.",
+  "details": "The National Weather Service confirmed that an EF0 tornado, with winds up to about 75 mph, hit Altadena on Thursday. A trailer was damaged.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T22:46:00Z"
+  "as_of": "2027-01-01T00:20:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2026-12-31 05:50 UTC.",
@@ -616,7 +616,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Norfolk, MA; Worcester, MA; Hillsborough, NH; and 9 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Norfolk, MA; Worcester, MA; Hillsborough, NH; and 9 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=41.7496&lon=-71.4772",
   "latitude": 41.7496,
   "longitude": -71.4772,
@@ -672,7 +672,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Elko NV: Northern Elko County; Southwest Elko County; South Central Elko County; Southern Lander County and Southern Eureka County; and 4 more areas. In effect now in some areas, later in others, until 2027-01-02 22:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Elko NV: Northern Elko County; Southwest Elko County; South Central Elko County; Southern Lander County and Southern Eureka County; and 4 more areas. In effect now, until 2027-01-02 22:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
   "latitude": 40.5818,
   "longitude": -115.3765,
@@ -714,7 +714,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Yellowstone National Park; Jackson Hole; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055,
@@ -722,7 +722,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Riverton WY",
-  "details": "Wind River Mountains East; Yellowstone National Park; Jackson Hole; Teton and Gros Ventre Mountains; and 2 more areas",
+  "details": "Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas",
   "starts": "",
   "ends": "2027-01-01T18:00:00Z",
   "as_of": ""
@@ -753,6 +753,20 @@
   "details": "Jones, NC; Lenoir, NC; Greene, NC; Pitt, NC; and 1 more area",
   "starts": "",
   "ends": "",
+  "as_of": ""
+ },
+ {
+  "description": "Winter Storm Warning from NWS Las Vegas NV: Esmeralda and Central Nye County; Sheep Range; Spring Mountains-Red Rock Canyon; White Mountains of Inyo County. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.5764&lon=-116.9511",
+  "latitude": 37.5764,
+  "longitude": -116.9511,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS Las Vegas NV",
+  "details": "Esmeralda and Central Nye County; Sheep Range; Spring Mountains-Red Rock Canyon; White Mountains of Inyo County",
+  "starts": "",
+  "ends": "2027-01-03T00:00:00Z",
   "as_of": ""
  },
  {
@@ -812,20 +826,6 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Las Vegas NV: Esmeralda and Central Nye County; White Mountains of Inyo County; Sheep Range; Spring Mountains-Red Rock Canyon. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=37.5764&lon=-116.9511",
-  "latitude": 37.5764,
-  "longitude": -116.9511,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Las Vegas NV",
-  "details": "Esmeralda and Central Nye County; White Mountains of Inyo County; Sheep Range; Spring Mountains-Red Rock Canyon",
-  "starts": "",
-  "ends": "2027-01-03T00:00:00Z",
-  "as_of": ""
- },
- {
   "description": "High Wind Warning from NWS Tucson AZ: Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak. Starts 2027-01-01 16:00 (UTC-07:00), until 2027-01-02 02:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=32.1434&lon=-112.0640",
   "latitude": 32.1434,
@@ -868,7 +868,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains. Starts 2026-12-31 16:00 (UTC-08:00), until 2027-01-02 10:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains. In effect now, until 2027-01-02 10:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
   "longitude": -119.1611,
@@ -877,7 +877,7 @@
   "title": "Winter Storm Warning",
   "place": "NWS Los Angeles/Oxnard CA",
   "details": "Northern Ventura County Mountains; Eastern San Gabriel Mountains",
-  "starts": "2027-01-01T00:00:00Z",
+  "starts": "",
   "ends": "2027-01-02T18:00:00Z",
   "as_of": ""
  },
@@ -924,7 +924,7 @@
   "as_of": ""
  },
  {
-  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind. As of 2026-12-31 23:26 UTC.",
+  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind. As of 2027-01-01 00:25 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 36.0719,
   "longitude": -115.1634,
@@ -935,7 +935,7 @@
   "details": "Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T23:26:06Z"
+  "as_of": "2027-01-01T00:25:22Z"
  },
  {
   "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Electronic health records came back across the network on Thursday morning, 11 days after systems were taken offline. Pharmacy, imaging and laboratory systems are being reconnected in phases. As of 2026-12-31.",
@@ -1104,6 +1104,34 @@
   "starts": "2026-12-31T02:59:27Z",
   "ends": "2027-01-01T02:59:27Z",
   "as_of": "2026-12-31T02:59:27Z"
+ },
+ {
+  "description": "Wind Orange Warning, Bosnia and Herzegovina, Federalni hidrometeorološki zavod BiH. Banja Luka; Tuzla; Sarajevo; Livno; Foca; Trebinje. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 13:10 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/ba-fhmzbih-bs/2026/12/31/10/14/48-148b095665bc6a44c901c0c45c442e4b.xml",
+  "latitude": 44.5863,
+  "longitude": 17.4134,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Wind Orange Warning",
+  "place": "Bosnia and Herzegovina, Federalni hidrometeorološki zavod BiH",
+  "details": "Banja Luka; Tuzla; Sarajevo; Livno; Foca; Trebinje. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T22:59:59Z",
+  "as_of": "2026-12-31T13:10:03Z"
+ },
+ {
+  "description": "Rain Orange Warning, Bosnia and Herzegovina, Federalni hidrometeorološki zavod BiH. Livno; Trebinje. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 13:10 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/ba-fhmzbih-bs/2026/12/31/13/10/03-94db607163532947ab8779fe1b0c7c03.xml",
+  "latitude": 43.9869,
+  "longitude": 16.8671,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Rain Orange Warning",
+  "place": "Bosnia and Herzegovina, Federalni hidrometeorološki zavod BiH",
+  "details": "Livno; Trebinje. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T22:59:59Z",
+  "as_of": "2026-12-31T13:10:03Z"
  },
  {
   "description": "Wind, Belarus, State institution 'Republican center for hydrometeorology, control of radioactive contamination and environmental monitoring'. Brest Region; Mogilev Region; Grodno Region. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 18:47 UTC.",
@@ -1456,6 +1484,34 @@
   "as_of": "2026-12-31T15:05:51Z"
  },
  {
+  "description": "Orange rain warning, Croatia, Državni hidrometeorološki zavod (DHMZ). Primorsko-goranska. Severe on the international warning scale. As of 2026-12-31 12:00 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/hr-meteo-hr/2026/12/31/12/00/16-385bb74b0ca413c0211eb687ba7f7e9a.xml",
+  "latitude": 45.3607,
+  "longitude": 14.6916,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Orange rain warning",
+  "place": "Croatia, Državni hidrometeorološki zavod (DHMZ)",
+  "details": "Primorsko-goranska. Severe on the international warning scale.",
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T22:59:59Z",
+  "as_of": "2026-12-31T12:00:16Z"
+ },
+ {
+  "description": "Orange wind warning, Croatia, Državni hidrometeorološki zavod (DHMZ). Ličko-senjska; Karlovačka; Zadarska; Šibensko-kninska; Primorsko-goranska. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 12:36 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/hr-meteo-hr/2026/12/31/12/36/47-c4d47ac1a0da6896dd728ac140c37582.xml",
+  "latitude": 44.6906,
+  "longitude": 15.4194,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Orange wind warning",
+  "place": "Croatia, Državni hidrometeorološki zavod (DHMZ)",
+  "details": "Ličko-senjska; Karlovačka; Zadarska; Šibensko-kninska; Primorsko-goranska. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T22:59:59Z",
+  "as_of": "2026-12-31T12:36:47Z"
+ },
+ {
   "description": "Orange Snow-ice Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Piemonte; Valle d'Aosta. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:59 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2026/12/31/10/59/53-12a82e04a849e8bf9dc12fb92544e32c.xml",
   "latitude": 45.061,
@@ -1470,16 +1526,58 @@
   "as_of": "2026-12-31T10:59:53Z"
  },
  {
-  "description": "Orange Wind Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Toscana; Sardegna; Emilia e Romagna; Liguria. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:59 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2026/12/31/10/59/53-ad1fa5c5f3d4d24d8d67f352938457a0.xml",
+  "description": "Orange Rain Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Toscana; Emilia e Romagna; Campania. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:59 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2026/12/31/10/59/53-1ccab510c89bd29b66d7ab16488df30.xml",
   "latitude": 43.46,
   "longitude": 11.1367,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Orange Rain Warning",
+  "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
+  "details": "Toscana; Emilia e Romagna; Campania. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-02T00:00:00Z",
+  "ends": "2027-01-02T22:59:00Z",
+  "as_of": "2026-12-31T10:59:54Z"
+ },
+ {
+  "description": "Orange Wind Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Piemonte; Toscana; Emilia e Romagna; Marche; Umbria; Liguria. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:59 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2026/12/31/10/59/53-65ec8af63df491217410dbef31ac576f.xml",
+  "latitude": 45.061,
+  "longitude": 7.9268,
   "category": "Wind",
   "priority": "Medium",
   "title": "Orange Wind Warning",
   "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
-  "details": "Toscana; Sardegna; Emilia e Romagna; Liguria. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Piemonte; Toscana; Emilia e Romagna; Marche; Umbria; Liguria. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T15:00:00Z",
+  "ends": "2027-01-02T22:59:00Z",
+  "as_of": "2026-12-31T10:59:53Z"
+ },
+ {
+  "description": "Orange Wind Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Sardegna; Campania; Abruzzo; Molise. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:59 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2026/12/31/10/59/54-82098a8f95bd29d829b9b607649a096.xml",
+  "latitude": 40.0902,
+  "longitude": 9.0362,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Orange Wind Warning",
+  "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
+  "details": "Sardegna; Campania; Abruzzo; Molise. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T23:00:00Z",
+  "ends": "2027-01-02T22:59:00Z",
+  "as_of": "2026-12-31T10:59:54Z"
+ },
+ {
+  "description": "Orange Wind Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Puglia. Severe on the international warning scale. As of 2026-12-31 10:59 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2026/12/31/10/59/54-35c4b3df63d3204e5a165f4e88521aa1.xml",
+  "latitude": 40.9846,
+  "longitude": 16.6205,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Orange Wind Warning",
+  "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
+  "details": "Puglia. Severe on the international warning scale.",
+  "starts": "2027-01-02T00:00:00Z",
   "ends": "2027-01-02T22:59:00Z",
   "as_of": "2026-12-31T10:59:54Z"
  },
@@ -1708,74 +1806,74 @@
   "as_of": "2026-12-31T22:39:21Z"
  },
  {
-  "description": "Orange wind warning, Bosnia and Herzegovina. Banja Luka; Trebinje; Foca; Mostar; Sarajevo; Livno; Bihac; Tuzla. The source gives area names without coordinates, so the marker sits on the capital, Sarajevo, not on the warned area. As of 2026-12-31 13:10 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/BA",
-  "latitude": 43.8486,
-  "longitude": 18.3564,
-  "category": "Wind",
+  "description": "Wildfire, Red hill Buckland, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 12:57:04 UTC through January 02, 2027 00:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 00:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=4cb1041e-b9b0-4ee5-90fa-12d8736adcb3",
+  "latitude": -42.4695,
+  "longitude": 147.8449,
+  "category": "Wildfire",
   "priority": "Medium",
-  "title": "Orange wind warning",
-  "place": "Bosnia and Herzegovina",
-  "details": "Banja Luka; Trebinje; Foca; Mostar; Sarajevo; Livno; Bihac; Tuzla. The source gives area names without coordinates, so the marker sits on the capital, Sarajevo, not on the warned area.",
-  "starts": "2027-01-01T23:00:00Z",
-  "ends": "2027-01-02T22:59:59Z",
-  "as_of": "2026-12-31T13:10:03Z"
+  "title": "Wildfire",
+  "place": "Red hill Buckland, Tasmania, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 12:57:04 UTC through January 02, 2027 00:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-07T04:57:02Z",
+  "ends": "2027-01-02T00:00:15Z",
+  "as_of": "2027-01-01T00:01:51Z"
  },
  {
-  "description": "Orange rain warning, Bosnia and Herzegovina. Trebinje; Livno; Mostar. The source gives area names without coordinates, so the marker sits on the capital, Sarajevo, not on the warned area. As of 2026-12-31 13:10 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/BA",
-  "latitude": 43.8486,
-  "longitude": 18.3564,
-  "category": "Storm",
+  "description": "Wildfire, F2612290118 Swan Reach, South Australia, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 02, 2027 00:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 00:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=b7cc2344-6e00-48dc-a46c-8a07d9a5540b",
+  "latitude": -34.5542,
+  "longitude": 139.6703,
+  "category": "Wildfire",
   "priority": "Medium",
-  "title": "Orange rain warning",
-  "place": "Bosnia and Herzegovina",
-  "details": "Trebinje; Livno; Mostar. The source gives area names without coordinates, so the marker sits on the capital, Sarajevo, not on the warned area.",
-  "starts": "2027-01-01T23:00:00Z",
-  "ends": "2027-01-02T22:59:59Z",
-  "as_of": "2026-12-31T13:10:03Z"
+  "title": "Wildfire",
+  "place": "F2612290118 Swan Reach, South Australia, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 02, 2027 00:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-29T08:29:59Z",
+  "ends": "2027-01-02T00:00:15Z",
+  "as_of": "2027-01-01T00:01:26Z"
  },
  {
-  "description": "Orange rain warning, Croatia. Primorsko-goranska. The source gives area names without coordinates, so the marker sits on the capital, Zagreb, not on the warned area. As of 2026-12-31 12:00 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/HR",
-  "latitude": 45.8144,
-  "longitude": 15.978,
-  "category": "Storm",
+  "description": "Wildfire, Prossers road Underwood, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 12:57:00 UTC through January 02, 2027 00:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 00:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a66ec91a-7c54-49d8-8666-05eab2c53686",
+  "latitude": -41.3701,
+  "longitude": 147.1935,
+  "category": "Wildfire",
   "priority": "Medium",
-  "title": "Orange rain warning",
-  "place": "Croatia",
-  "details": "Primorsko-goranska. The source gives area names without coordinates, so the marker sits on the capital, Zagreb, not on the warned area.",
-  "starts": "2027-01-01T23:00:00Z",
-  "ends": "2027-01-02T22:59:59Z",
-  "as_of": "2026-12-31T12:00:16Z"
+  "title": "Wildfire",
+  "place": "Prossers road Underwood, Tasmania, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 12:57:00 UTC through January 02, 2027 00:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-22T12:56:59Z",
+  "ends": "2027-01-02T00:00:15Z",
+  "as_of": "2027-01-01T00:01:10Z"
  },
  {
-  "description": "Orange snow-ice warning, Croatia. Primorsko-goranska. The source gives area names without coordinates, so the marker sits on the capital, Zagreb, not on the warned area. As of 2026-12-31 12:00 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/HR",
-  "latitude": 45.8144,
-  "longitude": 15.978,
-  "category": "Winter",
+  "description": "Wildfire, Palana road Emita, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 12:57:00 UTC through January 02, 2027 00:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 00:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0a19fa1d-1374-4245-9be1-8ebf0b60d6dc",
+  "latitude": -39.8559,
+  "longitude": 147.9455,
+  "category": "Wildfire",
   "priority": "Medium",
-  "title": "Orange snow-ice warning",
-  "place": "Croatia",
-  "details": "Primorsko-goranska. The source gives area names without coordinates, so the marker sits on the capital, Zagreb, not on the warned area.",
-  "starts": "2027-01-02T23:00:00Z",
-  "ends": "2027-01-03T10:59:59Z",
-  "as_of": "2026-12-31T12:00:16Z"
+  "title": "Wildfire",
+  "place": "Palana road Emita, Tasmania, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 12:57:00 UTC through January 02, 2027 00:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-11-23T12:56:59Z",
+  "ends": "2027-01-02T00:00:15Z",
+  "as_of": "2027-01-01T00:01:09Z"
  },
  {
-  "description": "Orange wind warning, Croatia. Karlovačka; Primorsko-goranska; Ličko-senjska; Zadarska; Šibensko-kninska; Kvarner i Kvarneric region; Velebit channel region. The source gives area names without coordinates, so the marker sits on the capital, Zagreb, not on the warned area. As of 2026-12-31 16:39 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/HR",
-  "latitude": 45.8144,
-  "longitude": 15.978,
-  "category": "Wind",
+  "description": "Volcanic activity, Fuego, Guatemala. Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 23:39:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 23:46 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=d47c3a21-14a7-47aa-aea7-02c62ca2f758",
+  "latitude": 14.473,
+  "longitude": -90.88,
+  "category": "Volcano",
   "priority": "Medium",
-  "title": "Orange wind warning",
-  "place": "Croatia",
-  "details": "Karlovačka; Primorsko-goranska; Ličko-senjska; Zadarska; Šibensko-kninska; Kvarner i Kvarneric region; Velebit channel region. The source gives area names without coordinates, so the marker sits on the capital, Zagreb, not on the warned area.",
-  "starts": "2027-01-01T23:00:00Z",
-  "ends": "2027-01-03T22:59:59Z",
-  "as_of": "2026-12-31T16:39:30Z"
+  "title": "Volcanic activity",
+  "place": "Fuego, Guatemala",
+  "details": "Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 23:39:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2025-12-17T01:59:59Z",
+  "ends": "2027-01-05T23:45:34Z",
+  "as_of": "2026-12-31T23:46:06Z"
  },
  {
   "description": "Volcanic activity, Semeru, Indonesia. Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 22:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 22:42 UTC.",
@@ -1862,62 +1960,6 @@
   "as_of": "2026-12-31T20:47:22Z"
  },
  {
-  "description": "Wildfire, Red hill Buckland, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 08:57:03 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 20:01 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=4cb1041e-b9b0-4ee5-90fa-12d8736adcb3",
-  "latitude": -42.4695,
-  "longitude": 147.8449,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "Red hill Buckland, Tasmania, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 08:57:03 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-07T04:57:02Z",
-  "ends": "2027-01-01T20:00:15Z",
-  "as_of": "2026-12-31T20:01:20Z"
- },
- {
-  "description": "Wildfire, Palana road Emita, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 08:57:00 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 20:01 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0a19fa1d-1374-4245-9be1-8ebf0b60d6dc",
-  "latitude": -39.8559,
-  "longitude": 147.9455,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "Palana road Emita, Tasmania, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 08:57:00 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-11-23T12:56:59Z",
-  "ends": "2027-01-01T20:00:15Z",
-  "as_of": "2026-12-31T20:01:20Z"
- },
- {
-  "description": "Wildfire, F2612290118 Swan Reach, South Australia, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 20:01 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=33e9ea3d-31ab-4a51-8307-e731aa33af6c",
-  "latitude": -34.5542,
-  "longitude": 139.6703,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "F2612290118 Swan Reach, South Australia, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-29T08:29:59Z",
-  "ends": "2027-01-01T20:00:15Z",
-  "as_of": "2026-12-31T20:01:05Z"
- },
- {
-  "description": "Wildfire, Prossers road Underwood, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 08:57:00 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 20:00 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a66ec91a-7c54-49d8-8666-05eab2c53686",
-  "latitude": -41.3701,
-  "longitude": 147.1935,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "Prossers road Underwood, Tasmania, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 08:57:00 UTC through January 01, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-22T12:56:59Z",
-  "ends": "2027-01-01T20:00:15Z",
-  "as_of": "2026-12-31T20:00:56Z"
- },
- {
   "description": "Volcanic activity, Reventador, Ecuador. Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 19:43:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 19:51 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=957ad764-796d-4a28-8b77-caeb5a20a81f",
   "latitude": -0.077,
@@ -1944,20 +1986,6 @@
   "starts": "2026-01-07T23:39:59Z",
   "ends": "2027-01-05T18:41:58Z",
   "as_of": "2026-12-31T18:42:19Z"
- },
- {
-  "description": "Volcanic activity, Fuego, Guatemala. Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 17:48:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 17:59 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=d47c3a21-14a7-47aa-aea7-02c62ca2f758",
-  "latitude": 14.473,
-  "longitude": -90.88,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Fuego, Guatemala",
-  "details": "Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 17:48:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2025-12-17T01:59:59Z",
-  "ends": "2027-01-05T17:59:00Z",
-  "as_of": "2026-12-31T17:59:21Z"
  },
  {
   "description": "Landslide risk (computer model), Cordillera Oriental, E of Camargo, Chuquisaca, Bolivia. The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 02:53:03 UTC for Cordillera Oriental, E of Camargo, Chuquisaca, Bolivia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 14:23 UTC.",
