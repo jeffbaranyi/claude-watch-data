@@ -70,20 +70,6 @@
   "as_of": ""
  },
  {
-  "description": "Magnitude 6.0 earthquake, 144 km S of Boyolangu, Indonesia. Reported by the US Geological Survey. As of 2026-12-31 02:17 UTC.",
-  "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
-  "latitude": -9.4194,
-  "longitude": 111.8264,
-  "category": "Earthquake",
-  "priority": "High",
-  "title": "Magnitude 6.0 earthquake",
-  "place": "144 km S of Boyolangu, Indonesia",
-  "details": "Reported by the US Geological Survey.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-31T02:17:00Z"
- },
- {
   "description": "Demonstrations and street closures near the Capitol, Washington, DC. Police plan to close Pennsylvania Avenue NW from 3rd Street to Constitution Avenue and ban parking nearby from 6 a.m. to 8 p.m. Constitution Avenue and 3rd Street may also close from 10 a.m. to 5 p.m. Times can change. As of 2026-12-29.",
   "url": "https://gsmglobalnews.com/article/d20261229-mail-dcdemo1.html",
   "latitude": 38.8951,
@@ -280,7 +266,7 @@
   "as_of": "2027-01-01T01:11:00Z"
  },
  {
-  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2027-01-01 00:05 UTC.",
+  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2027-01-01 02:17 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 37.1305,
   "longitude": -121.6544,
@@ -291,35 +277,21 @@
   "details": "Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T00:05:00Z"
+  "as_of": "2027-01-01T02:17:00Z"
  },
  {
-  "description": "Nor’easter power outages, Virginia (shown at Richmond). Appalachian Power had 14,954 Virginia customers out at 10 a.m. Thursday. It aims to restore 90% of those affected by the storm by 6 p.m. This is one utility, not a statewide total. As of 2026-12-31 15:00 UTC.",
-  "url": "https://www.wdbj7.com/2026/12/31/crews-continue-into-new-years-eve-restoring-power-customers-affected-by-sunday-storm/",
-  "latitude": 37.5538,
-  "longitude": -77.4603,
-  "category": "Power",
-  "priority": "High",
-  "title": "Nor’easter power outages",
-  "place": "Virginia (shown at Richmond)",
-  "details": "Appalachian Power had 14,954 Virginia customers out at 10 a.m. Thursday. It aims to restore 90% of those affected by the storm by 6 p.m. This is one utility, not a statewide total.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-31T15:00:00Z"
- },
- {
-  "description": "Nor’easter power outages, West Virginia (shown at Charleston). Mon Power had about 20,000 customers without power at noon Thursday. It hopes to have most of them back by midnight Saturday. This is one utility, not a statewide total. As of 2026-12-31 18:40 UTC.",
-  "url": "https://wvmetronews.com/2026/12/31/mon-power-adds-1000-workers-to-power-restoration-efforts-helicopters-in-use/",
+  "description": "Nor’easter power outages, West Virginia (shown at Charleston). FirstEnergy, which owns Mon Power, had 21,000 West Virginia customers without power on Thursday, and Appalachian Power had about 2,600. Mon Power hopes to have most of its customers back by midnight Saturday. As of 2026-12-31 22:40 UTC.",
+  "url": "https://woay.com/outage-update-thousands-still-in-the-dark-on-new-years-eve",
   "latitude": 38.3498,
   "longitude": -81.6326,
   "category": "Power",
   "priority": "High",
   "title": "Nor’easter power outages",
   "place": "West Virginia (shown at Charleston)",
-  "details": "Mon Power had about 20,000 customers without power at noon Thursday. It hopes to have most of them back by midnight Saturday. This is one utility, not a statewide total.",
+  "details": "FirstEnergy, which owns Mon Power, had 21,000 West Virginia customers without power on Thursday, and Appalachian Power had about 2,600. Mon Power hopes to have most of its customers back by midnight Saturday.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T18:40:00Z"
+  "as_of": "2026-12-31T22:40:00Z"
  },
  {
   "description": "Ships on fire, reported by Iran, Strait of Hormuz (shown at Khasab, Oman). Iran’s army said 13 ships hit naval mines east of the strait over two nights, and seven of them caught fire late Wednesday into Thursday. The report has not been independently verified. Experts cited in it believe Iran is attacking ships with drones and missiles. As of 2026-12-31 08:12 UTC.",
@@ -336,7 +308,7 @@
   "as_of": "2026-12-31T08:12:00Z"
  },
  {
-  "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2027-01-01 00:05 UTC.",
+  "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2027-01-01 02:17 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 35.18,
   "longitude": -120.7318,
@@ -347,21 +319,21 @@
   "details": "San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T00:05:00Z"
+  "as_of": "2027-01-01T02:17:00Z"
  },
  {
-  "description": "Avalanche buried a village, Gurez valley, Bandipora district, Indian-administered Kashmir. An avalanche buried a village. India’s earth sciences minister, Jitendra Singh, said on Thursday that at least 65 people were killed. Bad weather is slowing the recovery of bodies. The marker is the district’s main town, not the village. As of 2026-12-31 11:30 UTC.",
-  "url": "https://kstp.com/ap-top-news/ap-top-news-international/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/",
+  "description": "Avalanche buried a village, Gurez valley, Bandipora district, Indian-administered Kashmir. An avalanche buried a village in the Gurez valley. Federal minister Jitendra Singh put the death toll at 65, and other reports say at least 60. Bad weather is slowing the recovery of bodies. The marker is the district’s main town, not the village. As of 2027-01-01 01:43 UTC.",
+  "url": "https://www.yahoo.com/news/world/articles/least-60-dead-avalanche-buries-014324553.html",
   "latitude": 34.4173,
   "longitude": 74.6431,
   "category": "Landslide",
   "priority": "High",
   "title": "Avalanche buried a village",
   "place": "Gurez valley, Bandipora district, Indian-administered Kashmir",
-  "details": "An avalanche buried a village. India’s earth sciences minister, Jitendra Singh, said on Thursday that at least 65 people were killed. Bad weather is slowing the recovery of bodies. The marker is the district’s main town, not the village.",
+  "details": "An avalanche buried a village in the Gurez valley. Federal minister Jitendra Singh put the death toll at 65, and other reports say at least 60. Bad weather is slowing the recovery of bodies. The marker is the district’s main town, not the village.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T11:30:00Z"
+  "as_of": "2027-01-01T01:43:00Z"
  },
  {
   "description": "Drone strike during ceasefire, Kharkiv, Ukraine. The mayor said a Russian drone hit a car on Thursday, killing a child and injuring the child’s father and a sibling. The strike came during the 48-hour New Year ceasefire. As of 2026-12-31 13:40 UTC.",
@@ -504,20 +476,6 @@
   "as_of": "2026-12-31T20:30:02Z"
  },
  {
-  "description": "Flash flood probability watch, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Naya - Yurumanguí, Río Patía Medio, Río San Juan del Micay, Río Telembí. Extreme on the international warning scale. As of 2026-12-31 20:10 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/20/10/02-171041b14ab7716415328aca3fb41f9b.xml",
-  "latitude": 8.742,
-  "longitude": -75.0769,
-  "category": "Flood",
-  "priority": "High",
-  "title": "Flash flood probability watch",
-  "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Bajo San Jorge - La Mojana, Río Iscuandé, Río Mira, Río Naya - Yurumanguí, Río Patía Medio, Río San Juan del Micay, Río Telembí. Extreme on the international warning scale.",
-  "starts": "2026-12-31T20:07:28Z",
-  "ends": "2027-01-01T02:07:28Z",
-  "as_of": "2026-12-31T20:10:02Z"
- },
- {
   "description": "Rain and thunderstorms, Ecuador, Instituto Nacional de Meteorología e Hidrología (INAMHI). Litoral y Sierra; Esmeraldas; Napo; Zamora Chinchipe. Issued as “lluvia tormenta eléctrica”. Extreme on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-27 22:43 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/ec-inamhi-es/2026/12/27/22/43/40-c90c68c8a7df9fb0515215339a245570.xml",
   "latitude": -1.913,
@@ -602,7 +560,7 @@
   "as_of": "2026-12-18T19:31:57Z"
  },
  {
-  "description": "Flood Warning from NWS Tallahassee FL: Calhoun, FL; Walton, FL; Washington, FL; Hamilton, FL; and 10 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Tallahassee FL: Hamilton, FL; Madison, FL; Suwannee, FL; Dixie, FL; and 10 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-83.8589",
   "latitude": 30.2835,
   "longitude": -83.8589,
@@ -610,7 +568,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Tallahassee FL",
-  "details": "Calhoun, FL; Walton, FL; Washington, FL; Hamilton, FL; and 10 more areas",
+  "details": "Hamilton, FL; Madison, FL; Suwannee, FL; Dixie, FL; and 10 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -630,6 +588,20 @@
   "as_of": ""
  },
  {
+  "description": "Flood Warning from NWS Jacksonville FL: Gilchrist, FL; Suwannee, FL; Columbia, FL; Alachua, FL; and 8 more areas. In effect now in some areas, later in others, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=30.4163&lon=-83.0111",
+  "latitude": 30.4163,
+  "longitude": -83.0111,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood Warning",
+  "place": "NWS Jacksonville FL",
+  "details": "Gilchrist, FL; Suwannee, FL; Columbia, FL; Alachua, FL; and 8 more areas",
+  "starts": "",
+  "ends": "",
+  "as_of": ""
+ },
+ {
   "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; and 8 more areas. In effect now in some areas, later in others, until 2027-01-02 09:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.5430&lon=-119.0936",
   "latitude": 34.543,
@@ -644,29 +616,15 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Jacksonville FL: Pierce, GA; Ware, GA; Brantley, GA; Columbia, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=30.4521&lon=-82.0355",
-  "latitude": 30.4521,
-  "longitude": -82.0355,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Jacksonville FL",
-  "details": "Pierce, GA; Ware, GA; Brantley, GA; Columbia, FL; and 7 more areas",
-  "starts": "",
-  "ends": "",
-  "as_of": ""
- },
- {
-  "description": "Flood Warning from NWS Wakefield VA: Greensville, VA; Sussex, VA; Southampton, VA; Amelia, VA; and 6 more areas. In effect now, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=37.2483&lon=-77.3838",
-  "latitude": 37.2483,
-  "longitude": -77.3838,
+  "description": "Flood Warning from NWS Wakefield VA: Amelia, VA; Chesterfield, VA; Powhatan, VA; Southampton, VA; and 4 more areas. In effect now, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=36.9322&lon=-77.3475",
+  "latitude": 36.9322,
+  "longitude": -77.3475,
   "category": "Flood",
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Wakefield VA",
-  "details": "Greensville, VA; Sussex, VA; Southampton, VA; Amelia, VA; and 6 more areas",
+  "details": "Amelia, VA; Chesterfield, VA; Powhatan, VA; Southampton, VA; and 4 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -714,7 +672,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Yellowstone National Park; Jackson Hole; Wind River Mountains West; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055,
@@ -722,7 +680,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Riverton WY",
-  "details": "Wind River Mountains East; Yellowstone National Park; Jackson Hole; Wind River Mountains West; and 2 more areas",
+  "details": "Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas",
   "starts": "",
   "ends": "2027-01-01T18:00:00Z",
   "as_of": ""
@@ -739,20 +697,6 @@
   "details": "Craven, NC; Lenoir, NC; Pitt, NC; Jones, NC; and 1 more area",
   "starts": "",
   "ends": "",
-  "as_of": ""
- },
- {
-  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ; Cumberland, NJ; and 1 more area. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.8478&lon=-74.3259",
-  "latitude": 40.8478,
-  "longitude": -74.3259,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Mount Holly NJ",
-  "details": "Essex, NJ; Morris, NJ; Passaic, NJ; Cumberland, NJ; and 1 more area",
-  "starts": "",
-  "ends": "2027-01-03T15:00:00Z",
   "as_of": ""
  },
  {
@@ -823,6 +767,20 @@
   "details": "Lake, FL; Volusia, FL; Seminole, FL; Brevard, FL",
   "starts": "",
   "ends": "",
+  "as_of": ""
+ },
+ {
+  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.9031&lon=-74.2866",
+  "latitude": 40.9031,
+  "longitude": -74.2866,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood Warning",
+  "place": "NWS Mount Holly NJ",
+  "details": "Essex, NJ; Morris, NJ; Passaic, NJ",
+  "starts": "",
+  "ends": "2027-01-03T15:00:00Z",
   "as_of": ""
  },
  {
@@ -924,21 +882,7 @@
   "as_of": ""
  },
  {
-  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind. As of 2027-01-01 01:25 UTC.",
-  "url": "https://nasstatus.faa.gov/",
-  "latitude": 36.0719,
-  "longitude": -115.1634,
-  "category": "Air travel",
-  "priority": "Medium",
-  "title": "Ground delay program",
-  "place": "Harry Reid International Airport (LAS)",
-  "details": "Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2027-01-01T01:25:19Z"
- },
- {
-  "description": "Ground delay program, San Francisco, San Francisco International Airport (SFO). Arriving flights delayed 48 minutes on average, up to 1 hour and 59 minutes. Reason: low ceilings. As of 2027-01-01 01:25 UTC.",
+  "description": "Ground delay program, San Francisco, San Francisco International Airport (SFO). Arriving flights delayed 48 minutes on average, up to 1 hour and 59 minutes. Reason: low ceilings. As of 2027-01-01 02:25 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 37.6196,
   "longitude": -122.3656,
@@ -949,7 +893,7 @@
   "details": "Arriving flights delayed 48 minutes on average, up to 1 hour and 59 minutes. Reason: low ceilings.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T01:25:19Z"
+  "as_of": "2027-01-01T02:25:12Z"
  },
  {
   "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Electronic health records came back across the network on Thursday morning, 11 days after systems were taken offline. Pharmacy, imaging and laboratory systems are being reconnected in phases. As of 2026-12-31.",
@@ -1218,7 +1162,7 @@
   "as_of": "2026-12-31T10:06:06Z"
  },
  {
-  "description": "Low temperature, China, China Meteorological Administration. Xintai city; laiwu district; Yiyuan County; Shanghe County; Boshan District; Taishan District; Feicheng City. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 08:34 UTC.",
+  "description": "Low temperature, China, China Meteorological Administration. Xintai city; Yiyuan County; Shanghe County; Boshan District; Taishan District; Feicheng City. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 08:34 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/31/04/00/00-65414e4c150739f62a5918303808b980.xml",
   "latitude": 35.8892,
   "longitude": 117.6011,
@@ -1226,8 +1170,8 @@
   "priority": "Medium",
   "title": "Low temperature",
   "place": "China, China Meteorological Administration",
-  "details": "Xintai city; laiwu district; Yiyuan County; Shanghe County; Boshan District; Taishan District; Feicheng City. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-31T01:50:00Z",
+  "details": "Xintai city; Yiyuan County; Shanghe County; Boshan District; Taishan District; Feicheng City. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2026-12-31T03:10:08Z",
   "ends": "2027-01-02T03:34:38Z",
   "as_of": "2026-12-31T08:34:35Z"
  },
@@ -1314,20 +1258,6 @@
   "starts": "2026-12-31T16:00:00Z",
   "ends": "2027-01-01T16:00:00Z",
   "as_of": "2026-12-31T17:35:02Z"
- },
- {
-  "description": "Flash flood probability watch, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Dagua - Buenaventura - Bahía Málaga, Río Anchicayá, Río Chagüi, Río Guapi, Río Ovejas, Río Palacé, Río Patia Alto, Río Patía Bajo, Río Piendamo, Río Rosario, Río Saija, Río San Jorge, Río Tapaje, Río Timbiquí, Ríos Cajambre - Mayorquín - …. Severe on the international warning scale. As of 2026-12-31 20:10 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2026/12/31/20/10/02-99195d7a6564c3228ef00022f96a3f68.xml",
-  "latitude": 2.2088,
-  "longitude": -78.3815,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flash flood probability watch",
-  "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Dagua - Buenaventura - Bahía Málaga, Río Anchicayá, Río Chagüi, Río Guapi, Río Ovejas, Río Palacé, Río Patia Alto, Río Patía Bajo, Río Piendamo, Río Rosario, Río Saija, Río San Jorge, Río Tapaje, Río Timbiquí, Ríos Cajambre - Mayorquín - …. Severe on the international warning scale.",
-  "starts": "2026-12-31T20:07:28Z",
-  "ends": "2027-01-01T02:07:28Z",
-  "as_of": "2026-12-31T20:10:02Z"
  },
  {
   "description": "Major Wind Related Impact, Czechia, Český hydrometeorologický ústav. Jihočeský kraj (Blatná, Český Krumlov, Kaplice, Prachatice, Strakonice, Vimperk); Plzeňský kraj (Blovice, Domažlice, Horažďovice, Horšovský Týn, Klatovy, Nepomuk, Plzeň, Přeštice, Rokycany, Stod, Sušice); Středočeský kraj (Hořovice …. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:19 UTC.",
@@ -1694,6 +1624,20 @@
   "as_of": "2026-12-31T08:55:42Z"
  },
  {
+  "description": "Wind, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. South of Kamchatka Krai. Severe on the international warning scale. As of 2027-01-01 01:26 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/ru-roshydromet-en/2027/01/01/01/26/20-cda6690e9b5b396b6f827aa553ca3e79.xml",
+  "latitude": 55.0253,
+  "longitude": 158.6755,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Wind",
+  "place": "Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring",
+  "details": "South of Kamchatka Krai. Severe on the international warning scale.",
+  "starts": "2027-01-01T21:00:00Z",
+  "ends": "2027-01-02T09:00:00Z",
+  "as_of": "2027-01-01T01:26:20Z"
+ },
+ {
   "description": "Wind, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. South of Kuril islands. Severe on the international warning scale. As of 2026-12-31 03:17 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/ru-roshydromet-en/2026/12/31/03/17/21-918f6e9cbb87d71827e82e3fbf159c40.xml",
   "latitude": 45.0425,
@@ -1720,6 +1664,20 @@
   "starts": "2026-12-31T07:00:00Z",
   "ends": "2027-01-04T15:00:00Z",
   "as_of": "2026-12-31T07:30:23Z"
+ },
+ {
+  "description": "Other dangers, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. South of Kamchatka Krai. Severe on the international warning scale. As of 2027-01-01 01:26 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/ru-roshydromet-en/2027/01/01/01/26/20-94b7ff130de125248217cb953666c4ae.xml",
+  "latitude": 55.0253,
+  "longitude": 158.6755,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Other dangers",
+  "place": "Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring",
+  "details": "South of Kamchatka Krai. Severe on the international warning scale.",
+  "starts": "2027-01-01T21:00:00Z",
+  "ends": "2027-01-02T09:00:00Z",
+  "as_of": "2027-01-01T01:26:20Z"
  },
  {
   "description": "Fog, Saudi Arabia, National Center for Meteorology. Jowf region - Al Qurayyat : The entire governorate; Jowf region - Dawamat Al Jandal : The entire; Jowf region - Tubarjal : The entire governorate. Severe on the international warning scale. As of 2026-12-31 13:39 UTC.",
@@ -1832,6 +1790,76 @@
   "starts": "2027-01-01T17:00:00Z",
   "ends": "2027-01-02T11:00:00Z",
   "as_of": "2026-12-31T22:39:21Z"
+ },
+ {
+  "description": "Landslide risk (computer model), Cordillera Occidental, Gran Chimú, La Libertad, Peru. The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 14:53:50 UTC for Cordillera Occidental, Gran Chimú, La Libertad, Peru. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 02:23 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=280d34a3-98c9-4104-80f0-d24d7a473c92",
+  "latitude": -7.6331,
+  "longitude": -78.7535,
+  "category": "Landslide",
+  "priority": "Medium",
+  "title": "Landslide risk (computer model)",
+  "place": "Cordillera Occidental, Gran Chimú, La Libertad, Peru",
+  "details": "The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 14:53:50 UTC for Cordillera Occidental, Gran Chimú, La Libertad, Peru. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-31T14:15:29Z",
+  "ends": "2027-01-01T14:53:49Z",
+  "as_of": "2027-01-01T02:23:51Z"
+ },
+ {
+  "description": "Landslide risk (computer model), Piura, Peru. The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 14:53:40 UTC for Piura, Peru. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 02:23 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=c6fb2388-cf48-4731-b7e0-90150b27313b",
+  "latitude": -4.904,
+  "longitude": -80.4054,
+  "category": "Landslide",
+  "priority": "Medium",
+  "title": "Landslide risk (computer model)",
+  "place": "Piura, Peru",
+  "details": "The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 14:53:40 UTC for Piura, Peru. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-31T14:15:29Z",
+  "ends": "2027-01-01T14:53:39Z",
+  "as_of": "2027-01-01T02:23:40Z"
+ },
+ {
+  "description": "Landslide risk (computer model), Andes, Sullana, Piura, Peru. The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 02:15:31 UTC through January 01, 2027 14:53:28 UTC for Andes, Sullana, Piura, Peru. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 02:23 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=1ae06159-d8f1-4dea-bbd7-b1027a0b572b",
+  "latitude": -4.904,
+  "longitude": -80.4054,
+  "category": "Landslide",
+  "priority": "Medium",
+  "title": "Landslide risk (computer model)",
+  "place": "Andes, Sullana, Piura, Peru",
+  "details": "The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 02:15:31 UTC through January 01, 2027 14:53:28 UTC for Andes, Sullana, Piura, Peru. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-31T02:15:30Z",
+  "ends": "2027-01-01T14:53:27Z",
+  "as_of": "2027-01-01T02:23:29Z"
+ },
+ {
+  "description": "Landslide risk (computer model), S of Sechura, Piura, Peru. The NASA Global Model of Models LHASA has issued a Landslide warning for January 01, 2027 02:15:30 UTC through January 01, 2027 14:53:05 UTC for S of Sechura, Piura, Peru. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 02:23 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=384c64a2-0457-4fa5-bea4-b329efa0280d",
+  "latitude": -5.9412,
+  "longitude": -80.9503,
+  "category": "Landslide",
+  "priority": "Medium",
+  "title": "Landslide risk (computer model)",
+  "place": "S of Sechura, Piura, Peru",
+  "details": "The NASA Global Model of Models LHASA has issued a Landslide warning for January 01, 2027 02:15:30 UTC through January 01, 2027 14:53:05 UTC for S of Sechura, Piura, Peru. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2027-01-01T02:15:29Z",
+  "ends": "2027-01-01T14:53:04Z",
+  "as_of": "2027-01-01T02:23:05Z"
+ },
+ {
+  "description": "Volcanic activity, Reventador, Ecuador. Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 01:35:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 01:43 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=957ad764-796d-4a28-8b77-caeb5a20a81f",
+  "latitude": -0.077,
+  "longitude": -77.656,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Reventador, Ecuador",
+  "details": "Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 01:35:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-29T10:09:59Z",
+  "ends": "2027-01-06T01:43:08Z",
+  "as_of": "2027-01-01T01:43:39Z"
  },
  {
   "description": "Volcanic activity, Ibu, Indonesia. Volcanic activity has been reported for Ibu in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 00:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 00:46 UTC.",
@@ -2002,76 +2030,6 @@
   "as_of": "2026-12-31T20:47:22Z"
  },
  {
-  "description": "Volcanic activity, Reventador, Ecuador. Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 19:43:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 19:51 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=957ad764-796d-4a28-8b77-caeb5a20a81f",
-  "latitude": -0.077,
-  "longitude": -77.656,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Reventador, Ecuador",
-  "details": "Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 19:43:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-29T10:09:59Z",
-  "ends": "2027-01-05T19:51:30Z",
-  "as_of": "2026-12-31T19:51:52Z"
- },
- {
-  "description": "Landslide risk (computer model), Cordillera Oriental, E of Camargo, Chuquisaca, Bolivia. The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 02:53:03 UTC for Cordillera Oriental, E of Camargo, Chuquisaca, Bolivia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 14:23 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=95ef27b0-2adb-417f-82cf-42e2fdc64710",
-  "latitude": -20.7946,
-  "longitude": -64.6884,
-  "category": "Landslide",
-  "priority": "Medium",
-  "title": "Landslide risk (computer model)",
-  "place": "Cordillera Oriental, E of Camargo, Chuquisaca, Bolivia",
-  "details": "The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 02:53:03 UTC for Cordillera Oriental, E of Camargo, Chuquisaca, Bolivia. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-31T14:15:29Z",
-  "ends": "2027-01-01T02:53:02Z",
-  "as_of": "2026-12-31T14:23:32Z"
- },
- {
-  "description": "Landslide risk (computer model), NE of Chone, Manabi, Ecuador. The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 02:53:02 UTC for NE of Chone, Manabi, Ecuador. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 14:23 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=c6fb2388-cf48-4731-b7e0-90150b27313b",
-  "latitude": -0.4831,
-  "longitude": -79.826,
-  "category": "Landslide",
-  "priority": "Medium",
-  "title": "Landslide risk (computer model)",
-  "place": "NE of Chone, Manabi, Ecuador",
-  "details": "The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 02:53:02 UTC for NE of Chone, Manabi, Ecuador. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-31T14:15:29Z",
-  "ends": "2027-01-01T02:53:01Z",
-  "as_of": "2026-12-31T14:23:31Z"
- },
- {
-  "description": "Landslide risk (computer model), Andes, Piura, Peru. The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 02:15:31 UTC through January 01, 2027 02:52:49 UTC for Andes, Piura, Peru. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 14:23 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=1ae06159-d8f1-4dea-bbd7-b1027a0b572b",
-  "latitude": -4.9257,
-  "longitude": -80.308,
-  "category": "Landslide",
-  "priority": "Medium",
-  "title": "Landslide risk (computer model)",
-  "place": "Andes, Piura, Peru",
-  "details": "The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 02:15:31 UTC through January 01, 2027 02:52:49 UTC for Andes, Piura, Peru. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-31T02:15:30Z",
-  "ends": "2027-01-01T02:52:48Z",
-  "as_of": "2026-12-31T14:23:19Z"
- },
- {
-  "description": "Landslide risk (computer model), Cordillera Central, N of Ayaviri, Puno, Peru. The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 02:52:48 UTC for Cordillera Central, N of Ayaviri, Puno, Peru. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 14:23 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=503a8b3a-f5c1-495e-9c2e-1ac4e2b7c51b",
-  "latitude": -14.4664,
-  "longitude": -70.3468,
-  "category": "Landslide",
-  "priority": "Medium",
-  "title": "Landslide risk (computer model)",
-  "place": "Cordillera Central, N of Ayaviri, Puno, Peru",
-  "details": "The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 02:52:48 UTC for Cordillera Central, N of Ayaviri, Puno, Peru. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-31T14:15:29Z",
-  "ends": "2027-01-01T02:52:47Z",
-  "as_of": "2026-12-31T14:23:18Z"
- },
- {
   "description": "Landslide risk (computer model), Central Range, Jimi, Jiwaka, Papua New Guinea. The NASA Global Model of Models LHASA has issued a Landslide warning for December 30, 2026 14:15:30 UTC through January 01, 2027 02:52:49 UTC for Central Range, Jimi, Jiwaka, Papua New Guinea. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 14:23 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=ace9ce9e-2d1b-44a3-a23c-2cfd88061123",
   "latitude": -5.7719,
@@ -2140,20 +2098,6 @@
   "starts": "2026-12-31T02:30:55Z",
   "ends": "2027-01-01T02:31:13Z",
   "as_of": "2026-12-31T02:31:24Z"
- },
- {
-  "description": "Flood, NE of Singkawang, Kalimantan Barat, Indonesia. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 02:15:58 UTC through January 01, 2027, 02:16:12 UTC for NE of Singkawang, Kalimantan Barat, Indonesia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 02:16 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=6c4935ee-299f-409b-b3d4-da80df597c76",
-  "latitude": 1.4293,
-  "longitude": 109.3461,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood",
-  "place": "NE of Singkawang, Kalimantan Barat, Indonesia",
-  "details": "The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for December 31, 2026, 02:15:58 UTC through January 01, 2027, 02:16:12 UTC for NE of Singkawang, Kalimantan Barat, Indonesia. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-31T02:15:57Z",
-  "ends": "2027-01-01T02:16:11Z",
-  "as_of": "2026-12-31T02:16:20Z"
  },
  {
   "description": "Heat Wave, Northern Brazil. Brazil National Institute of Meteorology has issued a Heat Wave warning for December 30, 2026 03:00:00 UTC through January 05, 2027 02:59:00 UTC. Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-30 15:42 UTC.",
@@ -2280,6 +2224,20 @@
   "starts": "2026-12-22T23:14:39Z",
   "ends": "",
   "as_of": "2026-12-22T23:23:00Z"
+ },
+ {
+  "description": "Floods, Northwest Colombia. Flood warnings have been issued in Colombia by the Institute of Hydrology, Meteorology and Environmental Studies (IDEAM). Reports indicate that a Red Alert remains in effect due to continued flooding associated with water entering through breaches in the … Listed at Warning level by the Pacific Disaster Center. As of 2026-12-21 20:53 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=39ba17db-1b7e-4a69-9df9-2dd5febc162d",
+  "latitude": 9.101,
+  "longitude": -74.9586,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Floods",
+  "place": "Northwest Colombia",
+  "details": "Flood warnings have been issued in Colombia by the Institute of Hydrology, Meteorology and Environmental Studies (IDEAM). Reports indicate that a Red Alert remains in effect due to continued flooding associated with water entering through breaches in the … Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-07-13T20:03:27Z",
+  "ends": "",
+  "as_of": "2026-12-21T20:53:28Z"
  },
  {
   "description": "Drought, Central America. Drought warnings and increased risk are reported in parts of Central America by the Climate Prediction Center. Reports indicate that erratic rainfall patterns and below-average precipitation over the past 30 and 90 days have sustained abnormal dryness and … Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-18 18:53 UTC.",
