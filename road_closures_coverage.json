@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T08:53:37Z",
- "rows": 103,
+ "updated": "2027-01-01T09:53:28Z",
+ "rows": 96,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 155,
+   "records_read": 154,
    "left_out": {
     "long-term": 1
    },
@@ -42,7 +42,7 @@
    "status": "full",
    "note": "",
    "closures": 25,
-   "records_read": 6677,
+   "records_read": 6686,
    "left_out": {
     "long-term": 4
    },
@@ -52,7 +52,7 @@
    "status": "full",
    "note": "",
    "closures": 8,
-   "records_read": 354,
+   "records_read": 356,
    "left_out": {
     "future": 1,
     "long-term": 1
@@ -74,7 +74,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 14,
+   "records_read": 15,
    "left_out": {
     "long-term": 3
    },
@@ -134,8 +134,8 @@
   "Indiana": {
    "status": "full",
    "note": "",
-   "closures": 1,
-   "records_read": 340,
+   "closures": 0,
+   "records_read": 338,
    "left_out": {
     "long-term": 19
    },
@@ -157,7 +157,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 108,
+   "records_read": 105,
    "left_out": {
     "long-term": 14,
     "future": 2
@@ -198,7 +198,7 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 80,
+   "records_read": 79,
    "left_out": {
     "long-term": 2
    },
@@ -208,7 +208,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 126,
+   "records_read": 124,
    "left_out": {
     "long-term": 5
    },
@@ -217,8 +217,8 @@
   "Michigan": {
    "status": "full",
    "note": "",
-   "closures": 3,
-   "records_read": 100,
+   "closures": 1,
+   "records_read": 97,
    "left_out": {
     "long-term": 15,
     "future": 3
@@ -229,7 +229,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 638,
+   "records_read": 661,
    "left_out": {
     "long-term": 5,
     "future": 1
@@ -250,11 +250,11 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 555,
+   "records_read": 556,
    "left_out": {
     "long-term": 52,
-    "outside work hours": 78,
-    "future": 11
+    "outside work hours": 80,
+    "future": 9
    },
    "unplaced": []
   },
@@ -301,7 +301,7 @@
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey closure.",
    "closures": 1,
-   "records_read": 364,
+   "records_read": 363,
    "left_out": {
     "future": 6,
     "long-term": 3
@@ -323,7 +323,7 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 983,
+   "records_read": 982,
    "left_out": {
     "long-term": 15,
     "future": 15,
@@ -397,8 +397,8 @@
   "Tennessee": {
    "status": "full",
    "note": "",
-   "closures": 3,
-   "records_read": 67,
+   "closures": 2,
+   "records_read": 65,
    "left_out": {
     "long-term": 16,
     "ended": 1
@@ -433,8 +433,8 @@
   "Virginia": {
    "status": "full",
    "note": "",
-   "closures": 23,
-   "records_read": 110,
+   "closures": 20,
+   "records_read": 104,
    "left_out": {
     "long-term": 18
    },
@@ -444,7 +444,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 74,
+   "records_read": 71,
    "left_out": {
     "long-term": 2
    },

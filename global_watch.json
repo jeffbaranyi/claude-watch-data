@@ -42,7 +42,7 @@
   "as_of": ""
  },
  {
-  "description": "Airport closed, Idaho Falls Regional Airport (IDA). FAA notice: !IDA 01/008 IDA AD AP CLSD EXC 15MIN \rPPR 118.5 2701010323-2701011400 Reopens Jan 01 at 14:00 UTC. As of 2027-01-01 08:25 UTC.",
+  "description": "Airport closed, Idaho Falls Regional Airport (IDA). FAA notice: !IDA 01/008 IDA AD AP CLSD EXC 15MIN \rPPR 118.5 2701010323-2701011400 Reopens Jan 01 at 14:00 UTC. As of 2027-01-01 09:25 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 43.5208,
   "longitude": -112.0661,
@@ -53,7 +53,7 @@
   "details": "FAA notice: !IDA 01/008 IDA AD AP CLSD EXC 15MIN \rPPR 118.5 2701010323-2701011400 Reopens Jan 01 at 14:00 UTC.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T08:25:12Z"
+  "as_of": "2027-01-01T09:25:30Z"
  },
  {
   "description": "Demonstrations and street closures near the Capitol, Washington, DC. Police plan to close Pennsylvania Avenue NW from 3rd Street to Constitution Avenue and ban parking nearby from 6 a.m. to 8 p.m. Constitution Avenue and 3rd Street may also close from 10 a.m. to 5 p.m. Times can change. As of 2026-12-29.",
@@ -68,20 +68,6 @@
   "starts": "2027-01-03T11:00:00Z",
   "ends": "2027-01-04T01:00:00Z",
   "as_of": "2026-12-29"
- },
- {
-  "description": "New Year’s Eve crowds and street closures, Times Square, New York, NY. Street closures around Times Square begin at 4 a.m. on December 31. Police will close viewing areas as they fill, with checkpoints on Sixth and Eighth avenues. As of 2026-12-30 11:13 UTC.",
-  "url": "https://www.yahoo.com/news/us/articles/cities-step-security-ahead-eve-111352783.html",
-  "latitude": 40.7834,
-  "longitude": -73.9663,
-  "category": "Crowds",
-  "priority": "High",
-  "title": "New Year’s Eve crowds and street closures",
-  "place": "Times Square, New York, NY",
-  "details": "Street closures around Times Square begin at 4 a.m. on December 31. Police will close viewing areas as they fill, with checkpoints on Sixth and Eighth avenues.",
-  "starts": "2026-12-31T09:00:00Z",
-  "ends": "",
-  "as_of": "2026-12-30T11:13:00Z"
  },
  {
   "description": "New Year’s Eve road closures, Las Vegas Strip, NV. I-15 ramps at Tropicana Avenue, Flamingo Road and Harmon Avenue will be restricted, along with eastbound Tropicana and Flamingo from Valley View to Las Vegas Boulevard. As of 2026-12-29 23:42 UTC.",
@@ -308,18 +294,18 @@
   "as_of": "2027-01-01T07:38:00Z"
  },
  {
-  "description": "Avalanche buried a village, Gurez valley, Bandipora district, Indian-administered Kashmir. An avalanche buried a village in the Gurez valley. The toll is disputed: police reported 31 bodies recovered and 25 people missing, while federal minister Jitendra Singh said at least 65 died. The marker is the district’s main town, not the village. As of 2027-01-01 02:00 UTC.",
-  "url": "https://world.storm.mg/articles/1196568",
+  "description": "Avalanche buried a village, Gurez valley, Bandipora district, Indian-administered Kashmir. An avalanche buried a village in the Gurez valley. The army said 30 bodies were recovered, 26 people were missing and 107 were rescued. A federal minister had put the toll at 65 or more. The marker is the district’s main town, not the village. As of 2027-01-01 05:48 UTC.",
+  "url": "https://thekashmirhorizon.com/2027/01/01/army-intensifies-avalanche-rescue-operations-in-gurez-107-rescued-30-bodies-recovered-26-missing/",
   "latitude": 34.4173,
   "longitude": 74.6431,
   "category": "Landslide",
   "priority": "High",
   "title": "Avalanche buried a village",
   "place": "Gurez valley, Bandipora district, Indian-administered Kashmir",
-  "details": "An avalanche buried a village in the Gurez valley. The toll is disputed: police reported 31 bodies recovered and 25 people missing, while federal minister Jitendra Singh said at least 65 died. The marker is the district’s main town, not the village.",
+  "details": "An avalanche buried a village in the Gurez valley. The army said 30 bodies were recovered, 26 people were missing and 107 were rescued. A federal minister had put the toll at 65 or more. The marker is the district’s main town, not the village.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T02:00:00Z"
+  "as_of": "2027-01-01T05:48:00Z"
  },
  {
   "description": "Drone strike during ceasefire, Kharkiv, Ukraine. The mayor said a Russian drone hit a car on Thursday, killing a child and injuring the child’s father and a sibling. The strike came during the 48-hour New Year ceasefire. As of 2026-12-31 13:40 UTC.",
@@ -418,6 +404,34 @@
   "starts": "",
   "ends": "",
   "as_of": "2027-01-01"
+ },
+ {
+  "description": "Israeli strikes reported, Gaza Strip (shown at Gaza City). Gaza’s civil defense agency, which operates under Hamas, said strikes and gunfire killed 13 people early Friday, including two children, in Gaza City and central Gaza. Israel’s military confirmed two strikes and said they targeted “terrorists.” As of 2027-01-01 09:13 UTC.",
+  "url": "https://www.dhakatribune.com/world/middle-east/429251/israeli-strikes-in-gaza-kill-13-including-two",
+  "latitude": 31.5016,
+  "longitude": 34.4667,
+  "category": "Conflict",
+  "priority": "High",
+  "title": "Israeli strikes reported",
+  "place": "Gaza Strip (shown at Gaza City)",
+  "details": "Gaza’s civil defense agency, which operates under Hamas, said strikes and gunfire killed 13 people early Friday, including two children, in Gaza City and central Gaza. Israel’s military confirmed two strikes and said they targeted “terrorists.”",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-01T09:13:00Z"
+ },
+ {
+  "description": "Clashes between army and militants, Balochistan and South Waziristan, Pakistan (shown at Noshki). Pakistan’s military said on Thursday that 23 soldiers and 45 fighters were killed in two provinces, including 18 soldiers near Noshki. The Baloch Liberation Army said it attacked two military positions. The figures are the military’s own. As of 2026-12-31 20:46 UTC.",
+  "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces",
+  "latitude": 29.5522,
+  "longitude": 66.0229,
+  "category": "Conflict",
+  "priority": "High",
+  "title": "Clashes between army and militants",
+  "place": "Balochistan and South Waziristan, Pakistan (shown at Noshki)",
+  "details": "Pakistan’s military said on Thursday that 23 soldiers and 45 fighters were killed in two provinces, including 18 soldiers near Noshki. The Baloch Liberation Army said it attacked two military positions. The figures are the military’s own.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-31T20:46:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2027-01-01 04:30 UTC.",
@@ -574,7 +588,7 @@
   "as_of": "2026-12-18T19:31:57Z"
  },
  {
-  "description": "Flood Warning from NWS Tallahassee FL: Hamilton, FL; Madison, FL; Suwannee, FL; Dixie, FL; and 10 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Tallahassee FL: Hamilton, FL; Madison, FL; Suwannee, FL; Brooks, GA; and 10 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-83.8589",
   "latitude": 30.2835,
   "longitude": -83.8589,
@@ -582,7 +596,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Tallahassee FL",
-  "details": "Hamilton, FL; Madison, FL; Suwannee, FL; Dixie, FL; and 10 more areas",
+  "details": "Hamilton, FL; Madison, FL; Suwannee, FL; Brooks, GA; and 10 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -616,7 +630,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Worcester, MA; Bristol, MA; Plymouth, MA; and 6 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Norfolk, MA; Bristol, MA; Plymouth, MA; and 6 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=41.7496&lon=-71.4772",
   "latitude": 41.7496,
   "longitude": -71.4772,
@@ -624,7 +638,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Boston/Norton MA",
-  "details": "Middlesex, MA; Worcester, MA; Bristol, MA; Plymouth, MA; and 6 more areas",
+  "details": "Middlesex, MA; Norfolk, MA; Bristol, MA; Plymouth, MA; and 6 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -672,7 +686,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Wakefield VA: Amelia, VA; Chesterfield, VA; Powhatan, VA; Southampton, VA; and 4 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Wakefield VA: Greensville, VA; Sussex, VA; Southampton, VA; Amelia, VA; and 4 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.9322&lon=-77.3475",
   "latitude": 36.9322,
   "longitude": -77.3475,
@@ -680,7 +694,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Wakefield VA",
-  "details": "Amelia, VA; Chesterfield, VA; Powhatan, VA; Southampton, VA; and 4 more areas",
+  "details": "Greensville, VA; Sussex, VA; Southampton, VA; Amelia, VA; and 4 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -711,6 +725,20 @@
   "details": "Craven, NC; Lenoir, NC; Pitt, NC; Jones, NC; and 1 more area",
   "starts": "",
   "ends": "",
+  "as_of": ""
+ },
+ {
+  "description": "Winter Storm Warning from NWS Pocatello ID: Marsh and Arbon Highlands; Bear River Range; Blackfoot Mountains; Caribou Range. In effect now, until 2027-01-01 05:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=42.9895&lon=-111.7470",
+  "latitude": 42.9895,
+  "longitude": -111.747,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS Pocatello ID",
+  "details": "Marsh and Arbon Highlands; Bear River Range; Blackfoot Mountains; Caribou Range",
+  "starts": "",
+  "ends": "2027-01-01T12:00:00Z",
   "as_of": ""
  },
  {
@@ -756,20 +784,6 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Pocatello ID: Marsh and Arbon Highlands; Bear River Range; Blackfoot Mountains; Caribou Range. In effect now, until 2027-01-01 05:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=42.9895&lon=-111.7470",
-  "latitude": 42.9895,
-  "longitude": -111.747,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Pocatello ID",
-  "details": "Marsh and Arbon Highlands; Bear River Range; Blackfoot Mountains; Caribou Range",
-  "starts": "",
-  "ends": "2027-01-01T12:00:00Z",
-  "as_of": ""
- },
- {
   "description": "Winter Storm Warning from NWS Flagstaff AZ: Western Mogollon Rim; Eastern Mogollon Rim; White Mountains; Kaibab Plateau. Starts 2027-01-02 00:00 (UTC-07:00), until 2027-01-03 05:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=35.2296&lon=-111.7689",
   "latitude": 35.2296,
@@ -812,7 +826,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
+  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Passaic, NJ; Morris, NJ. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.9031&lon=-74.2866",
   "latitude": 40.9031,
   "longitude": -74.2866,
@@ -820,7 +834,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Mount Holly NJ",
-  "details": "Essex, NJ; Morris, NJ; Passaic, NJ",
+  "details": "Essex, NJ; Passaic, NJ; Morris, NJ",
   "starts": "",
   "ends": "2027-01-03T15:00:00Z",
   "as_of": ""
@@ -882,6 +896,20 @@
   "as_of": ""
  },
  {
+  "description": "Winter Storm Warning from NWS Tucson AZ: White Mountains of Graham and Greenlee Counties including Hannagan Meadow. Starts 2027-01-02 00:00 (UTC-07:00), until 2027-01-03 05:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.4088&lon=-109.5100",
+  "latitude": 33.4088,
+  "longitude": -109.51,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS Tucson AZ",
+  "details": "White Mountains of Graham and Greenlee Counties including Hannagan Meadow",
+  "starts": "2027-01-02T07:00:00Z",
+  "ends": "2027-01-03T12:00:00Z",
+  "as_of": ""
+ },
+ {
   "description": "Winter Storm Warning from NWS Pueblo CO: Eastern San Juan Mountains Above 10000 Ft. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.4272&lon=-106.7002",
   "latitude": 37.4272,
@@ -910,18 +938,32 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Tucson AZ: White Mountains of Graham and Greenlee Counties including Hannagan Meadow. Starts 2027-01-02 00:00 (UTC-07:00), until 2027-01-03 05:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.4088&lon=-109.5100",
-  "latitude": 33.4088,
-  "longitude": -109.51,
-  "category": "Winter",
+  "description": "Police dispatch: Explosion, 22Nd St & Hampshire St, San Francisco, CA. Call type in the San Francisco live dispatch feed. Not confirmed by other sources. As of 2027-01-01 08:04 UTC.",
+  "url": "https://data.sf.gov/d/gnap-fj3t",
+  "latitude": 37.7561,
+  "longitude": -122.4076,
+  "category": "911 dispatch",
   "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Tucson AZ",
-  "details": "White Mountains of Graham and Greenlee Counties including Hannagan Meadow",
-  "starts": "2027-01-02T07:00:00Z",
-  "ends": "2027-01-03T12:00:00Z",
-  "as_of": ""
+  "title": "Police dispatch: Explosion",
+  "place": "22Nd St & Hampshire St, San Francisco, CA",
+  "details": "Call type in the San Francisco live dispatch feed. Not confirmed by other sources.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-01T08:04:47Z"
+ },
+ {
+  "description": "Police dispatch: Explosion, Chumasero Dr & Galindo Ave, San Francisco, CA. Call type in the San Francisco live dispatch feed. Not confirmed by other sources. As of 2027-01-01 08:07 UTC.",
+  "url": "https://data.sf.gov/d/gnap-fj3t",
+  "latitude": 37.7137,
+  "longitude": -122.4731,
+  "category": "911 dispatch",
+  "priority": "Medium",
+  "title": "Police dispatch: Explosion",
+  "place": "Chumasero Dr & Galindo Ave, San Francisco, CA",
+  "details": "Call type in the San Francisco live dispatch feed. Not confirmed by other sources.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-01T08:07:39Z"
  },
  {
   "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Electronic health records came back across the network on Thursday morning, 11 days after systems were taken offline. Pharmacy, imaging and laboratory systems are being reconnected in phases. As of 2026-12-31.",
@@ -1036,8 +1078,8 @@
   "as_of": "2027-01-01T06:43:00Z"
  },
  {
-  "description": "Stormwarning, Austria, Zentralanstalt für Meteorologie und Geodynamik. Spittal an der Drau; Innsbruck (Land); Schwaz; Imst; Landeck; Bludenz; Reutte; Bregenz; Feldkirch; Dornbirn; Innsbruck (Stadt). Severe on the international warning scale. 11 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 07:26 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/at-zamg-en/2027/01/01/07/26/53-7af3037761efbe0c5e93c3336217401f.xml",
+  "description": "Stormwarning, Austria, Zentralanstalt für Meteorologie und Geodynamik. Spittal an der Drau; Innsbruck (Land); Schwaz; Imst; Landeck; Bludenz; Reutte; Bregenz; Feldkirch; Dornbirn; Innsbruck (Stadt). Severe on the international warning scale. 11 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 08:50 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/at-zamg-en/2027/01/01/08/50/09-b8de9aa72ca4aaf81054cac53e435af8.xml",
   "latitude": 46.8987,
   "longitude": 13.2715,
   "category": "Storm",
@@ -1047,7 +1089,7 @@
   "details": "Spittal an der Drau; Innsbruck (Land); Schwaz; Imst; Landeck; Bludenz; Reutte; Bregenz; Feldkirch; Dornbirn; Innsbruck (Stadt). Severe on the international warning scale. 11 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2027-01-01T14:00:00Z",
   "ends": "2027-01-02T02:00:00Z",
-  "as_of": "2027-01-01T07:26:58Z"
+  "as_of": "2027-01-01T08:50:15Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Pilbara District. Severe on the international warning scale. As of 2027-01-01 04:30 UTC.",
@@ -1190,18 +1232,18 @@
   "as_of": "2026-12-31T10:06:06Z"
  },
  {
-  "description": "Low temperature, China, China Meteorological Administration. Shanghe County; Boshan District. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 08:34 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/31/08/34/35-86fab7335025b4256eaf5db7d73aa2a.xml",
-  "latitude": 37.3185,
-  "longitude": 117.1969,
+  "description": "Low temperature, China, China Meteorological Administration. Boshan District. Severe on the international warning scale. As of 2026-12-31 03:34 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/cn-cma-xx/2026/12/31/03/34/38-531198e532baee8b56ed042c72a2d9ae.xml",
+  "latitude": 36.4196,
+  "longitude": 117.9524,
   "category": "Cold",
   "priority": "Medium",
   "title": "Low temperature",
   "place": "China, China Meteorological Administration",
-  "details": "Shanghe County; Boshan District. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Boshan District. Severe on the international warning scale.",
   "starts": "2026-12-31T03:34:38Z",
   "ends": "2027-01-02T03:34:38Z",
-  "as_of": "2026-12-31T08:34:35Z"
+  "as_of": "2026-12-31T03:34:38Z"
  },
  {
   "description": "Dense fog, China, China Meteorological Administration. Weining Yi, Hui and Miao Autonomous County; Dafang County; Hezhang County; Zhijin County; Xifeng County. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 14:38 UTC.",
@@ -1568,18 +1610,32 @@
   "as_of": "2026-12-31T10:59:54Z"
  },
  {
-  "description": "Wind, Montenegro, Institute of Hydrometeorology and Seismology of Montenegro. Continental and Mountains; Adriatic coast; Central. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:51 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/me-meteo-xx/2026/12/31/10/49/29-9dbf1adcc5f24df94f617d29891b883.xml",
+  "description": "Wind, Montenegro, Institute of Hydrometeorology and Seismology of Montenegro. Adriatic coast; Central; Continental and Mountains. Severe on the international warning scale. As of 2027-01-01 08:32 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/me-meteo-xx/2027/01/01/08/32/05-7eda1d622e4c7ed71e5db5669510c65f.xml",
   "latitude": 42.9644,
   "longitude": 19.3221,
   "category": "Wind",
   "priority": "Medium",
   "title": "Wind",
   "place": "Montenegro, Institute of Hydrometeorology and Seismology of Montenegro",
-  "details": "Continental and Mountains; Adriatic coast; Central. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-31T11:00:35Z",
-  "ends": "2027-01-01T22:59:59Z",
-  "as_of": "2026-12-31T10:51:12Z"
+  "details": "Adriatic coast; Central; Continental and Mountains. Severe on the international warning scale.",
+  "starts": "2027-01-01T23:01:00Z",
+  "ends": "2027-01-02T22:59:00Z",
+  "as_of": "2027-01-01T08:32:05Z"
+ },
+ {
+  "description": "Rain, Montenegro, Institute of Hydrometeorology and Seismology of Montenegro. Adriatic coast; Central; Continental and Mountains. Severe on the international warning scale. As of 2027-01-01 08:35 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/me-meteo-xx/2027/01/01/08/35/30-de8a39a78019e28f1b2665ff095410f7.xml",
+  "latitude": 42.9644,
+  "longitude": 19.3221,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Rain",
+  "place": "Montenegro, Institute of Hydrometeorology and Seismology of Montenegro",
+  "details": "Adriatic coast; Central; Continental and Mountains. Severe on the international warning scale.",
+  "starts": "2027-01-02T18:00:00Z",
+  "ends": "2027-01-02T22:59:00Z",
+  "as_of": "2027-01-01T08:35:30Z"
  },
  {
   "description": "Orange Wind warning, Poland, Institute of Meteorology and Water Management. Dolnośląskie Province Kłodzki County; Małopolskie Province Nowosądecki County; Małopolskie Province Nowotarski County; Opolskie Province Nyski County; Podkarpackie Province Sanocki County; Podkarpackie Province Bieszczadzki County …. Severe on the international warning scale. 32 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 05:04 UTC.",
@@ -1594,34 +1650,6 @@
   "starts": "2027-01-01T19:00:00Z",
   "ends": "2027-01-02T08:00:00Z",
   "as_of": "2027-01-01T05:04:00Z"
- },
- {
-  "description": "Orange Coastal Event Warning, Portugal, Instituto Português do Mar e da Atmosfera, I.P.. Leiria; Lisboa. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-29 12:13 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/pt-ipma-pt/2026/12/29/12/13/16-9a8b9aca5eca633676f83ee0256c06f2.xml",
-  "latitude": 39.73,
-  "longitude": -8.7756,
-  "category": "Coastal",
-  "priority": "Medium",
-  "title": "Orange Coastal Event Warning",
-  "place": "Portugal, Instituto Português do Mar e da Atmosfera, I.P.",
-  "details": "Leiria; Lisboa. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-31T12:00:00Z",
-  "ends": "2027-01-01T09:00:00Z",
-  "as_of": "2026-12-29T12:13:16Z"
- },
- {
-  "description": "Avalanches, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. Krasnodar Krai; Karachay-Cherkess Republic; Kabardino-Balkar Republic; Republic of North Ossetia-Alania; Republic of Adygea. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 08:50 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/ru-roshydromet-en/2026/12/30/09/10/15-f10f9f2058f3b3b9a814329a3b3cb501.xml",
-  "latitude": 45.3042,
-  "longitude": 39.4592,
-  "category": "Landslide",
-  "priority": "Medium",
-  "title": "Avalanches",
-  "place": "Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring",
-  "details": "Krasnodar Krai; Karachay-Cherkess Republic; Kabardino-Balkar Republic; Republic of North Ossetia-Alania; Republic of Adygea. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-30T07:00:00Z",
-  "ends": "2027-01-03T15:00:00Z",
-  "as_of": "2026-12-31T08:50:39Z"
  },
  {
   "description": "Wind, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. Arctic coast of Sakha Republic. Severe on the international warning scale. As of 2027-01-01 05:48 UTC.",
@@ -1722,18 +1750,18 @@
   "as_of": "2027-01-01T07:24:03Z"
  },
  {
-  "description": "Severe Wind Warning, Slovenia, National Meteorological Service. Slovenia / North-East; Slovenia / South-East; Slovenia / North-West; Slovenia / South-West; Slovenia / Central; Slovenia / Sea. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:08 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/si-meteo-xx/2026/12/31/10/08/50-1870dd1cdda7614d33b8ab4e23b13064.xml",
-  "latitude": 46.4498,
-  "longitude": 15.5528,
-  "category": "Wind",
+  "description": "Avalanches, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. Krasnodar Krai; Karachay-Cherkess Republic; Kabardino-Balkar Republic; Republic of North Ossetia-Alania; Republic of Adygea. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 08:23 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/ru-roshydromet-en/2027/01/01/08/23/13-24fcd6cfafe209ac1c680d1673312e4b.xml",
+  "latitude": 45.3042,
+  "longitude": 39.4592,
+  "category": "Landslide",
   "priority": "Medium",
-  "title": "Severe Wind Warning",
-  "place": "Slovenia, National Meteorological Service",
-  "details": "Slovenia / North-East; Slovenia / South-East; Slovenia / North-West; Slovenia / South-West; Slovenia / Central; Slovenia / Sea. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-01T20:00:00Z",
-  "ends": "2027-01-02T10:59:00Z",
-  "as_of": "2026-12-31T10:08:50Z"
+  "title": "Avalanches",
+  "place": "Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring",
+  "details": "Krasnodar Krai; Karachay-Cherkess Republic; Kabardino-Balkar Republic; Republic of North Ossetia-Alania; Republic of Adygea. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T08:00:00Z",
+  "ends": "2027-01-04T15:00:00Z",
+  "as_of": "2027-01-01T08:23:13Z"
  },
  {
   "description": "Severe Snow Avalanches Warning, Slovenia, National Meteorological Service. Slovenia / North-West. Severe on the international warning scale. As of 2026-12-31 10:08 UTC.",
@@ -1750,6 +1778,20 @@
   "as_of": "2026-12-31T10:08:50Z"
  },
  {
+  "description": "Severe Wind Warning, Slovenia, National Meteorological Service. Slovenia / North-East; Slovenia / South-East; Slovenia / North-West; Slovenia / South-West; Slovenia / Central; Slovenia / Sea. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 08:37 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/si-meteo-xx/2027/01/01/08/37/04-f62bcfc3da7f472d234f8de7eb81eb63.xml",
+  "latitude": 46.4498,
+  "longitude": 15.5528,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Severe Wind Warning",
+  "place": "Slovenia, National Meteorological Service",
+  "details": "Slovenia / North-East; Slovenia / South-East; Slovenia / North-West; Slovenia / South-West; Slovenia / Central; Slovenia / Sea. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T20:00:00Z",
+  "ends": "2027-01-02T10:59:00Z",
+  "as_of": "2027-01-01T08:37:04Z"
+ },
+ {
   "description": "Severe wind on mountains warning, Slovakia, Slovenský hydrometeorologický ústav. Liptovský Mikuláš; Brezno; Poprad; Banská Bystrica; Ružomberok. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 22:39 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/sk-shmu-sk/2026/12/31/22/39/21-9fab98613aa2919ac0f0104fb158b419.xml",
   "latitude": 49.0527,
@@ -1762,6 +1804,34 @@
   "starts": "2027-01-01T17:00:00Z",
   "ends": "2027-01-02T11:00:00Z",
   "as_of": "2026-12-31T22:39:21Z"
+ },
+ {
+  "description": "Volcanic activity, Dukono, Indonesia. Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 09:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 09:20 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0c7b86df-449e-4cab-af48-6d17e170c32b",
+  "latitude": 1.68,
+  "longitude": 127.88,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Dukono, Indonesia",
+  "details": "Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 09:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-15T22:09:59Z",
+  "ends": "2027-01-06T09:20:28Z",
+  "as_of": "2027-01-01T09:20:55Z"
+ },
+ {
+  "description": "Volcanic activity, Karangetang, Indonesia. Volcanic activity has been reported for Karangetang in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 08:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 08:40 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=51c094e0-5db8-49ae-87d3-7d668cac9e68",
+  "latitude": 2.78,
+  "longitude": 125.4,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Karangetang, Indonesia",
+  "details": "Volcanic activity has been reported for Karangetang in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 08:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-28T16:59:59Z",
+  "ends": "2027-01-06T08:40:31Z",
+  "as_of": "2027-01-01T08:40:49Z"
  },
  {
   "description": "Wildfire, Red hill Buckland, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 31, 2026 20:57:03 UTC through January 02, 2027 08:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 08:02 UTC.",
@@ -2002,20 +2072,6 @@
   "as_of": "2027-01-01T03:46:25Z"
  },
  {
-  "description": "Volcanic activity, Dukono, Indonesia. Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 03:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 03:31 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0c7b86df-449e-4cab-af48-6d17e170c32b",
-  "latitude": 1.68,
-  "longitude": 127.88,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Dukono, Indonesia",
-  "details": "Volcanic activity has been reported for Dukono in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 03:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-15T22:09:59Z",
-  "ends": "2027-01-06T03:31:22Z",
-  "as_of": "2027-01-01T03:31:36Z"
- },
- {
   "description": "Flood, E of Singkawang, Kalimantan Barat, Indonesia. The ASEAN Disaster Information Network (ADINet) has reported a Flood Warning for January 01, 2027, 03:30:54 UTC through January 02, 2027, 03:31:17 UTC for E of Singkawang, Kalimantan Barat, Indonesia. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 03:31 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=b9c2a446-62df-47e2-bdae-daf6527e5ca7",
   "latitude": 0.8985,
@@ -2042,20 +2098,6 @@
   "starts": "2027-01-01T03:30:53Z",
   "ends": "2027-01-02T03:31:05Z",
   "as_of": "2027-01-01T03:31:16Z"
- },
- {
-  "description": "Volcanic activity, Karangetang, Indonesia. Volcanic activity has been reported for Karangetang in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 02:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 02:48 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=51c094e0-5db8-49ae-87d3-7d668cac9e68",
-  "latitude": 2.78,
-  "longitude": 125.4,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Karangetang, Indonesia",
-  "details": "Volcanic activity has been reported for Karangetang in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 02:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-28T16:59:59Z",
-  "ends": "2027-01-06T02:48:15Z",
-  "as_of": "2027-01-01T02:48:39Z"
  },
  {
   "description": "Landslide risk (computer model), Cordillera Occidental, Gran Chimú, La Libertad, Peru. The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 14:53:50 UTC for Cordillera Occidental, Gran Chimú, La Libertad, Peru. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 02:27 UTC.",

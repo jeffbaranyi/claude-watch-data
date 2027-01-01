@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T08:53:37Z",
- "rows": 8370,
- "adverse": 1173,
+ "updated": "2027-01-01T09:53:28Z",
+ "rows": 8393,
+ "adverse": 1190,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,9 +22,9 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 179,
-   "adverse": 179,
-   "records_read": 1190,
+   "segments": 181,
+   "adverse": 181,
+   "records_read": 1192,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 7,
@@ -33,7 +33,7 @@
     "neighbors too far apart to join": 9
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 46
+   "checkpoints_shown_as_points": 45
   },
   "Colorado": {
    "status": "partial",
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 448,
-   "adverse": 74,
-   "records_read": 448,
+   "segments": 469,
+   "adverse": 91,
+   "records_read": 469,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 271,
+   "adverse": 260,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -282,7 +282,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 25,
+   "adverse": 32,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -334,9 +334,9 @@
    "status": "full",
    "note": "",
    "segments": 283,
-   "adverse": 24,
+   "adverse": 0,
    "records_read": 284,
-   "adverse_not_drawn": 1,
+   "adverse_not_drawn": 0,
    "left_out": {
     "no line could be drawn": 1
    },
@@ -348,7 +348,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 343,
+   "adverse": 368,
    "records_read": 1270,
    "adverse_not_drawn": 0,
    "left_out": {
@@ -364,9 +364,9 @@
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
    "segments": 259,
-   "adverse": 74,
+   "adverse": 75,
    "records_read": 354,
-   "adverse_not_drawn": 37,
+   "adverse_not_drawn": 38,
    "left_out": {
     "no line could be drawn": 95,
     "same as a one-direction row": 1

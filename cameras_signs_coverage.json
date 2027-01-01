@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T08:53:37Z",
+ "updated": "2027-01-01T09:53:28Z",
  "cameras": {
   "Alabama": {
    "status": "read",
-   "rows": 619,
+   "rows": 618,
    "left_out": {}
   },
   "Arkansas": {
@@ -39,9 +39,9 @@
   },
   "Delaware": {
    "status": "read",
-   "rows": 380,
+   "rows": 379,
    "left_out": {
-    "off": 2
+    "off": 3
    }
   },
   "Georgia": {
@@ -63,9 +63,9 @@
   },
   "Maryland": {
    "status": "read",
-   "rows": 495,
+   "rows": 494,
    "left_out": {
-    "offline": 59
+    "offline": 60
    }
   },
   "Michigan": {
@@ -77,9 +77,9 @@
   },
   "Missouri": {
    "status": "read",
-   "rows": 1044,
+   "rows": 1043,
    "left_out": {
-    "no usable coordinates": 41
+    "no usable coordinates": 42
    }
   },
   "Mississippi": {
@@ -127,7 +127,7 @@
   },
   "South Carolina": {
    "status": "read",
-   "rows": 800,
+   "rows": 802,
    "left_out": {}
   },
   "Virginia": {
@@ -158,17 +158,17 @@
   },
   "Iowa": {
    "status": "read",
-   "rows": 1068,
+   "rows": 1067,
    "left_out": {
-    "no picture or video link": 2,
+    "no picture or video link": 3,
     "picture does not exist": 164
    }
   },
   "Indiana": {
    "status": "read",
-   "rows": 741,
+   "rows": 740,
    "left_out": {
-    "no picture or video link": 50
+    "no picture or video link": 51
    }
   },
   "Kansas": {
@@ -182,9 +182,9 @@
   },
   "Nebraska": {
    "status": "read",
-   "rows": 907,
+   "rows": 904,
    "left_out": {
-    "no picture or video link": 10,
+    "no picture or video link": 13,
     "picture does not exist": 186
    }
   },
@@ -291,17 +291,17 @@
   },
   "Colorado": {
    "status": "read",
-   "rows": 161,
+   "rows": 163,
    "left_out": {}
   },
   "Minnesota": {
    "status": "read",
-   "rows": 11,
+   "rows": 10,
    "left_out": {}
   },
   "New York": {
    "status": "read",
-   "rows": 564,
+   "rows": 570,
    "left_out": {}
   },
   "Delaware": {
@@ -364,7 +364,7 @@
   },
   "Virginia": {
    "status": "read",
-   "rows": 272,
+   "rows": 252,
    "left_out": {}
   },
   "West Virginia": {
