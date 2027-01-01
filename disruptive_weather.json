@@ -1,6 +1,6 @@
 [
  {
-  "description": "Flood Warning from NWS Tallahassee FL: Hamilton, FL; Madison, FL; Lafayette, FL; Suwannee, FL; and 10 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Tallahassee FL: Hamilton, FL; Madison, FL; Suwannee, FL; Brooks, GA; and 10 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-83.8589",
   "latitude": 30.2835,
   "longitude": -83.8589
@@ -30,7 +30,7 @@
   "longitude": -115.3765
  },
  {
-  "description": "Flood Warning from NWS Wakefield VA: Charles City, VA; New Kent, VA; Southampton, VA; Sussex, VA; and 4 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Wakefield VA: Greensville, VA; Sussex, VA; Southampton, VA; Amelia, VA; and 4 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.9322&lon=-77.3475",
   "latitude": 36.9322,
   "longitude": -77.3475
@@ -54,7 +54,7 @@
   "longitude": -118.8599
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Yellowstone National Park; Jackson Hole; Wind River Mountains West; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055
@@ -96,6 +96,12 @@
   "longitude": -111.7689
  },
  {
+  "description": "High Wind Warning from NWS Tucson AZ: Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak. Starts 2027-01-01 16:00 (UTC-07:00), until 2027-01-02 02:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=32.1434&lon=-112.0640",
+  "latitude": 32.1434,
+  "longitude": -112.064
+ },
+ {
   "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Passaic, NJ; Morris, NJ. In effect now, until 2027-01-03 10:00 (UTC-05:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.9031&lon=-74.2866",
   "latitude": 40.9031,
@@ -106,12 +112,6 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=38.7350&lon=-120.2142",
   "latitude": 38.735,
   "longitude": -120.2142
- },
- {
-  "description": "High Wind Warning from NWS Tucson AZ: Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak. Starts 2027-01-01 16:00 (UTC-07:00), until 2027-01-02 02:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=32.1434&lon=-112.0640",
-  "latitude": 32.1434,
-  "longitude": -112.064
  },
  {
   "description": "Winter Storm Warning from NWS Reno NV: Greater Reno-Carson City-Minden Area; Lassen-Eastern Plumas-Eastern Sierra Counties. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
@@ -138,24 +138,6 @@
   "longitude": -119.1611
  },
  {
-  "description": "Blizzard Warning from NWS Las Vegas NV: Eastern Sierra Slopes of Inyo County. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=36.8269&lon=-118.3410",
-  "latitude": 36.8269,
-  "longitude": -118.341
- },
- {
-  "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-01 09:00 (UTC-09:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=57.1845&lon=-170.2791",
-  "latitude": 57.1845,
-  "longitude": -170.2791
- },
- {
-  "description": "High Wind Warning from NWS Anchorage AK: Atka and Adak. In effect now, until 2026-12-31 19:00 (UTC-09:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=52.1822&lon=-174.2902",
-  "latitude": 52.1822,
-  "longitude": -174.2902
- },
- {
   "description": "Winter Storm Warning from NWS Salt Lake City UT: Southern Mountains. Starts 2027-01-01 20:00 (UTC-07:00), until 2027-01-02 23:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.9584&lon=-112.2709",
   "latitude": 37.9584,
@@ -166,5 +148,17 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=33.4088&lon=-109.5100",
   "latitude": 33.4088,
   "longitude": -109.51
+ },
+ {
+  "description": "Blizzard Warning from NWS Las Vegas NV: Eastern Sierra Slopes of Inyo County. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=36.8269&lon=-118.3410",
+  "latitude": 36.8269,
+  "longitude": -118.341
+ },
+ {
+  "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-01 09:00 (UTC-09:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=57.1845&lon=-170.2791",
+  "latitude": 57.1845,
+  "longitude": -170.2791
  }
 ]

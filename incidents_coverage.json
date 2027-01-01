@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T03:53:51Z",
- "rows": 325,
+ "updated": "2027-01-01T04:53:53Z",
+ "rows": 332,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
-   "incidents": 23,
-   "records_read": 164,
+   "incidents": 25,
+   "records_read": 166,
    "left_out": {
     "old": 16
    },
@@ -31,9 +31,9 @@
    "status": "full",
    "note": "California Highway Patrol incidents on every kind of road. Type, time and place only.",
    "incidents": 185,
-   "records_read": 208,
+   "records_read": 206,
    "left_out": {
-    "not a road incident": 21
+    "not a road incident": 18
    },
    "unplaced": []
   },
@@ -41,10 +41,10 @@
    "status": "partial",
    "note": "The open feed rarely names crashes, and reports from Waze users are left out.",
    "incidents": 4,
-   "records_read": 363,
+   "records_read": 361,
    "left_out": {
+    "reopened or planned work": 3,
     "planned work": 12,
-    "reopened or planned work": 1,
     "rest area, size limit or standing notice": 1
    },
    "unplaced": []
@@ -52,8 +52,8 @@
   "Connecticut": {
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every Connecticut incident.",
-   "incidents": 0,
-   "records_read": 115,
+   "incidents": 1,
+   "records_read": 116,
    "left_out": {
     "planned work": 11,
     "date in the text does not match": 1
@@ -141,7 +141,7 @@
    "status": "partial",
    "note": "The state's open list seems to update about once a day, in the evening, and often leaves old entries open. Newer incidents are missing, and crashes and stopped vehicles are shown for 6 hours after the last change.",
    "incidents": 2,
-   "records_read": 68,
+   "records_read": 67,
    "left_out": {
     "future": 1
    },
@@ -155,8 +155,8 @@
   "Maryland": {
    "status": "full",
    "note": "",
-   "incidents": 6,
-   "records_read": 53,
+   "incidents": 4,
+   "records_read": 51,
    "left_out": {},
    "unplaced": []
   },
@@ -173,16 +173,16 @@
   "Michigan": {
    "status": "full",
    "note": "",
-   "incidents": 2,
-   "records_read": 3,
+   "incidents": 1,
+   "records_read": 1,
    "left_out": {},
    "unplaced": []
   },
   "Minnesota": {
    "status": "full",
    "note": "",
-   "incidents": 5,
-   "records_read": 579,
+   "incidents": 4,
+   "records_read": 609,
    "left_out": {
     "rest area, size limit or standing notice": 142,
     "planned work": 4
@@ -208,8 +208,8 @@
   "Montana": {
    "status": "full",
    "note": "",
-   "incidents": 7,
-   "records_read": 13,
+   "incidents": 8,
+   "records_read": 14,
    "left_out": {
     "old": 6
    },
@@ -240,8 +240,8 @@
   "New Jersey": {
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey incident.",
-   "incidents": 3,
-   "records_read": 369,
+   "incidents": 1,
+   "records_read": 367,
    "left_out": {
     "planned work": 4
    },
@@ -264,10 +264,10 @@
   "New York": {
    "status": "full",
    "note": "",
-   "incidents": 14,
-   "records_read": 1106,
+   "incidents": 18,
+   "records_read": 1107,
    "left_out": {
-    "planned work": 23,
+    "planned work": 25,
     "no incident or alert named": 2
    },
    "unplaced": []
@@ -295,8 +295,8 @@
   "Oregon": {
    "status": "full",
    "note": "",
-   "incidents": 15,
-   "records_read": 36,
+   "incidents": 20,
+   "records_read": 39,
    "left_out": {
     "old": 5,
     "seasonal closure (in the closures table)": 2
@@ -342,8 +342,8 @@
   "Utah": {
    "status": "full",
    "note": "",
-   "incidents": 6,
-   "records_read": 72,
+   "incidents": 7,
+   "records_read": 73,
    "left_out": {
     "rest area, size limit or standing notice": 4,
     "statewide alert with no place": 0
@@ -358,16 +358,16 @@
   "Virginia": {
    "status": "full",
    "note": "The state gives the day an entry was made, not the time.",
-   "incidents": 29,
-   "records_read": 29,
+   "incidents": 28,
+   "records_read": 28,
    "left_out": {},
    "unplaced": []
   },
   "Washington": {
    "status": "full",
    "note": "",
-   "incidents": 3,
-   "records_read": 74,
+   "incidents": 4,
+   "records_read": 76,
    "left_out": {
     "planned work": 2,
     "old": 2,
@@ -378,8 +378,8 @@
   "West Virginia": {
    "status": "full",
    "note": "",
-   "incidents": 6,
-   "records_read": 7,
+   "incidents": 5,
+   "records_read": 6,
    "left_out": {
     "rest area, size limit or standing notice": 1
    },

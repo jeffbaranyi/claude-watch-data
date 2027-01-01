@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T03:53:44Z",
- "rows": 8315,
- "adverse": 875,
+ "updated": "2027-01-01T04:53:41Z",
+ "rows": 8350,
+ "adverse": 868,
  "states": {
   "Alabama": {
    "status": "none",
@@ -33,14 +33,14 @@
     "neighbors too far apart to join": 9
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 46
+   "checkpoints_shown_as_points": 47
   },
   "Colorado": {
    "status": "partial",
    "note": "Only segments with a condition worth reporting are listed.",
-   "segments": 11,
-   "adverse": 11,
-   "records_read": 11,
+   "segments": 4,
+   "adverse": 4,
+   "records_read": 4,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 396,
-   "adverse": 11,
-   "records_read": 396,
+   "segments": 427,
+   "adverse": 18,
+   "records_read": 427,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -246,20 +246,22 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 62,
-   "adverse": 48,
-   "records_read": 71,
-   "adverse_not_drawn": 5,
+   "segments": 77,
+   "adverse": 56,
+   "records_read": 85,
+   "adverse_not_drawn": 8,
    "left_out": {
-    "report expired": 36,
-    "no report given": 4,
-    "no line could be drawn": 5,
-    "line did not match the report": 1
+    "report expired": 26,
+    "no line could be drawn": 8,
+    "line did not match the report": 2
    },
    "no_line": [
     "OR 3: Flora, milepost 15.72 to 15.72",
+    "OR 35: Parkdale, milepost 68 to 83.55",
+    "OR 82: Minam Summit, milepost 33 to 33",
     "OR 82: Enterprise, milepost 63.95 to 63.95",
     "OR 86: Halfway Hill, milepost 47.24 to 47.24",
+    "US 20: Burns, milepost 132.51 to 132.51",
     "US 20: Drinkwater Summit, milepost 174.4 to 184.7",
     "US 395: Lakeview, milepost 142.64 to 142.64"
    ]
@@ -280,7 +282,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 20,
+   "adverse": 25,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -297,11 +299,13 @@
   "Utah": {
    "status": "full",
    "note": "",
-   "segments": 280,
-   "adverse": 66,
+   "segments": 276,
+   "adverse": 62,
    "records_read": 280,
    "adverse_not_drawn": 0,
-   "left_out": {},
+   "left_out": {
+    "no report given": 4
+   },
    "no_line": []
   },
   "Vermont": {
@@ -346,7 +350,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 126,
+   "adverse": 111,
    "records_read": 1270,
    "adverse_not_drawn": 0,
    "left_out": {
@@ -362,7 +366,7 @@
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
    "segments": 259,
-   "adverse": 63,
+   "adverse": 62,
    "records_read": 354,
    "adverse_not_drawn": 34,
    "left_out": {
