@@ -1,6 +1,6 @@
 [
  {
-  "description": "Flood Warning from NWS Tallahassee FL: Hamilton, FL; Madison, FL; Suwannee, FL; Dixie, FL; and 10 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Tallahassee FL: Jefferson, FL; Madison, FL; Taylor, FL; Dixie, FL; and 10 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-83.8589",
   "latitude": 30.2835,
   "longitude": -83.8589
@@ -18,19 +18,25 @@
   "longitude": -119.0936
  },
  {
-  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Worcester, MA; Bristol, MA; Plymouth, MA; and 6 more areas. In effect now, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=41.7496&lon=-71.4772",
-  "latitude": 41.7496,
-  "longitude": -71.4772
- },
- {
   "description": "Winter Storm Warning from NWS Sacramento CA: Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50; Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft; Tehama County Coast Range Above 3000 ft; and 6 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.0511&lon=-121.2641",
   "latitude": 40.0511,
   "longitude": -121.2641
  },
  {
-  "description": "Flood Warning from NWS Wakefield VA: Southampton, VA; Sussex, VA; Charles City, VA; New Kent, VA; and 4 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Norfolk, MA; Worcester, MA; Bristol, MA; and 5 more areas. In effect now, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=42.2231&lon=-71.3061",
+  "latitude": 42.2231,
+  "longitude": -71.3061
+ },
+ {
+  "description": "Winter Storm Warning from NWS Elko NV: White Pine County; Northwestern Nye County; Northeastern Nye County; Southern Lander County and Southern Eureka County; and 4 more areas. In effect now, until 2027-01-02 22:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
+  "latitude": 40.5818,
+  "longitude": -115.3765
+ },
+ {
+  "description": "Flood Warning from NWS Wakefield VA: Charles City, VA; New Kent, VA; Amelia, VA; Chesterfield, VA; and 4 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.9322&lon=-77.3475",
   "latitude": 36.9322,
   "longitude": -77.3475
@@ -40,12 +46,6 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=33.2172&lon=-114.0280",
   "latitude": 33.2172,
   "longitude": -114.028
- },
- {
-  "description": "Winter Storm Warning from NWS Elko NV: Northern Elko County; Southwest Elko County; South Central Elko County; Southern Lander County and Southern Eureka County; and 4 more areas. In effect now, until 2027-01-02 22:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
-  "latitude": 40.5818,
-  "longitude": -115.3765
  },
  {
   "description": "Winter Storm Warning from NWS Hanford CA: Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
@@ -60,16 +60,10 @@
   "longitude": -110.5055
  },
  {
-  "description": "Winter Storm Warning from NWS Las Vegas NV: Sheep Range; Spring Mountains-Red Rock Canyon; Esmeralda and Central Nye County; White Mountains of Inyo County; and 1 more area. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Las Vegas NV: Sheep Range; Spring Mountains-Red Rock Canyon; Eastern Sierra Slopes of Inyo County; White Mountains of Inyo County; and 1 more area. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.5764&lon=-116.9511",
   "latitude": 37.5764,
   "longitude": -116.9511
- },
- {
-  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Ventura, CA; Los Angeles, CA; Santa Barbara, CA; San Luis Obispo, CA. In effect now, until 2027-01-01 10:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.6093&lon=-119.6168",
-  "latitude": 34.6093,
-  "longitude": -119.6168
  },
  {
   "description": "Flood Warning from NWS Newport/Morehead City NC: Pitt, NC; Jones, NC; Lenoir, NC; Greene, NC. In effect now, until 2027-01-05 01:00 (UTC-05:00).",
@@ -96,10 +90,10 @@
   "longitude": -111.7689
  },
  {
-  "description": "Severe Thunderstorm Warning from NWS Los Angeles/Oxnard CA: Los Angeles, CA; Ventura, CA; Santa Barbara, CA. In effect now, until 2027-01-01 07:30 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.2569&lon=-119.1466",
-  "latitude": 34.2569,
-  "longitude": -119.1466
+  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Los Angeles, CA; Ventura, CA; Santa Barbara, CA. In effect now, until 2027-01-01 10:15 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.1139&lon=-118.6622",
+  "latitude": 34.1139,
+  "longitude": -118.6622
  },
  {
   "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ. In effect now, until 2027-01-03 13:00 (UTC-05:00).",
@@ -150,10 +144,10 @@
   "longitude": -119.1611
  },
  {
-  "description": "Tornado Warning from NWS Los Angeles/Oxnard CA: Los Angeles, CA. In effect now, until 2027-01-01 07:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.9716&lon=-118.2524",
-  "latitude": 33.9716,
-  "longitude": -118.2524
+  "description": "Tornado Warning from NWS Los Angeles/Oxnard CA: Los Angeles, CA. In effect now, until 2027-01-01 08:15 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.1319&lon=-118.1733",
+  "latitude": 34.1319,
+  "longitude": -118.1733
  },
  {
   "description": "Winter Storm Warning from NWS Pueblo CO: Eastern San Juan Mountains Above 10000 Ft. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",

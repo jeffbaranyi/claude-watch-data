@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T14:53:33Z",
- "rows": 8366,
- "adverse": 1670,
+ "updated": "2027-01-01T15:53:42Z",
+ "rows": 8359,
+ "adverse": 1457,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,18 +22,18 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 187,
-   "adverse": 187,
-   "records_read": 1198,
+   "segments": 194,
+   "adverse": 194,
+   "records_read": 1205,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 9,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
-    "neighbors too far apart to join": 9
+    "neighbors too far apart to join": 12
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 41
+   "checkpoints_shown_as_points": 40
   },
   "Colorado": {
    "status": "partial",
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 433,
-   "adverse": 103,
-   "records_read": 433,
+   "segments": 415,
+   "adverse": 109,
+   "records_read": 415,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 382,
+   "adverse": 364,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -246,22 +246,25 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 75,
-   "adverse": 59,
-   "records_read": 89,
-   "adverse_not_drawn": 7,
+   "segments": 79,
+   "adverse": 69,
+   "records_read": 94,
+   "adverse_not_drawn": 10,
    "left_out": {
     "report expired": 27,
-    "no report given": 6,
-    "line did not match the report": 2,
-    "no line could be drawn": 8
+    "no line could be drawn": 11,
+    "line did not match the report": 1,
+    "no report given": 4
    },
    "no_line": [
+    "OR 3: Flora, milepost 15.72 to 15.72",
     "OR 35: Parkdale, milepost 68 to 83.55",
+    "OR 35: Hood River, milepost 101.82 to 101.82",
+    "OR 82: Minam Summit, milepost 33 to 33",
+    "OR 82: Enterprise, milepost 63.95 to 63.95",
     "OR 86: Halfway Hill, milepost 47.24 to 47.24",
     "US 197: The Dalles, milepost 3.6 to 3.6",
     "US 197: Maupin, milepost 45.09 to 45.09",
-    "US 20: Drinkwater Summit, milepost 174.4 to 184.7",
     "US 395: Lakeview, milepost 142.64 to 142.64",
     "US 97: Moro, milepost 17.96 to 17.96",
     "US 97: Shaniko, milepost 56.04 to 56.04"
@@ -283,7 +286,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 475,
+   "adverse": 486,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -301,7 +304,7 @@
    "status": "full",
    "note": "",
    "segments": 280,
-   "adverse": 90,
+   "adverse": 60,
    "records_read": 280,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -314,9 +317,9 @@
   "Virginia": {
    "status": "partial",
    "note": "Only roads with a problem are listed. County-wide ratings of secondary roads are left out.",
-   "segments": 46,
-   "adverse": 46,
-   "records_read": 46,
+   "segments": 47,
+   "adverse": 47,
+   "records_read": 47,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -349,7 +352,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 237,
+   "adverse": 37,
    "records_read": 1270,
    "adverse_not_drawn": 0,
    "left_out": {
@@ -364,12 +367,12 @@
   "Wyoming": {
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
-   "segments": 259,
+   "segments": 258,
    "adverse": 82,
-   "records_read": 354,
-   "adverse_not_drawn": 37,
+   "records_read": 355,
+   "adverse_not_drawn": 36,
    "left_out": {
-    "no line could be drawn": 95,
+    "no line could be drawn": 97,
     "same as a one-direction row": 1
    },
    "no_line": [
@@ -402,6 +405,7 @@
     "WY 196: between I-25 and Kaycee",
     "WY 196: between Kaycee and Beaver Creek",
     "WY 270: between Manville and US 18/85",
+    "WY 387: between Midwest and Pine Tree Jct",
     "WY 487: between the South Jct WY 77 and the North Jct WY 77",
     "US 26: between I-25, Dwyer Jct and Guernsey",
     "WY 319: between I-25 / US 26/87 and US 18/20",
@@ -443,6 +447,7 @@
     "WY 450: between Newcastle and WY 116",
     "US 16: between Canyon Creek Rd and Sheep Mountain Rd",
     "US 16: between Sheep Mountain Rd and Hunter Ranger Station",
+    "WY 387: between Pine Tree Jct and Wright",
     "WY 194: between Story and End of State Route",
     "WY 335: between US 87 and Red Grade Rd",
     "WY 336: between Sheridan and Dutch Creek Rd",
