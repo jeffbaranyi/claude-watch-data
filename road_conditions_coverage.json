@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T07:54:00Z",
- "rows": 8358,
- "adverse": 1300,
+ "updated": "2027-01-01T08:53:37Z",
+ "rows": 8370,
+ "adverse": 1173,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,9 +22,9 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 178,
-   "adverse": 178,
-   "records_read": 1189,
+   "segments": 179,
+   "adverse": 179,
+   "records_read": 1190,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 7,
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 438,
-   "adverse": 70,
-   "records_read": 438,
+   "segments": 448,
+   "adverse": 74,
+   "records_read": 448,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -348,9 +348,9 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 488,
+   "adverse": 343,
    "records_read": 1270,
-   "adverse_not_drawn": 1,
+   "adverse_not_drawn": 0,
    "left_out": {
     "no line could be drawn": 3
    },
@@ -363,10 +363,10 @@
   "Wyoming": {
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
-   "segments": 258,
-   "adverse": 61,
-   "records_read": 353,
-   "adverse_not_drawn": 35,
+   "segments": 259,
+   "adverse": 74,
+   "records_read": 354,
+   "adverse_not_drawn": 37,
    "left_out": {
     "no line could be drawn": 95,
     "same as a one-direction row": 1
