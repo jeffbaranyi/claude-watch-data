@@ -42,17 +42,17 @@
   "as_of": ""
  },
  {
-  "description": "Flash Flood Warning from NWS San Francisco CA: Monterey, CA. In effect now, until 2026-12-31 15:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=36.2529&lon=-121.7054",
-  "latitude": 36.2529,
-  "longitude": -121.7054,
+  "description": "Flash Flood Warning from NWS San Diego CA: Orange, CA. In effect now, until 2026-12-31 17:15 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.5928&lon=-117.6568",
+  "latitude": 33.5928,
+  "longitude": -117.6568,
   "category": "Flood",
   "priority": "High",
   "title": "Flash Flood Warning",
-  "place": "NWS San Francisco CA",
-  "details": "Monterey, CA",
+  "place": "NWS San Diego CA",
+  "details": "Orange, CA",
   "starts": "",
-  "ends": "2026-12-31T23:00:00Z",
+  "ends": "2027-01-01T01:15:00Z",
   "as_of": ""
  },
  {
@@ -182,7 +182,7 @@
   "as_of": "2026-12-31T15:30:00Z"
  },
  {
-  "description": "Flight and airspace limits after US strikes, Havana, Cuba. US airlines remain barred from eastern Cuba airspace until 2 p.m. Eastern on January 1. Reuters reported some flights to Havana have returned since Monday’s US strikes, but American Airlines does not plan to resume until January 2. As of 2026-12-30 21:07 UTC.",
+  "description": "Flight and airspace limits after US strikes, Havana, Cuba. US airlines remain barred from eastern Cuba airspace until 2 p.m. Eastern on January 1. Reuters reported some flights to Havana have returned since Monday’s US strikes, but American Airlines does not plan to resume until January 2. As of 2026-12-31 22:45 UTC.",
   "url": "https://www.thecontrail.org/cuba-miami-airspace-rumors-faa-special-operations-reroutes-dec-2026/",
   "latitude": 23.133,
   "longitude": -82.383,
@@ -193,7 +193,7 @@
   "details": "US airlines remain barred from eastern Cuba airspace until 2 p.m. Eastern on January 1. Reuters reported some flights to Havana have returned since Monday’s US strikes, but American Airlines does not plan to resume until January 2.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-30T21:07:00Z"
+  "as_of": "2026-12-31T22:45:00Z"
  },
  {
   "description": "Volcano evacuations and curfew, Canlaon City, Negros, Philippines. Kanlaon Volcano is at Alert Level 3 and Canlaon City has a curfew from 10 p.m. to 4 a.m. Reports on December 29 counted 5,344 people in evacuation centers. As of 2026-12-31.",
@@ -239,7 +239,7 @@
  },
  {
   "description": "Evacuation warnings for flooding, Monterey County, CA (shown at Carmel Valley). Evacuation warnings, not orders, remain for the Carmel River, Bolsa Knolls and Pajaro areas. In Santa Cruz County, warnings cover areas including Pajaro Dunes, Watsonville and Capitola. As of 2026-12-31 19:06 UTC.",
-  "url": "https://www.ksbw.com/article/december-29-winter-storm-evacuation-orders-in-santa-cruz-county-tens-of-thousand-without-power/74815048",
+  "url": "https://www.ksbw.com/article/december-31-winter-storm-evacuation-orders-santa-cruz-county/74824457",
   "latitude": 36.5061,
   "longitude": -121.7659,
   "category": "Evacuation",
@@ -280,7 +280,7 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Evacuation warnings for flood-prone areas, Ventura County, CA (shown at Ventura). Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon. Parts of Simi Valley near the Sandy Fire burn area were added. As of 2026-12-31 22:01 UTC.",
+  "description": "Evacuation warnings for flood-prone areas, Ventura County, CA (shown at Ventura). Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon. Parts of Simi Valley near the Sandy Fire burn area were added. As of 2026-12-31 23:01 UTC.",
   "url": "https://www.yahoo.com/news/weather-news/articles/live-storm-coverage-latest-evacuation-135527124.html",
   "latitude": 34.2783,
   "longitude": -119.2932,
@@ -291,7 +291,7 @@
   "details": "Warnings took effect at 6 p.m. Wednesday for areas including Matilija Canyon, Creek Road in Oak View, Camp Chaffee, Ventura Beach RV Resort, Camarillo Springs, Lewis Road and Carlisle Canyon. Parts of Simi Valley near the Sandy Fire burn area were added.",
   "starts": "2026-12-31T02:00:00Z",
   "ends": "",
-  "as_of": "2026-12-31T22:01:00Z"
+  "as_of": "2026-12-31T23:01:00Z"
  },
  {
   "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2026-12-31 21:56 UTC.",
@@ -432,6 +432,20 @@
   "starts": "",
   "ends": "",
   "as_of": "2026-12-31T22:01:00Z"
+ },
+ {
+  "description": "Possible tornado under investigation, Altadena, CA. Strong winds damaged a trailer on Thursday. A National Weather Service meteorologist said a tornado was likely, but it is not confirmed and a survey team was sent. No injuries had been officially reported. As of 2026-12-31 22:46 UTC.",
+  "url": "https://www.ksbw.com/article/nws-possible-tornado-damage-southern-california/74825133",
+  "latitude": 34.1897,
+  "longitude": -118.1312,
+  "category": "Infrastructure",
+  "priority": "High",
+  "title": "Possible tornado under investigation",
+  "place": "Altadena, CA",
+  "details": "Strong winds damaged a trailer on Thursday. A National Weather Service meteorologist said a tornado was likely, but it is not confirmed and a survey team was sent. No injuries had been officially reported.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-31T22:46:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2026-12-31 05:50 UTC.",
@@ -616,7 +630,21 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Jacksonville FL: Brantley, GA; Pierce, GA; Ware, GA; Columbia, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; and 8 more areas. In effect now in some areas, later in others, until 2027-01-02 09:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.5430&lon=-119.0936",
+  "latitude": 34.543,
+  "longitude": -119.0936,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "High Wind Warning",
+  "place": "NWS Los Angeles/Oxnard CA",
+  "details": "Santa Barbara County Southwestern Coast; Santa Ynez Mountains Western Range; Santa Ynez Mountains Eastern Range; Santa Barbara County Interior Mountains; and 8 more areas",
+  "starts": "",
+  "ends": "2027-01-02T17:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Flood Warning from NWS Jacksonville FL: Pierce, GA; Ware, GA; Brantley, GA; Columbia, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.4521&lon=-82.0355",
   "latitude": 30.4521,
   "longitude": -82.0355,
@@ -624,7 +652,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Jacksonville FL",
-  "details": "Brantley, GA; Pierce, GA; Ware, GA; Columbia, FL; and 7 more areas",
+  "details": "Pierce, GA; Ware, GA; Brantley, GA; Columbia, FL; and 7 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -644,7 +672,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Elko NV: Southern Lander County and Southern Eureka County; Northern Elko County; Southwest Elko County; South Central Elko County; and 4 more areas. In effect now in some areas, later in others, until 2027-01-02 22:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Elko NV: Northern Elko County; Southwest Elko County; South Central Elko County; Southern Lander County and Southern Eureka County; and 4 more areas. In effect now in some areas, later in others, until 2027-01-02 22:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
   "latitude": 40.5818,
   "longitude": -115.3765,
@@ -652,7 +680,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Elko NV",
-  "details": "Southern Lander County and Southern Eureka County; Northern Elko County; Southwest Elko County; South Central Elko County; and 4 more areas",
+  "details": "Northern Elko County; Southwest Elko County; South Central Elko County; Southern Lander County and Southern Eureka County; and 4 more areas",
   "starts": "",
   "ends": "2027-01-03T06:00:00Z",
   "as_of": ""
@@ -686,7 +714,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Yellowstone National Park; Jackson Hole; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055,
@@ -694,7 +722,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Riverton WY",
-  "details": "Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas",
+  "details": "Wind River Mountains East; Yellowstone National Park; Jackson Hole; Teton and Gros Ventre Mountains; and 2 more areas",
   "starts": "",
   "ends": "2027-01-01T18:00:00Z",
   "as_of": ""
@@ -840,20 +868,6 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains. In effect now, until 2026-12-31 16:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
-  "latitude": 34.7342,
-  "longitude": -119.1611,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "High Wind Warning",
-  "place": "NWS Los Angeles/Oxnard CA",
-  "details": "Northern Ventura County Mountains; Eastern San Gabriel Mountains",
-  "starts": "",
-  "ends": "2027-01-01T00:00:00Z",
-  "as_of": ""
- },
- {
   "description": "Winter Storm Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains. Starts 2026-12-31 16:00 (UTC-08:00), until 2027-01-02 10:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
@@ -865,6 +879,20 @@
   "details": "Northern Ventura County Mountains; Eastern San Gabriel Mountains",
   "starts": "2027-01-01T00:00:00Z",
   "ends": "2027-01-02T18:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "High Wind Warning from NWS Anchorage AK: Atka and Adak. In effect now, until 2026-12-31 19:00 (UTC-09:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=52.1822&lon=-174.2902",
+  "latitude": 52.1822,
+  "longitude": -174.2902,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "High Wind Warning",
+  "place": "NWS Anchorage AK",
+  "details": "Atka and Adak",
+  "starts": "",
+  "ends": "2027-01-01T04:00:00Z",
   "as_of": ""
  },
  {
@@ -896,21 +924,7 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS Anchorage AK: Atka and Adak. In effect now, until 2026-12-31 19:00 (UTC-09:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=52.1822&lon=-174.2902",
-  "latitude": 52.1822,
-  "longitude": -174.2902,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "High Wind Warning",
-  "place": "NWS Anchorage AK",
-  "details": "Atka and Adak",
-  "starts": "",
-  "ends": "2027-01-01T04:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind. As of 2026-12-31 22:25 UTC.",
+  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind. As of 2026-12-31 23:26 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 36.0719,
   "longitude": -115.1634,
@@ -921,7 +935,7 @@
   "details": "Arriving flights delayed 49 minutes on average, up to 3 hours and 30 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T22:25:48Z"
+  "as_of": "2026-12-31T23:26:06Z"
  },
  {
   "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Electronic health records came back across the network on Thursday morning, 11 days after systems were taken offline. Pharmacy, imaging and laboratory systems are being reconnected in phases. As of 2026-12-31.",
@@ -994,8 +1008,8 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Rose Parade moved by storm, Pasadena, CA. Organizers confirmed that the Rose Parade will be held at 8 a.m. on Saturday, January 2, instead of January 1. The Rose Bowl game is still set for 5 p.m. Friday. As of 2026-12-31 21:52 UTC.",
-  "url": "https://patch.com/california/san-diego/worst-socal-storm-hits-tonight-county-county-guide-flooding-evacs-closures",
+  "description": "Rose Parade moved by storm, Pasadena, CA. Organizers confirmed that the Rose Parade will be held at 8 a.m. on Saturday, January 2, instead of January 1. The Rose Bowl game is still set for 5 p.m. Friday. As of 2026-12-31 21:43 UTC.",
+  "url": "https://mynewsla.com/weather/2026/12/31/rose-parade-officially-reset-for-saturday-amid-stormy-weather/",
   "latitude": 34.1478,
   "longitude": -118.1445,
   "category": "Crowds",
@@ -1005,7 +1019,21 @@
   "details": "Organizers confirmed that the Rose Parade will be held at 8 a.m. on Saturday, January 2, instead of January 1. The Rose Bowl game is still set for 5 p.m. Friday.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T21:52:00Z"
+  "as_of": "2026-12-31T21:43:00Z"
+ },
+ {
+  "description": "Storm power outages, Santa Cruz, CA. More than 9,400 PG&E customers in Santa Cruz County and nearly 8,200 in Monterey County were without power on Thursday morning. As of 2026-12-31 19:06 UTC.",
+  "url": "https://www.ksbw.com/article/december-31-winter-storm-evacuation-orders-santa-cruz-county/74824457",
+  "latitude": 36.9741,
+  "longitude": -122.0308,
+  "category": "Power",
+  "priority": "Medium",
+  "title": "Storm power outages",
+  "place": "Santa Cruz, CA",
+  "details": "More than 9,400 PG&E customers in Santa Cruz County and nearly 8,200 in Monterey County were without power on Thursday morning.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2026-12-31T19:06:00Z"
  },
  {
   "description": "Stormwarning, Austria, Zentralanstalt für Meteorologie und Geodynamik. Spittal an der Drau; Innsbruck (Land); Schwaz; Imst; Landeck; Bludenz; Reutte; Bregenz; Feldkirch; Dornbirn; Innsbruck (Stadt). Severe on the international warning scale. 11 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 13:14 UTC.",
@@ -1076,20 +1104,6 @@
   "starts": "2026-12-31T02:59:27Z",
   "ends": "2027-01-01T02:59:27Z",
   "as_of": "2026-12-31T02:59:27Z"
- },
- {
-  "description": "Wind Orange Warning, Bosnia and Herzegovina, Federalni hidrometeorološki zavod BiH. Sarajevo; Visegrad; Livno; Foca; Trebinje. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-30 05:54 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/ba-fhmzbih-bs/2026/12/29/12/37/30-3d09ee750d4992e7bdfbd84e067aac59.xml",
-  "latitude": 43.8326,
-  "longitude": 17.9227,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Wind Orange Warning",
-  "place": "Bosnia and Herzegovina, Federalni hidrometeorološki zavod BiH",
-  "details": "Sarajevo; Visegrad; Livno; Foca; Trebinje. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-31T05:00:00Z",
-  "ends": "2026-12-31T22:59:59Z",
-  "as_of": "2026-12-30T05:54:05Z"
  },
  {
   "description": "Wind, Belarus, State institution 'Republican center for hydrometeorology, control of radioactive contamination and environmental monitoring'. Brest Region; Mogilev Region; Grodno Region. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 18:47 UTC.",
@@ -1442,20 +1456,6 @@
   "as_of": "2026-12-31T15:05:51Z"
  },
  {
-  "description": "Wind, Guinea-Bissau, Instituto Nacional de Meteorologia da Guine-Bissau. Em todo o território nacional da Guiné-Bissau. Issued as “Vento”. Severe on the international warning scale. As of 2026-12-29 12:48 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/gw-inm-pt/2026/12/29/12/48/00-c7099f5eabe75349126f9116470f045d.xml",
-  "latitude": 12.0477,
-  "longitude": -14.9206,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Wind",
-  "place": "Guinea-Bissau, Instituto Nacional de Meteorologia da Guine-Bissau",
-  "details": "Em todo o território nacional da Guiné-Bissau. Issued as “Vento”. Severe on the international warning scale.",
-  "starts": "2026-12-29T10:00:00Z",
-  "ends": "2026-12-31T23:00:00Z",
-  "as_of": "2026-12-29T12:48:00Z"
- },
- {
   "description": "Orange Snow-ice Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Piemonte; Valle d'Aosta. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:59 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2026/12/31/10/59/53-12a82e04a849e8bf9dc12fb92544e32c.xml",
   "latitude": 45.061,
@@ -1470,29 +1470,15 @@
   "as_of": "2026-12-31T10:59:53Z"
  },
  {
-  "description": "Orange Wind Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Piemonte; Toscana; Emilia e Romagna; Liguria. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:59 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2026/12/31/10/59/53-7bc5165a977ffc74a02c3e485972ef0f.xml",
-  "latitude": 45.061,
-  "longitude": 7.9268,
+  "description": "Orange Wind Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Toscana; Sardegna; Emilia e Romagna; Liguria. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:59 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2026/12/31/10/59/53-ad1fa5c5f3d4d24d8d67f352938457a0.xml",
+  "latitude": 43.46,
+  "longitude": 11.1367,
   "category": "Wind",
   "priority": "Medium",
   "title": "Orange Wind Warning",
   "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
-  "details": "Piemonte; Toscana; Emilia e Romagna; Liguria. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-01T15:00:00Z",
-  "ends": "2027-01-02T22:59:00Z",
-  "as_of": "2026-12-31T10:59:53Z"
- },
- {
-  "description": "Orange Wind Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Sardegna. Severe on the international warning scale. As of 2026-12-31 10:59 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2026/12/31/10/59/54-82098a8f95bd29d829b9b607649a096.xml",
-  "latitude": 40.0902,
-  "longitude": 9.0362,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Orange Wind Warning",
-  "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
-  "details": "Sardegna. Severe on the international warning scale.",
+  "details": "Toscana; Sardegna; Emilia e Romagna; Liguria. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2026-12-31T23:00:00Z",
   "ends": "2027-01-02T22:59:00Z",
   "as_of": "2026-12-31T10:59:54Z"
@@ -1694,20 +1680,6 @@
   "as_of": "2026-12-31T10:08:50Z"
  },
  {
-  "description": "Severe wind on mountains warning, Slovakia, Slovenský hydrometeorologický ústav. Liptovský Mikuláš; Brezno; Poprad; Banská Bystrica; Ružomberok. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:58 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/sk-shmu-sk/2026/12/31/10/58/45-c0fffb06210baabf07a2c42c468730b1.xml",
-  "latitude": 49.0527,
-  "longitude": 19.707,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Severe wind on mountains warning",
-  "place": "Slovakia, Slovenský hydrometeorologický ústav",
-  "details": "Liptovský Mikuláš; Brezno; Poprad; Banská Bystrica; Ružomberok. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-01T17:00:00Z",
-  "ends": "2027-01-02T07:00:00Z",
-  "as_of": "2026-12-31T10:58:45Z"
- },
- {
   "description": "Severe rain warning, Slovakia, Slovenský hydrometeorologický ústav. Liptovský Mikuláš; Brezno; Michalovce; Banská Bystrica; Snina; Humenné; Ružomberok; Sobrance. Severe on the international warning scale. 8 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:58 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/sk-shmu-sk/2026/12/31/10/58/45-3a630252f9ceaccf510fdc8cba0359f9.xml",
   "latitude": 49.0527,
@@ -1720,6 +1692,48 @@
   "starts": "2026-12-31T09:10:00Z",
   "ends": "2027-01-01T06:00:00Z",
   "as_of": "2026-12-31T10:58:45Z"
+ },
+ {
+  "description": "Severe wind on mountains warning, Slovakia, Slovenský hydrometeorologický ústav. Liptovský Mikuláš; Brezno; Poprad; Banská Bystrica; Ružomberok. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 22:39 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/sk-shmu-sk/2026/12/31/22/39/21-9fab98613aa2919ac0f0104fb158b419.xml",
+  "latitude": 49.0527,
+  "longitude": 19.707,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Severe wind on mountains warning",
+  "place": "Slovakia, Slovenský hydrometeorologický ústav",
+  "details": "Liptovský Mikuláš; Brezno; Poprad; Banská Bystrica; Ružomberok. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T17:00:00Z",
+  "ends": "2027-01-02T11:00:00Z",
+  "as_of": "2026-12-31T22:39:21Z"
+ },
+ {
+  "description": "Orange wind warning, Bosnia and Herzegovina. Banja Luka; Trebinje; Foca; Mostar; Sarajevo; Livno; Bihac; Tuzla. The source gives area names without coordinates, so the marker sits on the capital, Sarajevo, not on the warned area. As of 2026-12-31 13:10 UTC.",
+  "url": "https://meteoalarm.org/en/live/region/BA",
+  "latitude": 43.8486,
+  "longitude": 18.3564,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Orange wind warning",
+  "place": "Bosnia and Herzegovina",
+  "details": "Banja Luka; Trebinje; Foca; Mostar; Sarajevo; Livno; Bihac; Tuzla. The source gives area names without coordinates, so the marker sits on the capital, Sarajevo, not on the warned area.",
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T22:59:59Z",
+  "as_of": "2026-12-31T13:10:03Z"
+ },
+ {
+  "description": "Orange rain warning, Bosnia and Herzegovina. Trebinje; Livno; Mostar. The source gives area names without coordinates, so the marker sits on the capital, Sarajevo, not on the warned area. As of 2026-12-31 13:10 UTC.",
+  "url": "https://meteoalarm.org/en/live/region/BA",
+  "latitude": 43.8486,
+  "longitude": 18.3564,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Orange rain warning",
+  "place": "Bosnia and Herzegovina",
+  "details": "Trebinje; Livno; Mostar. The source gives area names without coordinates, so the marker sits on the capital, Sarajevo, not on the warned area.",
+  "starts": "2027-01-01T23:00:00Z",
+  "ends": "2027-01-02T22:59:59Z",
+  "as_of": "2026-12-31T13:10:03Z"
  },
  {
   "description": "Orange rain warning, Croatia. Primorsko-goranska. The source gives area names without coordinates, so the marker sits on the capital, Zagreb, not on the warned area. As of 2026-12-31 12:00 UTC.",
@@ -1762,6 +1776,34 @@
   "starts": "2027-01-01T23:00:00Z",
   "ends": "2027-01-03T22:59:59Z",
   "as_of": "2026-12-31T16:39:30Z"
+ },
+ {
+  "description": "Volcanic activity, Semeru, Indonesia. Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 22:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 22:42 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8bc44d8d-2a40-4de6-bd85-d5b165c44241",
+  "latitude": -8.108,
+  "longitude": 112.92,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Semeru, Indonesia",
+  "details": "Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 22:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2025-12-17T06:39:59Z",
+  "ends": "2027-01-05T22:42:00Z",
+  "as_of": "2026-12-31T22:42:13Z"
+ },
+ {
+  "description": "Volcanic activity, Nevados de Chillán, Chile. Volcanic activity has been reported for Nevados de Chillán in Chile, by the Buenos Aires Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 22:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 22:41 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=33fe3746-0214-4cd5-90b2-51326da22338",
+  "latitude": -36.863,
+  "longitude": -71.377,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Nevados de Chillán, Chile",
+  "details": "Volcanic activity has been reported for Nevados de Chillán in Chile, by the Buenos Aires Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 22:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-31T16:29:59Z",
+  "ends": "2027-01-05T22:41:32Z",
+  "as_of": "2026-12-31T22:41:57Z"
  },
  {
   "description": "Volcanic activity, Sangay, Ecuador. Volcanic activity has been reported for Sangay in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 21:43:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 21:50 UTC.",
@@ -1916,34 +1958,6 @@
   "starts": "2025-12-17T01:59:59Z",
   "ends": "2027-01-05T17:59:00Z",
   "as_of": "2026-12-31T17:59:21Z"
- },
- {
-  "description": "Volcanic activity, Nevados de Chillán, Chile. Volcanic activity has been reported for Nevados de Chillán in Chile, by the Buenos Aires Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 16:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 16:48 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=33fe3746-0214-4cd5-90b2-51326da22338",
-  "latitude": -36.863,
-  "longitude": -71.377,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Nevados de Chillán, Chile",
-  "details": "Volcanic activity has been reported for Nevados de Chillán in Chile, by the Buenos Aires Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 16:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-31T16:29:59Z",
-  "ends": "2027-01-05T16:47:56Z",
-  "as_of": "2026-12-31T16:48:14Z"
- },
- {
-  "description": "Volcanic activity, Semeru, Indonesia. Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 16:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 16:37 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8bc44d8d-2a40-4de6-bd85-d5b165c44241",
-  "latitude": -8.108,
-  "longitude": 112.92,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Semeru, Indonesia",
-  "details": "Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 16:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2025-12-17T06:39:59Z",
-  "ends": "2027-01-05T16:36:56Z",
-  "as_of": "2026-12-31T16:37:21Z"
  },
  {
   "description": "Landslide risk (computer model), Cordillera Oriental, E of Camargo, Chuquisaca, Bolivia. The NASA Global Model of Models LHASA has issued a Landslide warning for December 31, 2026 14:15:30 UTC through January 01, 2027 02:53:03 UTC for Cordillera Oriental, E of Camargo, Chuquisaca, Bolivia. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 14:23 UTC.",

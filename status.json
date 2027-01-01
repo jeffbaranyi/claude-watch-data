@@ -1,42 +1,42 @@
 {
  "tables": {
   "global_watch": {
-   "updated": "2026-12-31T22:26:26Z",
-   "rows": 166,
+   "updated": "2026-12-31T23:26:42Z",
+   "rows": 167,
    "held": false
   },
   "disruptive_weather": {
-   "updated": "2026-12-31T22:25:04Z",
+   "updated": "2026-12-31T23:24:54Z",
    "rows": 29,
    "held": false
   },
   "road_closures": {
-   "updated": "2026-12-31T22:53:50Z",
-   "rows": 99,
+   "updated": "2026-12-31T23:53:45Z",
+   "rows": 106,
    "held": false
   },
   "traffic_cameras": {
-   "updated": "2026-12-31T22:53:50Z",
-   "rows": 34614,
+   "updated": "2026-12-31T23:53:46Z",
+   "rows": 34615,
    "held": false
   },
   "message_signs": {
-   "updated": "2026-12-31T22:53:50Z",
-   "rows": 5255,
+   "updated": "2026-12-31T23:53:46Z",
+   "rows": 5256,
    "held": false
   },
   "incidents": {
-   "updated": "2026-12-31T22:53:58Z",
-   "rows": 412,
+   "updated": "2026-12-31T23:53:54Z",
+   "rows": 400,
    "held": false
   },
   "road_conditions": {
-   "updated": "2026-12-31T22:53:50Z",
-   "rows": 8343,
+   "updated": "2026-12-31T23:53:46Z",
+   "rows": 8351,
    "held": false
   },
   "chain_controls": {
-   "updated": "2026-12-31T22:53:50Z",
+   "updated": "2026-12-31T23:53:46Z",
    "rows": 1002,
    "held": false
   },
