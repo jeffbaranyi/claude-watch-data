@@ -70,7 +70,7 @@
   "as_of": ""
  },
  {
-  "description": "Airport closed, Idaho Falls Regional Airport (IDA). FAA notice: !IDA 01/008 IDA AD AP CLSD EXC 15MIN \rPPR 118.5 2701010323-2701011400 Reopens Jan 01 at 14:00 UTC. As of 2027-01-01 05:24 UTC.",
+  "description": "Airport closed, Idaho Falls Regional Airport (IDA). FAA notice: !IDA 01/008 IDA AD AP CLSD EXC 15MIN \rPPR 118.5 2701010323-2701011400 Reopens Jan 01 at 14:00 UTC. As of 2027-01-01 06:24 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 43.5208,
   "longitude": -112.0661,
@@ -81,7 +81,7 @@
   "details": "FAA notice: !IDA 01/008 IDA AD AP CLSD EXC 15MIN \rPPR 118.5 2701010323-2701011400 Reopens Jan 01 at 14:00 UTC.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T05:24:32Z"
+  "as_of": "2027-01-01T06:24:36Z"
  },
  {
   "description": "Demonstrations and street closures near the Capitol, Washington, DC. Police plan to close Pennsylvania Avenue NW from 3rd Street to Constitution Avenue and ban parking nearby from 6 a.m. to 8 p.m. Constitution Avenue and 3rd Street may also close from 10 a.m. to 5 p.m. Times can change. As of 2026-12-29.",
@@ -280,7 +280,7 @@
   "as_of": "2027-01-01T04:45:00Z"
  },
  {
-  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2027-01-01 02:17 UTC.",
+  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2027-01-01 05:48 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 37.1305,
   "longitude": -121.6544,
@@ -291,7 +291,7 @@
   "details": "Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T02:17:00Z"
+  "as_of": "2027-01-01T05:48:00Z"
  },
  {
   "description": "Nor’easter power outages, West Virginia (shown at Charleston). FirstEnergy, which owns Mon Power, had 21,000 West Virginia customers without power on Thursday, and Appalachian Power had about 2,600. Mon Power hopes to have most of its customers back by midnight Saturday. As of 2026-12-31 22:40 UTC.",
@@ -322,7 +322,7 @@
   "as_of": "2026-12-31T08:12:00Z"
  },
  {
-  "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2027-01-01 04:17 UTC.",
+  "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2027-01-01 05:48 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 35.18,
   "longitude": -120.7318,
@@ -333,7 +333,7 @@
   "details": "San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T04:17:00Z"
+  "as_of": "2027-01-01T05:48:00Z"
  },
  {
   "description": "Avalanche buried a village, Gurez valley, Bandipora district, Indian-administered Kashmir. An avalanche buried a village in the Gurez valley. The toll is disputed: police reported 31 bodies recovered and 25 people missing, while federal minister Jitendra Singh said at least 65 died. The marker is the district’s main town, not the village. As of 2027-01-01 02:00 UTC.",
@@ -448,16 +448,16 @@
   "as_of": "2027-01-01"
  },
  {
-  "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 04:30 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2026/12/31/05/50/11-edb9a76b533cd7b7e732d50646721ccd.xml",
+  "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2027-01-01 04:30 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2027/01/01/04/30/17-cd30d1bf7c2e69d8934e66399e0399fd.xml",
   "latitude": -17.4679,
   "longitude": 125.8155,
   "category": "Heat",
   "priority": "High",
   "title": "Extreme Heat",
   "place": "Australia, Bureau of Meteorology",
-  "details": "Western Australia: Kimberley District. Extreme on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-31T05:50:11Z",
+  "details": "Western Australia: Kimberley District. Extreme on the international warning scale.",
+  "starts": "2027-01-01T04:30:17Z",
   "ends": "2027-01-02T04:30:17Z",
   "as_of": "2027-01-01T04:30:17Z"
  },
@@ -700,7 +700,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Riverton WY: Yellowstone National Park; Teton and Gros Ventre Mountains; Salt River and Wyoming Ranges; Wind River Mountains East; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055,
@@ -708,7 +708,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Riverton WY",
-  "details": "Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas",
+  "details": "Yellowstone National Park; Teton and Gros Ventre Mountains; Salt River and Wyoming Ranges; Wind River Mountains East; and 2 more areas",
   "starts": "",
   "ends": "2027-01-01T18:00:00Z",
   "as_of": ""
@@ -826,20 +826,6 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Reno NV: Greater Reno-Carson City-Minden Area; Lassen-Eastern Plumas-Eastern Sierra Counties. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.4660&lon=-120.5471",
-  "latitude": 40.466,
-  "longitude": -120.5471,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Reno NV",
-  "details": "Greater Reno-Carson City-Minden Area; Lassen-Eastern Plumas-Eastern Sierra Counties",
-  "starts": "",
-  "ends": "2027-01-02T12:00:00Z",
-  "as_of": ""
- },
- {
   "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. Starts 2027-01-01 13:00 (UTC-08:00), until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
   "latitude": 33.6162,
@@ -850,6 +836,20 @@
   "place": "NWS San Diego CA",
   "details": "San Bernardino County Mountains; Riverside County Mountains",
   "starts": "2027-01-01T21:00:00Z",
+  "ends": "2027-01-02T12:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Winter Storm Warning from NWS Reno NV: Greater Reno-Carson City-Minden Area; Lassen-Eastern Plumas-Eastern Sierra Counties. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.4660&lon=-120.5471",
+  "latitude": 40.466,
+  "longitude": -120.5471,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS Reno NV",
+  "details": "Greater Reno-Carson City-Minden Area; Lassen-Eastern Plumas-Eastern Sierra Counties",
+  "starts": "",
   "ends": "2027-01-02T12:00:00Z",
   "as_of": ""
  },
@@ -865,6 +865,20 @@
   "details": "Northern Ventura County Mountains; Eastern San Gabriel Mountains",
   "starts": "",
   "ends": "2027-01-02T18:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Winter Storm Warning from NWS Grand Junction CO: Southwest San Juan Mountains. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.5205&lon=-107.6597",
+  "latitude": 37.5205,
+  "longitude": -107.6597,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS Grand Junction CO",
+  "details": "Southwest San Juan Mountains",
+  "starts": "2027-01-02T12:00:00Z",
+  "ends": "2027-01-03T15:00:00Z",
   "as_of": ""
  },
  {
@@ -1008,18 +1022,18 @@
   "as_of": "2027-01-01T04:45:00Z"
  },
  {
-  "description": "Explosion at New Year’s fireworks, Montataire, France. An explosion during a New Year’s Eve fireworks display injured about 20 people, according to local authorities. The cause was not known. As of 2027-01-01 03:24 UTC.",
-  "url": "https://www.democrata.es/en/international/an-explosion-during-the-new-year-s-eve-fireworks-leaves-about-20-injured-in-montataire/",
+  "description": "Explosion at a New Year’s bonfire, Montataire, France. An explosion after a New Year’s bonfire was lit injured about 20 people, according to the prefecture’s provisional count. The prefecture said the cause is unknown. As of 2027-01-01 02:30 UTC.",
+  "url": "https://www.zinfos974.com/reveillon-du-nouvel-an-une-explosion-fait-une-vingtaine-de-blesses-dans-loise/",
   "latitude": 49.259,
   "longitude": 2.4378,
   "category": "Fire and hazmat",
   "priority": "Medium",
-  "title": "Explosion at New Year’s fireworks",
+  "title": "Explosion at a New Year’s bonfire",
   "place": "Montataire, France",
-  "details": "An explosion during a New Year’s Eve fireworks display injured about 20 people, according to local authorities. The cause was not known.",
+  "details": "An explosion after a New Year’s bonfire was lit injured about 20 people, according to the prefecture’s provisional count. The prefecture said the cause is unknown.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T03:24:00Z"
+  "as_of": "2027-01-01T02:30:00Z"
  },
  {
   "description": "Stormwarning, Austria, Zentralanstalt für Meteorologie und Geodynamik. Spittal an der Drau; Innsbruck (Land); Schwaz; Imst; Landeck; Bludenz; Reutte; Bregenz; Feldkirch; Dornbirn; Innsbruck (Stadt). Severe on the international warning scale. 11 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 13:14 UTC.",
@@ -1036,16 +1050,16 @@
   "as_of": "2026-12-31T13:14:12Z"
  },
  {
-  "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Pilbara and South East Coastal Districts.; Western Australia: Pilbara District. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 04:30 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2026/12/31/05/50/11-edb9a76b533cd7b7e732d50646721ccd.xml",
+  "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Pilbara District. Severe on the international warning scale. As of 2027-01-01 04:30 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/au-bom-en/2027/01/01/04/30/17-cd30d1bf7c2e69d8934e66399e0399fd.xml",
   "latitude": -21.8584,
   "longitude": 118.801,
   "category": "Heat",
   "priority": "Medium",
   "title": "Extreme Heat",
   "place": "Australia, Bureau of Meteorology",
-  "details": "Western Australia: Pilbara and South East Coastal Districts.; Western Australia: Pilbara District. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-31T05:50:11Z",
+  "details": "Western Australia: Pilbara District. Severe on the international warning scale.",
+  "starts": "2027-01-01T04:30:17Z",
   "ends": "2027-01-02T04:30:17Z",
   "as_of": "2027-01-01T04:30:17Z"
  },
@@ -1582,16 +1596,16 @@
   "as_of": "2027-01-01T05:04:00Z"
  },
  {
-  "description": "Orange Coastal Event Warning, Portugal, Instituto Português do Mar e da Atmosfera, I.P.. Coimbra; Leiria; Lisboa; Aveiro; Porto; Braga; Viana do Castelo. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-29 12:13 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/pt-ipma-pt/2026/12/29/12/13/16-690cf85dbfe6f11e9be38e59bdd9151a.xml",
-  "latitude": 40.2268,
-  "longitude": -8.3424,
+  "description": "Orange Coastal Event Warning, Portugal, Instituto Português do Mar e da Atmosfera, I.P.. Leiria; Lisboa. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-29 12:13 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/pt-ipma-pt/2026/12/29/12/13/16-9a8b9aca5eca633676f83ee0256c06f2.xml",
+  "latitude": 39.73,
+  "longitude": -8.7756,
   "category": "Coastal",
   "priority": "Medium",
   "title": "Orange Coastal Event Warning",
   "place": "Portugal, Instituto Português do Mar e da Atmosfera, I.P.",
-  "details": "Coimbra; Leiria; Lisboa; Aveiro; Porto; Braga; Viana do Castelo. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-31T09:00:00Z",
+  "details": "Leiria; Lisboa. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2026-12-31T12:00:00Z",
   "ends": "2027-01-01T09:00:00Z",
   "as_of": "2026-12-29T12:13:16Z"
  },
@@ -1708,62 +1722,6 @@
   "as_of": "2027-01-01T03:09:13Z"
  },
  {
-  "description": "Fog, Saudi Arabia, National Center for Meteorology. Jowf region - Al Qurayyat : The entire governorate; Jowf region - Dawamat Al Jandal : The entire; Jowf region - Tubarjal : The entire governorate. Severe on the international warning scale. As of 2026-12-31 13:39 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/sa-ncm-en/2026/12/31/13/39/42-bd4e3627a171cbc693c7e8d022ad0bbf.xml",
-  "latitude": 29.4773,
-  "longitude": 39.6557,
-  "category": "Fog",
-  "priority": "Medium",
-  "title": "Fog",
-  "place": "Saudi Arabia, National Center for Meteorology",
-  "details": "Jowf region - Al Qurayyat : The entire governorate; Jowf region - Dawamat Al Jandal : The entire; Jowf region - Tubarjal : The entire governorate. Severe on the international warning scale.",
-  "starts": "2026-12-31T22:00:00Z",
-  "ends": "2027-01-01T06:00:00Z",
-  "as_of": "2026-12-31T13:39:42Z"
- },
- {
-  "description": "Fog, Saudi Arabia, National Center for Meteorology. Makkah region - Al Taif : The entire governorate; Asir region - Abha : The entire governorate; Asir region - Ahad Rufaydah : The entire; Asir region - Al Namas : The entire governorate; Asir region - Balqarn : The entire governorate; Asir …. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 14:39 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/sa-ncm-en/2026/12/31/14/38/09-45f2500bf6a8c62bc445c650de690ffe.xml",
-  "latitude": 21.7345,
-  "longitude": 40.7325,
-  "category": "Fog",
-  "priority": "Medium",
-  "title": "Fog",
-  "place": "Saudi Arabia, National Center for Meteorology",
-  "details": "Makkah region - Al Taif : The entire governorate; Asir region - Abha : The entire governorate; Asir region - Ahad Rufaydah : The entire; Asir region - Al Namas : The entire governorate; Asir region - Balqarn : The entire governorate; Asir …. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2026-12-31T18:00:00Z",
-  "ends": "2027-01-01T06:00:00Z",
-  "as_of": "2026-12-31T14:39:54Z"
- },
- {
-  "description": "Fog, Saudi Arabia, National Center for Meteorology. Jazan region - Al Harth : The entire governorate; Jazan region - Ad Dair : The entire governorate; Jazan region - Ar Rayth : The entire governorate; Jazan region - Al Aridah : The entire governorate; Jazan region - Al Aydabi : The entire …. Severe on the international warning scale. As of 2026-12-31 14:31 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/sa-ncm-en/2026/12/31/14/31/04-a08626216782a29c7a34bd8f71d97892.xml",
-  "latitude": 17.6451,
-  "longitude": 42.8276,
-  "category": "Fog",
-  "priority": "Medium",
-  "title": "Fog",
-  "place": "Saudi Arabia, National Center for Meteorology",
-  "details": "Jazan region - Al Harth : The entire governorate; Jazan region - Ad Dair : The entire governorate; Jazan region - Ar Rayth : The entire governorate; Jazan region - Al Aridah : The entire governorate; Jazan region - Al Aydabi : The entire …. Severe on the international warning scale.",
-  "starts": "2026-12-31T18:00:00Z",
-  "ends": "2027-01-01T06:00:00Z",
-  "as_of": "2026-12-31T14:31:04Z"
- },
- {
-  "description": "Heavy Rain, Seychelles, Seychelles Meteorological Authority. Amirantes, Alphonse and Coetivy Island; Aldabra,Assumption,Cosmoledo and Farquhar Island; Mahe,Praslin,La Digue,Silhouette,Bird&Denis Island. Severe on the international warning scale. As of 2026-12-31 06:25 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/sc-meteo-en/2026/12/31/06/25/00-d1f3e54420e7b35dd841e5f78ba5c111.xml",
-  "latitude": -9.6946,
-  "longitude": 51.0041,
-  "category": "Storm",
-  "priority": "Medium",
-  "title": "Heavy Rain",
-  "place": "Seychelles, Seychelles Meteorological Authority",
-  "details": "Amirantes, Alphonse and Coetivy Island; Aldabra,Assumption,Cosmoledo and Farquhar Island; Mahe,Praslin,La Digue,Silhouette,Bird&Denis Island. Severe on the international warning scale.",
-  "starts": "2026-12-31T06:00:00Z",
-  "ends": "2027-01-01T06:22:00Z",
-  "as_of": "2026-12-31T06:25:00Z"
- },
- {
   "description": "Severe Wind Warning, Slovenia, National Meteorological Service. Slovenia / North-East; Slovenia / South-East; Slovenia / North-West; Slovenia / South-West; Slovenia / Central; Slovenia / Sea. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2026-12-31 10:08 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/si-meteo-xx/2026/12/31/10/08/50-1870dd1cdda7614d33b8ab4e23b13064.xml",
   "latitude": 46.4498,
@@ -1804,6 +1762,34 @@
   "starts": "2027-01-01T17:00:00Z",
   "ends": "2027-01-02T11:00:00Z",
   "as_of": "2026-12-31T22:39:21Z"
+ },
+ {
+  "description": "Orange snow-ice warning, Belgium. Luxembourg. The source gives area names without coordinates, so the marker sits on the capital, Brussels, not on the warned area. As of 2027-01-01 06:05 UTC.",
+  "url": "https://meteoalarm.org/en/live/region/BE",
+  "latitude": 50.8505,
+  "longitude": 4.3488,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Orange snow-ice warning",
+  "place": "Belgium",
+  "details": "Luxembourg. The source gives area names without coordinates, so the marker sits on the capital, Brussels, not on the warned area.",
+  "starts": "2027-01-01T11:00:00Z",
+  "ends": "2027-01-01T14:00:00Z",
+  "as_of": "2027-01-01T06:05:00Z"
+ },
+ {
+  "description": "Volcanic activity, Fuego, Guatemala. Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 05:34:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 05:39 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=d47c3a21-14a7-47aa-aea7-02c62ca2f758",
+  "latitude": 14.473,
+  "longitude": -90.88,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Fuego, Guatemala",
+  "details": "Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 05:34:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2025-12-17T01:59:59Z",
+  "ends": "2027-01-06T05:38:40Z",
+  "as_of": "2027-01-01T05:39:06Z"
  },
  {
   "description": "Volcanic activity, Nevados de Chillán, Chile. Volcanic activity has been reported for Nevados de Chillán in Chile, by the Buenos Aires Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 04:50:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 04:42 UTC.",
@@ -2156,34 +2142,6 @@
   "as_of": "2027-01-01T00:04:24Z"
  },
  {
-  "description": "Volcanic activity, Fuego, Guatemala. Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 23:39:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 23:46 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=d47c3a21-14a7-47aa-aea7-02c62ca2f758",
-  "latitude": 14.473,
-  "longitude": -90.88,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Fuego, Guatemala",
-  "details": "Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on December 31, 2026, 23:39:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2025-12-17T01:59:59Z",
-  "ends": "2027-01-05T23:45:34Z",
-  "as_of": "2026-12-31T23:46:06Z"
- },
- {
-  "description": "Rain, Humenné, Michalovce, Sobrance, and Snina, Slovakia. Slovak Hydrometeorological Institute has issued a Rain warning for December 31, 2026 08:25:00 UTC through January 01, 2027 06:00:00 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2026-12-31 13:36 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=f88d073e-d2c7-4423-b24e-fc202281cfc4",
-  "latitude": 48.8386,
-  "longitude": 22.0905,
-  "category": "Storm",
-  "priority": "Medium",
-  "title": "Rain",
-  "place": "Humenné, Michalovce, Sobrance, and Snina, Slovakia",
-  "details": "Slovak Hydrometeorological Institute has issued a Rain warning for December 31, 2026 08:25:00 UTC through January 01, 2027 06:00:00 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-31T08:24:59Z",
-  "ends": "2027-01-01T05:59:59Z",
-  "as_of": "2026-12-31T13:36:52Z"
- },
- {
   "description": "Heat Wave, Northern Brazil. Brazil National Institute of Meteorology has issued a Heat Wave warning for December 30, 2026 03:00:00 UTC through January 05, 2027 02:59:00 UTC. Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-30 15:42 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=2b62806f-de3b-43f3-a11d-8b9a4fac937a",
   "latitude": 0.6996,
@@ -2380,7 +2338,7 @@
   "as_of": "2026-12-18T16:14:24Z"
  },
  {
-  "description": "Orange alert: drought, Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda. Medium impact for agricultural drought in 765904 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2027-01-01 05:17 UTC.",
+  "description": "Orange alert: drought, Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda. Medium impact for agricultural drought in 765904 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2027-01-01 05:57 UTC.",
   "url": "https://www.gdacs.org/report.aspx?eventtype=DR&eventid=1027450",
   "latitude": 8.351,
   "longitude": 31.169,
@@ -2391,10 +2349,10 @@
   "details": "Medium impact for agricultural drought in 765904 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area.",
   "starts": "2026-05-21T00:00:00Z",
   "ends": "",
-  "as_of": "2027-01-01T05:17:44Z"
+  "as_of": "2027-01-01T05:57:23Z"
  },
  {
-  "description": "Orange alert: drought, Aruba, Bolivia, Brazil, Colombia, Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela. Medium impact for agricultural drought in 3207231 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2027-01-01 05:17 UTC.",
+  "description": "Orange alert: drought, Aruba, Bolivia, Brazil, Colombia, Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela. Medium impact for agricultural drought in 3207231 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2027-01-01 05:57 UTC.",
   "url": "https://www.gdacs.org/report.aspx?eventtype=DR&eventid=1023877",
   "latitude": 9.161,
   "longitude": -79.547,
@@ -2405,10 +2363,10 @@
   "details": "Medium impact for agricultural drought in 3207231 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area.",
   "starts": "2026-04-21T00:00:00Z",
   "ends": "",
-  "as_of": "2027-01-01T05:17:10Z"
+  "as_of": "2027-01-01T05:57:08Z"
  },
  {
-  "description": "Orange alert: drought, Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam. Medium impact for agricultural drought in 860054 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2027-01-01 05:17 UTC.",
+  "description": "Orange alert: drought, Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam. Medium impact for agricultural drought in 860054 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2027-01-01 05:57 UTC.",
   "url": "https://www.gdacs.org/report.aspx?eventtype=DR&eventid=1018545",
   "latitude": 13.746,
   "longitude": 107.999,
@@ -2419,7 +2377,7 @@
   "details": "Medium impact for agricultural drought in 860054 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area.",
   "starts": "2026-03-21T00:00:00Z",
   "ends": "",
-  "as_of": "2027-01-01T05:17:34Z"
+  "as_of": "2027-01-01T05:57:16Z"
  },
  {
   "description": "New Unrest, Kanlaon, Philippines. The Philippine Institute of Volcanology and Seismology (PHIVOLCS) reported intensifying seismicity at Kanlaon. A swarm of volcano-tectonic (VT) earthquakes beneath the E flank began at 2124 on 22 December and consisted of events with magnitudes of 2.5-4.3 … Weekly report for 24 December-30 December 2026. As of 2026-12-30 07:18 UTC.",

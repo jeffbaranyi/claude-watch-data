@@ -42,19 +42,19 @@
   "longitude": -114.028
  },
  {
-  "description": "Winter Storm Warning from NWS Sacramento CA: Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft; Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.6578&lon=-121.7702",
-  "latitude": 40.6578,
-  "longitude": -121.7702
- },
- {
   "description": "Blizzard Warning from NWS Hanford CA: Yosemite NP outside of the valley; Upper San Joaquin River; Kaiser to Rodgers Ridge; Kings Canyon NP; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.7902&lon=-118.8599",
   "latitude": 36.7902,
   "longitude": -118.8599
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Wind River Mountains East; Jackson Hole; Yellowstone National Park; Teton and Gros Ventre Mountains; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Sacramento CA: Lassen Volcanic National Park; Sierra Nevada of Tehama-Butte-Plumas Counties Above 3000 ft; Tehama County Coast Range Above 3000 ft; Glenn and Colusa County Coast Range Above 3000 ft; and 3 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.6578&lon=-121.7702",
+  "latitude": 40.6578,
+  "longitude": -121.7702
+ },
+ {
+  "description": "Winter Storm Warning from NWS Riverton WY: Yellowstone National Park; Teton and Gros Ventre Mountains; Salt River and Wyoming Ranges; Wind River Mountains East; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
   "latitude": 43.6883,
   "longitude": -110.5055
@@ -114,6 +114,12 @@
   "longitude": -120.2142
  },
  {
+  "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. Starts 2027-01-01 13:00 (UTC-08:00), until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
+  "latitude": 33.6162,
+  "longitude": -116.6251
+ },
+ {
   "description": "Winter Storm Warning from NWS Reno NV: Greater Reno-Carson City-Minden Area; Lassen-Eastern Plumas-Eastern Sierra Counties. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.4660&lon=-120.5471",
   "latitude": 40.466,
@@ -126,16 +132,16 @@
   "longitude": -119.9683
  },
  {
-  "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. Starts 2027-01-01 13:00 (UTC-08:00), until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
-  "latitude": 33.6162,
-  "longitude": -116.6251
- },
- {
   "description": "Winter Storm Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains. In effect now, until 2027-01-02 10:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
   "longitude": -119.1611
+ },
+ {
+  "description": "Winter Storm Warning from NWS Grand Junction CO: Southwest San Juan Mountains. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.5205&lon=-107.6597",
+  "latitude": 37.5205,
+  "longitude": -107.6597
  },
  {
   "description": "Winter Storm Warning from NWS Salt Lake City UT: Southern Mountains. Starts 2027-01-01 20:00 (UTC-07:00), until 2027-01-02 23:00 (UTC-07:00).",
