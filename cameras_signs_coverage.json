@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:53:48Z",
+ "updated": "2027-01-01T14:53:33Z",
  "cameras": {
   "Alabama": {
    "status": "read",
@@ -20,7 +20,7 @@
   },
   "Colorado": {
    "status": "read",
-   "rows": 1212,
+   "rows": 1211,
    "left_out": {
     "no usable coordinates": 1
    }
@@ -115,7 +115,7 @@
   },
   "Oklahoma": {
    "status": "read",
-   "rows": 507,
+   "rows": 509,
    "left_out": {}
   },
   "Oregon": {
@@ -158,9 +158,9 @@
   },
   "Iowa": {
    "status": "read",
-   "rows": 1069,
+   "rows": 1067,
    "left_out": {
-    "no picture or video link": 1,
+    "no picture or video link": 3,
     "picture does not exist": 164
    }
   },
@@ -173,25 +173,27 @@
   },
   "Kansas": {
    "status": "read",
-   "rows": 535,
+   "rows": 536,
    "left_out": {
-    "no picture or video link": 15,
+    "no picture or video link": 14,
     "the state shows a placeholder picture": 2,
     "no usable coordinates": 52
    }
   },
   "Nebraska": {
    "status": "read",
-   "rows": 910,
+   "rows": 904,
    "left_out": {
-    "no picture or video link": 7,
+    "no picture or video link": 13,
     "picture does not exist": 186
    }
   },
   "Massachusetts": {
    "status": "read",
-   "rows": 311,
-   "left_out": {}
+   "rows": 309,
+   "left_out": {
+    "the state shows a placeholder picture": 2
+   }
   },
   "Alaska": {
    "status": "none",
@@ -291,17 +293,17 @@
   },
   "Colorado": {
    "status": "read",
-   "rows": 162,
+   "rows": 163,
    "left_out": {}
   },
   "Minnesota": {
    "status": "read",
-   "rows": 136,
+   "rows": 141,
    "left_out": {}
   },
   "New York": {
    "status": "read",
-   "rows": 582,
+   "rows": 586,
    "left_out": {}
   },
   "Delaware": {
@@ -351,10 +353,10 @@
   },
   "Oklahoma": {
    "status": "read",
-   "rows": 157,
+   "rows": 156,
    "left_out": {
     "not for the public": 5,
-    "test message": 1
+    "test message": 2
    }
   },
   "Utah": {
@@ -364,7 +366,7 @@
   },
   "Virginia": {
    "status": "read",
-   "rows": 350,
+   "rows": 341,
    "left_out": {}
   },
   "West Virginia": {
@@ -394,7 +396,7 @@
   },
   "Massachusetts": {
    "status": "read",
-   "rows": 147,
+   "rows": 148,
    "left_out": {
     "test sign": 1
    }
