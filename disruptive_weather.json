@@ -18,13 +18,19 @@
   "longitude": -119.0936
  },
  {
+  "description": "High Wind Warning from NWS Tucson AZ: Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak; Upper Santa Cruz River and Altar Valleys including Nogales; Tucson Metro Area including Tucson/Green Valley/Marana/Vail; and 6 more areas. Starts 2027-01-01 16:00 (UTC-07:00), until 2027-01-02 07:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=32.1761&lon=-111.0565",
+  "latitude": 32.1761,
+  "longitude": -111.0565
+ },
+ {
   "description": "Winter Storm Warning from NWS Sacramento CA: Sierra Nevada of Sierra-Nevada-Placer Counties Above 5000 ft Including Interstate 80; Sierra Nevada of El Dorado-Amador-Northern Alpine Counties Above 5000 ft Including Highway 50; Sierra Nevada of Calaveras-Tuolumne-Southern Alpine Counties Above 5000 ft; Tehama County Coast Range Above 3000 ft; and 6 more areas. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.0511&lon=-121.2641",
   "latitude": 40.0511,
   "longitude": -121.2641
  },
  {
-  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Norfolk, MA; Bristol, MA; Plymouth, MA; and 5 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Worcester, MA; Bristol, MA; Plymouth, MA; and 5 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=42.2231&lon=-71.3061",
   "latitude": 42.2231,
   "longitude": -71.3061
@@ -60,10 +66,22 @@
   "longitude": -110.5055
  },
  {
-  "description": "Winter Storm Warning from NWS Las Vegas NV: Sheep Range; Spring Mountains-Red Rock Canyon; Esmeralda and Central Nye County; Eastern Sierra Slopes of Inyo County; and 1 more area. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Las Vegas NV: White Mountains of Inyo County; Eastern Sierra Slopes of Inyo County; Sheep Range; Spring Mountains-Red Rock Canyon; and 1 more area. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.5764&lon=-116.9511",
   "latitude": 37.5764,
   "longitude": -116.9511
+ },
+ {
+  "description": "High Wind Warning from NWS Midland/Odessa TX: Eastern Culberson County; Davis Mountains; Guadalupe Mountains of Eddy County; Guadalupe Mountains Above 7000 Feet; and 1 more area. Starts 2027-01-02 09:00 (UTC-07:00), until 2027-01-03 21:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=31.6553&lon=-104.3586",
+  "latitude": 31.6553,
+  "longitude": -104.3586
+ },
+ {
+  "description": "Flash Flood Warning from NWS Hanford CA: Kern, CA; Fresno, CA; Madera, CA; Mariposa, CA. In effect now, until 2027-01-01 11:15 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=36.8920&lon=-119.1264",
+  "latitude": 36.892,
+  "longitude": -119.1264
  },
  {
   "description": "Flood Warning from NWS Newport/Morehead City NC: Pitt, NC; Jones, NC; Lenoir, NC; Greene, NC. In effect now, until 2027-01-05 01:00 (UTC-05:00).",
@@ -90,7 +108,7 @@
   "longitude": -111.7689
  },
  {
-  "description": "Flash Flood Warning from NWS San Diego CA: Orange, CA; Riverside, CA; San Bernardino, CA. In effect now, until 2027-01-01 11:15 (UTC-08:00).",
+  "description": "Flash Flood Warning from NWS San Diego CA: Orange, CA; Riverside, CA; San Bernardino, CA. In effect now, until 2027-01-01 12:15 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=33.8664&lon=-117.5902",
   "latitude": 33.8664,
   "longitude": -117.5902
@@ -108,13 +126,7 @@
   "longitude": -119.9683
  },
  {
-  "description": "High Wind Warning from NWS Tucson AZ: Western Pima County Including Ajo/Organ Pipe Cactus National Monument; Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak. Starts 2027-01-01 16:00 (UTC-07:00), until 2027-01-02 02:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=32.1434&lon=-112.0640",
-  "latitude": 32.1434,
-  "longitude": -112.064
- },
- {
-  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Los Angeles, CA; Ventura, CA. In effect now, until 2027-01-01 11:00 (UTC-08:00).",
+  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Ventura, CA; Los Angeles, CA. In effect now, until 2027-01-01 11:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.1325&lon=-118.3413",
   "latitude": 34.1325,
   "longitude": -118.3413
