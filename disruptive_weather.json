@@ -30,12 +30,6 @@
   "longitude": -121.2641
  },
  {
-  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Worcester, MA; Bristol, MA; Plymouth, MA; and 5 more areas. In effect now, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=42.2231&lon=-71.3061",
-  "latitude": 42.2231,
-  "longitude": -71.3061
- },
- {
   "description": "Winter Storm Warning from NWS Elko NV: White Pine County; Northwestern Nye County; Northeastern Nye County; Southern Lander County and Southern Eureka County; and 4 more areas. In effect now, until 2027-01-02 22:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
   "latitude": 40.5818,
@@ -60,28 +54,34 @@
   "longitude": -118.8599
  },
  {
-  "description": "Winter Storm Warning from NWS Riverton WY: Yellowstone National Park; Teton and Gros Ventre Mountains; Salt River and Wyoming Ranges; Wind River Mountains West; and 2 more areas. In effect now, until 2027-01-01 11:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=43.6883&lon=-110.5055",
-  "latitude": 43.6883,
-  "longitude": -110.5055
- },
- {
   "description": "Winter Storm Warning from NWS Las Vegas NV: White Mountains of Inyo County; Eastern Sierra Slopes of Inyo County; Sheep Range; Spring Mountains-Red Rock Canyon; and 1 more area. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.5764&lon=-116.9511",
   "latitude": 37.5764,
   "longitude": -116.9511
  },
  {
-  "description": "High Wind Warning from NWS Midland/Odessa TX: Eastern Culberson County; Davis Mountains; Guadalupe Mountains of Eddy County; Guadalupe Mountains Above 7000 Feet; and 1 more area. Starts 2027-01-02 09:00 (UTC-07:00), until 2027-01-03 21:00 (UTC-07:00).",
+  "description": "High Wind Warning from NWS Midland/Odessa TX: Guadalupe Mountains of Eddy County; Guadalupe Mountains Above 7000 Feet; Guadalupe and Delaware Mountains; Eastern Culberson County; and 1 more area. Starts 2027-01-02 09:00 (UTC-07:00), until 2027-01-03 21:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=31.6553&lon=-104.3586",
   "latitude": 31.6553,
   "longitude": -104.3586
  },
  {
-  "description": "Flash Flood Warning from NWS Hanford CA: Kern, CA; Fresno, CA; Madera, CA; Mariposa, CA. In effect now, until 2027-01-01 11:15 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=36.8920&lon=-119.1264",
-  "latitude": 36.892,
-  "longitude": -119.1264
+  "description": "Flash Flood Warning from NWS San Diego CA: Orange, CA; Riverside, CA; San Diego, CA; San Bernardino, CA. In effect now, until 2027-01-01 13:15 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.8664&lon=-117.5902",
+  "latitude": 33.8664,
+  "longitude": -117.5902
+ },
+ {
+  "description": "Severe Thunderstorm Warning from NWS San Diego CA: Orange, CA; Riverside, CA; San Diego, CA; San Bernardino, CA. In effect now, until 2027-01-01 11:30 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6408&lon=-117.5425",
+  "latitude": 33.6408,
+  "longitude": -117.5425
+ },
+ {
+  "description": "Winter Storm Warning from NWS Flagstaff AZ: White Mountains; Western Mogollon Rim; Eastern Mogollon Rim; Kaibab Plateau. Starts 2027-01-02 00:00 (UTC-07:00), until 2027-01-03 00:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=35.2296&lon=-111.7689",
+  "latitude": 35.2296,
+  "longitude": -111.7689
  },
  {
   "description": "Flood Warning from NWS Newport/Morehead City NC: Pitt, NC; Jones, NC; Lenoir, NC; Greene, NC. In effect now, until 2027-01-05 01:00 (UTC-05:00).",
@@ -102,16 +102,10 @@
   "longitude": -81.2732
  },
  {
-  "description": "Winter Storm Warning from NWS Flagstaff AZ: Western Mogollon Rim; Eastern Mogollon Rim; White Mountains; Kaibab Plateau. Starts 2027-01-02 00:00 (UTC-07:00), until 2027-01-03 05:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=35.2296&lon=-111.7689",
-  "latitude": 35.2296,
-  "longitude": -111.7689
- },
- {
-  "description": "Flash Flood Warning from NWS San Diego CA: Orange, CA; Riverside, CA; San Bernardino, CA. In effect now, until 2027-01-01 12:15 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.8664&lon=-117.5902",
-  "latitude": 33.8664,
-  "longitude": -117.5902
+  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Worcester, MA; Kent, RI; Providence, RI. In effect now, until 2027-01-02 19:00 (UTC-05:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=42.3832&lon=-71.3779",
+  "latitude": 42.3832,
+  "longitude": -71.3779
  },
  {
   "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ. In effect now, until 2027-01-03 13:00 (UTC-05:00).",
@@ -126,13 +120,19 @@
   "longitude": -119.9683
  },
  {
-  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Ventura, CA; Los Angeles, CA. In effect now, until 2027-01-01 11:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.1325&lon=-118.3413",
-  "latitude": 34.1325,
-  "longitude": -118.3413
+  "description": "Tornado Warning from NWS San Diego CA: Orange, CA; Riverside, CA. In effect now, until 2027-01-01 10:45 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.7334&lon=-117.5683",
+  "latitude": 33.7334,
+  "longitude": -117.5683
  },
  {
-  "description": "Winter Storm Warning from NWS Fairbanks AK: Lower Yukon and Innoko Valleys; Middle Yukon Valley. Starts 2027-01-01 09:00 (UTC-09:00), until 2027-01-04 03:00 (UTC-09:00).",
+  "description": "Winter Storm Warning from NWS Albuquerque NM: Tusas Mountains Including Chama; Southwest Mountains. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=36.7058&lon=-106.2539",
+  "latitude": 36.7058,
+  "longitude": -106.2539
+ },
+ {
+  "description": "Winter Storm Warning from NWS Fairbanks AK: Lower Yukon and Innoko Valleys; Middle Yukon Valley. In effect now in some areas, later in others, until 2027-01-04 03:00 (UTC-09:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=63.0676&lon=-158.3318",
   "latitude": 63.0676,
   "longitude": -158.3318
@@ -150,16 +150,28 @@
   "longitude": -112.2709
  },
  {
-  "description": "Winter Storm Warning from NWS Albuquerque NM: Tusas Mountains Including Chama; Southwest Mountains. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=36.7058&lon=-106.2539",
-  "latitude": 36.7058,
-  "longitude": -106.2539
- },
- {
   "description": "Winter Storm Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains. In effect now, until 2027-01-02 10:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
   "longitude": -119.1611
+ },
+ {
+  "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-01 16:00 (UTC-09:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=57.1845&lon=-170.2791",
+  "latitude": 57.1845,
+  "longitude": -170.2791
+ },
+ {
+  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Los Angeles, CA. In effect now, until 2027-01-01 12:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.9373&lon=-117.9984",
+  "latitude": 33.9373,
+  "longitude": -117.9984
+ },
+ {
+  "description": "Flash Flood Warning from NWS Las Vegas NV: Inyo, CA. In effect now, until 2027-01-01 12:30 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=36.2869&lon=-116.9453",
+  "latitude": 36.2869,
+  "longitude": -116.9453
  },
  {
   "description": "Winter Storm Warning from NWS Pueblo CO: Eastern San Juan Mountains Above 10000 Ft. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",
@@ -172,12 +184,6 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.5205&lon=-107.6597",
   "latitude": 37.5205,
   "longitude": -107.6597
- },
- {
-  "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-01 09:00 (UTC-09:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=57.1845&lon=-170.2791",
-  "latitude": 57.1845,
-  "longitude": -170.2791
  },
  {
   "description": "Winter Storm Warning from NWS Tucson AZ: White Mountains of Graham and Greenlee Counties including Hannagan Meadow. Starts 2027-01-02 00:00 (UTC-07:00), until 2027-01-03 05:00 (UTC-07:00).",

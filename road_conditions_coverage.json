@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T17:53:45Z",
- "rows": 8309,
- "adverse": 1175,
+ "updated": "2027-01-01T18:53:40Z",
+ "rows": 8305,
+ "adverse": 1003,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,9 +22,9 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 197,
-   "adverse": 197,
-   "records_read": 1208,
+   "segments": 203,
+   "adverse": 203,
+   "records_read": 1214,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 9,
@@ -33,14 +33,14 @@
     "neighbors too far apart to join": 13
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 41
+   "checkpoints_shown_as_points": 39
   },
   "Colorado": {
    "status": "partial",
    "note": "Only segments with a condition worth reporting are listed.",
-   "segments": 5,
-   "adverse": 5,
-   "records_read": 5,
+   "segments": 4,
+   "adverse": 4,
+   "records_read": 4,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 371,
-   "adverse": 64,
-   "records_read": 371,
+   "segments": 360,
+   "adverse": 43,
+   "records_read": 360,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 206,
+   "adverse": 201,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -247,19 +247,18 @@
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
    "segments": 76,
-   "adverse": 67,
-   "records_read": 92,
-   "adverse_not_drawn": 10,
+   "adverse": 66,
+   "records_read": 91,
+   "adverse_not_drawn": 9,
    "left_out": {
     "report expired": 26,
-    "no line could be drawn": 12,
+    "no line could be drawn": 11,
     "line did not match the report": 2,
     "no report given": 4
    },
    "no_line": [
     "OR 3: Flora, milepost 15.72 to 15.72",
     "OR 35: Parkdale, milepost 68 to 83.55",
-    "OR 35: Hood River, milepost 101.82 to 101.82",
     "OR 82: Minam Summit, milepost 33 to 33",
     "OR 82: Enterprise, milepost 63.95 to 63.95",
     "OR 86: Halfway Hill, milepost 47.24 to 47.24",
@@ -287,7 +286,7 @@
    "status": "full",
    "note": "",
    "segments": 875,
-   "adverse": 445,
+   "adverse": 298,
    "records_read": 875,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -368,12 +367,12 @@
   "Wyoming": {
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
-   "segments": 259,
-   "adverse": 79,
-   "records_read": 356,
-   "adverse_not_drawn": 35,
+   "segments": 261,
+   "adverse": 76,
+   "records_read": 354,
+   "adverse_not_drawn": 31,
    "left_out": {
-    "no line could be drawn": 97,
+    "no line could be drawn": 93,
     "same as a one-direction row": 1
    },
    "no_line": [
@@ -406,7 +405,6 @@
     "WY 196: between I-25 and Kaycee",
     "WY 196: between Kaycee and Beaver Creek",
     "WY 270: between Manville and US 18/85",
-    "WY 387: between Midwest and Pine Tree Jct",
     "WY 487: between the South Jct WY 77 and the North Jct WY 77",
     "US 26: between I-25, Dwyer Jct and Guernsey",
     "WY 319: between I-25 / US 26/87 and US 18/20",
@@ -419,8 +417,6 @@
     "US 189: between I-80 and WY 412",
     "US 191: between Mile Marker 12, Yellowstone Rd and Farson",
     "US 191: between Farson and WY 351",
-    "WY 28: between WY 372 and Farson",
-    "WY 28: between Farson and the Fremont/Sublette Cty Line",
     "US 30: between Opal and I-80, Granger Jct",
     "WY 374: between I-80 and US 30",
     "US 26/89: between Jackson and the S Boundary of Grand Teton Nat'l Park",
@@ -448,7 +444,6 @@
     "WY 450: between Newcastle and WY 116",
     "US 16: between Canyon Creek Rd and Sheep Mountain Rd",
     "US 16: between Sheep Mountain Rd and Hunter Ranger Station",
-    "WY 387: between Pine Tree Jct and Wright",
     "WY 194: between Story and End of State Route",
     "WY 335: between US 87 and Red Grade Rd",
     "WY 336: between Sheridan and Dutch Creek Rd",

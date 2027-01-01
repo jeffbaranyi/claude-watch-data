@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T17:53:44Z",
- "rows": 94,
+ "updated": "2027-01-01T18:53:40Z",
+ "rows": 95,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 167,
+   "records_read": 166,
    "left_out": {
     "long-term": 1
    },
@@ -41,8 +41,8 @@
   "California": {
    "status": "full",
    "note": "",
-   "closures": 34,
-   "records_read": 6956,
+   "closures": 36,
+   "records_read": 6967,
    "left_out": {
     "ended": 3,
     "long-term": 3
@@ -52,8 +52,8 @@
   "Colorado": {
    "status": "full",
    "note": "",
-   "closures": 8,
-   "records_read": 363,
+   "closures": 9,
+   "records_read": 364,
    "left_out": {
     "future": 1,
     "long-term": 1
@@ -63,8 +63,8 @@
   "Connecticut": {
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every Connecticut closure.",
-   "closures": 1,
-   "records_read": 112,
+   "closures": 0,
+   "records_read": 111,
    "left_out": {
     "long-term": 5,
     "date in the text does not match": 1
@@ -95,7 +95,7 @@
    "closures": 4,
    "records_read": 51,
    "left_out": {
-    "long-term": 15,
+    "long-term": 14,
     "ended": 2,
     "future": 5
    },
@@ -158,7 +158,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 107,
+   "records_read": 109,
    "left_out": {
     "long-term": 14,
     "future": 2
@@ -177,7 +177,7 @@
    "status": "partial",
    "note": "The state's open list seems to update about once a day. It was last updated Dec 31, 2026 8:07 PM CST, so newer closures are missing.",
    "closures": 1,
-   "records_read": 322,
+   "records_read": 321,
    "left_out": {
     "future": 21,
     "long-term": 16,
@@ -199,7 +199,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 74,
+   "records_read": 72,
    "left_out": {
     "long-term": 2
    },
@@ -209,7 +209,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 123,
+   "records_read": 124,
    "left_out": {
     "long-term": 5
    },
@@ -230,7 +230,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 557,
+   "records_read": 544,
    "left_out": {
     "long-term": 5,
     "future": 1
@@ -301,7 +301,7 @@
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey closure.",
    "closures": 1,
-   "records_read": 367,
+   "records_read": 368,
    "left_out": {
     "future": 6,
     "long-term": 3
@@ -323,7 +323,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 977,
+   "records_read": 979,
    "left_out": {
     "long-term": 71,
     "future": 11,
@@ -363,7 +363,7 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 31,
+   "records_read": 32,
    "left_out": {
     "long-term": 1
    },
@@ -387,7 +387,7 @@
   "South Dakota": {
    "status": "full",
    "note": "",
-   "closures": 1,
+   "closures": 2,
    "records_read": 749,
    "left_out": {
     "long-term": 3
@@ -397,8 +397,8 @@
   "Tennessee": {
    "status": "full",
    "note": "",
-   "closures": 1,
-   "records_read": 62,
+   "closures": 0,
+   "records_read": 63,
    "left_out": {
     "long-term": 16,
     "ended": 1
@@ -433,8 +433,8 @@
   "Virginia": {
    "status": "full",
    "note": "",
-   "closures": 11,
-   "records_read": 93,
+   "closures": 10,
+   "records_read": 95,
    "left_out": {
     "long-term": 18
    },
@@ -454,7 +454,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 55,
+   "records_read": 54,
    "left_out": {
     "future": 3
    },
@@ -475,7 +475,7 @@
    "status": "full",
    "note": "",
    "closures": 9,
-   "records_read": 108,
+   "records_read": 103,
    "left_out": {},
    "unplaced": []
   }
