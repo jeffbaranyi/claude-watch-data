@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-01T21:53:33Z",
- "rows": 8231,
- "adverse": 801,
+ "updated": "2027-01-01T22:53:45Z",
+ "rows": 8246,
+ "adverse": 753,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,18 +22,18 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 239,
-   "adverse": 239,
-   "records_read": 1250,
+   "segments": 232,
+   "adverse": 232,
+   "records_read": 1243,
    "adverse_not_drawn": 2,
    "left_out": {
-    "status or route not readable": 9,
+    "status or route not readable": 11,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
-    "neighbors too far apart to join": 16
+    "neighbors too far apart to join": 20
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 38
+   "checkpoints_shown_as_points": 45
   },
   "Colorado": {
    "status": "partial",
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 330,
-   "adverse": 6,
-   "records_read": 330,
+   "segments": 340,
+   "adverse": 22,
+   "records_read": 340,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 0,
-   "adverse": 0,
-   "records_read": 523,
+   "segments": 21,
+   "adverse": 8,
+   "records_read": 538,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 523
+    "no report given": 517
    },
    "no_line": []
   },
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 149,
+   "adverse": 159,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -246,12 +246,12 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 75,
-   "adverse": 66,
-   "records_read": 90,
+   "segments": 73,
+   "adverse": 64,
+   "records_read": 88,
    "adverse_not_drawn": 9,
    "left_out": {
-    "report expired": 27,
+    "report expired": 29,
     "no line could be drawn": 11,
     "line did not match the report": 2,
     "no report given": 4
@@ -286,7 +286,7 @@
    "status": "full",
    "note": "",
    "segments": 873,
-   "adverse": 227,
+   "adverse": 165,
    "records_read": 873,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -303,12 +303,12 @@
   "Utah": {
    "status": "full",
    "note": "",
-   "segments": 246,
-   "adverse": 22,
+   "segments": 240,
+   "adverse": 16,
    "records_read": 280,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 34
+    "no report given": 40
    },
    "no_line": []
   },
@@ -369,10 +369,10 @@
   "Wyoming": {
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
-   "segments": 260,
-   "adverse": 40,
-   "records_read": 353,
-   "adverse_not_drawn": 25,
+   "segments": 259,
+   "adverse": 35,
+   "records_read": 352,
+   "adverse_not_drawn": 24,
    "left_out": {
     "no line could be drawn": 93,
     "same as a one-direction row": 1
