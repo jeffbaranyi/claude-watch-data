@@ -24,7 +24,7 @@
   "longitude": -121.2641
  },
  {
-  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Norfolk, MA; Worcester, MA; Bristol, MA; and 5 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Norfolk, MA; Bristol, MA; Plymouth, MA; and 5 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=42.2231&lon=-71.3061",
   "latitude": 42.2231,
   "longitude": -71.3061
@@ -60,7 +60,7 @@
   "longitude": -110.5055
  },
  {
-  "description": "Winter Storm Warning from NWS Las Vegas NV: Sheep Range; Spring Mountains-Red Rock Canyon; Eastern Sierra Slopes of Inyo County; White Mountains of Inyo County; and 1 more area. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
+  "description": "Winter Storm Warning from NWS Las Vegas NV: Sheep Range; Spring Mountains-Red Rock Canyon; Esmeralda and Central Nye County; Eastern Sierra Slopes of Inyo County; and 1 more area. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.5764&lon=-116.9511",
   "latitude": 37.5764,
   "longitude": -116.9511
@@ -90,10 +90,10 @@
   "longitude": -111.7689
  },
  {
-  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Los Angeles, CA; Ventura, CA; Santa Barbara, CA. In effect now, until 2027-01-01 10:15 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.1139&lon=-118.6622",
-  "latitude": 34.1139,
-  "longitude": -118.6622
+  "description": "Flash Flood Warning from NWS San Diego CA: Orange, CA; Riverside, CA; San Bernardino, CA. In effect now, until 2027-01-01 11:15 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.8664&lon=-117.5902",
+  "latitude": 33.8664,
+  "longitude": -117.5902
  },
  {
   "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ. In effect now, until 2027-01-03 13:00 (UTC-05:00).",
@@ -112,6 +112,12 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=32.1434&lon=-112.0640",
   "latitude": 32.1434,
   "longitude": -112.064
+ },
+ {
+  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Los Angeles, CA; Ventura, CA. In effect now, until 2027-01-01 11:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.1325&lon=-118.3413",
+  "latitude": 34.1325,
+  "longitude": -118.3413
  },
  {
   "description": "Winter Storm Warning from NWS Fairbanks AK: Lower Yukon and Innoko Valleys; Middle Yukon Valley. Starts 2027-01-01 09:00 (UTC-09:00), until 2027-01-04 03:00 (UTC-09:00).",
@@ -142,12 +148,6 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
   "longitude": -119.1611
- },
- {
-  "description": "Tornado Warning from NWS Los Angeles/Oxnard CA: Los Angeles, CA. In effect now, until 2027-01-01 08:15 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.1319&lon=-118.1733",
-  "latitude": 34.1319,
-  "longitude": -118.1733
  },
  {
   "description": "Winter Storm Warning from NWS Pueblo CO: Eastern San Juan Mountains Above 10000 Ft. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",

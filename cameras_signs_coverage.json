@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T15:53:42Z",
+ "updated": "2027-01-01T16:53:40Z",
  "cameras": {
   "Alabama": {
    "status": "read",
-   "rows": 618,
+   "rows": 620,
    "left_out": {}
   },
   "Arkansas": {
@@ -39,9 +39,9 @@
   },
   "Delaware": {
    "status": "read",
-   "rows": 375,
+   "rows": 380,
    "left_out": {
-    "off": 7
+    "off": 2
    }
   },
   "Georgia": {
@@ -77,7 +77,7 @@
   },
   "Missouri": {
    "status": "read",
-   "rows": 1048,
+   "rows": 1044,
    "left_out": {
     "no usable coordinates": 42
    }
@@ -158,9 +158,9 @@
   },
   "Iowa": {
    "status": "read",
-   "rows": 1065,
+   "rows": 1062,
    "left_out": {
-    "no picture or video link": 5,
+    "no picture or video link": 8,
     "picture does not exist": 164
    }
   },
@@ -173,18 +173,18 @@
   },
   "Kansas": {
    "status": "read",
-   "rows": 535,
+   "rows": 536,
    "left_out": {
-    "no picture or video link": 15,
+    "no picture or video link": 14,
     "the state shows a placeholder picture": 2,
     "no usable coordinates": 52
    }
   },
   "Nebraska": {
    "status": "read",
-   "rows": 902,
+   "rows": 898,
    "left_out": {
-    "no picture or video link": 15,
+    "no picture or video link": 19,
     "picture does not exist": 186
    }
   },
@@ -301,7 +301,7 @@
   },
   "New York": {
    "status": "read",
-   "rows": 569,
+   "rows": 582,
    "left_out": {}
   },
   "Delaware": {
@@ -311,7 +311,7 @@
   },
   "Illinois": {
    "status": "read",
-   "rows": 154,
+   "rows": 155,
    "left_out": {}
   },
   "Maryland": {
@@ -336,7 +336,7 @@
   },
   "Montana": {
    "status": "read",
-   "rows": 83,
+   "rows": 82,
    "left_out": {}
   },
   "North Dakota": {
@@ -364,7 +364,7 @@
   },
   "Virginia": {
    "status": "read",
-   "rows": 335,
+   "rows": 338,
    "left_out": {}
   },
   "West Virginia": {
@@ -374,7 +374,7 @@
   },
   "Iowa": {
    "status": "read",
-   "rows": 87,
+   "rows": 86,
    "left_out": {}
   },
   "Indiana": {
@@ -394,7 +394,7 @@
   },
   "Massachusetts": {
    "status": "read",
-   "rows": 148,
+   "rows": 147,
    "left_out": {
     "test sign": 1
    }
