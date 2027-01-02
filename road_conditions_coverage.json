@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T06:53:31Z",
- "rows": 8647,
- "adverse": 1381,
+ "updated": "2027-01-02T07:54:57Z",
+ "rows": 8645,
+ "adverse": 1420,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,9 +22,9 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 235,
-   "adverse": 235,
-   "records_read": 1246,
+   "segments": 236,
+   "adverse": 236,
+   "records_read": 1247,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 7,
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 475,
-   "adverse": 144,
-   "records_read": 475,
+   "segments": 473,
+   "adverse": 159,
+   "records_read": 473,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 241,
-   "adverse": 187,
-   "records_read": 580,
+   "segments": 231,
+   "adverse": 177,
+   "records_read": 576,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 339
+    "no report given": 345
    },
    "no_line": []
   },
@@ -246,9 +246,9 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 79,
-   "adverse": 65,
-   "records_read": 88,
+   "segments": 80,
+   "adverse": 66,
+   "records_read": 89,
    "adverse_not_drawn": 8,
    "left_out": {
     "report expired": 23,
@@ -300,13 +300,11 @@
   "Utah": {
    "status": "full",
    "note": "",
-   "segments": 272,
-   "adverse": 20,
+   "segments": 280,
+   "adverse": 62,
    "records_read": 280,
    "adverse_not_drawn": 0,
-   "left_out": {
-    "no report given": 8
-   },
+   "left_out": {},
    "no_line": []
   },
   "Vermont": {
@@ -351,9 +349,9 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 43,
+   "adverse": 33,
    "records_read": 1270,
-   "adverse_not_drawn": 0,
+   "adverse_not_drawn": 1,
    "left_out": {
     "no line could be drawn": 3
    },
