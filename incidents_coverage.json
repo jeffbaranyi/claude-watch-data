@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02T14:53:49Z",
- "rows": 266,
+ "updated": "2027-01-02T15:53:43Z",
+ "rows": 279,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
-   "incidents": 11,
-   "records_read": 152,
+   "incidents": 13,
+   "records_read": 154,
    "left_out": {
     "old": 7
    },
@@ -31,9 +31,9 @@
    "status": "full",
    "note": "California Highway Patrol incidents on every kind of road. Type, time and place only.",
    "incidents": 162,
-   "records_read": 188,
+   "records_read": 189,
    "left_out": {
-    "not a road incident": 22
+    "not a road incident": 23
    },
    "unplaced": []
   },
@@ -45,7 +45,6 @@
    "left_out": {
     "reopened or planned work": 1,
     "planned work": 12,
-    "future": 1,
     "old": 1,
     "rest area, size limit or standing notice": 1
    },
@@ -81,10 +80,10 @@
    "status": "full",
    "note": "",
    "incidents": 1,
-   "records_read": 49,
+   "records_read": 52,
    "left_out": {
     "future": 4,
-    "ended": 2
+    "ended": 4
    },
    "unplaced": []
   },
@@ -106,8 +105,8 @@
   "Indiana": {
    "status": "full",
    "note": "",
-   "incidents": 3,
-   "records_read": 20,
+   "incidents": 5,
+   "records_read": 22,
    "left_out": {
     "rest area, size limit or standing notice": 3,
     "no incident or alert named": 2,
@@ -126,8 +125,8 @@
   "Kansas": {
    "status": "full",
    "note": "",
-   "incidents": 1,
-   "records_read": 2,
+   "incidents": 2,
+   "records_read": 3,
    "left_out": {
     "old": 1
    },
@@ -141,7 +140,7 @@
   "Louisiana": {
    "status": "partial",
    "note": "The state's open list seems to update about once a day. It was last updated Jan 1, 2027 8:07 PM CST, so current incidents here are unknown.",
-   "records_read": 57
+   "records_read": 54
   },
   "Maine": {
    "status": "none",
@@ -151,7 +150,7 @@
   "Maryland": {
    "status": "full",
    "note": "",
-   "incidents": 2,
+   "incidents": 3,
    "records_read": 50,
    "left_out": {},
    "unplaced": []
@@ -159,8 +158,8 @@
   "Massachusetts": {
    "status": "full",
    "note": "",
-   "incidents": 2,
-   "records_read": 11,
+   "incidents": 1,
+   "records_read": 10,
    "left_out": {
     "planned work": 9
    },
@@ -170,17 +169,15 @@
    "status": "full",
    "note": "",
    "incidents": 0,
-   "records_read": 1,
-   "left_out": {
-    "cleared": 1
-   },
+   "records_read": 0,
+   "left_out": {},
    "unplaced": []
   },
   "Minnesota": {
    "status": "full",
    "note": "",
-   "incidents": 13,
-   "records_read": 614,
+   "incidents": 10,
+   "records_read": 597,
    "left_out": {
     "rest area, size limit or standing notice": 142,
     "no usable coordinates": 1,
@@ -198,8 +195,8 @@
   "Missouri": {
    "status": "full",
    "note": "",
-   "incidents": 1,
-   "records_read": 659,
+   "incidents": 0,
+   "records_read": 658,
    "left_out": {
     "no incident or alert named": 2,
     "old": 8
@@ -241,8 +238,8 @@
   "New Jersey": {
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey incident.",
-   "incidents": 1,
-   "records_read": 494,
+   "incidents": 4,
+   "records_read": 496,
    "left_out": {
     "planned work": 4,
     "no incident or alert named": 1
@@ -253,7 +250,7 @@
    "status": "partial",
    "note": "Traveler alerts and closures. Crashes appear only when the state posts them.",
    "incidents": 0,
-   "records_read": 86,
+   "records_read": 91,
    "left_out": {
     "ended": 1,
     "old": 5,
@@ -267,7 +264,7 @@
    "status": "full",
    "note": "",
    "incidents": 3,
-   "records_read": 1124,
+   "records_read": 1115,
    "left_out": {
     "planned work": 64,
     "no incident or alert named": 5
@@ -297,8 +294,8 @@
   "Oregon": {
    "status": "full",
    "note": "",
-   "incidents": 12,
-   "records_read": 31,
+   "incidents": 13,
+   "records_read": 32,
    "left_out": {
     "seasonal closure (in the closures table)": 2,
     "old": 6
@@ -344,15 +341,15 @@
   "Utah": {
    "status": "full",
    "note": "",
-   "incidents": 7,
-   "records_read": 62,
+   "incidents": 8,
+   "records_read": 63,
    "left_out": {
     "rest area, size limit or standing notice": 5,
     "statewide alert with no place": 2
    },
    "unplaced": [
     "SB SR-143 is closed at MP 17 (Brian Head) due to road weather. Use an alternate route.",
-    "Crash: EB 5400 S is closed at Northwest Ave, and WB 5400 S is closed at 4420 W. Expect delays and use an alternate route."
+    "Crash: EB 5400 S is closed at Cougar lane, and WB 5400 S is closed at 4420 W. Expect delays and use an alternate route."
    ]
   },
   "Vermont": {
@@ -363,8 +360,8 @@
   "Virginia": {
    "status": "full",
    "note": "The state gives the day an entry was made, not the time.",
-   "incidents": 20,
-   "records_read": 20,
+   "incidents": 27,
+   "records_read": 27,
    "left_out": {},
    "unplaced": []
   },
