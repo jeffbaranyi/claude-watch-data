@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T07:54:57Z",
- "rows": 8645,
- "adverse": 1420,
+ "updated": "2027-01-02T08:53:42Z",
+ "rows": 8630,
+ "adverse": 1466,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,9 +22,9 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 236,
-   "adverse": 236,
-   "records_read": 1247,
+   "segments": 238,
+   "adverse": 238,
+   "records_read": 1249,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 7,
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 473,
-   "adverse": 159,
-   "records_read": 473,
+   "segments": 475,
+   "adverse": 160,
+   "records_read": 475,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 231,
-   "adverse": 177,
-   "records_read": 576,
+   "segments": 212,
+   "adverse": 158,
+   "records_read": 580,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 345
+    "no report given": 368
    },
    "no_line": []
   },
@@ -349,7 +349,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 33,
+   "adverse": 95,
    "records_read": 1270,
    "adverse_not_drawn": 1,
    "left_out": {

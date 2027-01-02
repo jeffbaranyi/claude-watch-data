@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02T08:01:36Z",
- "rows": 315,
+ "updated": "2027-01-02T08:53:49Z",
+ "rows": 264,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
-   "incidents": 11,
-   "records_read": 152,
+   "incidents": 14,
+   "records_read": 155,
    "left_out": {
     "old": 7
    },
@@ -30,10 +30,10 @@
   "California": {
    "status": "full",
    "note": "California Highway Patrol incidents on every kind of road. Type, time and place only.",
-   "incidents": 220,
-   "records_read": 242,
+   "incidents": 178,
+   "records_read": 197,
    "left_out": {
-    "not a road incident": 15
+    "not a road incident": 14
    },
    "unplaced": []
   },
@@ -82,10 +82,9 @@
    "status": "full",
    "note": "",
    "incidents": 1,
-   "records_read": 52,
+   "records_read": 49,
    "left_out": {
-    "future": 4,
-    "ended": 2
+    "future": 4
    },
    "unplaced": []
   },
@@ -141,14 +140,8 @@
   },
   "Louisiana": {
    "status": "partial",
-   "note": "The state's open list seems to update about once a day, in the evening, and often leaves old entries open. Newer incidents are missing, and crashes and stopped vehicles are shown for 6 hours after the last change.",
-   "incidents": 0,
-   "records_read": 60,
-   "left_out": {
-    "old": 1,
-    "future": 1
-   },
-   "unplaced": []
+   "note": "The state's open list seems to update about once a day. It was last updated Jan 1, 2027 8:07 PM CST, so current incidents here are unknown.",
+   "records_read": 58
   },
   "Maine": {
    "status": "none",
@@ -184,11 +177,11 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "incidents": 11,
-   "records_read": 669,
+   "incidents": 6,
+   "records_read": 660,
    "left_out": {
-    "no usable coordinates": 1,
     "rest area, size limit or standing notice": 142,
+    "no usable coordinates": 1,
     "planned work": 4
    },
    "unplaced": [
@@ -246,8 +239,8 @@
   "New Jersey": {
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey incident.",
-   "incidents": 2,
-   "records_read": 498,
+   "incidents": 1,
+   "records_read": 497,
    "left_out": {
     "planned work": 4,
     "no incident or alert named": 1
@@ -272,7 +265,7 @@
    "status": "full",
    "note": "",
    "incidents": 2,
-   "records_read": 1109,
+   "records_read": 1112,
    "left_out": {
     "planned work": 20,
     "no incident or alert named": 2
@@ -302,8 +295,8 @@
   "Oregon": {
    "status": "full",
    "note": "",
-   "incidents": 13,
-   "records_read": 32,
+   "incidents": 14,
+   "records_read": 33,
    "left_out": {
     "seasonal closure (in the closures table)": 2,
     "old": 6
@@ -368,8 +361,8 @@
   "Virginia": {
    "status": "full",
    "note": "The state gives the day an entry was made, not the time.",
-   "incidents": 21,
-   "records_read": 21,
+   "incidents": 15,
+   "records_read": 15,
    "left_out": {},
    "unplaced": []
   },
@@ -377,7 +370,7 @@
    "status": "full",
    "note": "",
    "incidents": 1,
-   "records_read": 70,
+   "records_read": 71,
    "left_out": {
     "planned work": 2,
     "old": 2,
@@ -388,8 +381,8 @@
   "West Virginia": {
    "status": "full",
    "note": "",
-   "incidents": 4,
-   "records_read": 4,
+   "incidents": 3,
+   "records_read": 3,
    "left_out": {},
    "unplaced": []
   },

@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02T08:00:31Z",
- "rows": 111,
+ "updated": "2027-01-02T08:53:41Z",
+ "rows": 113,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
-   "closures": 0,
-   "records_read": 152,
+   "closures": 1,
+   "records_read": 155,
    "left_out": {
     "long-term": 1
    },
@@ -41,8 +41,8 @@
   "California": {
    "status": "full",
    "note": "",
-   "closures": 49,
-   "records_read": 7676,
+   "closures": 50,
+   "records_read": 7765,
    "left_out": {
     "long-term": 3,
     "ended": 6
@@ -93,10 +93,10 @@
    "status": "full",
    "note": "",
    "closures": 4,
-   "records_read": 52,
+   "records_read": 49,
    "left_out": {
     "long-term": 14,
-    "ended": 4,
+    "ended": 3,
     "future": 5
    },
    "unplaced": []
@@ -216,15 +216,21 @@
    "unplaced": []
   },
   "Michigan": {
-   "status": "failed",
-   "note": "The state feed could not be read in this run, so closures here are unknown.",
-   "error": "RuntimeError: the site did not answer in time"
+   "status": "full",
+   "note": "",
+   "closures": 0,
+   "records_read": 96,
+   "left_out": {
+    "long-term": 15,
+    "future": 3
+   },
+   "unplaced": []
   },
   "Minnesota": {
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 669,
+   "records_read": 660,
    "left_out": {
     "long-term": 5,
     "future": 1
@@ -278,7 +284,7 @@
    "status": "partial",
    "note": "Planned road work only. The state publishes no open feed of weather, flood or crash closures, so those are missing here.",
    "closures": 0,
-   "records_read": 409,
+   "records_read": 419,
    "left_out": {},
    "unplaced": []
   },
@@ -296,7 +302,7 @@
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey closure.",
    "closures": 2,
-   "records_read": 488,
+   "records_read": 487,
    "left_out": {
     "future": 9,
     "long-term": 3
@@ -318,7 +324,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 1019,
+   "records_read": 1022,
    "left_out": {
     "long-term": 15,
     "future": 11,
@@ -358,7 +364,7 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 32,
+   "records_read": 33,
    "left_out": {
     "long-term": 1
    },
@@ -429,7 +435,7 @@
    "status": "full",
    "note": "",
    "closures": 11,
-   "records_read": 93,
+   "records_read": 87,
    "left_out": {
     "long-term": 18
    },
@@ -439,7 +445,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 70,
+   "records_read": 71,
    "left_out": {
     "long-term": 2
    },
@@ -449,7 +455,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 53,
+   "records_read": 52,
    "left_out": {
     "future": 3
    },
