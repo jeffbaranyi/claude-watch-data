@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T05:53:47Z",
- "rows": 115,
+ "updated": "2027-01-02T06:53:31Z",
+ "rows": 111,
  "states": {
   "Alabama": {
    "status": "full",
@@ -41,11 +41,11 @@
   "California": {
    "status": "full",
    "note": "",
-   "closures": 51,
-   "records_read": 7343,
+   "closures": 50,
+   "records_read": 7545,
    "left_out": {
     "long-term": 3,
-    "ended": 3
+    "ended": 4
    },
    "unplaced": []
   },
@@ -96,7 +96,7 @@
    "records_read": 50,
    "left_out": {
     "long-term": 14,
-    "ended": 3,
+    "ended": 4,
     "future": 5
    },
    "unplaced": []
@@ -145,8 +145,8 @@
   "Iowa": {
    "status": "full",
    "note": "",
-   "closures": 1,
-   "records_read": 1068,
+   "closures": 0,
+   "records_read": 1067,
    "left_out": {
     "county road closure with no date": 136,
     "long-term": 8,
@@ -158,7 +158,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 105,
+   "records_read": 104,
    "left_out": {
     "long-term": 14,
     "future": 2
@@ -199,7 +199,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 71,
+   "records_read": 68,
    "left_out": {
     "long-term": 2
    },
@@ -230,7 +230,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 640,
+   "records_read": 662,
    "left_out": {
     "long-term": 5,
     "future": 1
@@ -251,11 +251,11 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 534,
+   "records_read": 550,
    "left_out": {
-    "long-term": 54,
-    "outside work hours": 76,
-    "future": 11
+    "long-term": 52,
+    "outside work hours": 78,
+    "future": 13
    },
    "unplaced": []
   },
@@ -302,7 +302,7 @@
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey closure.",
    "closures": 3,
-   "records_read": 392,
+   "records_read": 394,
    "left_out": {
     "future": 6,
     "long-term": 3
@@ -324,7 +324,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 1022,
+   "records_read": 1029,
    "left_out": {
     "long-term": 15,
     "future": 11,
@@ -399,7 +399,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 63,
+   "records_read": 64,
    "left_out": {
     "long-term": 16,
     "ended": 1
@@ -414,8 +414,8 @@
   "Utah": {
    "status": "partial",
    "note": "Crashes, hazards and road work closures. Roads closed for the winter are not in the feed.",
-   "closures": 4,
-   "records_read": 63,
+   "closures": 1,
+   "records_read": 61,
    "left_out": {
     "long-term": 3
    },
@@ -434,8 +434,8 @@
   "Virginia": {
    "status": "full",
    "note": "",
-   "closures": 10,
-   "records_read": 89,
+   "closures": 11,
+   "records_read": 88,
    "left_out": {
     "long-term": 18
    },
@@ -465,7 +465,7 @@
    "status": "partial",
    "note": "Planned road work only. The state publishes no open feed of weather, flood or crash closures, so those are missing here.",
    "closures": 0,
-   "records_read": 1430,
+   "records_read": 1429,
    "left_out": {
     "long-term": 18,
     "future": 19

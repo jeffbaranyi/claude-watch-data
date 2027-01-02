@@ -1,9 +1,9 @@
 [
  {
-  "description": "Flood Warning from NWS Tallahassee FL: Jefferson, FL; Madison, FL; Taylor, FL; Dixie, FL; and 10 more areas. In effect now in some areas, later in others, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-83.8589",
-  "latitude": 30.2835,
-  "longitude": -83.8589
+  "description": "Flood Warning from NWS Tallahassee FL: Jefferson, FL; Madison, FL; Taylor, FL; Dixie, FL; and 9 more areas. In effect now in some areas, later in others, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=30.1811&lon=-83.2395",
+  "latitude": 30.1811,
+  "longitude": -83.2395
  },
  {
   "description": "Flood Warning from NWS Jacksonville FL: Columbia, FL; Gilchrist, FL; Suwannee, FL; Baker, FL; and 7 more areas. In effect now, until further notice.",
@@ -18,19 +18,13 @@
   "longitude": -111.0565
  },
  {
-  "description": "High Wind Warning from NWS Phoenix AZ: Chuckwalla Valley; Parker Valley; Kofa; Yuma; and 4 more areas. In effect now, until 2027-01-01 23:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.2172&lon=-114.0280",
-  "latitude": 33.2172,
-  "longitude": -114.028
- },
- {
   "description": "Winter Storm Warning from NWS Elko NV: White Pine County; Northwestern Nye County; Northeastern Nye County; Northern Elko County; and 4 more areas. In effect now, until 2027-01-02 22:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
   "latitude": 40.5818,
   "longitude": -115.3765
  },
  {
-  "description": "Winter Storm Warning from NWS Fairbanks AK: Middle Yukon Valley; Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; and 3 more areas. In effect now in some areas, later in others, until 2027-01-04 03:00 (UTC-09:00).",
+  "description": "Winter Storm Warning from NWS Fairbanks AK: Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; Baldwin Peninsula; and 3 more areas. In effect now in some areas, later in others, until 2027-01-04 03:00 (UTC-09:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=65.8321&lon=-161.5579",
   "latitude": 65.8321,
   "longitude": -161.5579
@@ -48,19 +42,19 @@
   "longitude": -121.2641
  },
  {
-  "description": "Flood Warning from NWS Wakefield VA: Amelia, VA; Chesterfield, VA; Powhatan, VA; Charles City, VA; and 3 more areas. In effect now, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=37.4225&lon=-77.0223",
-  "latitude": 37.4225,
-  "longitude": -77.0223
- },
- {
   "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Bristol, MA; Plymouth, MA; Washington, RI; and 2 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=42.2231&lon=-71.3061",
   "latitude": 42.2231,
   "longitude": -71.3061
  },
  {
-  "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; Uplands of the Bootheel; West Central Tularosa Basin/White Sands; and 1 more area. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-03 17:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Las Vegas NV: Sheep Range; Spring Mountains-Red Rock Canyon; Eastern Sierra Slopes of Inyo County; Esmeralda and Central Nye County; and 1 more area. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.5764&lon=-116.9511",
+  "latitude": 37.5764,
+  "longitude": -116.9511
+ },
+ {
+  "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; East Slopes Sacramento Mountains Below 7500 Feet; Uplands of the Bootheel; and 1 more area. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-03 17:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=32.7419&lon=-106.4202",
   "latitude": 32.7419,
   "longitude": -106.4202
@@ -72,22 +66,16 @@
   "longitude": -104.3586
  },
  {
-  "description": "Winter Storm Warning from NWS Las Vegas NV: White Mountains of Inyo County; Eastern Sierra Slopes of Inyo County; Sheep Range; Spring Mountains-Red Rock Canyon; and 1 more area. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=37.5764&lon=-116.9511",
-  "latitude": 37.5764,
-  "longitude": -116.9511
+  "description": "Flash Flood Warning from NWS Phoenix AZ: La Paz, AZ; Yuma, AZ; Imperial, CA; Riverside, CA. In effect now, until 2027-01-02 01:15 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.1094&lon=-114.8838",
+  "latitude": 33.1094,
+  "longitude": -114.8838
  },
  {
   "description": "Flood Warning from NWS Las Vegas NV: Clark, NV; Nye, NV; San Bernardino, CA; Inyo, CA. In effect now, until 2027-01-03 14:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=35.2524&lon=-116.4082",
   "latitude": 35.2524,
   "longitude": -116.4082
- },
- {
-  "description": "Flash Flood Warning from NWS Phoenix AZ: La Paz, AZ; Yuma, AZ; Imperial, CA; Riverside, CA. In effect now, until 2027-01-02 00:30 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.2361&lon=-114.9355",
-  "latitude": 33.2361,
-  "longitude": -114.9355
  },
  {
   "description": "Flood Warning from NWS Melbourne FL: Seminole, FL; Brevard, FL; Lake, FL; Volusia, FL. In effect now, until further notice.",
@@ -138,6 +126,12 @@
   "longitude": -122.1846
  },
  {
+  "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
+  "latitude": 33.6162,
+  "longitude": -116.6251
+ },
+ {
   "description": "Winter Storm Warning from NWS Albuquerque NM: Southwest Mountains; Tusas Mountains Including Chama. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=33.8590&lon=-108.3945",
   "latitude": 33.859,
@@ -150,7 +144,7 @@
   "longitude": -117.3539
  },
  {
-  "description": "Winter Storm Warning from NWS Salt Lake City UT: Southern Mountains; Bryce Canyon Country. In effect now in some areas, later in others, until 2027-01-02 23:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Salt Lake City UT: Southern Mountains; Bryce Canyon Country. In effect now, until 2027-01-02 23:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.9584&lon=-112.2709",
   "latitude": 37.9584,
   "longitude": -112.2709
@@ -166,12 +160,6 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.7253&lon=-114.4186",
   "latitude": 43.7253,
   "longitude": -114.4186
- },
- {
-  "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
-  "latitude": 33.6162,
-  "longitude": -116.6251
  },
  {
   "description": "High Wind Warning from NWS Medford OR: South Central Oregon Coast; Curry County Coast. Starts 2027-01-02 16:00 (UTC-08:00), until 2027-01-03 04:00 (UTC-08:00).",
