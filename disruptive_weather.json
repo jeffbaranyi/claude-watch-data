@@ -24,13 +24,13 @@
   "longitude": -115.3765
  },
  {
-  "description": "Winter Storm Warning from NWS Fairbanks AK: Lower Yukon and Innoko Valleys; Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; and 3 more areas. In effect now in some areas, later in others, until 2027-01-04 03:00 (UTC-09:00).",
+  "description": "Winter Storm Warning from NWS Fairbanks AK: Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; Baldwin Peninsula; and 3 more areas. In effect now in some areas, later in others, until 2027-01-04 03:00 (UTC-09:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=65.8321&lon=-161.5579",
   "latitude": 65.8321,
   "longitude": -161.5579
  },
  {
-  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Bristol, MA; Plymouth, MA; Washington, RI; and 2 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Boston/Norton MA: Bristol, MA; Plymouth, MA; Middlesex, MA; Norfolk, MA; and 2 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=42.2231&lon=-71.3061",
   "latitude": 42.2231,
   "longitude": -71.3061
@@ -42,22 +42,28 @@
   "longitude": -104.3586
  },
  {
-  "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; Uplands of the Bootheel; West Central Tularosa Basin/White Sands; and 1 more area. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-03 17:00 (UTC-07:00).",
+  "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; East Slopes Sacramento Mountains Below 7500 Feet; Uplands of the Bootheel; and 1 more area. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-03 17:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=32.7419&lon=-106.4202",
   "latitude": 32.7419,
   "longitude": -106.4202
+ },
+ {
+  "description": "Flood Warning from NWS Las Vegas NV: Clark, NV; Nye, NV; San Bernardino, CA; Inyo, CA. In effect now, until 2027-01-03 15:48 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=35.2524&lon=-116.4082",
+  "latitude": 35.2524,
+  "longitude": -116.4082
+ },
+ {
+  "description": "Winter Storm Warning from NWS Flagstaff AZ: Western Mogollon Rim; Eastern Mogollon Rim; Kaibab Plateau; White Mountains. In effect now, until 2027-01-03 00:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=35.2296&lon=-111.7689",
+  "latitude": 35.2296,
+  "longitude": -111.7689
  },
  {
   "description": "Winter Storm Warning from NWS Las Vegas NV: Eastern Sierra Slopes of Inyo County; Sheep Range; Spring Mountains-Red Rock Canyon; Esmeralda and Central Nye County. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.5764&lon=-116.9511",
   "latitude": 37.5764,
   "longitude": -116.9511
- },
- {
-  "description": "Flood Warning from NWS Las Vegas NV: San Bernardino, CA; Clark, NV; Nye, NV; Inyo, CA. In effect now, until 2027-01-03 15:48 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=35.2524&lon=-116.4082",
-  "latitude": 35.2524,
-  "longitude": -116.4082
  },
  {
   "description": "High Wind Warning from NWS Pueblo CO: Wet Mountain Valley Below 8500 Ft; Walsenburg Vicinity/Upper Huerfano River Basin Below 7500 Ft; Trinidad Vicinity/Western Las Animas County Below 7500 Ft; Eastern Las Animas County. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-02 20:00 (UTC-07:00).",
@@ -82,12 +88,6 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=35.4838&lon=-77.6621",
   "latitude": 35.4838,
   "longitude": -77.6621
- },
- {
-  "description": "Winter Storm Warning from NWS Flagstaff AZ: Western Mogollon Rim; Eastern Mogollon Rim; White Mountains; Kaibab Plateau. In effect now, until 2027-01-03 00:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=35.2296&lon=-111.7689",
-  "latitude": 35.2296,
-  "longitude": -111.7689
  },
  {
   "description": "High Wind Warning from NWS Cheyenne WY: North Snowy Range Foothills; South Laramie Range; South Laramie Range Foothills. Starts 2027-01-02 23:00 (UTC-07:00), until 2027-01-04 05:00 (UTC-07:00).",
@@ -120,6 +120,18 @@
   "longitude": -122.1846
  },
  {
+  "description": "Flood Warning from NWS San Diego CA: San Diego, CA; San Bernardino, CA. In effect now, until 2027-01-03 09:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.3072&lon=-117.3539",
+  "latitude": 33.3072,
+  "longitude": -117.3539
+ },
+ {
+  "description": "Winter Storm Warning from NWS Pocatello ID: Sun Valley Region; Big Lost Highlands/Copper Basin. In effect now, until 2027-01-02 20:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=43.7253&lon=-114.4186",
+  "latitude": 43.7253,
+  "longitude": -114.4186
+ },
+ {
   "description": "Winter Storm Warning from NWS San Diego CA: San Bernardino County Mountains; Riverside County Mountains. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=33.6162&lon=-116.6251",
   "latitude": 33.6162,
@@ -132,22 +144,10 @@
   "longitude": -108.3945
  },
  {
-  "description": "Flood Warning from NWS San Diego CA: San Diego, CA; San Bernardino, CA. In effect now, until 2027-01-03 09:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.3072&lon=-117.3539",
-  "latitude": 33.3072,
-  "longitude": -117.3539
- },
- {
   "description": "Winter Storm Warning from NWS Salt Lake City UT: Southern Mountains; Bryce Canyon Country. In effect now, until 2027-01-02 23:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.9584&lon=-112.2709",
   "latitude": 37.9584,
   "longitude": -112.2709
- },
- {
-  "description": "Winter Storm Warning from NWS Pocatello ID: Sun Valley Region; Big Lost Highlands/Copper Basin. In effect now, until 2027-01-02 20:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=43.7253&lon=-114.4186",
-  "latitude": 43.7253,
-  "longitude": -114.4186
  },
  {
   "description": "High Wind Warning from NWS Medford OR: South Central Oregon Coast; Curry County Coast. Starts 2027-01-02 16:00 (UTC-08:00), until 2027-01-03 04:00 (UTC-08:00).",
@@ -160,6 +160,12 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
   "longitude": -119.1611
+ },
+ {
+  "description": "Winter Storm Warning from NWS Tucson AZ: White Mountains of Graham and Greenlee Counties including Hannagan Meadow. In effect now, until 2027-01-03 05:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.4088&lon=-109.5100",
+  "latitude": 33.4088,
+  "longitude": -109.51
  },
  {
   "description": "Winter Storm Warning from NWS Pueblo CO: Eastern San Juan Mountains Above 10000 Ft. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",
@@ -184,11 +190,5 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=62.1436&lon=-164.2479",
   "latitude": 62.1436,
   "longitude": -164.2479
- },
- {
-  "description": "Winter Storm Warning from NWS Tucson AZ: White Mountains of Graham and Greenlee Counties including Hannagan Meadow. In effect now, until 2027-01-03 05:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.4088&lon=-109.5100",
-  "latitude": 33.4088,
-  "longitude": -109.51
  }
 ]

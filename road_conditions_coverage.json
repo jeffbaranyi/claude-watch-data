@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T09:53:35Z",
- "rows": 8611,
- "adverse": 1542,
+ "updated": "2027-01-02T10:53:49Z",
+ "rows": 8652,
+ "adverse": 1606,
  "states": {
   "Alabama": {
    "status": "none",
@@ -38,9 +38,9 @@
   "Colorado": {
    "status": "partial",
    "note": "Only segments with a condition worth reporting are listed.",
-   "segments": 4,
-   "adverse": 4,
-   "records_read": 4,
+   "segments": 7,
+   "adverse": 7,
+   "records_read": 7,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -147,7 +147,7 @@
    "status": "full",
    "note": "",
    "segments": 472,
-   "adverse": 167,
+   "adverse": 155,
    "records_read": 472,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 199,
-   "adverse": 161,
-   "records_read": 592,
+   "segments": 236,
+   "adverse": 192,
+   "records_read": 600,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 393
+    "no report given": 364
    },
    "no_line": []
   },
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 351,
+   "adverse": 386,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -246,12 +246,12 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 81,
-   "adverse": 67,
-   "records_read": 89,
+   "segments": 80,
+   "adverse": 66,
+   "records_read": 88,
    "adverse_not_drawn": 8,
    "left_out": {
-    "report expired": 23,
+    "report expired": 24,
     "no line could be drawn": 8,
     "line did not match the report": 2
    },
@@ -282,7 +282,7 @@
    "status": "full",
    "note": "",
    "segments": 873,
-   "adverse": 306,
+   "adverse": 341,
    "records_read": 873,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -299,13 +299,11 @@
   "Utah": {
    "status": "full",
    "note": "",
-   "segments": 278,
-   "adverse": 46,
+   "segments": 280,
+   "adverse": 50,
    "records_read": 280,
    "adverse_not_drawn": 0,
-   "left_out": {
-    "no report given": 2
-   },
+   "left_out": {},
    "no_line": []
   },
   "Vermont": {
@@ -350,7 +348,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 126,
+   "adverse": 96,
    "records_read": 1270,
    "adverse_not_drawn": 1,
    "left_out": {
@@ -366,7 +364,7 @@
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
    "segments": 259,
-   "adverse": 33,
+   "adverse": 32,
    "records_read": 352,
    "adverse_not_drawn": 24,
    "left_out": {
