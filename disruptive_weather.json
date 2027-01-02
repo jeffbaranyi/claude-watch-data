@@ -6,7 +6,7 @@
   "longitude": -83.2395
  },
  {
-  "description": "High Wind Warning from NWS Tucson AZ: Upper San Pedro River Valley including Sierra Vista/Benson; Eastern Cochise County Below 5000 Feet including Douglas/Willcox; Chiricahua Mountains including Chiricahua National Monument; Tohono O'odham Nation including Sells; and 5 more areas. In effect now in some areas, later in others, until 2027-01-02 07:00 (UTC-07:00).",
+  "description": "High Wind Warning from NWS Tucson AZ: Upper San Pedro River Valley including Sierra Vista/Benson; Eastern Cochise County Below 5000 Feet including Douglas/Willcox; Chiricahua Mountains including Chiricahua National Monument; Tohono O'odham Nation including Sells; and 5 more areas. In effect now, until 2027-01-02 07:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=31.9286&lon=-110.3116",
   "latitude": 31.9286,
   "longitude": -110.3116
@@ -24,7 +24,7 @@
   "longitude": -115.3765
  },
  {
-  "description": "Winter Storm Warning from NWS Fairbanks AK: Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; Baldwin Peninsula; and 3 more areas. In effect now in some areas, later in others, until 2027-01-04 03:00 (UTC-09:00).",
+  "description": "Winter Storm Warning from NWS Fairbanks AK: Lower Yukon and Innoko Valleys; Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; and 3 more areas. In effect now in some areas, later in others, until 2027-01-04 03:00 (UTC-09:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=65.8321&lon=-161.5579",
   "latitude": 65.8321,
   "longitude": -161.5579
@@ -42,16 +42,16 @@
   "longitude": -104.3586
  },
  {
-  "description": "Winter Storm Warning from NWS Las Vegas NV: Eastern Sierra Slopes of Inyo County; Sheep Range; Spring Mountains-Red Rock Canyon; Esmeralda and Central Nye County; and 1 more area. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=37.5764&lon=-116.9511",
-  "latitude": 37.5764,
-  "longitude": -116.9511
- },
- {
   "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; Uplands of the Bootheel; West Central Tularosa Basin/White Sands; and 1 more area. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-03 17:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=32.7419&lon=-106.4202",
   "latitude": 32.7419,
   "longitude": -106.4202
+ },
+ {
+  "description": "Winter Storm Warning from NWS Las Vegas NV: Eastern Sierra Slopes of Inyo County; Sheep Range; Spring Mountains-Red Rock Canyon; Esmeralda and Central Nye County. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.5764&lon=-116.9511",
+  "latitude": 37.5764,
+  "longitude": -116.9511
  },
  {
   "description": "Flood Warning from NWS Las Vegas NV: San Bernardino, CA; Clark, NV; Nye, NV; Inyo, CA. In effect now, until 2027-01-03 15:48 (UTC-08:00).",
@@ -162,12 +162,6 @@
   "longitude": -119.1611
  },
  {
-  "description": "High Wind Warning from NWS Salt Lake City UT: Southwest Utah. In effect now, until 2027-01-02 02:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=38.1051&lon=-113.4513",
-  "latitude": 38.1051,
-  "longitude": -113.4513
- },
- {
   "description": "Winter Storm Warning from NWS Pueblo CO: Eastern San Juan Mountains Above 10000 Ft. Starts 2027-01-02 05:00 (UTC-07:00), until 2027-01-03 08:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.4272&lon=-106.7002",
   "latitude": 37.4272,
@@ -190,12 +184,6 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=62.1436&lon=-164.2479",
   "latitude": 62.1436,
   "longitude": -164.2479
- },
- {
-  "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-02 00:00 (UTC-09:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=57.1845&lon=-170.2791",
-  "latitude": 57.1845,
-  "longitude": -170.2791
  },
  {
   "description": "Winter Storm Warning from NWS Tucson AZ: White Mountains of Graham and Greenlee Counties including Hannagan Meadow. In effect now, until 2027-01-03 05:00 (UTC-07:00).",
