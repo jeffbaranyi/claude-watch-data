@@ -12,6 +12,12 @@
   "longitude": -115.3765
  },
  {
+  "description": "High Wind Warning from NWS Albuquerque NM: East Slopes Sangre de Cristo Mountains; Central Highlands; South Central Mountains; Northeast Highlands; and 3 more areas. Starts 2027-01-03 02:00 (UTC-07:00), until 2027-01-03 18:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.8354&lon=-105.5657",
+  "latitude": 34.8354,
+  "longitude": -105.5657
+ },
+ {
   "description": "Winter Storm Warning from NWS Fairbanks AK: Middle Yukon Valley; Lower Yukon and Innoko Valleys; Noatak Valley; Kivalina and Red Dog Dock; and 3 more areas. In effect now in some areas, later in others, until 2027-01-04 03:00 (UTC-09:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=65.8321&lon=-161.5579",
   "latitude": 65.8321,
@@ -30,16 +36,16 @@
   "longitude": -71.3061
  },
  {
+  "description": "High Wind Warning from NWS Midland/Odessa TX: Guadalupe Mountains of Eddy County; Guadalupe Mountains Above 7000 Feet; Guadalupe and Delaware Mountains; Eastern Culberson County; and 1 more area. In effect now in some areas, later in others, until 2027-01-03 19:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=31.6553&lon=-104.3586",
+  "latitude": 31.6553,
+  "longitude": -104.3586
+ },
+ {
   "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: East Slopes Sacramento Mountains Below 7500 Feet; Uplands of the Bootheel; West Central Tularosa Basin/White Sands; West Slopes Sacramento Mountains Below 7500 Feet; and 1 more area. In effect now, until 2027-01-03 17:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=32.7419&lon=-106.4202",
   "latitude": 32.7419,
   "longitude": -106.4202
- },
- {
-  "description": "High Wind Warning from NWS Midland/Odessa TX: Eastern Culberson County; Davis Mountains; Guadalupe Mountains of Eddy County; Guadalupe Mountains Above 7000 Feet; and 1 more area. Starts 2027-01-02 09:00 (UTC-07:00), until 2027-01-03 21:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=31.6553&lon=-104.3586",
-  "latitude": 31.6553,
-  "longitude": -104.3586
  },
  {
   "description": "Flood Warning from NWS Melbourne FL: Lake, FL; Volusia, FL; Seminole, FL; Brevard, FL. In effect now, until further notice.",
@@ -54,7 +60,7 @@
   "longitude": -104.8578
  },
  {
-  "description": "Flood Warning from NWS Wilmington NC: Florence, SC; Marion, SC; Pender, NC; Robeson, NC. In effect now, until 2027-01-04 16:00 (UTC-05:00).",
+  "description": "Flood Warning from NWS Wilmington NC: Pender, NC; Florence, SC; Marion, SC; Robeson, NC. In effect now, until 2027-01-04 16:00 (UTC-05:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
   "latitude": 34.6096,
   "longitude": -79.0428
@@ -90,6 +96,12 @@
   "longitude": -123.1391
  },
  {
+  "description": "Winter Storm Warning from NWS Albuquerque NM: Southwest Mountains; Tusas Mountains Including Chama. In effect now, until 2027-01-03 08:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.8590&lon=-108.3945",
+  "latitude": 33.859,
+  "longitude": -108.3945
+ },
+ {
   "description": "Winter Storm Warning from NWS Las Vegas NV: Sheep Range; Spring Mountains-Red Rock Canyon. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.2348&lon=-115.6791",
   "latitude": 36.2348,
@@ -112,12 +124,6 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=43.7253&lon=-114.4186",
   "latitude": 43.7253,
   "longitude": -114.4186
- },
- {
-  "description": "Winter Storm Warning from NWS Albuquerque NM: Southwest Mountains; Tusas Mountains Including Chama. In effect now, until 2027-01-03 08:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.8590&lon=-108.3945",
-  "latitude": 33.859,
-  "longitude": -108.3945
  },
  {
   "description": "Winter Storm Warning from NWS Salt Lake City UT: Southern Mountains; Bryce Canyon Country. In effect now, until 2027-01-02 23:00 (UTC-07:00).",

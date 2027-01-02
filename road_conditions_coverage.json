@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T15:53:35Z",
- "rows": 8449,
- "adverse": 1646,
+ "updated": "2027-01-02T16:53:30Z",
+ "rows": 8324,
+ "adverse": 1455,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,9 +22,9 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 236,
-   "adverse": 236,
-   "records_read": 1247,
+   "segments": 230,
+   "adverse": 230,
+   "records_read": 1241,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 7,
@@ -33,14 +33,14 @@
     "neighbors too far apart to join": 21
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 46
+   "checkpoints_shown_as_points": 45
   },
   "Colorado": {
    "status": "partial",
    "note": "Only segments with a condition worth reporting are listed.",
-   "segments": 11,
-   "adverse": 11,
-   "records_read": 11,
+   "segments": 15,
+   "adverse": 15,
+   "records_read": 15,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 408,
-   "adverse": 100,
-   "records_read": 408,
+   "segments": 371,
+   "adverse": 44,
+   "records_read": 371,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -174,9 +174,9 @@
   "Nebraska": {
    "status": "full",
    "note": "",
-   "segments": 455,
+   "segments": 458,
    "adverse": 0,
-   "records_read": 455,
+   "records_read": 458,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -196,9 +196,9 @@
   "New Mexico": {
    "status": "partial",
    "note": "Only segments with a condition worth reporting are listed.",
-   "segments": 9,
-   "adverse": 9,
-   "records_read": 9,
+   "segments": 16,
+   "adverse": 16,
+   "records_read": 16,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 141,
-   "adverse": 24,
-   "records_read": 586,
+   "segments": 62,
+   "adverse": 3,
+   "records_read": 551,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 445
+    "no report given": 489
    },
    "no_line": []
   },
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 434,
+   "adverse": 414,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -286,7 +286,7 @@
    "status": "full",
    "note": "",
    "segments": 873,
-   "adverse": 581,
+   "adverse": 507,
    "records_read": 873,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -303,12 +303,12 @@
   "Utah": {
    "status": "full",
    "note": "",
-   "segments": 232,
-   "adverse": 76,
+   "segments": 214,
+   "adverse": 68,
    "records_read": 280,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 48
+    "no report given": 66
    },
    "no_line": []
   },
@@ -354,7 +354,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 11,
+   "adverse": 1,
    "records_read": 1270,
    "adverse_not_drawn": 0,
    "left_out": {
@@ -369,12 +369,12 @@
   "Wyoming": {
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
-   "segments": 259,
-   "adverse": 30,
-   "records_read": 352,
-   "adverse_not_drawn": 23,
+   "segments": 260,
+   "adverse": 23,
+   "records_read": 351,
+   "adverse_not_drawn": 21,
    "left_out": {
-    "no line could be drawn": 93,
+    "no line could be drawn": 91,
     "same as a one-direction row": 1
    },
    "no_line": [
@@ -417,8 +417,6 @@
     "WY 89: between the Utah State Line and Sage Jct",
     "WY 89: between Border Jct and the Idaho State Line",
     "US 189: between I-80 and WY 412",
-    "US 191: between Mile Marker 12, Yellowstone Rd and Farson",
-    "US 191: between Farson and WY 351",
     "US 30: between Opal and I-80, Granger Jct",
     "WY 374: between I-80 and US 30",
     "US 26/89: between Jackson and the S Boundary of Grand Teton Nat'l Park",
