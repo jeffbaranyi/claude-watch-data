@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02T03:53:43Z",
- "rows": 412,
+ "updated": "2027-01-02T04:53:54Z",
+ "rows": 396,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
-   "incidents": 10,
-   "records_read": 157,
+   "incidents": 12,
+   "records_read": 159,
    "left_out": {
     "old": 13
    },
@@ -30,18 +30,18 @@
   "California": {
    "status": "full",
    "note": "California Highway Patrol incidents on every kind of road. Type, time and place only.",
-   "incidents": 327,
-   "records_read": 356,
+   "incidents": 298,
+   "records_read": 324,
    "left_out": {
-    "not a road incident": 18
+    "not a road incident": 17
    },
    "unplaced": []
   },
   "Colorado": {
    "status": "partial",
    "note": "The open feed rarely names crashes, and reports from Waze users are left out.",
-   "incidents": 0,
-   "records_read": 357,
+   "incidents": 1,
+   "records_read": 359,
    "left_out": {
     "planned work": 12,
     "reopened or planned work": 1,
@@ -82,10 +82,10 @@
    "status": "full",
    "note": "",
    "incidents": 1,
-   "records_read": 49,
+   "records_read": 52,
    "left_out": {
     "future": 4,
-    "ended": 1
+    "ended": 3
    },
    "unplaced": []
   },
@@ -128,14 +128,11 @@
    "status": "full",
    "note": "",
    "incidents": 1,
-   "records_read": 3,
+   "records_read": 2,
    "left_out": {
-    "old": 1,
-    "no usable coordinates": 1
+    "old": 1
    },
-   "unplaced": [
-    "Stalled vehicle. I-70"
-   ]
+   "unplaced": []
   },
   "Kentucky": {
    "status": "none",
@@ -178,16 +175,16 @@
   "Michigan": {
    "status": "full",
    "note": "",
-   "incidents": 0,
-   "records_read": 0,
+   "incidents": 2,
+   "records_read": 2,
    "left_out": {},
    "unplaced": []
   },
   "Minnesota": {
    "status": "full",
    "note": "",
-   "incidents": 7,
-   "records_read": 624,
+   "incidents": 9,
+   "records_read": 635,
    "left_out": {
     "no usable coordinates": 1,
     "rest area, size limit or standing notice": 142,
@@ -216,8 +213,8 @@
   "Montana": {
    "status": "full",
    "note": "",
-   "incidents": 6,
-   "records_read": 12,
+   "incidents": 5,
+   "records_read": 11,
    "left_out": {
     "old": 6
    },
@@ -226,8 +223,8 @@
   "Nebraska": {
    "status": "partial",
    "note": "The open feed listed only closures when this was set up, so crashes may be missing.",
-   "incidents": 2,
-   "records_read": 9,
+   "incidents": 1,
+   "records_read": 8,
    "left_out": {
     "planned work": 5,
     "rest area, size limit or standing notice": 1,
@@ -248,10 +245,11 @@
   "New Jersey": {
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey incident.",
-   "incidents": 1,
+   "incidents": 0,
    "records_read": 402,
    "left_out": {
-    "planned work": 4
+    "planned work": 4,
+    "no incident or alert named": 1
    },
    "unplaced": []
   },
@@ -272,10 +270,10 @@
   "New York": {
    "status": "full",
    "note": "",
-   "incidents": 3,
-   "records_read": 1105,
+   "incidents": 5,
+   "records_read": 1111,
    "left_out": {
-    "planned work": 18,
+    "planned work": 20,
     "no incident or alert named": 2
    },
    "unplaced": []
@@ -303,8 +301,8 @@
   "Oregon": {
    "status": "full",
    "note": "",
-   "incidents": 13,
-   "records_read": 32,
+   "incidents": 15,
+   "records_read": 34,
    "left_out": {
     "seasonal closure (in the closures table)": 2,
     "old": 6
@@ -337,8 +335,8 @@
   "Tennessee": {
    "status": "full",
    "note": "",
-   "incidents": 3,
-   "records_read": 63,
+   "incidents": 4,
+   "records_read": 64,
    "left_out": {},
    "unplaced": []
   },
@@ -350,14 +348,15 @@
   "Utah": {
    "status": "full",
    "note": "",
-   "incidents": 6,
-   "records_read": 59,
+   "incidents": 11,
+   "records_read": 65,
    "left_out": {
     "rest area, size limit or standing notice": 4,
-    "statewide alert with no place": 1
+    "statewide alert with no place": 2
    },
    "unplaced": [
-    "SB SR-143 is closed at MP 17 (Brian Head) due to road weather. Use an alternate route."
+    "SB SR-143 is closed at MP 17 (Brian Head) due to road weather. Use an alternate route.",
+    "Semis, RV's and other light or high profile vehicles are prohibited on I-15 from MP 53 to MP 66 due to high winds and blowover risk."
    ]
   },
   "Vermont": {
@@ -368,8 +367,8 @@
   "Virginia": {
    "status": "full",
    "note": "The state gives the day an entry was made, not the time.",
-   "incidents": 18,
-   "records_read": 18,
+   "incidents": 17,
+   "records_read": 17,
    "left_out": {},
    "unplaced": []
   },
