@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T02:53:34Z",
- "rows": 8468,
- "adverse": 1172,
+ "updated": "2027-01-02T03:53:34Z",
+ "rows": 8534,
+ "adverse": 1219,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,9 +22,9 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 231,
-   "adverse": 231,
-   "records_read": 1242,
+   "segments": 232,
+   "adverse": 232,
+   "records_read": 1243,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 11,
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 431,
-   "adverse": 124,
-   "records_read": 431,
+   "segments": 438,
+   "adverse": 123,
+   "records_read": 438,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -174,9 +174,9 @@
   "Nebraska": {
    "status": "full",
    "note": "",
-   "segments": 445,
+   "segments": 452,
    "adverse": 0,
-   "records_read": 445,
+   "records_read": 452,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 154,
-   "adverse": 108,
-   "records_read": 564,
+   "segments": 177,
+   "adverse": 131,
+   "records_read": 569,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 410
+    "no report given": 392
    },
    "no_line": []
   },
@@ -246,12 +246,12 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 61,
-   "adverse": 44,
-   "records_read": 72,
+   "segments": 63,
+   "adverse": 45,
+   "records_read": 74,
    "adverse_not_drawn": 7,
    "left_out": {
-    "report expired": 39,
+    "report expired": 37,
     "no line could be drawn": 8,
     "line did not match the report": 2,
     "no report given": 3
@@ -283,7 +283,7 @@
    "status": "full",
    "note": "",
    "segments": 873,
-   "adverse": 250,
+   "adverse": 267,
    "records_read": 873,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -300,13 +300,11 @@
   "Utah": {
    "status": "full",
    "note": "",
-   "segments": 254,
-   "adverse": 20,
+   "segments": 280,
+   "adverse": 26,
    "records_read": 280,
    "adverse_not_drawn": 0,
-   "left_out": {
-    "no report given": 26
-   },
+   "left_out": {},
    "no_line": []
   },
   "Vermont": {
