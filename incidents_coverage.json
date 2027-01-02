@@ -1,14 +1,14 @@
 {
- "updated": "2027-01-02T04:53:54Z",
- "rows": 396,
+ "updated": "2027-01-02T05:53:59Z",
+ "rows": 349,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
    "incidents": 12,
-   "records_read": 159,
+   "records_read": 153,
    "left_out": {
-    "old": 13
+    "old": 7
    },
    "unplaced": []
   },
@@ -30,8 +30,8 @@
   "California": {
    "status": "full",
    "note": "California Highway Patrol incidents on every kind of road. Type, time and place only.",
-   "incidents": 298,
-   "records_read": 324,
+   "incidents": 255,
+   "records_read": 283,
    "left_out": {
     "not a road incident": 17
    },
@@ -40,12 +40,12 @@
   "Colorado": {
    "status": "partial",
    "note": "The open feed rarely names crashes, and reports from Waze users are left out.",
-   "incidents": 1,
-   "records_read": 359,
+   "incidents": 2,
+   "records_read": 360,
    "left_out": {
     "planned work": 12,
     "reopened or planned work": 1,
-    "future": 2,
+    "future": 5,
     "old": 1,
     "rest area, size limit or standing notice": 1
    },
@@ -55,7 +55,7 @@
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every Connecticut incident.",
    "incidents": 0,
-   "records_read": 114,
+   "records_read": 112,
    "left_out": {
     "planned work": 11,
     "date in the text does not match": 1
@@ -82,10 +82,10 @@
    "status": "full",
    "note": "",
    "incidents": 1,
-   "records_read": 52,
+   "records_read": 50,
    "left_out": {
     "future": 4,
-    "ended": 3
+    "ended": 1
    },
    "unplaced": []
   },
@@ -157,8 +157,8 @@
   "Maryland": {
    "status": "full",
    "note": "",
-   "incidents": 1,
-   "records_read": 48,
+   "incidents": 3,
+   "records_read": 50,
    "left_out": {},
    "unplaced": []
   },
@@ -175,16 +175,16 @@
   "Michigan": {
    "status": "full",
    "note": "",
-   "incidents": 2,
-   "records_read": 2,
+   "incidents": 0,
+   "records_read": 0,
    "left_out": {},
    "unplaced": []
   },
   "Minnesota": {
    "status": "full",
    "note": "",
-   "incidents": 9,
-   "records_read": 635,
+   "incidents": 5,
+   "records_read": 640,
    "left_out": {
     "no usable coordinates": 1,
     "rest area, size limit or standing notice": 142,
@@ -223,8 +223,8 @@
   "Nebraska": {
    "status": "partial",
    "note": "The open feed listed only closures when this was set up, so crashes may be missing.",
-   "incidents": 1,
-   "records_read": 8,
+   "incidents": 0,
+   "records_read": 7,
    "left_out": {
     "planned work": 5,
     "rest area, size limit or standing notice": 1,
@@ -245,8 +245,8 @@
   "New Jersey": {
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey incident.",
-   "incidents": 0,
-   "records_read": 402,
+   "incidents": 1,
+   "records_read": 403,
    "left_out": {
     "planned work": 4,
     "no incident or alert named": 1
@@ -270,8 +270,8 @@
   "New York": {
    "status": "full",
    "note": "",
-   "incidents": 5,
-   "records_read": 1111,
+   "incidents": 3,
+   "records_read": 1105,
    "left_out": {
     "planned work": 20,
     "no incident or alert named": 2
@@ -301,8 +301,8 @@
   "Oregon": {
    "status": "full",
    "note": "",
-   "incidents": 15,
-   "records_read": 34,
+   "incidents": 17,
+   "records_read": 36,
    "left_out": {
     "seasonal closure (in the closures table)": 2,
     "old": 6
@@ -335,8 +335,8 @@
   "Tennessee": {
    "status": "full",
    "note": "",
-   "incidents": 4,
-   "records_read": 64,
+   "incidents": 3,
+   "records_read": 63,
    "left_out": {},
    "unplaced": []
   },
@@ -356,7 +356,7 @@
    },
    "unplaced": [
     "SB SR-143 is closed at MP 17 (Brian Head) due to road weather. Use an alternate route.",
-    "Semis, RV's and other light or high profile vehicles are prohibited on I-15 from MP 53 to MP 66 due to high winds and blowover risk."
+    "Semis, RV's and other light or high profile vehicles are prohibited on I-15 from MP 53 to MP 80 due to high winds and blow over risk."
    ]
   },
   "Vermont": {

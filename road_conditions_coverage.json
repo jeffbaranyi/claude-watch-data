@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T04:53:47Z",
- "rows": 8568,
- "adverse": 1301,
+ "updated": "2027-01-02T05:53:47Z",
+ "rows": 8588,
+ "adverse": 1300,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,18 +22,18 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 236,
-   "adverse": 236,
-   "records_read": 1247,
+   "segments": 235,
+   "adverse": 235,
+   "records_read": 1246,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 7,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
-    "neighbors too far apart to join": 21
+    "neighbors too far apart to join": 22
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 46
+   "checkpoints_shown_as_points": 47
   },
   "Colorado": {
    "status": "partial",
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 447,
-   "adverse": 149,
-   "records_read": 447,
+   "segments": 456,
+   "adverse": 144,
+   "records_read": 456,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 185,
+   "segments": 201,
    "adverse": 147,
-   "records_read": 569,
+   "records_read": 571,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 384
+    "no report given": 370
    },
    "no_line": []
   },
@@ -246,15 +246,15 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 76,
-   "adverse": 62,
+   "segments": 79,
+   "adverse": 65,
    "records_read": 88,
    "adverse_not_drawn": 8,
    "left_out": {
     "report expired": 23,
     "no line could be drawn": 8,
     "line did not match the report": 2,
-    "no report given": 4
+    "no report given": 1
    },
    "no_line": [
     "OR 3: Flora, milepost 15.72 to 15.72",
@@ -300,11 +300,13 @@
   "Utah": {
    "status": "full",
    "note": "",
-   "segments": 280,
-   "adverse": 26,
+   "segments": 272,
+   "adverse": 20,
    "records_read": 280,
    "adverse_not_drawn": 0,
-   "left_out": {},
+   "left_out": {
+    "no report given": 8
+   },
    "no_line": []
   },
   "Vermont": {
@@ -349,7 +351,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 1,
+   "adverse": 13,
    "records_read": 1270,
    "adverse_not_drawn": 0,
    "left_out": {
@@ -364,12 +366,12 @@
   "Wyoming": {
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
-   "segments": 258,
-   "adverse": 37,
-   "records_read": 353,
-   "adverse_not_drawn": 25,
+   "segments": 259,
+   "adverse": 33,
+   "records_read": 352,
+   "adverse_not_drawn": 24,
    "left_out": {
-    "no line could be drawn": 95,
+    "no line could be drawn": 93,
     "same as a one-direction row": 1
    },
    "no_line": [
@@ -414,8 +416,6 @@
     "US 189: between I-80 and WY 412",
     "US 191: between Mile Marker 12, Yellowstone Rd and Farson",
     "US 191: between Farson and WY 351",
-    "WY 28: between WY 372 and Farson",
-    "WY 28: between Farson and the Fremont/Sublette Cty Line",
     "US 30: between Opal and I-80, Granger Jct",
     "WY 374: between I-80 and US 30",
     "US 26/89: between Jackson and the S Boundary of Grand Teton Nat'l Park",
