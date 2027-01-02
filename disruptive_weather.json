@@ -30,13 +30,13 @@
   "longitude": -71.028
  },
  {
-  "description": "Flood Warning from NWS Jacksonville FL: Hamilton, FL; Suwannee, FL; Columbia, FL; Gilchrist, FL; and 2 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Jacksonville FL: Columbia, FL; Gilchrist, FL; Suwannee, FL; Hamilton, FL; and 2 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.4163&lon=-83.0111",
   "latitude": 30.4163,
   "longitude": -83.0111
  },
  {
-  "description": "High Wind Warning from NWS Midland/Odessa TX: Guadalupe Mountains of Eddy County; Guadalupe Mountains Above 7000 Feet; Guadalupe and Delaware Mountains; Eastern Culberson County; and 1 more area. In effect now in some areas, later in others, until 2027-01-03 19:00 (UTC-07:00).",
+  "description": "High Wind Warning from NWS Midland/Odessa TX: Eastern Culberson County; Davis Mountains; Guadalupe Mountains of Eddy County; Guadalupe Mountains Above 7000 Feet; and 1 more area. In effect now, until 2027-01-03 19:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=31.6553&lon=-104.3586",
   "latitude": 31.6553,
   "longitude": -104.3586
@@ -96,16 +96,16 @@
   "longitude": -123.1391
  },
  {
-  "description": "Winter Storm Warning from NWS Albuquerque NM: Southwest Mountains; Tusas Mountains Including Chama. In effect now, until 2027-01-03 08:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.8590&lon=-108.3945",
-  "latitude": 33.859,
-  "longitude": -108.3945
- },
- {
   "description": "Winter Storm Warning from NWS Las Vegas NV: Sheep Range; Spring Mountains-Red Rock Canyon. In effect now, until 2027-01-02 16:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=36.2348&lon=-115.6791",
   "latitude": 36.2348,
   "longitude": -115.6791
+ },
+ {
+  "description": "Winter Storm Warning from NWS Albuquerque NM: Southwest Mountains; Tusas Mountains Including Chama. In effect now, until 2027-01-03 08:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.8590&lon=-108.3945",
+  "latitude": 33.859,
+  "longitude": -108.3945
  },
  {
   "description": "High Wind Warning from NWS Medford OR: South Central Oregon Coast; Curry County Coast. Starts 2027-01-02 16:00 (UTC-08:00), until 2027-01-03 04:00 (UTC-08:00).",
@@ -132,10 +132,16 @@
   "longitude": -112.2709
  },
  {
-  "description": "Winter Storm Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains. In effect now, until 2027-01-02 10:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
-  "latitude": 34.7342,
-  "longitude": -119.1611
+  "description": "Winter Storm Warning from NWS Grand Junction CO: Southwest San Juan Mountains. In effect now, until 2027-01-03 08:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.5205&lon=-107.6597",
+  "latitude": 37.5205,
+  "longitude": -107.6597
+ },
+ {
+  "description": "Coastal Flood Warning from NWS Eureka CA: Northern Coastal Humboldt. Starts 2027-01-03 05:00 (UTC-08:00), until 2027-01-03 10:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.8104&lon=-124.0645",
+  "latitude": 40.8104,
+  "longitude": -124.0645
  },
  {
   "description": "Winter Storm Warning from NWS Pueblo CO: Eastern San Juan Mountains Above 10000 Ft. In effect now, until 2027-01-03 08:00 (UTC-07:00).",
@@ -148,11 +154,5 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=33.4088&lon=-109.5100",
   "latitude": 33.4088,
   "longitude": -109.51
- },
- {
-  "description": "Winter Storm Warning from NWS Grand Junction CO: Southwest San Juan Mountains. In effect now, until 2027-01-03 08:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=37.5205&lon=-107.6597",
-  "latitude": 37.5205,
-  "longitude": -107.6597
  }
 ]

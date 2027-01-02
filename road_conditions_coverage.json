@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T17:53:40Z",
- "rows": 8294,
- "adverse": 1235,
+ "updated": "2027-01-02T18:53:40Z",
+ "rows": 8239,
+ "adverse": 1148,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,25 +22,25 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 222,
-   "adverse": 222,
-   "records_read": 1233,
+   "segments": 205,
+   "adverse": 205,
+   "records_read": 1216,
    "adverse_not_drawn": 2,
    "left_out": {
-    "status or route not readable": 3,
+    "status or route not readable": 4,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
-    "neighbors too far apart to join": 20
+    "neighbors too far apart to join": 17
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 43
+   "checkpoints_shown_as_points": 42
   },
   "Colorado": {
    "status": "partial",
    "note": "Only segments with a condition worth reporting are listed.",
-   "segments": 27,
-   "adverse": 26,
-   "records_read": 27,
+   "segments": 30,
+   "adverse": 29,
+   "records_read": 30,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 355,
-   "adverse": 23,
-   "records_read": 355,
+   "segments": 333,
+   "adverse": 9,
+   "records_read": 333,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -174,9 +174,9 @@
   "Nebraska": {
    "status": "full",
    "note": "",
-   "segments": 458,
+   "segments": 454,
    "adverse": 0,
-   "records_read": 458,
+   "records_read": 454,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -196,22 +196,27 @@
   "New Mexico": {
    "status": "partial",
    "note": "Only segments with a condition worth reporting are listed.",
-   "segments": 19,
-   "adverse": 19,
-   "records_read": 19,
-   "adverse_not_drawn": 0,
-   "left_out": {},
-   "no_line": []
+   "segments": 20,
+   "adverse": 20,
+   "records_read": 21,
+   "adverse_not_drawn": 1,
+   "left_out": {
+    "line did not match the report": 1,
+    "no line could be drawn": 1
+   },
+   "no_line": [
+    "US 550: from mile marker 104, Lybrook to mile marker 154, 1 mile north of Blanco."
+   ]
   },
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 55,
+   "segments": 38,
    "adverse": 0,
-   "records_read": 549,
+   "records_read": 547,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 494
+    "no report given": 509
    },
    "no_line": []
   },
@@ -223,7 +228,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 339,
+   "adverse": 305,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -246,15 +251,15 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 76,
-   "adverse": 65,
+   "segments": 77,
+   "adverse": 66,
    "records_read": 91,
    "adverse_not_drawn": 10,
    "left_out": {
     "report expired": 24,
-    "no report given": 4,
     "no line could be drawn": 11,
-    "line did not match the report": 3
+    "line did not match the report": 3,
+    "no report given": 3
    },
    "no_line": [
     "OR 3: Flora, milepost 15.72 to 15.72",
@@ -286,7 +291,7 @@
    "status": "full",
    "note": "",
    "segments": 873,
-   "adverse": 389,
+   "adverse": 362,
    "records_read": 873,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -372,7 +377,7 @@
    "segments": 260,
    "adverse": 23,
    "records_read": 351,
-   "adverse_not_drawn": 21,
+   "adverse_not_drawn": 20,
    "left_out": {
     "no line could be drawn": 91,
     "same as a one-direction row": 1
