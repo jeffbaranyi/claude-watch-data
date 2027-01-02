@@ -12,13 +12,13 @@
   "longitude": -115.3765
  },
  {
-  "description": "Winter Storm Warning from NWS Fairbanks AK: Middle Yukon Valley; Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; and 3 more areas. In effect now, until 2027-01-04 03:00 (UTC-09:00).",
+  "description": "Winter Storm Warning from NWS Fairbanks AK: Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; Baldwin Peninsula; and 3 more areas. In effect now, until 2027-01-04 03:00 (UTC-09:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=65.8321&lon=-161.5579",
   "latitude": 65.8321,
   "longitude": -161.5579
  },
  {
-  "description": "Flood Warning from NWS Boston/Norton MA: Bristol, MA; Plymouth, MA; Middlesex, MA; Washington, RI; and 2 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Boston/Norton MA: Bristol, MA; Plymouth, MA; Middlesex, MA; Norfolk, MA; and 2 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=42.2231&lon=-71.3061",
   "latitude": 42.2231,
   "longitude": -71.3061
@@ -36,7 +36,7 @@
   "longitude": -104.3586
  },
  {
-  "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; Uplands of the Bootheel; West Central Tularosa Basin/White Sands; and 1 more area. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-03 17:00 (UTC-07:00).",
+  "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; East Slopes Sacramento Mountains Below 7500 Feet; Uplands of the Bootheel; and 1 more area. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-03 17:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=32.7419&lon=-106.4202",
   "latitude": 32.7419,
   "longitude": -106.4202

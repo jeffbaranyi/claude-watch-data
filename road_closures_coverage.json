@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T12:53:39Z",
- "rows": 113,
+ "updated": "2027-01-02T13:53:40Z",
+ "rows": 116,
  "states": {
   "Alabama": {
    "status": "full",
@@ -42,7 +42,7 @@
    "status": "full",
    "note": "",
    "closures": 51,
-   "records_read": 7860,
+   "records_read": 7872,
    "left_out": {
     "long-term": 3,
     "ended": 3
@@ -53,7 +53,7 @@
    "status": "full",
    "note": "",
    "closures": 8,
-   "records_read": 360,
+   "records_read": 361,
    "left_out": {
     "future": 1,
     "long-term": 1
@@ -64,9 +64,9 @@
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every Connecticut closure.",
    "closures": 1,
-   "records_read": 109,
+   "records_read": 110,
    "left_out": {
-    "long-term": 4
+    "long-term": 5
    },
    "unplaced": []
   },
@@ -92,7 +92,7 @@
    "status": "full",
    "note": "",
    "closures": 4,
-   "records_read": 47,
+   "records_read": 50,
    "left_out": {
     "long-term": 14,
     "ended": 1,
@@ -157,7 +157,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 104,
+   "records_read": 105,
    "left_out": {
     "long-term": 14,
     "future": 2
@@ -197,8 +197,8 @@
   "Maryland": {
    "status": "full",
    "note": "",
-   "closures": 0,
-   "records_read": 69,
+   "closures": 1,
+   "records_read": 72,
    "left_out": {
     "long-term": 2
    },
@@ -230,7 +230,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 623,
+   "records_read": 614,
    "left_out": {
     "long-term": 5,
     "future": 1
@@ -250,12 +250,12 @@
   "Missouri": {
    "status": "full",
    "note": "",
-   "closures": 0,
-   "records_read": 550,
+   "closures": 1,
+   "records_read": 551,
    "left_out": {
     "long-term": 52,
-    "outside work hours": 79,
-    "future": 12
+    "outside work hours": 40,
+    "future": 49
    },
    "unplaced": []
   },
@@ -273,7 +273,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 555,
+   "records_read": 558,
    "left_out": {
     "long-term": 3,
     "future": 1
@@ -302,7 +302,7 @@
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey closure.",
    "closures": 2,
-   "records_read": 488,
+   "records_read": 490,
    "left_out": {
     "future": 10,
     "long-term": 3
@@ -312,8 +312,8 @@
   "New Mexico": {
    "status": "full",
    "note": "",
-   "closures": 2,
-   "records_read": 87,
+   "closures": 1,
+   "records_read": 86,
    "left_out": {
     "ended": 1,
     "long-term": 2
@@ -324,10 +324,10 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 1042,
+   "records_read": 1041,
    "left_out": {
-    "long-term": 14,
-    "future": 9,
+    "long-term": 28,
+    "future": 10,
     "ended": 1
    },
    "unplaced": []
@@ -364,7 +364,7 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 31,
+   "records_read": 32,
    "left_out": {
     "long-term": 1
    },
@@ -399,7 +399,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 66,
+   "records_read": 68,
    "left_out": {
     "long-term": 16,
     "ended": 1
@@ -414,8 +414,8 @@
   "Utah": {
    "status": "partial",
    "note": "Crashes, hazards and road work closures. Roads closed for the winter are not in the feed.",
-   "closures": 1,
-   "records_read": 58,
+   "closures": 2,
+   "records_read": 59,
    "left_out": {
     "long-term": 3
    },
@@ -434,8 +434,8 @@
   "Virginia": {
    "status": "full",
    "note": "",
-   "closures": 11,
-   "records_read": 91,
+   "closures": 12,
+   "records_read": 96,
    "left_out": {
     "long-term": 18
    },
@@ -465,10 +465,10 @@
    "status": "partial",
    "note": "Planned road work only. The state publishes no open feed of weather, flood or crash closures, so those are missing here.",
    "closures": 0,
-   "records_read": 1431,
+   "records_read": 1489,
    "left_out": {
     "long-term": 18,
-    "future": 19
+    "future": 23
    },
    "unplaced": []
   },

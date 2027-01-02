@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T12:53:40Z",
- "rows": 8597,
- "adverse": 1962,
+ "updated": "2027-01-02T13:53:40Z",
+ "rows": 8550,
+ "adverse": 1846,
  "states": {
   "Alabama": {
    "status": "none",
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 437,
-   "adverse": 120,
-   "records_read": 437,
+   "segments": 425,
+   "adverse": 115,
+   "records_read": 425,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -174,9 +174,9 @@
   "Nebraska": {
    "status": "full",
    "note": "",
-   "segments": 451,
+   "segments": 455,
    "adverse": 0,
-   "records_read": 451,
+   "records_read": 455,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 223,
-   "adverse": 173,
-   "records_read": 600,
+   "segments": 187,
+   "adverse": 130,
+   "records_read": 596,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 377
+    "no report given": 409
    },
    "no_line": []
   },
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 473,
+   "adverse": 444,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -246,18 +246,19 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 73,
-   "adverse": 67,
-   "records_read": 83,
-   "adverse_not_drawn": 2,
+   "segments": 70,
+   "adverse": 64,
+   "records_read": 81,
+   "adverse_not_drawn": 3,
    "left_out": {
-    "report expired": 26,
+    "report expired": 29,
     "line did not match the report": 2,
-    "no line could be drawn": 3,
+    "no line could be drawn": 4,
     "no report given": 7
    },
    "no_line": [
     "OR 35: Parkdale, milepost 68 to 83.55",
+    "OR 82: Enterprise, milepost 63.95 to 63.95",
     "OR 86: Halfway Hill, milepost 47.24 to 47.24",
     "US 395: Lakeview, milepost 142.64 to 142.64"
    ]
@@ -278,7 +279,7 @@
    "status": "full",
    "note": "",
    "segments": 873,
-   "adverse": 567,
+   "adverse": 581,
    "records_read": 873,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -296,7 +297,7 @@
    "status": "full",
    "note": "",
    "segments": 280,
-   "adverse": 54,
+   "adverse": 60,
    "records_read": 280,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -330,9 +331,9 @@
    "status": "full",
    "note": "",
    "segments": 283,
-   "adverse": 0,
+   "adverse": 31,
    "records_read": 284,
-   "adverse_not_drawn": 0,
+   "adverse_not_drawn": 1,
    "left_out": {
     "no line could be drawn": 1
    },
@@ -344,7 +345,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 186,
+   "adverse": 99,
    "records_read": 1270,
    "adverse_not_drawn": 1,
    "left_out": {
