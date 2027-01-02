@@ -14,7 +14,7 @@
   "as_of": ""
  },
  {
-  "description": "Flash Flood Warning from NWS Las Vegas NV: San Bernardino, CA; Inyo, CA. In effect now, until 2027-01-01 20:30 (UTC-08:00).",
+  "description": "Flash Flood Warning from NWS Las Vegas NV: Inyo, CA; San Bernardino, CA. In effect now, until 2027-01-01 20:30 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=35.2524&lon=-116.4082",
   "latitude": 35.2524,
   "longitude": -116.4082,
@@ -22,41 +22,41 @@
   "priority": "High",
   "title": "Flash Flood Warning",
   "place": "NWS Las Vegas NV",
-  "details": "San Bernardino, CA; Inyo, CA",
+  "details": "Inyo, CA; San Bernardino, CA",
   "starts": "",
   "ends": "2027-01-02T04:30:00Z",
   "as_of": ""
  },
  {
-  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Los Angeles, CA. In effect now, until 2027-01-01 15:45 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.9378&lon=-117.9985",
-  "latitude": 33.9378,
-  "longitude": -117.9985,
+  "description": "Flash Flood Warning from NWS Phoenix AZ: Imperial, CA; Riverside, CA. In effect now, until 2027-01-01 20:15 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.2399&lon=-115.7377",
+  "latitude": 33.2399,
+  "longitude": -115.7377,
   "category": "Flood",
   "priority": "High",
   "title": "Flash Flood Warning",
-  "place": "NWS Los Angeles/Oxnard CA",
-  "details": "Los Angeles, CA",
+  "place": "NWS Phoenix AZ",
+  "details": "Imperial, CA; Riverside, CA",
   "starts": "",
-  "ends": "2027-01-01T23:45:00Z",
+  "ends": "2027-01-02T04:15:00Z",
   "as_of": ""
  },
  {
-  "description": "Flash Flood Emergency from NWS San Diego CA: San Bernardino, CA. In effect now, until 2027-01-01 16:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.3916&lon=-117.3143",
-  "latitude": 34.3916,
-  "longitude": -117.3143,
+  "description": "Flash Flood Emergency from NWS San Diego CA: San Bernardino, CA. In effect now, until 2027-01-02 04:15 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.4792&lon=-117.2853",
+  "latitude": 34.4792,
+  "longitude": -117.2853,
   "category": "Flood",
   "priority": "High",
   "title": "Flash Flood Emergency",
   "place": "NWS San Diego CA",
   "details": "San Bernardino, CA",
   "starts": "",
-  "ends": "2027-01-02T00:00:00Z",
+  "ends": "2027-01-02T12:15:00Z",
   "as_of": ""
  },
  {
-  "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-01 16:00 (UTC-09:00).",
+  "description": "Blizzard Warning from NWS Anchorage AK: Pribilof Islands. In effect now, until 2027-01-02 00:00 (UTC-09:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=57.1845&lon=-170.2791",
   "latitude": 57.1845,
   "longitude": -170.2791,
@@ -66,36 +66,50 @@
   "place": "NWS Anchorage AK",
   "details": "Pribilof Islands",
   "starts": "",
-  "ends": "2027-01-02T01:00:00Z",
+  "ends": "2027-01-02T09:00:00Z",
   "as_of": ""
  },
  {
-  "description": "Ground stop, San Diego International Airport (SAN). Reason: thunderstorms. Expected to end 4:15 pm PST. As of 2027-01-01 23:25 UTC.",
-  "url": "https://nasstatus.faa.gov/",
-  "latitude": 32.7336,
-  "longitude": -117.1831,
-  "category": "Air travel",
+  "description": "Flash Flood Warning from NWS Hanford CA: Kern, CA. In effect now, until 2027-01-01 18:30 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.9833&lon=-118.2933",
+  "latitude": 34.9833,
+  "longitude": -118.2933,
+  "category": "Flood",
   "priority": "High",
-  "title": "Ground stop",
-  "place": "San Diego International Airport (SAN)",
-  "details": "Reason: thunderstorms. Expected to end 4:15 pm PST.",
+  "title": "Flash Flood Warning",
+  "place": "NWS Hanford CA",
+  "details": "Kern, CA",
   "starts": "",
-  "ends": "",
-  "as_of": "2027-01-01T23:25:56Z"
+  "ends": "2027-01-02T02:30:00Z",
+  "as_of": ""
  },
  {
-  "description": "Airport closed, Fort Lauderdale/Hollywood International Airport (FLL). FAA notice: !FLL 01/010 FLL AD AP CLSD 2701012158-2701032200 Reopens Jan 03 at 22:00 UTC. As of 2027-01-01 23:25 UTC.",
+  "description": "Ground stop, Fort Lauderdale/Hollywood International Airport (FLL). Reason: other. Expected to end 8:30 pm EST. As of 2027-01-02 00:25 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 26.0787,
   "longitude": -80.1622,
   "category": "Air travel",
   "priority": "High",
-  "title": "Airport closed",
+  "title": "Ground stop",
   "place": "Fort Lauderdale/Hollywood International Airport (FLL)",
-  "details": "FAA notice: !FLL 01/010 FLL AD AP CLSD 2701012158-2701032200 Reopens Jan 03 at 22:00 UTC.",
+  "details": "Reason: other. Expected to end 8:30 pm EST.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T23:25:56Z"
+  "as_of": "2027-01-02T00:25:26Z"
+ },
+ {
+  "description": "Ground stop, Bozeman, Gallatin Field (BZN). Reason: low visibility. Expected to end 5:30 pm MST. As of 2027-01-02 00:25 UTC.",
+  "url": "https://nasstatus.faa.gov/",
+  "latitude": 45.7881,
+  "longitude": -111.1608,
+  "category": "Air travel",
+  "priority": "High",
+  "title": "Ground stop",
+  "place": "Bozeman, Gallatin Field (BZN)",
+  "details": "Reason: low visibility. Expected to end 5:30 pm MST.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-02T00:25:26Z"
  },
  {
   "description": "Demonstrations and street closures near the Capitol, Washington, DC. Police plan to close Pennsylvania Avenue NW from 3rd Street to Constitution Avenue and ban parking nearby from 6 a.m. to 8 p.m. Constitution Avenue and 3rd Street may also close from 10 a.m. to 5 p.m. Times can change. As of 2026-12-29.",
@@ -350,18 +364,18 @@
   "as_of": "2026-12-31T14:50:00Z"
  },
  {
-  "description": "Israeli strikes reported, Gaza Strip (shown at Gaza City). Israeli attacks killed at least 20 Palestinians overnight and on Friday, according to Al Jazeera, which cites medical sources and witnesses. Seven people from one family were killed by shelling in Gaza City. As of 2027-01-01.",
-  "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children",
+  "description": "Israeli strikes reported, Gaza Strip (shown at Gaza City). Israeli strikes killed at least 18 people on Friday, including children, health officials told the AP. Other outlets reported 20. Israel’s military said it targeted military operatives or people posing an immediate threat. As of 2027-01-02.",
+  "url": "https://www.opb.org/article/2027/01/01/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
   "latitude": 31.5016,
   "longitude": 34.4667,
   "category": "Conflict",
   "priority": "High",
   "title": "Israeli strikes reported",
   "place": "Gaza Strip (shown at Gaza City)",
-  "details": "Israeli attacks killed at least 20 Palestinians overnight and on Friday, according to Al Jazeera, which cites medical sources and witnesses. Seven people from one family were killed by shelling in Gaza City.",
+  "details": "Israeli strikes killed at least 18 people on Friday, including children, health officials told the AP. Other outlets reported 20. Israel’s military said it targeted military operatives or people posing an immediate threat.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01"
+  "as_of": "2027-01-02"
  },
  {
   "description": "Clashes between army and militants, Balochistan and South Waziristan, Pakistan (shown at Noshki). Pakistan’s military said on Thursday that 23 soldiers and 45 fighters were killed in two provinces, including 18 soldiers near Noshki. The Baloch Liberation Army said it attacked two military positions. The figures are the military’s own. As of 2026-12-31 20:46 UTC.",
@@ -392,18 +406,18 @@
   "as_of": "2027-01-01T06:10:00Z"
  },
  {
-  "description": "Strike on a port, Al-Salif port, Yemen. The Houthi-run health ministry said a strike on Salif port on Thursday evening killed at least six people and injured 12. The Houthis blamed Saudi Arabia. The toll and the blame have not been independently confirmed. As of 2027-01-01 12:32 UTC.",
-  "url": "https://www.siasat.com/6-killed-in-strike-on-yemeni-port-houthis-blames-saudi-arabia-3611842/",
+  "description": "Deadly airstrikes reported, Al-Salif port, Yemen. Houthi officials said six people were killed in a strike on Salif port and 11 in a strike in Amran, and blamed Saudi Arabia, which did not respond. Yemen’s military said a mosque in Taiz was also hit during Friday prayers. As of 2027-01-02.",
+  "url": "https://www.opb.org/article/2027/01/01/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
   "latitude": 15.3076,
   "longitude": 42.6711,
   "category": "Conflict",
   "priority": "High",
-  "title": "Strike on a port",
+  "title": "Deadly airstrikes reported",
   "place": "Al-Salif port, Yemen",
-  "details": "The Houthi-run health ministry said a strike on Salif port on Thursday evening killed at least six people and injured 12. The Houthis blamed Saudi Arabia. The toll and the blame have not been independently confirmed.",
+  "details": "Houthi officials said six people were killed in a strike on Salif port and 11 in a strike in Amran, and blamed Saudi Arabia, which did not respond. Yemen’s military said a mosque in Taiz was also hit during Friday prayers.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T12:32:00Z"
+  "as_of": "2027-01-02"
  },
  {
   "description": "Tornado confirmed, Ventura County, CA (shown at Oxnard). The National Weather Service confirmed that a weak EF0 tornado hit Oxnard at 6:18 a.m. Friday. It damaged roofs, windows and awnings at a mobile home park on Fifth Street. No injuries were reported. As of 2027-01-01 22:27 UTC.",
@@ -560,7 +574,7 @@
   "as_of": "2027-01-01T22:01:00Z"
  },
  {
-  "description": "215 Freeway closed and homes flooded, Riverside, CA. The 215 Freeway was closed in both directions near Blaine Street by flooding. Fire crews made 10 rescues near Sedgewick Avenue and Ninth Street, where water entered homes. As of 2027-01-01 22:23 UTC.",
+  "description": "215 Freeway closed and homes flooded, Riverside, CA. The 215 Freeway was closed in both directions near Blaine Street by flooding. Fire crews made 10 rescues near Sedgewick Avenue and Ninth Street, where water entered homes. As of 2027-01-02 00:08 UTC.",
   "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
   "latitude": 33.9534,
   "longitude": -117.3962,
@@ -571,7 +585,7 @@
   "details": "The 215 Freeway was closed in both directions near Blaine Street by flooding. Fire crews made 10 rescues near Sedgewick Avenue and Ninth Street, where water entered homes.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T22:23:00Z"
+  "as_of": "2027-01-02T00:08:00Z"
  },
  {
   "description": "Mountain highways closed by landslides, Crestline, CA. Landslides closed Highway 138 at Crestline Cutoff and Highway 18 at Mormon Springs Road on Friday. As of 2027-01-01 22:23 UTC.",
@@ -588,32 +602,32 @@
   "as_of": "2027-01-01T22:23:00Z"
  },
  {
-  "description": "US and Israeli strikes, Iran (shown at Tehran). The US and Israel have resumed strikes on Iran, a senior US official told Reuters. Explosions were reported in Tehran, Mashhad, Bandar Abbas, Sanandaj and Tabriz. No casualty figures were given. As of 2027-01-01 23:15 UTC.",
-  "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+  "description": "US and Israeli strikes, Iran (shown at Tehran). President Trump and Israel’s military confirmed joint strikes on Iran. Israel said it hit commanders, missile launch sites and air defenses in central and western Iran. Explosions were reported across the country, including Tehran. No toll was given. As of 2027-01-02.",
+  "url": "https://www.opb.org/article/2027/01/01/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
   "latitude": 35.6944,
   "longitude": 51.4215,
   "category": "Conflict",
   "priority": "High",
   "title": "US and Israeli strikes",
   "place": "Iran (shown at Tehran)",
-  "details": "The US and Israel have resumed strikes on Iran, a senior US official told Reuters. Explosions were reported in Tehran, Mashhad, Bandar Abbas, Sanandaj and Tabriz. No casualty figures were given.",
+  "details": "President Trump and Israel’s military confirmed joint strikes on Iran. Israel said it hit commanders, missile launch sites and air defenses in central and western Iran. Explosions were reported across the country, including Tehran. No toll was given.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T23:15:00Z"
+  "as_of": "2027-01-02"
  },
  {
-  "description": "Airspace closed and flights suspended, Israel (shown at Jerusalem). Israel closed its airspace and suspended all passenger flights early on Saturday after the strikes on Iran, the transportation minister said. Sirens sounded nationwide as an early alert for possible missile launches. As of 2027-01-01 23:19 UTC.",
-  "url": "https://www.jpost.com/israel-news/article-920068",
+  "description": "Missiles fired at Israel, airspace closed, Israel (shown at Jerusalem). Iran’s state broadcaster said Iran fired a first wave of missiles at Israel, and sirens sounded. One explosion was heard in Jerusalem. All Israeli airports have suspended civilian flights until further notice. As of 2027-01-02.",
+  "url": "https://www.opb.org/article/2027/01/01/the-us-and-israel-launch-new-joint-strikes-on-iran-tehran-fires-missiles-and-other-mideast-news/",
   "latitude": 31.769,
   "longitude": 35.2163,
-  "category": "Air travel",
+  "category": "Conflict",
   "priority": "High",
-  "title": "Airspace closed and flights suspended",
+  "title": "Missiles fired at Israel, airspace closed",
   "place": "Israel (shown at Jerusalem)",
-  "details": "Israel closed its airspace and suspended all passenger flights early on Saturday after the strikes on Iran, the transportation minister said. Sirens sounded nationwide as an early alert for possible missile launches.",
+  "details": "Iran’s state broadcaster said Iran fired a first wave of missiles at Israel, and sirens sounded. One explosion was heard in Jerusalem. All Israeli airports have suspended civilian flights until further notice.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T23:19:00Z"
+  "as_of": "2027-01-02"
  },
  {
   "description": "Evacuation order as river destroys homes, Santa Clarita, CA. Sand Canyon Mobile Home Park was ordered to evacuate on Friday after the Santa Clara River swept away at least two mobile homes. Evacuation warnings cover nine nearby zones. An evacuation center is open at the Canyon Country Community Center. As of 2027-01-01 21:25 UTC.",
@@ -628,6 +642,48 @@
   "starts": "",
   "ends": "",
   "as_of": "2027-01-01T21:25:00Z"
+ },
+ {
+  "description": "Airspace closed, Iraq (shown at Baghdad). Iraq closed its airspace for security reasons after the strikes on Iran. The notice lists an end time of 5:57 p.m. Eastern on Saturday. As of 2027-01-01 23:31 UTC.",
+  "url": "https://www.thecontrail.org/israel-iran-iraq-airspace-passenger-flights-suspended-jan-2027/",
+  "latitude": 33.3406,
+  "longitude": 44.4009,
+  "category": "Air travel",
+  "priority": "High",
+  "title": "Airspace closed",
+  "place": "Iraq (shown at Baghdad)",
+  "details": "Iraq closed its airspace for security reasons after the strikes on Iran. The notice lists an end time of 5:57 p.m. Eastern on Saturday.",
+  "starts": "",
+  "ends": "2027-01-02T22:57:00Z",
+  "as_of": "2027-01-01T23:31:00Z"
+ },
+ {
+  "description": "Airspace closed, Iran (shown at Tehran). Iran closed its airspace after the strikes. The notice estimates an end at 11:30 p.m. Eastern on Friday, which can change. As of 2027-01-01 23:31 UTC.",
+  "url": "https://www.thecontrail.org/israel-iran-iraq-airspace-passenger-flights-suspended-jan-2027/",
+  "latitude": 35.6944,
+  "longitude": 51.4215,
+  "category": "Air travel",
+  "priority": "High",
+  "title": "Airspace closed",
+  "place": "Iran (shown at Tehran)",
+  "details": "Iran closed its airspace after the strikes. The notice estimates an end at 11:30 p.m. Eastern on Friday, which can change.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-01T23:31:00Z"
+ },
+ {
+  "description": "Levee failure on the Mojave River, Old Town Victorville, CA. Emergency managers reported that levees failed at Old Town Victorville at 4:20 p.m. Friday. The National Weather Service called for immediate evacuation near the break and warned of more levee failures overnight as the river rises. As of 2027-01-02 00:20 UTC.",
+  "url": "https://api.weather.gov/alerts/active?area=CA",
+  "latitude": 34.5361,
+  "longitude": -117.2912,
+  "category": "Infrastructure",
+  "priority": "High",
+  "title": "Levee failure on the Mojave River",
+  "place": "Old Town Victorville, CA",
+  "details": "Emergency managers reported that levees failed at Old Town Victorville at 4:20 p.m. Friday. The National Weather Service called for immediate evacuation near the break and warned of more levee failures overnight as the river rises.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-02T00:20:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2027-01-01 04:30 UTC.",
@@ -714,6 +770,20 @@
   "as_of": "2027-01-01T20:10:02Z"
  },
  {
+  "description": "Extreme rain-flood warning, France, Meteo-France. Landes; Gironde. Extreme on the international warning scale. As of 2027-01-01 23:02 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/23/02/39-3dda74fa2b9f1eef9f9db238a4d2468c.xml",
+  "latitude": 44.8205,
+  "longitude": -0.5766,
+  "category": "Flood",
+  "priority": "High",
+  "title": "Extreme rain-flood warning",
+  "place": "France, Meteo-France",
+  "details": "Landes; Gironde. Extreme on the international warning scale.",
+  "starts": "2027-01-01T23:02:27Z",
+  "ends": "2027-01-02T23:00:00Z",
+  "as_of": "2027-01-01T23:02:39Z"
+ },
+ {
   "description": "Wind, Kazakhstan, Kazhydromet. Alakol district (Jetısu oblysy). Extreme on the international warning scale. As of 2027-01-01 07:17 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/kz-kazhydromet-en/2027/01/01/07/17/01-9312d9a145472b9e5e2c5c0f6dccda38.xml",
   "latitude": 46.2413,
@@ -754,20 +824,6 @@
   "starts": "2027-01-01T17:00:00Z",
   "ends": "2027-01-02T11:00:00Z",
   "as_of": "2027-01-01T20:58:10Z"
- },
- {
-  "description": "Red rain-flood warning, France. Landes; Gironde. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area. As of 2027-01-01 23:02 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/FR",
-  "latitude": 48.8534,
-  "longitude": 2.3488,
-  "category": "Flood",
-  "priority": "High",
-  "title": "Red rain-flood warning",
-  "place": "France",
-  "details": "Landes; Gironde. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area.",
-  "starts": "2027-01-01T23:02:27Z",
-  "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2027-01-01T23:02:39Z"
  },
  {
   "description": "Food crisis, South Sudan. Severe acute malnutrition has been reported in South Sudan according to the provided IPC analysis. Reports indicate that approximately 2.16 million children aged 6–59 months are suffering or expected to suffer from acute malnutrition by June 2027, including … Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-29 20:17 UTC.",
@@ -826,7 +882,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Jacksonville FL: Pierce, GA; Ware, GA; Brantley, GA; Baker, FL; and 8 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Jacksonville FL: Pierce, GA; Ware, GA; Brantley, GA; Baker, FL; and 8 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.4163&lon=-83.0111",
   "latitude": 30.4163,
   "longitude": -83.0111,
@@ -882,6 +938,20 @@
   "as_of": ""
  },
  {
+  "description": "High Wind Warning from NWS Phoenix AZ: Parker Valley; Kofa; Yuma; Central La Paz; and 4 more areas. In effect now, until 2027-01-01 22:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.2172&lon=-114.0280",
+  "latitude": 33.2172,
+  "longitude": -114.028,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "High Wind Warning",
+  "place": "NWS Phoenix AZ",
+  "details": "Parker Valley; Kofa; Yuma; Central La Paz; and 4 more areas",
+  "starts": "",
+  "ends": "2027-01-02T06:00:00Z",
+  "as_of": ""
+ },
+ {
   "description": "Winter Storm Warning from NWS Elko NV: White Pine County; Northwestern Nye County; Northeastern Nye County; Northern Elko County; and 4 more areas. In effect now, until 2027-01-02 22:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.5818&lon=-115.3765",
   "latitude": 40.5818,
@@ -893,20 +963,6 @@
   "details": "White Pine County; Northwestern Nye County; Northeastern Nye County; Northern Elko County; and 4 more areas",
   "starts": "",
   "ends": "2027-01-03T06:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "High Wind Warning from NWS Phoenix AZ: Parker Valley; Kofa; Yuma; Central La Paz; and 4 more areas. In effect now, until 2027-01-01 23:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.2172&lon=-114.0280",
-  "latitude": 33.2172,
-  "longitude": -114.028,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "High Wind Warning",
-  "place": "NWS Phoenix AZ",
-  "details": "Parker Valley; Kofa; Yuma; Central La Paz; and 4 more areas",
-  "starts": "",
-  "ends": "2027-01-02T06:00:00Z",
   "as_of": ""
  },
  {
@@ -980,7 +1036,7 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: Sacramento Mountains Above 7500 Feet; Uplands of the Bootheel; West Central Tularosa Basin/White Sands; West Slopes Sacramento Mountains Below 7500 Feet; and 1 more area. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-03 17:00 (UTC-07:00).",
+  "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; Uplands of the Bootheel; West Central Tularosa Basin/White Sands; and 1 more area. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-03 17:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=32.7419&lon=-106.4202",
   "latitude": 32.7419,
   "longitude": -106.4202,
@@ -988,13 +1044,13 @@
   "priority": "Medium",
   "title": "High Wind Warning",
   "place": "NWS El Paso Tx/Santa Teresa NM",
-  "details": "Sacramento Mountains Above 7500 Feet; Uplands of the Bootheel; West Central Tularosa Basin/White Sands; West Slopes Sacramento Mountains Below 7500 Feet; and 1 more area",
+  "details": "West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; Uplands of the Bootheel; West Central Tularosa Basin/White Sands; and 1 more area",
   "starts": "2027-01-02T15:00:00Z",
   "ends": "2027-01-04T00:00:00Z",
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS Midland/Odessa TX: Guadalupe Mountains of Eddy County; Guadalupe Mountains Above 7000 Feet; Guadalupe and Delaware Mountains; Eastern Culberson County; and 1 more area. Starts 2027-01-02 09:00 (UTC-07:00), until 2027-01-03 21:00 (UTC-07:00).",
+  "description": "High Wind Warning from NWS Midland/Odessa TX: Eastern Culberson County; Davis Mountains; Guadalupe Mountains of Eddy County; Guadalupe Mountains Above 7000 Feet; and 1 more area. Starts 2027-01-02 09:00 (UTC-07:00), until 2027-01-03 21:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=31.6553&lon=-104.3586",
   "latitude": 31.6553,
   "longitude": -104.3586,
@@ -1002,13 +1058,13 @@
   "priority": "Medium",
   "title": "High Wind Warning",
   "place": "NWS Midland/Odessa TX",
-  "details": "Guadalupe Mountains of Eddy County; Guadalupe Mountains Above 7000 Feet; Guadalupe and Delaware Mountains; Eastern Culberson County; and 1 more area",
+  "details": "Eastern Culberson County; Davis Mountains; Guadalupe Mountains of Eddy County; Guadalupe Mountains Above 7000 Feet; and 1 more area",
   "starts": "2027-01-02T16:00:00Z",
   "ends": "2027-01-04T04:00:00Z",
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Flagstaff AZ: White Mountains; Western Mogollon Rim; Eastern Mogollon Rim; Kaibab Plateau. Starts 2027-01-02 00:00 (UTC-07:00), until 2027-01-03 00:00 (UTC-07:00).",
+  "description": "Winter Storm Warning from NWS Flagstaff AZ: Western Mogollon Rim; Eastern Mogollon Rim; White Mountains; Kaibab Plateau. Starts 2027-01-02 00:00 (UTC-07:00), until 2027-01-03 00:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=35.2296&lon=-111.7689",
   "latitude": 35.2296,
   "longitude": -111.7689,
@@ -1016,7 +1072,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Flagstaff AZ",
-  "details": "White Mountains; Western Mogollon Rim; Eastern Mogollon Rim; Kaibab Plateau",
+  "details": "Western Mogollon Rim; Eastern Mogollon Rim; White Mountains; Kaibab Plateau",
   "starts": "2027-01-02T07:00:00Z",
   "ends": "2027-01-03T07:00:00Z",
   "as_of": ""
@@ -1078,20 +1134,6 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Reno NV: Mono; Greater Lake Tahoe Area; Greater Reno-Carson City-Minden Area. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=38.9481&lon=-119.9683",
-  "latitude": 38.9481,
-  "longitude": -119.9683,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Reno NV",
-  "details": "Mono; Greater Lake Tahoe Area; Greater Reno-Carson City-Minden Area",
-  "starts": "",
-  "ends": "2027-01-02T12:00:00Z",
-  "as_of": ""
- },
- {
   "description": "Winter Storm Warning from NWS Eureka CA: Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity. Starts 2027-01-02 16:00 (UTC-08:00), until 2027-01-03 22:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.8143&lon=-123.1391",
   "latitude": 40.8143,
@@ -1117,6 +1159,34 @@
   "details": "Essex, NJ; Morris, NJ; Passaic, NJ",
   "starts": "",
   "ends": "2027-01-03T18:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Flood Warning from NWS San Diego CA: San Diego, CA; San Bernardino, CA. In effect now, until 2027-01-03 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.3072&lon=-117.3539",
+  "latitude": 33.3072,
+  "longitude": -117.3539,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood Warning",
+  "place": "NWS San Diego CA",
+  "details": "San Diego, CA; San Bernardino, CA",
+  "starts": "",
+  "ends": "2027-01-03T12:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Winter Storm Warning from NWS Reno NV: Greater Lake Tahoe Area; Mono. In effect now, until 2027-01-02 04:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=38.9481&lon=-119.9683",
+  "latitude": 38.9481,
+  "longitude": -119.9683,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Winter Storm Warning",
+  "place": "NWS Reno NV",
+  "details": "Greater Lake Tahoe Area; Mono",
+  "starts": "",
+  "ends": "2027-01-02T12:00:00Z",
   "as_of": ""
  },
  {
@@ -1159,20 +1229,6 @@
   "details": "South Central Oregon Coast; Curry County Coast",
   "starts": "2027-01-03T00:00:00Z",
   "ends": "2027-01-03T12:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "Flood Warning from NWS San Diego CA: San Diego, CA; San Bernardino, CA. In effect now in some areas, later in others, until 2027-01-03 09:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.3072&lon=-117.3539",
-  "latitude": 33.3072,
-  "longitude": -117.3539,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS San Diego CA",
-  "details": "San Diego, CA; San Bernardino, CA",
-  "starts": "",
-  "ends": "2027-01-03T17:00:00Z",
   "as_of": ""
  },
  {
@@ -1260,7 +1316,7 @@
   "as_of": ""
  },
  {
-  "description": "Ground delay program, San Diego International Airport (SAN). Arriving flights delayed 1 hour and 39 minutes on average, up to 4 hours and 3 minutes. Reason: thunderstorms. As of 2027-01-01 23:25 UTC.",
+  "description": "Ground delay program, San Diego International Airport (SAN). Arriving flights delayed 1 hour and 41 minutes on average, up to 13 hours and 38 minutes. Reason: thunderstorms. As of 2027-01-02 00:25 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 32.7336,
   "longitude": -117.1831,
@@ -1268,13 +1324,13 @@
   "priority": "Medium",
   "title": "Ground delay program",
   "place": "San Diego International Airport (SAN)",
-  "details": "Arriving flights delayed 1 hour and 39 minutes on average, up to 4 hours and 3 minutes. Reason: thunderstorms.",
+  "details": "Arriving flights delayed 1 hour and 41 minutes on average, up to 13 hours and 38 minutes. Reason: thunderstorms.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T23:25:56Z"
+  "as_of": "2027-01-02T00:25:26Z"
  },
  {
-  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 4 hours and 34 minutes on average, up to 15 hours and 3 minutes. Reason: wind. As of 2027-01-01 23:25 UTC.",
+  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 4 hours and 34 minutes on average, up to 15 hours and 3 minutes. Reason: wind. As of 2027-01-02 00:25 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 36.0719,
   "longitude": -115.1634,
@@ -1285,7 +1341,7 @@
   "details": "Arriving flights delayed 4 hours and 34 minutes on average, up to 15 hours and 3 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T23:25:56Z"
+  "as_of": "2027-01-02T00:25:26Z"
  },
  {
   "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Electronic health records came back across the network on Thursday morning, 11 days after systems were taken offline. Pharmacy, imaging and laboratory systems are being reconnected in phases. As of 2026-12-31.",
@@ -1344,7 +1400,7 @@
   "as_of": "2026-12-30"
  },
  {
-  "description": "Rose Parade and Rose Bowl moved by storm, Pasadena, CA. The Rose Bowl game has been moved to 1 p.m. on Saturday, January 2, because of the weather. The Rose Parade was already moved to Saturday morning. As of 2027-01-01 22:23 UTC.",
+  "description": "Rose Parade and Rose Bowl moved by storm, Pasadena, CA. The Rose Bowl game has been moved to 1 p.m. on Saturday, January 2, because of the weather. The Rose Parade was already moved to Saturday morning. As of 2027-01-02 00:08 UTC.",
   "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
   "latitude": 34.1478,
   "longitude": -118.1445,
@@ -1355,7 +1411,7 @@
   "details": "The Rose Bowl game has been moved to 1 p.m. on Saturday, January 2, because of the weather. The Rose Parade was already moved to Saturday morning.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T22:23:00Z"
+  "as_of": "2027-01-02T00:08:00Z"
  },
  {
   "description": "Sinkhole with exposed gas line, Moorpark, CA. A sinkhole on Wicks Road affected seven homes and exposed a gas line. Residents were told to shelter in place, and the road is closed indefinitely. As of 2027-01-01 22:27 UTC.",
@@ -1372,7 +1428,7 @@
   "as_of": "2027-01-01T22:27:00Z"
  },
  {
-  "description": "Thunderstorms, Argentina, Servicio Meteorologico Nacional. MENDOZA: MALARGUE. NEUQUEN: PEHUENCHE.; NEUQUEN: ANELO.; MENDOZA: MALARGUE. Issued as “TORMENTAS FUERTES”. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 00:23 UTC.",
+  "description": "Thunderstorms, Argentina, Servicio Meteorologico Nacional. MENDOZA: MALARGUE. NEUQUEN: PEHUENCHE.; NEUQUEN: ANELO.; MENDOZA: MALARGUE.; NEUQUEN: ANELO - CONFLUENCIA. Issued as “TORMENTAS FUERTES”. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 00:32 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/ar-smn-es/2027/01/02/00/23/00-79b4da0e782f8440d31051a8a1e51ff1.xml",
   "latitude": -37.4398,
   "longitude": -69.163,
@@ -1380,10 +1436,10 @@
   "priority": "Medium",
   "title": "Thunderstorms",
   "place": "Argentina, Servicio Meteorologico Nacional",
-  "details": "MENDOZA: MALARGUE. NEUQUEN: PEHUENCHE.; NEUQUEN: ANELO.; MENDOZA: MALARGUE. Issued as “TORMENTAS FUERTES”. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-01T23:21:00Z",
+  "details": "MENDOZA: MALARGUE. NEUQUEN: PEHUENCHE.; NEUQUEN: ANELO.; MENDOZA: MALARGUE.; NEUQUEN: ANELO - CONFLUENCIA. Issued as “TORMENTAS FUERTES”. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-01T23:24:00Z",
   "ends": "2027-01-02T01:33:00Z",
-  "as_of": "2027-01-02T00:23:00Z"
+  "as_of": "2027-01-02T00:32:00Z"
  },
  {
   "description": "Stormwarning, Austria, Zentralanstalt für Meteorologie und Geodynamik. Innsbruck (Land); Schwaz; Innsbruck (Stadt). Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 15:20 UTC.",
@@ -1456,7 +1512,7 @@
   "as_of": "2027-01-01T10:56:54Z"
  },
  {
-  "description": "Wind Orange Warning, Bosnia and Herzegovina, Federalni hidrometeorološki zavod BiH. Banja Luka; Tuzla; Visegrad. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 10:56 UTC.",
+  "description": "Wind Orange Warning, Bosnia and Herzegovina, Federalni hidrometeorološki zavod BiH. Banja Luka; Tuzla; Sarajevo; Visegrad; Livno; Foca; Trebinje. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 11:18 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/ba-fhmzbih-bs/2027/01/01/10/56/54-eca3d4b78674e3bc8da6bf72bd609ba5.xml",
   "latitude": 44.5863,
   "longitude": 17.4134,
@@ -1464,10 +1520,10 @@
   "priority": "Medium",
   "title": "Wind Orange Warning",
   "place": "Bosnia and Herzegovina, Federalni hidrometeorološki zavod BiH",
-  "details": "Banja Luka; Tuzla; Visegrad. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Banja Luka; Tuzla; Sarajevo; Visegrad; Livno; Foca; Trebinje. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2027-01-01T23:00:00Z",
-  "ends": "2027-01-02T22:59:59Z",
-  "as_of": "2027-01-01T10:56:54Z"
+  "ends": "2027-01-03T11:59:59Z",
+  "as_of": "2027-01-01T11:18:20Z"
  },
  {
   "description": "Wind, Belarus, State institution 'Republican center for hydrometeorology, control of radioactive contamination and environmental monitoring'. Brest Region; Grodno Region. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 09:17 UTC.",
@@ -1652,18 +1708,18 @@
   "as_of": "2027-01-01T09:39:00Z"
  },
  {
-  "description": "Severe thunderstorms with violent storm or hurricane-force gusts, Germany, German Meteorological Office. Gemeinde Lappersdorf; Mitgliedsgemeinde in Verwaltungsgemeinschaft Laaber; Mitgliedsgemeinde in Verwaltungsgemeinschaft Kallmünz; Gemeinde Altmannstein; Mitgliedsgemeinde in Verwaltungsgemeinschaft Holzheim a. Forst; Mitgliedsgemeinde in …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 22:36 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/de-dwd-en/2027/01/01/22/36/00-11cff17c241fc03d0f340c1bbae0b855.xml",
-  "latitude": 49.1477,
-  "longitude": 12.0294,
+  "description": "Severe thunderstorms with violent storm or hurricane-force gusts, Germany, German Meteorological Office. Gemeinde Konzell; Gemeinde Köfering; Mitgliedsgemeinde in Verwaltungsgemeinschaft Haselbach; Stadt Kelheim; Gemeinde Haibach; Mitgliedsgemeinde in Verwaltungsgemeinschaft Falkenfels; Mitgliedsgemeinde in Verwaltungsgemeinschaft Ascha …. Severe on the international warning scale. As of 2027-01-01 23:07 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/de-dwd-en/2027/01/01/23/07/00-e745ef3cbf2b2b0f646e21098f9f92a4.xml",
+  "latitude": 49.151,
+  "longitude": 12.5321,
   "category": "Tropical",
   "priority": "Medium",
   "title": "Severe thunderstorms with violent storm or hurricane-force gusts",
   "place": "Germany, German Meteorological Office",
-  "details": "Gemeinde Lappersdorf; Mitgliedsgemeinde in Verwaltungsgemeinschaft Laaber; Mitgliedsgemeinde in Verwaltungsgemeinschaft Kallmünz; Gemeinde Altmannstein; Mitgliedsgemeinde in Verwaltungsgemeinschaft Holzheim a. Forst; Mitgliedsgemeinde in …. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-01T22:23:00Z",
-  "ends": "2027-01-02T00:00:00Z",
-  "as_of": "2027-01-01T22:36:00Z"
+  "details": "Gemeinde Konzell; Gemeinde Köfering; Mitgliedsgemeinde in Verwaltungsgemeinschaft Haselbach; Stadt Kelheim; Gemeinde Haibach; Mitgliedsgemeinde in Verwaltungsgemeinschaft Falkenfels; Mitgliedsgemeinde in Verwaltungsgemeinschaft Ascha …. Severe on the international warning scale.",
+  "starts": "2027-01-01T23:07:00Z",
+  "ends": "2027-01-02T00:30:00Z",
+  "as_of": "2027-01-01T23:07:00Z"
  },
  {
   "description": "Severe coastal event warning, Spain, Agencia Estatal de Meteorología. Costa - Noroeste de A Coruña; Costa - Litoral oriental asturiano; Costa - Litoral cántabro; Costa - Oeste de A Coruña; Costa - Litoral occidental asturiano; Costa - Bizkaia litoral; Costa - Rias Baixas; Costa - A Mariña; Costa - Suroeste …. Severe on the international warning scale. 10 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 10:24 UTC.",
@@ -1736,7 +1792,63 @@
   "as_of": "2027-01-01T10:24:01Z"
  },
  {
-  "description": "Orange wind warning, Croatia, Državni hidrometeorološki zavod (DHMZ). South Dalmatia region; Ličko-senjska; Karlovačka; Zadarska; Šibensko-kninska; Primorsko-goranska. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 13:01 UTC.",
+  "description": "Severe rain-flood warning, France, Meteo-France. Cantal; Lot-et-Garonne; Corrèze; Dordogne; Lot. Severe on the international warning scale. As of 2027-01-01 23:02 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/23/02/40-8bf97ed2125c14d50554c92639537fc6.xml",
+  "latitude": 45.1063,
+  "longitude": 0.7444,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Severe rain-flood warning",
+  "place": "France, Meteo-France",
+  "details": "Cantal; Lot-et-Garonne; Corrèze; Dordogne; Lot. Severe on the international warning scale.",
+  "starts": "2027-01-01T23:02:27Z",
+  "ends": "2027-01-02T23:00:00Z",
+  "as_of": "2027-01-01T23:02:40Z"
+ },
+ {
+  "description": "Severe flooding warning, France, Meteo-France. Corrèze; Dordogne; Lot. Severe on the international warning scale. As of 2027-01-01 23:02 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/23/02/44-b3bdce7aa0fc6c0e00e34cea50244cf2.xml",
+  "latitude": 45.1063,
+  "longitude": 0.7444,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Severe flooding warning",
+  "place": "France, Meteo-France",
+  "details": "Corrèze; Dordogne; Lot. Severe on the international warning scale.",
+  "starts": "2027-01-01T23:02:27Z",
+  "ends": "2027-01-02T23:00:00Z",
+  "as_of": "2027-01-01T23:02:44Z"
+ },
+ {
+  "description": "Severe snow-ice warning, France, Meteo-France. Alpes-de-Haute-Provence; Hautes Alpes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2027-01-01 23:02 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/23/02/48-6d2f13c8d381189627c44f0cb178e8d8.xml",
+  "latitude": 45.2494,
+  "longitude": 5.5934,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Severe snow-ice warning",
+  "place": "France, Meteo-France",
+  "details": "Alpes-de-Haute-Provence; Hautes Alpes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale.",
+  "starts": "2027-01-01T23:02:27Z",
+  "ends": "2027-01-02T23:00:00Z",
+  "as_of": "2027-01-01T23:02:48Z"
+ },
+ {
+  "description": "Severe avalanches warning, France, Meteo-France. Alpes-de-Haute-Provence; Hautes Alpes; Alpes-Maritimes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2027-01-01 23:02 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/01/23/02/52-1732165ace4c59a3c8ed8e6bbcfe7505.xml",
+  "latitude": 45.2494,
+  "longitude": 5.5934,
+  "category": "Landslide",
+  "priority": "Medium",
+  "title": "Severe avalanches warning",
+  "place": "France, Meteo-France",
+  "details": "Alpes-de-Haute-Provence; Hautes Alpes; Alpes-Maritimes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale.",
+  "starts": "2027-01-01T23:02:27Z",
+  "ends": "2027-01-02T23:00:00Z",
+  "as_of": "2027-01-01T23:02:52Z"
+ },
+ {
+  "description": "Orange wind warning, Croatia, Državni hidrometeorološki zavod (DHMZ). South Dalmatia region; Kvarner i Kvarneric region; Ličko-senjska; Karlovačka; Zadarska; Šibensko-kninska; Primorsko-goranska; Velebit channel region. Severe on the international warning scale. 8 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 16:47 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/hr-meteo-hr/2027/01/01/07/48/46-582b3157b9f5b48a99e6b0395cb8eacd.xml",
   "latitude": 42.625,
   "longitude": 17.0654,
@@ -1744,10 +1856,10 @@
   "priority": "Medium",
   "title": "Orange wind warning",
   "place": "Croatia, Državni hidrometeorološki zavod (DHMZ)",
-  "details": "South Dalmatia region; Ličko-senjska; Karlovačka; Zadarska; Šibensko-kninska; Primorsko-goranska. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "South Dalmatia region; Kvarner i Kvarneric region; Ličko-senjska; Karlovačka; Zadarska; Šibensko-kninska; Primorsko-goranska; Velebit channel region. Severe on the international warning scale. 8 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2027-01-01T23:00:00Z",
   "ends": "2027-01-03T22:59:59Z",
-  "as_of": "2027-01-01T13:01:13Z"
+  "as_of": "2027-01-01T16:47:39Z"
  },
  {
   "description": "Orange rain warning, Croatia, Državni hidrometeorološki zavod (DHMZ). Primorsko-goranska. Severe on the international warning scale. As of 2027-01-01 12:04 UTC.",
@@ -1792,7 +1904,7 @@
   "as_of": "2027-01-01T04:55:34Z"
  },
  {
-  "description": "Orange Snow-ice Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Piemonte; Valle d'Aosta. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 10:55 UTC.",
+  "description": "Orange Snow-ice Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Piemonte; Emilia e Romagna; Marche; Valle d'Aosta. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 10:55 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2027/01/01/10/55/21-996e0f3cd89c93d30a10156fe1ff3150.xml",
   "latitude": 45.061,
   "longitude": 7.9268,
@@ -1800,13 +1912,13 @@
   "priority": "Medium",
   "title": "Orange Snow-ice Warning",
   "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
-  "details": "Piemonte; Valle d'Aosta. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Piemonte; Emilia e Romagna; Marche; Valle d'Aosta. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2027-01-01T09:00:00Z",
-  "ends": "2027-01-02T05:59:00Z",
-  "as_of": "2027-01-01T10:55:21Z"
+  "ends": "2027-01-03T22:59:00Z",
+  "as_of": "2027-01-01T10:55:22Z"
  },
  {
-  "description": "Orange Wind Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Piemonte; Toscana; Liguria. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 10:55 UTC.",
+  "description": "Orange Wind Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Piemonte; Toscana; Emilia e Romagna; Veneto; Marche; Friuli Venezia Giulia; Liguria. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 10:55 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2027/01/01/10/55/21-5be559ed6f461f126e0f540a7c772328.xml",
   "latitude": 45.061,
   "longitude": 7.9268,
@@ -1814,10 +1926,10 @@
   "priority": "Medium",
   "title": "Orange Wind Warning",
   "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
-  "details": "Piemonte; Toscana; Liguria. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Piemonte; Toscana; Emilia e Romagna; Veneto; Marche; Friuli Venezia Giulia; Liguria. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2027-01-01T18:00:00Z",
-  "ends": "2027-01-02T23:59:00Z",
-  "as_of": "2027-01-01T10:55:21Z"
+  "ends": "2027-01-03T22:59:00Z",
+  "as_of": "2027-01-01T10:55:22Z"
  },
  {
   "description": "Orange Wind Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Sardegna; Campania; Abruzzo; Molise. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 10:55 UTC.",
@@ -1860,6 +1972,34 @@
   "starts": "2027-01-02T00:00:00Z",
   "ends": "2027-01-03T05:59:00Z",
   "as_of": "2027-01-01T10:55:22Z"
+ },
+ {
+  "description": "Orange Rain Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Calabria; Basilicata. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 10:55 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2027/01/01/10/55/22-594d362e93a94379e0866e458816c667.xml",
+  "latitude": 39.0681,
+  "longitude": 16.3474,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Orange Rain Warning",
+  "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
+  "details": "Calabria; Basilicata. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-03T00:00:00Z",
+  "ends": "2027-01-03T22:59:00Z",
+  "as_of": "2027-01-01T10:55:22Z"
+ },
+ {
+  "description": "Strong Wind and Large Waves Advisory, Jamaica, Meteorological Service. offshore Morant Bank area. Severe on the international warning scale. As of 2027-01-01 23:38 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/jm-jms-en/2027/01/01/23/38/46-181cf28c755b8c9335a642f6da166ef0.xml",
+  "latitude": 17.0975,
+  "longitude": -76.151,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Strong Wind and Large Waves Advisory",
+  "place": "Jamaica, Meteorological Service",
+  "details": "offshore Morant Bank area. Severe on the international warning scale.",
+  "starts": "2027-01-01T23:38:45Z",
+  "ends": "2027-01-02T22:00:00Z",
+  "as_of": "2027-01-01T23:38:46Z"
  },
  {
   "description": "Wind, Montenegro, Institute of Hydrometeorology and Seismology of Montenegro. Adriatic coast; Central; Continental and Mountains. Severe on the international warning scale. As of 2027-01-01 08:32 UTC.",
@@ -2212,62 +2352,6 @@
   "as_of": "2027-01-01T20:58:10Z"
  },
  {
-  "description": "Orange rain-flood warning, France. Cantal; Lot-et-Garonne; Corrèze; Dordogne; Lot. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area. As of 2027-01-01 23:02 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/FR",
-  "latitude": 48.8534,
-  "longitude": 2.3488,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Orange rain-flood warning",
-  "place": "France",
-  "details": "Cantal; Lot-et-Garonne; Corrèze; Dordogne; Lot. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area.",
-  "starts": "2027-01-01T23:02:27Z",
-  "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2027-01-01T23:02:40Z"
- },
- {
-  "description": "Orange flooding warning, France. Corrèze; Dordogne; Lot. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area. As of 2027-01-01 23:02 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/FR",
-  "latitude": 48.8534,
-  "longitude": 2.3488,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Orange flooding warning",
-  "place": "France",
-  "details": "Corrèze; Dordogne; Lot. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area.",
-  "starts": "2027-01-01T23:02:27Z",
-  "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2027-01-01T23:02:44Z"
- },
- {
-  "description": "Orange snow-ice warning, France. Alpes-de-Haute-Provence; Hautes Alpes; Isère; Savoie; Haute-Savoie. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area. As of 2027-01-01 23:02 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/FR",
-  "latitude": 48.8534,
-  "longitude": 2.3488,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Orange snow-ice warning",
-  "place": "France",
-  "details": "Alpes-de-Haute-Provence; Hautes Alpes; Isère; Savoie; Haute-Savoie. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area.",
-  "starts": "2027-01-01T23:02:27Z",
-  "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2027-01-01T23:02:48Z"
- },
- {
-  "description": "Orange avalanches warning, France. Alpes-de-Haute-Provence; Hautes Alpes; Alpes-Maritimes; Isère; Savoie; Haute-Savoie. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area. As of 2027-01-01 23:02 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/FR",
-  "latitude": 48.8534,
-  "longitude": 2.3488,
-  "category": "Landslide",
-  "priority": "Medium",
-  "title": "Orange avalanches warning",
-  "place": "France",
-  "details": "Alpes-de-Haute-Provence; Hautes Alpes; Alpes-Maritimes; Isère; Savoie; Haute-Savoie. The source gives area names without coordinates, so the marker sits on the capital, Paris, not on the warned area.",
-  "starts": "2027-01-01T23:02:27Z",
-  "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2027-01-01T23:02:52Z"
- },
- {
   "description": "Orange snow-ice warning, Serbia. Western Serbia; Southwestern Serbia. The source gives area names without coordinates, so the marker sits on the capital, Belgrade, not on the warned area. As of 2027-01-01 18:30 UTC.",
   "url": "https://meteoalarm.org/en/live/region/RS",
   "latitude": 44.804,
@@ -2280,6 +2364,76 @@
   "starts": "2027-01-03T23:00:00Z",
   "ends": "2027-01-04T22:59:59Z",
   "as_of": "2027-01-01T18:30:05Z"
+ },
+ {
+  "description": "Volcanic activity, Santa Maria, Guatemala. Volcanic activity has been reported for Santa Maria in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 02, 2027, 00:00:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 00:06 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=ecf3fcbd-a708-4fab-b842-d19bf73f49e4",
+  "latitude": 14.756,
+  "longitude": -91.552,
+  "category": "Volcano",
+  "priority": "Medium",
+  "title": "Volcanic activity",
+  "place": "Santa Maria, Guatemala",
+  "details": "Volcanic activity has been reported for Santa Maria in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 02, 2027, 00:00:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-10-12T10:09:59Z",
+  "ends": "2027-01-07T00:05:47Z",
+  "as_of": "2027-01-02T00:06:12Z"
+ },
+ {
+  "description": "Wildfire, F2612290118 Swan Reach, South Australia, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 03, 2027 00:00:15 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 00:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=141357b5-786e-4d24-81e0-531df1538797",
+  "latitude": -34.5542,
+  "longitude": 139.6703,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "F2612290118 Swan Reach, South Australia, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 03, 2027 00:00:15 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-29T08:29:59Z",
+  "ends": "2027-01-03T00:00:14Z",
+  "as_of": "2027-01-02T00:01:58Z"
+ },
+ {
+  "description": "Wildfire, Red hill Buckland, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 12:57:12 UTC through January 03, 2027 00:00:15 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 00:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=4cb1041e-b9b0-4ee5-90fa-12d8736adcb3",
+  "latitude": -42.4695,
+  "longitude": 147.8449,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "Red hill Buckland, Tasmania, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 12:57:12 UTC through January 03, 2027 00:00:15 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-07T04:57:02Z",
+  "ends": "2027-01-03T00:00:14Z",
+  "as_of": "2027-01-02T00:01:52Z"
+ },
+ {
+  "description": "Wildfire, Palana road Emita, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 12:57:08 UTC through January 03, 2027 00:00:15 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 00:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0a19fa1d-1374-4245-9be1-8ebf0b60d6dc",
+  "latitude": -39.8559,
+  "longitude": 147.9455,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "Palana road Emita, Tasmania, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 12:57:08 UTC through January 03, 2027 00:00:15 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-11-23T12:56:59Z",
+  "ends": "2027-01-03T00:00:14Z",
+  "as_of": "2027-01-02T00:01:28Z"
+ },
+ {
+  "description": "Wildfire, Prossers road Underwood, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 12:57:08 UTC through January 03, 2027 00:00:15 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 00:01 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a66ec91a-7c54-49d8-8666-05eab2c53686",
+  "latitude": -41.3701,
+  "longitude": 147.1935,
+  "category": "Wildfire",
+  "priority": "Medium",
+  "title": "Wildfire",
+  "place": "Prossers road Underwood, Tasmania, Australia",
+  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 12:57:08 UTC through January 03, 2027 00:00:15 UTC. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-22T12:56:59Z",
+  "ends": "2027-01-03T00:00:14Z",
+  "as_of": "2027-01-02T00:01:04Z"
  },
  {
   "description": "Volcanic activity, Fuego, Guatemala. Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 23:10:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 23:17 UTC.",
@@ -2352,62 +2506,6 @@
   "as_of": "2027-01-01T20:43:55Z"
  },
  {
-  "description": "Wildfire, Red hill Buckland, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 08:57:04 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 20:01 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=4cb1041e-b9b0-4ee5-90fa-12d8736adcb3",
-  "latitude": -42.4695,
-  "longitude": 147.8449,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "Red hill Buckland, Tasmania, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 08:57:04 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-07T04:57:02Z",
-  "ends": "2027-01-02T20:00:15Z",
-  "as_of": "2027-01-01T20:01:30Z"
- },
- {
-  "description": "Wildfire, F2612290118 Swan Reach, South Australia, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 20:01 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=eac81324-b412-4796-8e82-48ad556a47b2",
-  "latitude": -34.5542,
-  "longitude": 139.6703,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "F2612290118 Swan Reach, South Australia, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for December 29, 2026 08:30:00 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-29T08:29:59Z",
-  "ends": "2027-01-02T20:00:15Z",
-  "as_of": "2027-01-01T20:01:17Z"
- },
- {
-  "description": "Wildfire, Palana road Emita, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 08:57:00 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 20:01 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=0a19fa1d-1374-4245-9be1-8ebf0b60d6dc",
-  "latitude": -39.8559,
-  "longitude": 147.9455,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "Palana road Emita, Tasmania, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 08:57:00 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-11-23T12:56:59Z",
-  "ends": "2027-01-02T20:00:15Z",
-  "as_of": "2027-01-01T20:01:09Z"
- },
- {
-  "description": "Wildfire, Prossers road Underwood, Tasmania, Australia. Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 08:57:00 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 20:00 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a66ec91a-7c54-49d8-8666-05eab2c53686",
-  "latitude": -41.3701,
-  "longitude": 147.1935,
-  "category": "Wildfire",
-  "priority": "Medium",
-  "title": "Wildfire",
-  "place": "Prossers road Underwood, Tasmania, Australia",
-  "details": "Geoscience Australia National Bushfire Extents (NRT) has issued a Wildfire warning for January 01, 2027 08:57:00 UTC through January 02, 2027 20:00:16 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-22T12:56:59Z",
-  "ends": "2027-01-02T20:00:15Z",
-  "as_of": "2027-01-01T20:00:57Z"
- },
- {
   "description": "Volcanic activity, Reventador, Ecuador. Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 19:18:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 19:21 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=957ad764-796d-4a28-8b77-caeb5a20a81f",
   "latitude": -0.077,
@@ -2448,20 +2546,6 @@
   "starts": "2026-01-07T23:39:59Z",
   "ends": "2027-01-06T18:47:35Z",
   "as_of": "2027-01-01T18:48:13Z"
- },
- {
-  "description": "Volcanic activity, Santa Maria, Guatemala. Volcanic activity has been reported for Santa Maria in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 18:07:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 18:14 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=ecf3fcbd-a708-4fab-b842-d19bf73f49e4",
-  "latitude": 14.756,
-  "longitude": -91.552,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Santa Maria, Guatemala",
-  "details": "Volcanic activity has been reported for Santa Maria in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 01, 2027, 18:07:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-10-12T10:09:59Z",
-  "ends": "2027-01-06T18:13:45Z",
-  "as_of": "2027-01-01T18:14:09Z"
  },
  {
   "description": "Landslide risk (computer model), SW of Sechura, Piura, Peru. The NASA Global Model of Models LHASA has issued a Landslide warning for January 01, 2027 14:15:31 UTC through January 02, 2027 02:56:27 UTC for SW of Sechura, Piura, Peru. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 14:26 UTC.",
@@ -2660,20 +2744,6 @@
   "as_of": "2027-01-01T03:31:16Z"
  },
  {
-  "description": "Gale, Kiska to Attu Pacific Side,Adak to Kiska Pacific Side,Adak to Kiska Bering Side,Bering Sea Of. NWS Anchorage AK has issued a Gale Warning warning for December 31, 2026 23:00:00 UTC through January 02, 2027 00:04:14 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-01 00:04 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8515bae8-44ba-4b78-97c3-2793da2b9e67",
-  "latitude": 52.897,
-  "longitude": -179.6216,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Gale",
-  "place": "Kiska to Attu Pacific Side,Adak to Kiska Pacific Side,Adak to Kiska Bering Side,Bering Sea Of",
-  "details": "NWS Anchorage AK has issued a Gale Warning warning for December 31, 2026 23:00:00 UTC through January 02, 2027 00:04:14 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-31T22:59:59Z",
-  "ends": "2027-01-02T00:04:13Z",
-  "as_of": "2027-01-01T00:04:24Z"
- },
- {
   "description": "Heat Wave, Northern Brazil. Brazil National Institute of Meteorology has issued a Heat Wave warning for December 30, 2026 03:00:00 UTC through January 05, 2027 02:59:00 UTC. Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-30 15:42 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=2b62806f-de3b-43f3-a11d-8b9a4fac937a",
   "latitude": 0.6996,
@@ -2728,6 +2798,20 @@
   "starts": "2026-12-26T08:32:34Z",
   "ends": "2027-01-07T09:33:25Z",
   "as_of": "2026-12-28T09:48:14Z"
+ },
+ {
+  "description": "Flood, South Hayling and South Eastoke, United Kingdom. United Kingdom of Great Britain and Northern Ireland Met Office has issued a Flood Warning for December 25, 2026, 16:30:27 UTC through January 04, 2027, 16:30:27 UTC for South Hayling and South Eastoke seafront, including Eastoke corner near the nature … Listed at Warning level by the Pacific Disaster Center. As of 2026-12-25 16:48 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8a594f66-c842-4b37-96af-37d389001ede",
+  "latitude": 50.784,
+  "longitude": -0.9616,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood",
+  "place": "South Hayling and South Eastoke, United Kingdom",
+  "details": "United Kingdom of Great Britain and Northern Ireland Met Office has issued a Flood Warning for December 25, 2026, 16:30:27 UTC through January 04, 2027, 16:30:27 UTC for South Hayling and South Eastoke seafront, including Eastoke corner near the nature … Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-23T16:11:34Z",
+  "ends": "2027-01-04T16:30:26Z",
+  "as_of": "2026-12-25T16:48:07Z"
  },
  {
   "description": "Extreme Heat, Malawi, Sudan, and South Sudan. Extreme heat is forecast across parts of Zimbabwe, Mozambique, southern Zambia, Malawi, southern Sudan, and northern South Sudan. High and above-average temperatures are expected to persist, potentially resulting in prolonged heat exposure across affected … Listed at Warning level by the Pacific Disaster Center. The marker is the centre's own point for a wide area. As of 2026-12-24 18:16 UTC.",
