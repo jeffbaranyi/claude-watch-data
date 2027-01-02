@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T10:53:49Z",
- "rows": 8652,
- "adverse": 1606,
+ "updated": "2027-01-02T11:53:41Z",
+ "rows": 8646,
+ "adverse": 1935,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,12 +22,12 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 236,
-   "adverse": 236,
-   "records_read": 1247,
+   "segments": 237,
+   "adverse": 237,
+   "records_read": 1248,
    "adverse_not_drawn": 2,
    "left_out": {
-    "status or route not readable": 7,
+    "status or route not readable": 8,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
     "neighbors too far apart to join": 21
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 472,
-   "adverse": 155,
-   "records_read": 472,
+   "segments": 452,
+   "adverse": 140,
+   "records_read": 452,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -174,9 +174,9 @@
   "Nebraska": {
    "status": "full",
    "note": "",
-   "segments": 452,
+   "segments": 446,
    "adverse": 0,
-   "records_read": 452,
+   "records_read": 446,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 236,
-   "adverse": 192,
-   "records_read": 600,
+   "segments": 254,
+   "adverse": 208,
+   "records_read": 609,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 364
+    "no report given": 355
    },
    "no_line": []
   },
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 386,
+   "adverse": 483,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -246,9 +246,9 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 80,
-   "adverse": 66,
-   "records_read": 88,
+   "segments": 81,
+   "adverse": 74,
+   "records_read": 89,
    "adverse_not_drawn": 8,
    "left_out": {
     "report expired": 24,
@@ -282,7 +282,7 @@
    "status": "full",
    "note": "",
    "segments": 873,
-   "adverse": 341,
+   "adverse": 509,
    "records_read": 873,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -300,7 +300,7 @@
    "status": "full",
    "note": "",
    "segments": 280,
-   "adverse": 50,
+   "adverse": 54,
    "records_read": 280,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -348,7 +348,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 96,
+   "adverse": 145,
    "records_read": 1270,
    "adverse_not_drawn": 1,
    "left_out": {
@@ -364,7 +364,7 @@
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
    "segments": 259,
-   "adverse": 32,
+   "adverse": 33,
    "records_read": 352,
    "adverse_not_drawn": 24,
    "left_out": {

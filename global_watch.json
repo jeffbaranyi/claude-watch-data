@@ -154,20 +154,6 @@
   "as_of": "2027-01-02T10:23:00Z"
  },
  {
-  "description": "Houthi attacks on Saudi Arabia, Saudi Red Sea ports (shown at Jeddah). The Saudi-led coalition said on Friday that it destroyed a Houthi drone and a cruise missile aimed at Riyadh, and an explosives-laden boat in the southern Red Sea. The marker is a port city, not the attack sites. As of 2027-01-01 05:34 UTC.",
-  "url": "https://english.aawsat.com/gulf/5359097-coalition-destroys-houthi-drone-cruise-missile-fired-riyadh-booby-trapped-boat-red-sea",
-  "latitude": 21.4901,
-  "longitude": 39.1862,
-  "category": "Conflict",
-  "priority": "High",
-  "title": "Houthi attacks on Saudi Arabia",
-  "place": "Saudi Red Sea ports (shown at Jeddah)",
-  "details": "The Saudi-led coalition said on Friday that it destroyed a Houthi drone and a cruise missile aimed at Riyadh, and an explosives-laden boat in the southern Red Sea. The marker is a port city, not the attack sites.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2027-01-01T05:34:00Z"
- },
- {
   "description": "Coast highway closed by landslide, Pacific Coast Highway near Malibu, CA. Six miles of Pacific Coast Highway were closed in both directions between Las Posas Road and Sycamore Canyon Road after a landslide on December 24, with no reopening date set. The marker is Malibu, not the slide. As of 2026-12-27.",
   "url": "https://abc7.com/post/pacific-coast-highway-remains-closed-la-ventura-county-line-falling-rocks-prevent-landslide-cleanup-malibu/20197851/",
   "latitude": 34.0258,
@@ -224,18 +210,18 @@
   "as_of": "2027-01-02T10:23:00Z"
  },
  {
-  "description": "Avalanches hit villages, Gurez valley, Bandipora district, Indian-administered Kashmir. Avalanches in the Gurez area have killed 72 people, and 10 are still missing. Searches were continuing on Saturday, and officials said 120 people were airlifted to safety. The marker is the district’s main town, not the villages. As of 2027-01-02 04:05 UTC.",
-  "url": "https://www.thedailyjagran.com/india/news/jammu-kashmir-gurez-avalanche-death-toll-missing-rescue-operation-gund-gul-sheikh-village-abdulahan-tulail-valley-snowfall-avalanche-warning-10342190",
+  "description": "Avalanches hit villages, Gurez valley, Bandipora district, Indian-administered Kashmir. Avalanches in the Gurez area have killed at least 72 people, and the latest report says 73. Counts of the missing differ, from one to 25 in one village. The marker is the district’s main town, not the villages. As of 2027-01-02 05:19 UTC.",
+  "url": "https://newstodaynet.com/2027/01/02/kashmir-avalanche-tragedy-toll-increases-to-73/",
   "latitude": 34.4173,
   "longitude": 74.6431,
   "category": "Landslide",
   "priority": "High",
   "title": "Avalanches hit villages",
   "place": "Gurez valley, Bandipora district, Indian-administered Kashmir",
-  "details": "Avalanches in the Gurez area have killed 72 people, and 10 are still missing. Searches were continuing on Saturday, and officials said 120 people were airlifted to safety. The marker is the district’s main town, not the villages.",
+  "details": "Avalanches in the Gurez area have killed at least 72 people, and the latest report says 73. Counts of the missing differ, from one to 25 in one village. The marker is the district’s main town, not the villages.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T04:05:00Z"
+  "as_of": "2027-01-02T05:19:00Z"
  },
  {
   "description": "Evacuation order for a burn scar area, Trabuco Creek, Bell Canyon and Hot Springs Canyon, CA (shown at Trabuco Canyon). Orange County made evacuation mandatory at 3 p.m. Thursday for Trabuco Creek, Hot Springs Canyon and Bell Canyon, near the Airport Fire burn scar. A flood watch runs through 8 a.m. Saturday. As of 2027-01-02 10:23 UTC.",
@@ -250,20 +236,6 @@
   "starts": "2026-12-31T23:00:00Z",
   "ends": "",
   "as_of": "2027-01-02T10:23:00Z"
- },
- {
-  "description": "Israeli strikes reported, Gaza Strip (shown at Gaza City). Gaza authorities said Israeli strikes killed at least 18 people on Friday, including two children. The civil defense agency reported 20 killed. Israel’s army said it killed more than five militants. As of 2027-01-02 01:52 UTC.",
-  "url": "https://www.malaymail.com/news/world/2027/01/02/gaza-officials-say-israeli-strikes-kill-at-least-18-including-two-children/249246",
-  "latitude": 31.5016,
-  "longitude": 34.4667,
-  "category": "Conflict",
-  "priority": "High",
-  "title": "Israeli strikes reported",
-  "place": "Gaza Strip (shown at Gaza City)",
-  "details": "Gaza authorities said Israeli strikes killed at least 18 people on Friday, including two children. The civil defense agency reported 20 killed. Israel’s army said it killed more than five militants.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2027-01-02T01:52:00Z"
  },
  {
   "description": "State of emergency over cyberattacks, Virginia, statewide (shown at Richmond). The governor signed a 45-day emergency order on December 31 after attacks on state systems. They targeted unemployment systems, and disrupted several applications on December 24 and 25, including one called CommonHelp. As of 2027-01-01 06:10 UTC.",
@@ -350,18 +322,18 @@
   "as_of": "2027-01-02T10:23:00Z"
  },
  {
-  "description": "US and Israeli strikes, Iran (shown at Tehran). The US and Israel began joint strikes on Iran on Friday, and Israel said more than 200 of its jets hit hundreds of targets. The fate of Supreme Leader Mojtaba Khamenei is still unconfirmed. Iran said the Fordo nuclear site was hit, and reported no rise in radiation outside it. As of 2027-01-02 09:16 UTC.",
-  "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+  "description": "US and Israeli strikes, Iran (shown at Tehran). The US and Israel began joint strikes on Iran on Friday. Israel reportedly told the US it believes Supreme Leader Mojtaba Khamenei was killed, while Iran has reportedly told regional leaders he is alive. Neither claim has been confirmed. As of 2027-01-02 05:35 UTC.",
+  "url": "https://gulfnews.com/world/mena/israel-tells-us-it-believes-iranian-leader-mojtaba-khamenei-killed-in-airstrike-report-1.500803083",
   "latitude": 35.6944,
   "longitude": 51.4215,
   "category": "Conflict",
   "priority": "High",
   "title": "US and Israeli strikes",
   "place": "Iran (shown at Tehran)",
-  "details": "The US and Israel began joint strikes on Iran on Friday, and Israel said more than 200 of its jets hit hundreds of targets. The fate of Supreme Leader Mojtaba Khamenei is still unconfirmed. Iran said the Fordo nuclear site was hit, and reported no rise in radiation outside it.",
+  "details": "The US and Israel began joint strikes on Iran on Friday. Israel reportedly told the US it believes Supreme Leader Mojtaba Khamenei was killed, while Iran has reportedly told regional leaders he is alive. Neither claim has been confirmed.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T09:16:00Z"
+  "as_of": "2027-01-02T05:35:00Z"
  },
  {
   "description": "Missiles fired at Israel, airspace closed, Israel (shown at Jerusalem). Iranian missiles were intercepted over Israel, and falling debris in the Jerusalem area seriously wounded a 64-year-old man and lightly wounded another on Saturday. Israeli airports have suspended civilian flights. As of 2027-01-02 08:09 UTC.",
@@ -476,18 +448,18 @@
   "as_of": "2027-01-02T02:27:00Z"
  },
  {
-  "description": "Iranian missiles intercepted, Al Kharj, Saudi Arabia. Saudi Arabia said early on Saturday that it destroyed ballistic missiles launched from Iran toward Al-Kharj. Reports of the number range from five to seven. As of 2027-01-02 04:13 UTC.",
-  "url": "https://english.aawsat.com/gulf/5359097-coalition-destroys-houthi-drone-cruise-missile-fired-riyadh-booby-trapped-boat-red-sea",
+  "description": "Iranian missiles intercepted, Al Kharj, Saudi Arabia. Saudi Arabia said it destroyed seven ballistic missiles fired from Iran on Saturday, including five toward Al-Kharj, where US forces are based. It said it reserves the right to respond. As of 2027-01-02 09:18 UTC.",
+  "url": "https://tribune.com.pk/story/2648556/saudi-arabia-says-it-intercepts-seven-missiles-launched-from-iran-reserves-right-to-respond",
   "latitude": 24.1554,
   "longitude": 47.3346,
   "category": "Conflict",
   "priority": "High",
   "title": "Iranian missiles intercepted",
   "place": "Al Kharj, Saudi Arabia",
-  "details": "Saudi Arabia said early on Saturday that it destroyed ballistic missiles launched from Iran toward Al-Kharj. Reports of the number range from five to seven.",
+  "details": "Saudi Arabia said it destroyed seven ballistic missiles fired from Iran on Saturday, including five toward Al-Kharj, where US forces are based. It said it reserves the right to respond.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T04:13:00Z"
+  "as_of": "2027-01-02T09:18:00Z"
  },
  {
   "description": "Airport flights suspended, Damascus, Syria. Syria closed its southern airspace and suspended flights to and from Damascus for 24 hours on Saturday. As of 2027-01-02 09:16 UTC.",
@@ -574,18 +546,18 @@
   "as_of": "2027-01-02T09:16:00Z"
  },
  {
-  "description": "Interception debris kills one, Dubai, United Arab Emirates. Debris from an air defense interception fell on a building in the Nad Al Sheba area on Saturday, killing an Indian national and injuring two people, the Dubai Media Office said. As of 2027-01-02 05:39 UTC.",
-  "url": "https://www.thenationalnews.com/news/uae/2027/01/02/one-killed-and-two-injured-in-dubai-after-intercepted-debris-hits-building/",
+  "description": "Interception debris kills one, Dubai, United Arab Emirates. Debris from an air defense interception fell on a building in Dubai on Saturday, killing one person and injuring 12, the Dubai Media Office said. As of 2027-01-02 09:26 UTC.",
+  "url": "https://www.irishtimes.com/world/middle-east/2027/01/02/live-updates-israel-us-iran-airstrikes-attack/",
   "latitude": 25.0772,
   "longitude": 55.3093,
   "category": "Conflict",
   "priority": "High",
   "title": "Interception debris kills one",
   "place": "Dubai, United Arab Emirates",
-  "details": "Debris from an air defense interception fell on a building in the Nad Al Sheba area on Saturday, killing an Indian national and injuring two people, the Dubai Media Office said.",
+  "details": "Debris from an air defense interception fell on a building in Dubai on Saturday, killing one person and injuring 12, the Dubai Media Office said.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T05:39:00Z"
+  "as_of": "2027-01-02T09:26:00Z"
  },
  {
   "description": "Deadly strikes in Fars province, Fars province, Iran (shown at Shiraz). Iranian state media said at least 13 people were killed and more than 20 wounded in strikes in Fars province. The figures have not been independently verified. The marker is a city in the province, not the strike sites. As of 2027-01-02 06:38 UTC.",
@@ -603,7 +575,7 @@
  },
  {
   "description": "Iran bans tankers from Gulf oil terminals, Bandar Abbas, Iran. Iran’s Revolutionary Guards said oil tankers may not dock at terminals in the Gulf or Gulf of Oman from 5 p.m. Tehran time on Saturday, and that terminals that break the order would be treated as targets. The marker is an Iranian port, not a terminal. As of 2027-01-02 05:43 UTC.",
-  "url": "https://bnonews.com/index.php/2027/01/iran-threatens-to-strike-oil-terminals-in-persian-gulf-and-gulf-of-oman/",
+  "url": "https://www.iranintl.com/en/202701024408",
   "latitude": 27.1865,
   "longitude": 56.2808,
   "category": "Conflict",
@@ -630,8 +602,8 @@
   "as_of": "2027-01-02T08:38:00Z"
  },
  {
-  "description": "Deadly strike on homes, Bandar Abbas, Iran. Iranian state television said two women, a teenage boy and a one-year-old girl were killed in strikes on Bandar Abbas. The figures have not been independently verified. As of 2027-01-02 06:38 UTC.",
-  "url": "https://www.channelstv.com/2027/01/02/13-killed-20-injured-as-us-israel-rekindle-against-iran/",
+  "description": "Deadly strike on homes, Bandar Abbas, Iran. Iranian state television said two women, a teenage boy and a one-year-old girl were killed in strikes on Bandar Abbas. The figures have not been independently verified. As of 2027-01-02 06:43 UTC.",
+  "url": "https://dailytimes.com.pk/1605454/iranian-tv-reports-four-killed-in-bandar-abbas-strikes/",
   "latitude": 27.1865,
   "longitude": 56.2808,
   "category": "Conflict",
@@ -641,35 +613,35 @@
   "details": "Iranian state television said two women, a teenage boy and a one-year-old girl were killed in strikes on Bandar Abbas. The figures have not been independently verified.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T06:38:00Z"
+  "as_of": "2027-01-02T06:43:00Z"
  },
  {
-  "description": "Deadly airstrike reported, ‘Amrān, Yemen. Houthi authorities said 11 people were killed and 17 wounded in an airstrike on a cement factory in Amran on Friday, and blamed Saudi Arabia. The claim was not independently verified. As of 2027-01-01.",
-  "url": "https://aktualita.co/en/world/yemen-amran-cement-factory-airstrike",
+  "description": "Deadly airstrike reported, ‘Amrān, Yemen. Houthi television said 11 people were killed and 17 wounded on Friday in a strike on housing at a cement factory in Amran, and blamed Saudi Arabia. Reuters confirmed the location but not the toll. As of 2027-01-01.",
+  "url": "https://al-monitor.com/originals/2027/01/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa",
   "latitude": 15.6594,
   "longitude": 43.9438,
   "category": "Conflict",
   "priority": "High",
   "title": "Deadly airstrike reported",
   "place": "‘Amrān, Yemen",
-  "details": "Houthi authorities said 11 people were killed and 17 wounded in an airstrike on a cement factory in Amran on Friday, and blamed Saudi Arabia. The claim was not independently verified.",
+  "details": "Houthi television said 11 people were killed and 17 wounded on Friday in a strike on housing at a cement factory in Amran, and blamed Saudi Arabia. Reuters confirmed the location but not the toll.",
   "starts": "",
   "ends": "",
   "as_of": "2027-01-01"
  },
  {
-  "description": "Tankers attacked near Strait of Hormuz, Sohar, Oman. A UK maritime agency said a projectile caused an explosion on a tanker about nine nautical miles north of Sohar, and another landed close to a second tanker. No casualties were reported in those two incidents. As of 2027-01-01 19:08 UTC.",
-  "url": "https://www.arabnews.com/middle-east/two-tanker-incidents-reported-off-omans-sohar-ukmto-says-3018516",
+  "description": "US stops protecting ships in Strait of Hormuz, Sohar, Oman. The US military told shipping companies on Saturday that it has suspended security support for ships crossing the Strait of Hormuz, and advised against transit, Bloomberg reported. The marker is a nearby port, not the strait. As of 2027-01-02 08:21 UTC.",
+  "url": "https://wtvbam.com/2027/01/02/us-military-suspends-hormuz-transit-support-for-shipping-companies-bloomberg-news-reports/",
   "latitude": 24.3474,
   "longitude": 56.7094,
   "category": "Conflict",
   "priority": "High",
-  "title": "Tankers attacked near Strait of Hormuz",
+  "title": "US stops protecting ships in Strait of Hormuz",
   "place": "Sohar, Oman",
-  "details": "A UK maritime agency said a projectile caused an explosion on a tanker about nine nautical miles north of Sohar, and another landed close to a second tanker. No casualties were reported in those two incidents.",
+  "details": "The US military told shipping companies on Saturday that it has suspended security support for ships crossing the Strait of Hormuz, and advised against transit, Bloomberg reported. The marker is a nearby port, not the strait.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T19:08:00Z"
+  "as_of": "2027-01-02T08:21:00Z"
  },
  {
   "description": "US Embassy struck by drones, on fire, Riyadh, Saudi Arabia. The US Embassy in Riyadh was hit and set on fire on Saturday. Diplomats said three drones struck it. No casualties were immediately reported. Saudi Arabia also said it intercepted two Iranian missiles fired toward the city. As of 2027-01-02 09:51 UTC.",
@@ -868,20 +840,6 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS Tucson AZ: Upper San Pedro River Valley including Sierra Vista/Benson; Eastern Cochise County Below 5000 Feet including Douglas/Willcox; Chiricahua Mountains including Chiricahua National Monument; Tohono O'odham Nation including Sells; and 5 more areas. In effect now, until 2027-01-02 07:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=31.9286&lon=-110.3116",
-  "latitude": 31.9286,
-  "longitude": -110.3116,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "High Wind Warning",
-  "place": "NWS Tucson AZ",
-  "details": "Upper San Pedro River Valley including Sierra Vista/Benson; Eastern Cochise County Below 5000 Feet including Douglas/Willcox; Chiricahua Mountains including Chiricahua National Monument; Tohono O'odham Nation including Sells; and 5 more areas",
-  "starts": "",
-  "ends": "2027-01-02T14:00:00Z",
-  "as_of": ""
- },
- {
   "description": "Flood Warning from NWS Jacksonville FL: Columbia, FL; Gilchrist, FL; Suwannee, FL; Baker, FL; and 5 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.4163&lon=-83.0111",
   "latitude": 30.4163,
@@ -910,7 +868,7 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Fairbanks AK: Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; Baldwin Peninsula; and 3 more areas. In effect now in some areas, later in others, until 2027-01-04 03:00 (UTC-09:00).",
+  "description": "Winter Storm Warning from NWS Fairbanks AK: Lower Yukon and Innoko Valleys; Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; and 3 more areas. In effect now in some areas, later in others, until 2027-01-04 03:00 (UTC-09:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=65.8321&lon=-161.5579",
   "latitude": 65.8321,
   "longitude": -161.5579,
@@ -918,7 +876,7 @@
   "priority": "Medium",
   "title": "Winter Storm Warning",
   "place": "NWS Fairbanks AK",
-  "details": "Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; Baldwin Peninsula; and 3 more areas",
+  "details": "Lower Yukon and Innoko Valleys; Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; and 3 more areas",
   "starts": "",
   "ends": "2027-01-04T12:00:00Z",
   "as_of": ""
@@ -952,7 +910,7 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; East Slopes Sacramento Mountains Below 7500 Feet; Uplands of the Bootheel; and 1 more area. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-03 17:00 (UTC-07:00).",
+  "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; Uplands of the Bootheel; West Central Tularosa Basin/White Sands; and 1 more area. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-03 17:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=32.7419&lon=-106.4202",
   "latitude": 32.7419,
   "longitude": -106.4202,
@@ -960,7 +918,7 @@
   "priority": "Medium",
   "title": "High Wind Warning",
   "place": "NWS El Paso Tx/Santa Teresa NM",
-  "details": "West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; East Slopes Sacramento Mountains Below 7500 Feet; Uplands of the Bootheel; and 1 more area",
+  "details": "West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; Uplands of the Bootheel; West Central Tularosa Basin/White Sands; and 1 more area",
   "starts": "2027-01-02T15:00:00Z",
   "ends": "2027-01-04T00:00:00Z",
   "as_of": ""
@@ -1064,6 +1022,20 @@
   "as_of": ""
  },
  {
+  "description": "High Wind Warning from NWS Tucson AZ: Upper San Pedro River Valley including Sierra Vista/Benson; Eastern Cochise County Below 5000 Feet including Douglas/Willcox; Chiricahua Mountains including Chiricahua National Monument. In effect now, until 2027-01-02 07:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=31.9073&lon=-109.5133",
+  "latitude": 31.9073,
+  "longitude": -109.5133,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "High Wind Warning",
+  "place": "NWS Tucson AZ",
+  "details": "Upper San Pedro River Valley including Sierra Vista/Benson; Eastern Cochise County Below 5000 Feet including Douglas/Willcox; Chiricahua Mountains including Chiricahua National Monument",
+  "starts": "",
+  "ends": "2027-01-02T14:00:00Z",
+  "as_of": ""
+ },
+ {
   "description": "High Wind Warning from NWS Cheyenne WY: North Snowy Range Foothills; South Laramie Range; South Laramie Range Foothills. Starts 2027-01-02 23:00 (UTC-07:00), until 2027-01-04 05:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=41.2851&lon=-105.3769",
   "latitude": 41.2851,
@@ -1089,20 +1061,6 @@
   "details": "Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity",
   "starts": "2027-01-03T00:00:00Z",
   "ends": "2027-01-04T06:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ. In effect now, until 2027-01-03 13:00 (UTC-05:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.9031&lon=-74.2866",
-  "latitude": 40.9031,
-  "longitude": -74.2866,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Mount Holly NJ",
-  "details": "Essex, NJ; Morris, NJ; Passaic, NJ",
-  "starts": "",
-  "ends": "2027-01-03T18:00:00Z",
   "as_of": ""
  },
  {
@@ -1386,6 +1344,20 @@
   "as_of": "2027-01-01T11:18:20Z"
  },
  {
+  "description": "Heavy precipitation and strong wind!, Bulgaria, НАЦИОНАЛЕН ИНСТИТУТ ПО МЕТЕОРОЛОГИЯ И ХИДРОЛОГИЯ - ФИЛИАЛ ПЛОВДИВ. Kardzhali; Smolyan; Blagoevgrad. Severe on the international warning scale. As of 2027-01-02 10:00 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/bg-meteo-bg/2027/01/02/10/00/00-e26117a5e197e1101cf3a47654359ec9.xml",
+  "latitude": 41.7242,
+  "longitude": 23.4366,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Heavy precipitation and strong wind!",
+  "place": "Bulgaria, НАЦИОНАЛЕН ИНСТИТУТ ПО МЕТЕОРОЛОГИЯ И ХИДРОЛОГИЯ - ФИЛИАЛ ПЛОВДИВ",
+  "details": "Kardzhali; Smolyan; Blagoevgrad. Severe on the international warning scale.",
+  "starts": "2027-01-02T22:00:01Z",
+  "ends": "2027-01-03T22:00:00Z",
+  "as_of": "2027-01-02T10:00:00Z"
+ },
+ {
   "description": "Wind, Belarus, State institution 'Republican center for hydrometeorology, control of radioactive contamination and environmental monitoring'. Brest Region; Grodno Region. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 09:17 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/by-belhydromet-en/2027/01/01/09/17/02-b7ef507ed4f49815b66ec7f67330aeec.xml",
   "latitude": 52.3637,
@@ -1526,36 +1498,22 @@
   "as_of": "2027-01-01T10:24:01Z"
  },
  {
-  "description": "Severe coastal event warning, Spain, Agencia Estatal de Meteorología. Costa - Noroeste de A Coruña; Costa - Litoral oriental asturiano; Costa - Litoral cántabro; Costa - Oeste de A Coruña; Costa - Litoral occidental asturiano; Costa - Bizkaia litoral; Costa - Rias Baixas; Costa - A Mariña; Costa - Suroeste …. Severe on the international warning scale. 10 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 10:24 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/es-aemet-es/2027/01/01/10/24/01-95460c9f728b25dbbca75ea3c806001f.xml",
-  "latitude": 43.6623,
-  "longitude": -8.4563,
+  "description": "Severe coastal event warning, Spain, Agencia Estatal de Meteorología. Costa - Menorca; Costa - Sur de Mallorca; Costa - Ampurdán. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 10:39 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/es-aemet-es/2027/01/02/10/31/26-2625fe765ac71794b5a7455482b01b15.xml",
+  "latitude": 40.142,
+  "longitude": 4.0673,
   "category": "Coastal",
   "priority": "Medium",
   "title": "Severe coastal event warning",
   "place": "Spain, Agencia Estatal de Meteorología",
-  "details": "Costa - Noroeste de A Coruña; Costa - Litoral oriental asturiano; Costa - Litoral cántabro; Costa - Oeste de A Coruña; Costa - Litoral occidental asturiano; Costa - Bizkaia litoral; Costa - Rias Baixas; Costa - A Mariña; Costa - Suroeste …. Severe on the international warning scale. 10 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-01T10:00:00Z",
-  "ends": "2027-01-02T10:59:59Z",
-  "as_of": "2027-01-01T10:24:36Z"
- },
- {
-  "description": "Severe coastal event warning, Spain, Agencia Estatal de Meteorología. Costa - Sur de Mallorca; Costa - Ampurdán. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 07:44 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/es-aemet-es/2027/01/02/07/35/10-bf3c66346a6f88e73522b7682858b964.xml",
-  "latitude": 39.3604,
-  "longitude": 2.4429,
-  "category": "Coastal",
-  "priority": "Medium",
-  "title": "Severe coastal event warning",
-  "place": "Spain, Agencia Estatal de Meteorología",
-  "details": "Costa - Sur de Mallorca; Costa - Ampurdán. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "details": "Costa - Menorca; Costa - Sur de Mallorca; Costa - Ampurdán. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2027-01-02T07:00:00Z",
-  "ends": "2027-01-03T00:59:59Z",
-  "as_of": "2027-01-02T07:44:30Z"
+  "ends": "2027-01-04T22:59:59Z",
+  "as_of": "2027-01-02T10:39:11Z"
  },
  {
-  "description": "Severe coastal event warning, Spain, Agencia Estatal de Meteorología. Costa - Poniente y Almería Capital; Costa - Costa granadina. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 10:29 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/es-aemet-es/2027/01/01/10/25/21-8bcf06d3c7c56958c5e4363548654ec6.xml",
+  "description": "Severe coastal event warning, Spain, Agencia Estatal de Meteorología. Costa - Poniente y Almería Capital; Costa - Costa granadina. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 10:28 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/es-aemet-es/2027/01/02/10/28/46-8338f267c55be0a6659ca092b7a7fa39.xml",
   "latitude": 36.5767,
   "longitude": -2.6278,
   "category": "Coastal",
@@ -1563,27 +1521,13 @@
   "title": "Severe coastal event warning",
   "place": "Spain, Agencia Estatal de Meteorología",
   "details": "Costa - Poniente y Almería Capital; Costa - Costa granadina. Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-02T09:00:00Z",
-  "ends": "2027-01-03T04:59:59Z",
-  "as_of": "2027-01-01T10:29:27Z"
+  "starts": "2027-01-02T10:00:00Z",
+  "ends": "2027-01-03T22:59:59Z",
+  "as_of": "2027-01-02T10:28:46Z"
  },
  {
-  "description": "Severe coastal event warning, Spain, Agencia Estatal de Meteorología. Costa - Gipuzkoa litoral. Severe on the international warning scale. As of 2027-01-01 10:24 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/es-aemet-es/2027/01/01/10/24/36-48f0172ec922d4f9f6fa3ce1a0ae09a2.xml",
-  "latitude": 43.5059,
-  "longitude": -2.0686,
-  "category": "Coastal",
-  "priority": "Medium",
-  "title": "Severe coastal event warning",
-  "place": "Spain, Agencia Estatal de Meteorología",
-  "details": "Costa - Gipuzkoa litoral. Severe on the international warning scale.",
-  "starts": "2027-01-01T23:00:00Z",
-  "ends": "2027-01-02T10:59:59Z",
-  "as_of": "2027-01-01T10:24:36Z"
- },
- {
-  "description": "Severe rain-flood warning, France, Meteo-France. Corse-du-Sud; Haute-Corse. Severe on the international warning scale. As of 2027-01-02 09:00 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/02/09/00/26-94ed2518b7b5e614691c839676f86548.xml",
+  "description": "Severe rain-flood warning, France, Meteo-France. Corse-du-Sud; Haute-Corse. Severe on the international warning scale. As of 2027-01-02 11:00 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/02/11/00/28-30890c92493cf0a9225061c26c897ac9.xml",
   "latitude": 42.3949,
   "longitude": 9.2062,
   "category": "Flood",
@@ -1591,13 +1535,13 @@
   "title": "Severe rain-flood warning",
   "place": "France, Meteo-France",
   "details": "Corse-du-Sud; Haute-Corse. Severe on the international warning scale.",
-  "starts": "2027-01-02T09:00:15Z",
+  "starts": "2027-01-02T11:00:17Z",
   "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2027-01-02T09:00:26Z"
+  "as_of": "2027-01-02T11:00:28Z"
  },
  {
-  "description": "Severe avalanches warning, France, Meteo-France. Alpes-de-Haute-Provence; Hautes Alpes; Alpes-Maritimes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2027-01-02 09:00 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/02/09/00/39-bf9c9d744b95ddd5a416fd47a360588e.xml",
+  "description": "Severe avalanches warning, France, Meteo-France. Alpes-de-Haute-Provence; Hautes Alpes; Alpes-Maritimes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2027-01-02 11:00 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/02/11/00/40-410cf8a8d295515bf8e74c694fbe6b92.xml",
   "latitude": 45.2494,
   "longitude": 5.5934,
   "category": "Landslide",
@@ -1605,13 +1549,13 @@
   "title": "Severe avalanches warning",
   "place": "France, Meteo-France",
   "details": "Alpes-de-Haute-Provence; Hautes Alpes; Alpes-Maritimes; Isère; Savoie; Haute-Savoie. Severe on the international warning scale.",
-  "starts": "2027-01-02T09:00:15Z",
+  "starts": "2027-01-02T11:00:17Z",
   "ends": "2027-01-02T23:00:00Z",
-  "as_of": "2027-01-02T09:00:39Z"
+  "as_of": "2027-01-02T11:00:40Z"
  },
  {
-  "description": "Severe flooding warning, France, Meteo-France. Corrèze; Dordogne; Tarn; Tarn-et-Garonne; Lot. Severe on the international warning scale. As of 2027-01-02 09:00 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/02/09/00/45-a9fb76c5a69016d8518198405c4e8a64.xml",
+  "description": "Severe flooding warning, France, Meteo-France. Corrèze; Dordogne; Tarn; Tarn-et-Garonne; Lot. Severe on the international warning scale. As of 2027-01-02 11:00 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/02/11/00/48-57551d69e5805cba4abc24cbbfdc499f.xml",
   "latitude": 45.1063,
   "longitude": 0.7444,
   "category": "Flood",
@@ -1621,11 +1565,11 @@
   "details": "Corrèze; Dordogne; Tarn; Tarn-et-Garonne; Lot. Severe on the international warning scale.",
   "starts": "2027-01-02T23:00:00Z",
   "ends": "2027-01-03T23:00:00Z",
-  "as_of": "2027-01-02T09:00:45Z"
+  "as_of": "2027-01-02T11:00:48Z"
  },
  {
-  "description": "Severe snow-ice warning, France, Meteo-France. Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2027-01-02 09:00 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/02/09/00/48-3e44db25012804cc7c99e2acd49e00d9.xml",
+  "description": "Severe snow-ice warning, France, Meteo-France. Isère; Savoie; Haute-Savoie. Severe on the international warning scale. As of 2027-01-02 11:00 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/fr-meteofrance-xx/2027/01/02/11/00/52-531f3bc061a27810f107192b4970d51e.xml",
   "latitude": 45.2494,
   "longitude": 5.5934,
   "category": "Winter",
@@ -1635,7 +1579,7 @@
   "details": "Isère; Savoie; Haute-Savoie. Severe on the international warning scale.",
   "starts": "2027-01-02T23:00:00Z",
   "ends": "2027-01-03T23:00:00Z",
-  "as_of": "2027-01-02T09:00:48Z"
+  "as_of": "2027-01-02T11:00:52Z"
  },
  {
   "description": "Orange wind warning, Croatia, Državni hidrometeorološki zavod (DHMZ). South Dalmatia region; Middle Dalmatia region; Kvarner i Kvarneric region; Velebit channel region. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 05:01 UTC.",
@@ -1652,20 +1596,6 @@
   "as_of": "2027-01-02T05:01:18Z"
  },
  {
-  "description": "Orange snow/ice warning, Croatia, Državni hidrometeorološki zavod (DHMZ). Primorsko-goranska. Severe on the international warning scale. As of 2027-01-02 09:02 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/hr-meteo-hr/2027/01/02/09/02/59-a0b6d2d31b132af14cfe8c06a81a7e29.xml",
-  "latitude": 45.3607,
-  "longitude": 14.6916,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Orange snow/ice warning",
-  "place": "Croatia, Državni hidrometeorološki zavod (DHMZ)",
-  "details": "Primorsko-goranska. Severe on the international warning scale.",
-  "starts": "2027-01-02T19:00:00Z",
-  "ends": "2027-01-03T06:59:59Z",
-  "as_of": "2027-01-02T09:02:59Z"
- },
- {
   "description": "Orange rain warning, Croatia, Državni hidrometeorološki zavod (DHMZ). Ličko-senjska; Primorsko-goranska. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 09:37 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/hr-meteo-hr/2027/01/02/09/37/15-bb0e9c8313ebcf5303e3380e95be2063.xml",
   "latitude": 44.6906,
@@ -1678,6 +1608,20 @@
   "starts": "2027-01-02T09:37:13Z",
   "ends": "2027-01-02T22:59:59Z",
   "as_of": "2027-01-02T09:37:15Z"
+ },
+ {
+  "description": "Orange snow/ice warning, Croatia, Državni hidrometeorološki zavod (DHMZ). Primorsko-goranska. Severe on the international warning scale. As of 2027-01-02 10:48 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/hr-meteo-hr/2027/01/02/10/48/39-a3f05afcf72f12f9e82a8638b4c6980.xml",
+  "latitude": 45.3607,
+  "longitude": 14.6916,
+  "category": "Winter",
+  "priority": "Medium",
+  "title": "Orange snow/ice warning",
+  "place": "Croatia, Državni hidrometeorološki zavod (DHMZ)",
+  "details": "Primorsko-goranska. Severe on the international warning scale.",
+  "starts": "2027-01-02T19:00:00Z",
+  "ends": "2027-01-03T06:59:59Z",
+  "as_of": "2027-01-02T10:48:39Z"
  },
  {
   "description": "Orange rain warning, Hungary, Hungarian Meteorological Service. Southern Transdanubia. Severe on the international warning scale. As of 2027-01-01 04:55 UTC.",
@@ -1694,36 +1638,8 @@
   "as_of": "2027-01-01T04:55:34Z"
  },
  {
-  "description": "Orange Wind Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Toscana; Sardegna; Emilia e Romagna; Veneto; Campania; Abruzzo; Marche; Friuli Venezia Giulia; Liguria; Molise. Severe on the international warning scale. 10 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 10:55 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2027/01/01/10/55/21-b7115cd004a5cc25e87900bfc6329d0e.xml",
-  "latitude": 43.46,
-  "longitude": 11.1367,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Orange Wind Warning",
-  "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
-  "details": "Toscana; Sardegna; Emilia e Romagna; Veneto; Campania; Abruzzo; Marche; Friuli Venezia Giulia; Liguria; Molise. Severe on the international warning scale. 10 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-01T18:00:00Z",
-  "ends": "2027-01-03T22:59:00Z",
-  "as_of": "2027-01-01T10:55:22Z"
- },
- {
-  "description": "Orange Wind Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Puglia. Severe on the international warning scale. As of 2027-01-01 10:55 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2027/01/01/10/55/22-77262b762596c62997afa98de54bcf88.xml",
-  "latitude": 40.9846,
-  "longitude": 16.6205,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Orange Wind Warning",
-  "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
-  "details": "Puglia. Severe on the international warning scale.",
-  "starts": "2027-01-02T00:00:00Z",
-  "ends": "2027-01-02T23:59:00Z",
-  "as_of": "2027-01-01T10:55:22Z"
- },
- {
-  "description": "Orange Rain Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Toscana; Emilia e Romagna; Lazio; Campania; Abruzzo; Molise. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 10:55 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2027/01/01/10/55/22-8c45c54a1f2f68f7b71413861707e417.xml",
+  "description": "Orange Rain Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Toscana; Emilia e Romagna; Lazio; Campania; Abruzzo; Molise. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 10:18 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2027/01/02/10/18/57-561935f5bdd8a9b28de7e01099e65475.xml",
   "latitude": 43.46,
   "longitude": 11.1367,
   "category": "Storm",
@@ -1731,13 +1647,13 @@
   "title": "Orange Rain Warning",
   "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
   "details": "Toscana; Emilia e Romagna; Lazio; Campania; Abruzzo; Molise. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-02T00:00:00Z",
+  "starts": "2027-01-02T09:00:00Z",
   "ends": "2027-01-03T05:59:00Z",
-  "as_of": "2027-01-01T10:55:22Z"
+  "as_of": "2027-01-02T10:18:57Z"
  },
  {
-  "description": "Orange Rain Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Calabria; Basilicata. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 10:55 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2027/01/01/10/55/22-594d362e93a94379e0866e458816c667.xml",
+  "description": "Orange Rain Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Calabria; Basilicata. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 10:18 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2027/01/02/10/18/58-df28ef9eca42e4c257b1c7ab76329c0c.xml",
   "latitude": 39.0681,
   "longitude": 16.3474,
   "category": "Storm",
@@ -1745,13 +1661,41 @@
   "title": "Orange Rain Warning",
   "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
   "details": "Calabria; Basilicata. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-03T00:00:00Z",
-  "ends": "2027-01-03T22:59:00Z",
-  "as_of": "2027-01-01T10:55:22Z"
+  "starts": "2027-01-02T09:00:00Z",
+  "ends": "2027-01-03T23:59:00Z",
+  "as_of": "2027-01-02T10:18:58Z"
  },
  {
-  "description": "Orange Snow-ice Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Emilia e Romagna; Marche. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 10:55 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2027/01/01/10/55/22-8896e4e4b0dd4410b566a4fbc1ebe745.xml",
+  "description": "Orange Wind Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Toscana; Sardegna; Emilia e Romagna; Veneto; Campania; Abruzzo; Marche; Umbria; Friuli Venezia Giulia; Molise. Severe on the international warning scale. 10 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 10:18 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2027/01/02/10/18/57-76ffb695f5d8e6790d29d2c8ec21d017.xml",
+  "latitude": 43.46,
+  "longitude": 11.1367,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Orange Wind Warning",
+  "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
+  "details": "Toscana; Sardegna; Emilia e Romagna; Veneto; Campania; Abruzzo; Marche; Umbria; Friuli Venezia Giulia; Molise. Severe on the international warning scale. 10 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-02T09:00:00Z",
+  "ends": "2027-01-03T23:59:00Z",
+  "as_of": "2027-01-02T10:18:58Z"
+ },
+ {
+  "description": "Orange Wind Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Puglia. Severe on the international warning scale. As of 2027-01-02 10:18 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2027/01/02/10/18/57-c64657d1503fd41ae7bc4e9bacda8472.xml",
+  "latitude": 40.9846,
+  "longitude": 16.6205,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Orange Wind Warning",
+  "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
+  "details": "Puglia. Severe on the international warning scale.",
+  "starts": "2027-01-02T09:00:00Z",
+  "ends": "2027-01-02T23:59:00Z",
+  "as_of": "2027-01-02T10:18:57Z"
+ },
+ {
+  "description": "Orange Snow-ice Warning, Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA). Emilia e Romagna; Marche. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 10:18 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/it-meteoam-it/2027/01/02/10/18/57-9d8aae48f4cd4e5f85a025b0608a2dd6.xml",
   "latitude": 44.5366,
   "longitude": 11.0199,
   "category": "Winter",
@@ -1760,8 +1704,8 @@
   "place": "Italy, Centro Nazionale di Meteorologia e Climatologia Aeronautica (CNMCA)",
   "details": "Emilia e Romagna; Marche. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2027-01-03T00:00:00Z",
-  "ends": "2027-01-03T22:59:00Z",
-  "as_of": "2027-01-01T10:55:22Z"
+  "ends": "2027-01-03T23:59:00Z",
+  "as_of": "2027-01-02T10:18:57Z"
  },
  {
   "description": "Strong Wind and Large Waves Advisory, Jamaica, Meteorological Service. offshore Morant Bank area. Severe on the international warning scale. As of 2027-01-01 23:38 UTC.",
@@ -1832,6 +1776,20 @@
   "starts": "2027-01-01T12:00:00Z",
   "ends": "2027-01-02T12:00:00Z",
   "as_of": "2027-01-01T12:00:00Z"
+ },
+ {
+  "description": "Thunderstorm, New Zealand, MetService . Western Bay of Plenty,Whakatane,Taupo,Kawerau,Rotorua. Severe on the international warning scale. As of 2027-01-02 10:42 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/nz-nms-en/2027/01/02/10/42/20-ba176340dd25b9cbb9a7f68d31e47453.xml",
+  "latitude": -38.2089,
+  "longitude": 176.5277,
+  "category": "Storm",
+  "priority": "Medium",
+  "title": "Thunderstorm",
+  "place": "New Zealand, MetService ",
+  "details": "Western Bay of Plenty,Whakatane,Taupo,Kawerau,Rotorua. Severe on the international warning scale.",
+  "starts": "2027-01-02T10:30:00Z",
+  "ends": "2027-01-02T11:30:00Z",
+  "as_of": "2027-01-02T10:42:20Z"
  },
  {
   "description": "Condiciones ventosas, Panama, IMHPA - Instituto de Meteorología e Hidrología de Panama. Litoral Pacífico y el caribe oriental. Severe on the international warning scale. As of 2027-01-01 09:47 UTC.",
@@ -2058,20 +2016,6 @@
   "as_of": "2027-01-01T10:16:53Z"
  },
  {
-  "description": "Severe Wind Warning, Slovenia, National Meteorological Service. Slovenia / North-East; Slovenia / South-East; Slovenia / North-West; Slovenia / South-West; Slovenia / Central; Slovenia / Sea. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 09:32 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/si-meteo-xx/2027/01/01/10/23/41-f766423aa280894e66c3171e6dd75322.xml",
-  "latitude": 46.4498,
-  "longitude": 15.5528,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Severe Wind Warning",
-  "place": "Slovenia, National Meteorological Service",
-  "details": "Slovenia / North-East; Slovenia / South-East; Slovenia / North-West; Slovenia / South-West; Slovenia / Central; Slovenia / Sea. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-01T20:00:00Z",
-  "ends": "2027-01-03T07:59:00Z",
-  "as_of": "2027-01-02T09:32:06Z"
- },
- {
   "description": "Severe Rain Warning, Slovenia, National Meteorological Service. Slovenia / South-West. Severe on the international warning scale. As of 2027-01-02 09:25 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/si-meteo-xx/2027/01/02/09/25/48-b51da21ec1996ee8f29c0fba165180d7.xml",
   "latitude": 45.7495,
@@ -2084,6 +2028,20 @@
   "starts": "2027-01-02T09:00:00Z",
   "ends": "2027-01-02T22:59:00Z",
   "as_of": "2027-01-02T09:25:48Z"
+ },
+ {
+  "description": "Severe Wind Warning, Slovenia, National Meteorological Service. Slovenia / South-West; Slovenia / Sea. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 09:32 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/si-meteo-xx/2027/01/02/09/32/06-19cef0982b2da4925bb43abf24316ff3.xml",
+  "latitude": 45.7495,
+  "longitude": 14.0385,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "Severe Wind Warning",
+  "place": "Slovenia, National Meteorological Service",
+  "details": "Slovenia / South-West; Slovenia / Sea. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-02T21:00:00Z",
+  "ends": "2027-01-03T07:59:00Z",
+  "as_of": "2027-01-02T09:32:06Z"
  },
  {
   "description": "Severe Snow Warning, Slovenia, National Meteorological Service. Slovenia / North-East; Slovenia / South-East; Slovenia / North-West; Slovenia / South-West; Slovenia / Central. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 09:32 UTC.",
@@ -2100,88 +2058,32 @@
   "as_of": "2027-01-02T09:32:06Z"
  },
  {
-  "description": "Orange wind warning, Bulgaria. Kardzhali; Smolyan; Blagoevgrad. The source gives area names without coordinates, so the marker sits on the capital, Sofia, not on the warned area. As of 2027-01-02 10:00 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/BG",
-  "latitude": 42.6975,
-  "longitude": 23.3241,
-  "category": "Wind",
+  "description": "Volcanic activity, Fuego, Guatemala. Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 02, 2027, 10:45:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 10:53 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=d47c3a21-14a7-47aa-aea7-02c62ca2f758",
+  "latitude": 14.473,
+  "longitude": -90.88,
+  "category": "Volcano",
   "priority": "Medium",
-  "title": "Orange wind warning",
-  "place": "Bulgaria",
-  "details": "Kardzhali; Smolyan; Blagoevgrad. The source gives area names without coordinates, so the marker sits on the capital, Sofia, not on the warned area.",
-  "starts": "2027-01-02T22:00:01Z",
-  "ends": "2027-01-03T22:00:00Z",
-  "as_of": "2027-01-02T10:00:00Z"
+  "title": "Volcanic activity",
+  "place": "Fuego, Guatemala",
+  "details": "Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 02, 2027, 10:45:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2025-12-17T01:59:59Z",
+  "ends": "2027-01-07T10:53:00Z",
+  "as_of": "2027-01-02T10:53:19Z"
  },
  {
-  "description": "Orange rain warning, Bulgaria. Kardzhali; Smolyan; Blagoevgrad. The source gives area names without coordinates, so the marker sits on the capital, Sofia, not on the warned area. As of 2027-01-02 10:00 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/BG",
-  "latitude": 42.6975,
-  "longitude": 23.3241,
-  "category": "Storm",
+  "description": "Volcanic activity, Semeru, Indonesia. Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 02, 2027, 10:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 10:38 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8bc44d8d-2a40-4de6-bd85-d5b165c44241",
+  "latitude": -8.108,
+  "longitude": 112.92,
+  "category": "Volcano",
   "priority": "Medium",
-  "title": "Orange rain warning",
-  "place": "Bulgaria",
-  "details": "Kardzhali; Smolyan; Blagoevgrad. The source gives area names without coordinates, so the marker sits on the capital, Sofia, not on the warned area.",
-  "starts": "2027-01-02T22:00:01Z",
-  "ends": "2027-01-03T22:00:00Z",
-  "as_of": "2027-01-02T10:00:00Z"
- },
- {
-  "description": "Orange snow-ice warning, Germany. Vogtlandkreis - Bergland; Erzgebirgskreis; Kreis Zwickau - Bergland; Kreis Mittelsachsen - Bergland; Kreis Sächsische Schweiz-Osterzgebirge - westelbisches Bergland. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2027-01-01 09:33 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/DE",
-  "latitude": 52.5244,
-  "longitude": 13.4105,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Orange snow-ice warning",
-  "place": "Germany",
-  "details": "Vogtlandkreis - Bergland; Erzgebirgskreis; Kreis Zwickau - Bergland; Kreis Mittelsachsen - Bergland; Kreis Sächsische Schweiz-Osterzgebirge - westelbisches Bergland. The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
-  "starts": "2027-01-01T17:00:00Z",
-  "ends": "2027-01-02T11:00:00Z",
-  "as_of": "2027-01-01T09:33:00Z"
- },
- {
-  "description": "Orange wind warning, Germany. Kreis Freyung-Grafenau; Kreis Regen; Kreis Cham; Kreis Straubing-Bogen und Stadt Straubing; Kreis Deggendorf; Erzgebirgskreis; Kreis Harz - Bergland (Oberharz). The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area. As of 2027-01-01 17:54 UTC.",
-  "url": "https://meteoalarm.org/en/live/region/DE",
-  "latitude": 52.5244,
-  "longitude": 13.4105,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Orange wind warning",
-  "place": "Germany",
-  "details": "Kreis Freyung-Grafenau; Kreis Regen; Kreis Cham; Kreis Straubing-Bogen und Stadt Straubing; Kreis Deggendorf; Erzgebirgskreis; Kreis Harz - Bergland (Oberharz). The source gives area names without coordinates, so the marker sits on the capital, Berlin, not on the warned area.",
-  "starts": "2027-01-02T05:00:00Z",
-  "ends": "2027-01-02T15:00:00Z",
-  "as_of": "2027-01-01T17:54:00Z"
- },
- {
-  "description": "Thunderstorm, Rotorua and Surrounding Areas, New Zealand. New Zealand MetService has issued a Thunderstorm warning for January 02, 2027 09:52:00 UTC through January 02, 2027 10:52:00 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 10:11 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=a6774f16-2543-4819-bc1a-071cfa48c90c",
-  "latitude": -38.332,
-  "longitude": 176.2693,
-  "category": "Storm",
-  "priority": "Medium",
-  "title": "Thunderstorm",
-  "place": "Rotorua and Surrounding Areas, New Zealand",
-  "details": "New Zealand MetService has issued a Thunderstorm warning for January 02, 2027 09:52:00 UTC through January 02, 2027 10:52:00 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2027-01-02T09:51:59Z",
-  "ends": "2027-01-02T10:51:59Z",
-  "as_of": "2027-01-02T10:11:15Z"
- },
- {
-  "description": "Wind, Central and Northern Slovakia. Slovak Hydrometeorological Institute has issued a Wind warning for January 01, 2027 17:00:00 UTC through January 02, 2027 11:00:00 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 10:03 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=e62dfb3a-48e2-4f7c-be6c-162e8fbec1e3",
-  "latitude": 48.9842,
-  "longitude": 19.678,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Wind",
-  "place": "Central and Northern Slovakia",
-  "details": "Slovak Hydrometeorological Institute has issued a Wind warning for January 01, 2027 17:00:00 UTC through January 02, 2027 11:00:00 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2027-01-01T17:59:59Z",
-  "ends": "2027-01-02T10:59:59Z",
-  "as_of": "2027-01-02T10:03:18Z"
+  "title": "Volcanic activity",
+  "place": "Semeru, Indonesia",
+  "details": "Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 02, 2027, 10:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2025-12-17T06:39:59Z",
+  "ends": "2027-01-07T10:37:35Z",
+  "as_of": "2027-01-02T10:38:42Z"
  },
  {
   "description": "Volcanic activity, Reventador, Ecuador. Volcanic activity has been reported for Reventador in Ecuador, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 02, 2027, 09:34:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 09:46 UTC.",
@@ -2336,34 +2238,6 @@
   "starts": "2026-10-12T10:09:59Z",
   "ends": "2027-01-07T05:58:36Z",
   "as_of": "2027-01-02T05:58:53Z"
- },
- {
-  "description": "Volcanic activity, Fuego, Guatemala. Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 02, 2027, 05:00:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 05:06 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=d47c3a21-14a7-47aa-aea7-02c62ca2f758",
-  "latitude": 14.473,
-  "longitude": -90.88,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Fuego, Guatemala",
-  "details": "Volcanic activity has been reported for Fuego in Guatemala, by the Washington Volcanic Ash Advisory Centre (VAAC) on January 02, 2027, 05:00:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2025-12-17T01:59:59Z",
-  "ends": "2027-01-07T05:05:43Z",
-  "as_of": "2027-01-02T05:06:00Z"
- },
- {
-  "description": "Volcanic activity, Semeru, Indonesia. Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 02, 2027, 04:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 04:39 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=8bc44d8d-2a40-4de6-bd85-d5b165c44241",
-  "latitude": -8.108,
-  "longitude": 112.92,
-  "category": "Volcano",
-  "priority": "Medium",
-  "title": "Volcanic activity",
-  "place": "Semeru, Indonesia",
-  "details": "Volcanic activity has been reported for Semeru in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 02, 2027, 04:40:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2025-12-17T06:39:59Z",
-  "ends": "2027-01-07T04:39:17Z",
-  "as_of": "2027-01-02T04:39:35Z"
  },
  {
   "description": "Landslide risk (computer model), Andes, Chulucanas, Piura, Peru. The NASA Global Model of Models LHASA has issued a Landslide warning for January 01, 2027 02:15:30 UTC through January 02, 2027 14:55:27 UTC for Andes, Chulucanas, Piura, Peru. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 02:26 UTC.",
@@ -2574,20 +2448,6 @@
   "starts": "",
   "ends": "",
   "as_of": "2026-12-20T16:32:44Z"
- },
- {
-  "description": "Nipah virus infection, India. Cases and deaths of Nipah virus (NiV) infection have been reported for the first time in the Telangana State of India. World Health Organization outbreak notice. The marker sits on the capital, Delhi. As of 2026-12-19 11:09 UTC.",
-  "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
-  "latitude": 28.6519,
-  "longitude": 77.2315,
-  "category": "Health",
-  "priority": "Medium",
-  "title": "Nipah virus infection",
-  "place": "India",
-  "details": "Cases and deaths of Nipah virus (NiV) infection have been reported for the first time in the Telangana State of India. World Health Organization outbreak notice. The marker sits on the capital, Delhi.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2026-12-19T11:09:43Z"
  },
  {
   "description": "Orange alert: drought, Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador. Medium impact for agricultural drought in 303811 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2027-01-02 05:57 UTC.",

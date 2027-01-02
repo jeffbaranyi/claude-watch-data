@@ -6,12 +6,6 @@
   "longitude": -83.2395
  },
  {
-  "description": "High Wind Warning from NWS Tucson AZ: Upper San Pedro River Valley including Sierra Vista/Benson; Eastern Cochise County Below 5000 Feet including Douglas/Willcox; Chiricahua Mountains including Chiricahua National Monument; Tohono O'odham Nation including Sells; and 5 more areas. In effect now, until 2027-01-02 07:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=31.9286&lon=-110.3116",
-  "latitude": 31.9286,
-  "longitude": -110.3116
- },
- {
   "description": "Flood Warning from NWS Jacksonville FL: Columbia, FL; Gilchrist, FL; Suwannee, FL; Baker, FL; and 5 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.4163&lon=-83.0111",
   "latitude": 30.4163,
@@ -24,7 +18,7 @@
   "longitude": -115.3765
  },
  {
-  "description": "Winter Storm Warning from NWS Fairbanks AK: Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; Baldwin Peninsula; and 3 more areas. In effect now in some areas, later in others, until 2027-01-04 03:00 (UTC-09:00).",
+  "description": "Winter Storm Warning from NWS Fairbanks AK: Lower Yukon and Innoko Valleys; Noatak Valley; Kivalina and Red Dog Dock; Lower Kobuk Valley; and 3 more areas. In effect now in some areas, later in others, until 2027-01-04 03:00 (UTC-09:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=65.8321&lon=-161.5579",
   "latitude": 65.8321,
   "longitude": -161.5579
@@ -42,7 +36,7 @@
   "longitude": -104.3586
  },
  {
-  "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; East Slopes Sacramento Mountains Below 7500 Feet; Uplands of the Bootheel; and 1 more area. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-03 17:00 (UTC-07:00).",
+  "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; Uplands of the Bootheel; West Central Tularosa Basin/White Sands; and 1 more area. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-03 17:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=32.7419&lon=-106.4202",
   "latitude": 32.7419,
   "longitude": -106.4202
@@ -90,6 +84,12 @@
   "longitude": -77.6621
  },
  {
+  "description": "High Wind Warning from NWS Tucson AZ: Upper San Pedro River Valley including Sierra Vista/Benson; Eastern Cochise County Below 5000 Feet including Douglas/Willcox; Chiricahua Mountains including Chiricahua National Monument. In effect now, until 2027-01-02 07:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=31.9073&lon=-109.5133",
+  "latitude": 31.9073,
+  "longitude": -109.5133
+ },
+ {
   "description": "High Wind Warning from NWS Cheyenne WY: North Snowy Range Foothills; South Laramie Range; South Laramie Range Foothills. Starts 2027-01-02 23:00 (UTC-07:00), until 2027-01-04 05:00 (UTC-07:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=41.2851&lon=-105.3769",
   "latitude": 41.2851,
@@ -100,12 +100,6 @@
   "url": "https://forecast.weather.gov/MapClick.php?lat=40.8143&lon=-123.1391",
   "latitude": 40.8143,
   "longitude": -123.1391
- },
- {
-  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ. In effect now, until 2027-01-03 13:00 (UTC-05:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.9031&lon=-74.2866",
-  "latitude": 40.9031,
-  "longitude": -74.2866
  },
  {
   "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Southern Ventura County Mountains; Northern Ventura County Mountains; Interstate 5 Corridor. In effect now, until 2027-01-02 10:00 (UTC-08:00).",
