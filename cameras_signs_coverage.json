@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:53:32Z",
+ "updated": "2027-01-02T01:53:31Z",
  "cameras": {
   "Alabama": {
    "status": "read",
@@ -39,9 +39,9 @@
   },
   "Delaware": {
    "status": "read",
-   "rows": 380,
+   "rows": 379,
    "left_out": {
-    "off": 2
+    "off": 3
    }
   },
   "Georgia": {
@@ -63,9 +63,9 @@
   },
   "Maryland": {
    "status": "read",
-   "rows": 495,
+   "rows": 496,
    "left_out": {
-    "offline": 59
+    "offline": 58
    }
   },
   "Michigan": {
@@ -77,14 +77,14 @@
   },
   "Missouri": {
    "status": "read",
-   "rows": 1044,
+   "rows": 1040,
    "left_out": {
     "no usable coordinates": 42
    }
   },
   "Mississippi": {
    "status": "read",
-   "rows": 1182,
+   "rows": 1181,
    "left_out": {
     "no picture link": 36
    }
@@ -115,7 +115,7 @@
   },
   "Oklahoma": {
    "status": "read",
-   "rows": 509,
+   "rows": 511,
    "left_out": {}
   },
   "Oregon": {
@@ -158,33 +158,33 @@
   },
   "Iowa": {
    "status": "read",
-   "rows": 1070,
+   "rows": 1073,
    "left_out": {
-    "no picture or video link": 10,
+    "no picture or video link": 7,
     "picture does not exist": 154
    }
   },
   "Indiana": {
    "status": "read",
-   "rows": 737,
+   "rows": 738,
    "left_out": {
-    "no picture or video link": 54
+    "no picture or video link": 53
    }
   },
   "Kansas": {
    "status": "read",
-   "rows": 536,
+   "rows": 535,
    "left_out": {
     "no picture or video link": 14,
-    "the state shows a placeholder picture": 2,
+    "the state shows a placeholder picture": 3,
     "no usable coordinates": 52
    }
   },
   "Nebraska": {
    "status": "read",
-   "rows": 906,
+   "rows": 904,
    "left_out": {
-    "no picture or video link": 11,
+    "no picture or video link": 13,
     "picture does not exist": 186
    }
   },
@@ -291,17 +291,17 @@
   },
   "Colorado": {
    "status": "read",
-   "rows": 180,
+   "rows": 178,
    "left_out": {}
   },
   "Minnesota": {
    "status": "read",
-   "rows": 139,
+   "rows": 140,
    "left_out": {}
   },
   "New York": {
    "status": "read",
-   "rows": 575,
+   "rows": 565,
    "left_out": {}
   },
   "Delaware": {

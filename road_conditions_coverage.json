@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T00:53:32Z",
- "rows": 8441,
- "adverse": 1003,
+ "updated": "2027-01-02T01:53:31Z",
+ "rows": 8464,
+ "adverse": 1134,
  "states": {
   "Alabama": {
    "status": "none",
@@ -30,10 +30,10 @@
     "status or route not readable": 11,
     "checkpoint has no usable position": 2,
     "outside the state": 1,
-    "neighbors too far apart to join": 20
+    "neighbors too far apart to join": 21
    },
    "no_line": [],
-   "checkpoints_shown_as_points": 46
+   "checkpoints_shown_as_points": 47
   },
   "Colorado": {
    "status": "partial",
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 401,
-   "adverse": 73,
-   "records_read": 401,
+   "segments": 419,
+   "adverse": 102,
+   "records_read": 419,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 118,
-   "adverse": 88,
-   "records_read": 559,
+   "segments": 160,
+   "adverse": 102,
+   "records_read": 565,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 441
+    "no report given": 405
    },
    "no_line": []
   },
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 283,
+   "adverse": 314,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -246,13 +246,13 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 71,
-   "adverse": 51,
-   "records_read": 85,
-   "adverse_not_drawn": 10,
+   "segments": 60,
+   "adverse": 41,
+   "records_read": 71,
+   "adverse_not_drawn": 7,
    "left_out": {
-    "report expired": 30,
-    "no line could be drawn": 11,
+    "report expired": 40,
+    "no line could be drawn": 8,
     "line did not match the report": 2,
     "no report given": 3
    },
@@ -261,13 +261,10 @@
     "OR 35: Parkdale, milepost 68 to 83.55",
     "OR 82: Minam Summit, milepost 33 to 33",
     "OR 82: Enterprise, milepost 63.95 to 63.95",
-    "OR 86: Halfway Hill, milepost 47.24 to 47.24",
     "US 197: The Dalles, milepost 3.6 to 3.6",
     "US 197: Maupin, milepost 45.09 to 45.09",
     "US 20: Drinkwater Summit, milepost 174.4 to 184.7",
-    "US 395: Lakeview, milepost 142.64 to 142.64",
-    "US 97: Moro, milepost 17.96 to 17.96",
-    "US 97: Shaniko, milepost 56.04 to 56.04"
+    "US 395: Lakeview, milepost 142.64 to 142.64"
    ]
   },
   "Pennsylvania": {
@@ -286,7 +283,7 @@
    "status": "full",
    "note": "",
    "segments": 873,
-   "adverse": 168,
+   "adverse": 238,
    "records_read": 873,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -303,11 +300,13 @@
   "Utah": {
    "status": "full",
    "note": "",
-   "segments": 280,
-   "adverse": 24,
+   "segments": 254,
+   "adverse": 20,
    "records_read": 280,
    "adverse_not_drawn": 0,
-   "left_out": {},
+   "left_out": {
+    "no report given": 26
+   },
    "no_line": []
   },
   "Vermont": {
@@ -368,7 +367,7 @@
    "status": "partial",
    "note": "Segments whose named ends could not be placed on the state highway map are left out.",
    "segments": 259,
-   "adverse": 33,
+   "adverse": 34,
    "records_read": 352,
    "adverse_not_drawn": 24,
    "left_out": {
