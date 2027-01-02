@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02T01:53:31Z",
- "rows": 110,
+ "updated": "2027-01-02T02:53:34Z",
+ "rows": 109,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
-   "closures": 1,
-   "records_read": 168,
+   "closures": 0,
+   "records_read": 162,
    "left_out": {
     "long-term": 1
    },
@@ -21,7 +21,7 @@
    "status": "partial",
    "note": "Planned road work only. The state publishes no open feed of weather, flood or crash closures, so those are missing here.",
    "closures": 0,
-   "records_read": 2782,
+   "records_read": 2781,
    "left_out": {
     "long-term": 68,
     "future": 23
@@ -41,10 +41,10 @@
   "California": {
    "status": "full",
    "note": "",
-   "closures": 50,
+   "closures": 48,
    "records_read": 6994,
    "left_out": {
-    "ended": 4,
+    "ended": 6,
     "long-term": 3
    },
    "unplaced": []
@@ -53,7 +53,7 @@
    "status": "full",
    "note": "",
    "closures": 8,
-   "records_read": 362,
+   "records_read": 357,
    "left_out": {
     "future": 1,
     "long-term": 1
@@ -93,7 +93,7 @@
    "status": "full",
    "note": "",
    "closures": 4,
-   "records_read": 51,
+   "records_read": 49,
    "left_out": {
     "long-term": 14,
     "ended": 3,
@@ -116,7 +116,7 @@
    "status": "partial",
    "note": "Planned road work only. The state publishes no open feed of weather, flood or crash closures, so those are missing here.",
    "closures": 0,
-   "records_read": 808,
+   "records_read": 806,
    "left_out": {
     "long-term": 22
    },
@@ -136,7 +136,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 341,
+   "records_read": 339,
    "left_out": {
     "long-term": 19
    },
@@ -175,12 +175,13 @@
   },
   "Louisiana": {
    "status": "partial",
-   "note": "The state's open list seems to update about once a day. It was last updated Dec 31, 2026 8:07 PM CST, so newer closures are missing.",
-   "closures": 1,
-   "records_read": 317,
+   "note": "The state's open list seems to update about once a day. It was last updated Jan 1, 2027 8:07 PM CST, so newer closures are missing.",
+   "closures": 2,
+   "records_read": 318,
    "left_out": {
-    "future": 21,
+    "future": 20,
     "long-term": 16,
+    "ended": 1,
     "not confirmed as a full closure": 6
    },
    "unplaced": []
@@ -230,7 +231,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 610,
+   "records_read": 615,
    "left_out": {
     "long-term": 5,
     "future": 1
@@ -272,8 +273,8 @@
   "Nebraska": {
    "status": "full",
    "note": "",
-   "closures": 0,
-   "records_read": 548,
+   "closures": 1,
+   "records_read": 549,
    "left_out": {
     "long-term": 3,
     "future": 1
@@ -324,7 +325,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 1021,
+   "records_read": 1020,
    "left_out": {
     "long-term": 12,
     "future": 11,
@@ -363,8 +364,8 @@
   "Oregon": {
    "status": "full",
    "note": "",
-   "closures": 2,
-   "records_read": 41,
+   "closures": 1,
+   "records_read": 36,
    "left_out": {
     "long-term": 1
    },
@@ -398,8 +399,8 @@
   "Tennessee": {
    "status": "full",
    "note": "",
-   "closures": 2,
-   "records_read": 63,
+   "closures": 3,
+   "records_read": 64,
    "left_out": {
     "long-term": 16,
     "ended": 1
@@ -415,7 +416,7 @@
    "status": "partial",
    "note": "Crashes, hazards and road work closures. Roads closed for the winter are not in the feed.",
    "closures": 1,
-   "records_read": 59,
+   "records_read": 57,
    "left_out": {
     "long-term": 3
    },
@@ -435,7 +436,7 @@
    "status": "full",
    "note": "",
    "closures": 9,
-   "records_read": 92,
+   "records_read": 84,
    "left_out": {
     "long-term": 18
    },
@@ -445,7 +446,7 @@
    "status": "full",
    "note": "",
    "closures": 3,
-   "records_read": 70,
+   "records_read": 71,
    "left_out": {
     "long-term": 2
    },
@@ -476,7 +477,7 @@
    "status": "full",
    "note": "",
    "closures": 9,
-   "records_read": 74,
+   "records_read": 78,
    "left_out": {},
    "unplaced": []
   }

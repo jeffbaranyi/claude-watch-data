@@ -1,6 +1,6 @@
 [
  {
-  "description": "Flash Flood Warning from NWS Las Vegas NV: Clark, NV; Nye, NV; Inyo, CA; San Bernardino, CA. In effect now, until 2027-01-01 20:45 (UTC-08:00).",
+  "description": "Flash Flood Warning from NWS Las Vegas NV: Inyo, CA; Clark, NV; Nye, NV; San Bernardino, CA. In effect now, until 2027-01-01 20:45 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=35.2524&lon=-116.4082",
   "latitude": 35.2524,
   "longitude": -116.4082,
@@ -8,23 +8,23 @@
   "priority": "High",
   "title": "Flash Flood Warning",
   "place": "NWS Las Vegas NV",
-  "details": "Clark, NV; Nye, NV; Inyo, CA; San Bernardino, CA",
+  "details": "Inyo, CA; Clark, NV; Nye, NV; San Bernardino, CA",
   "starts": "",
   "ends": "2027-01-02T04:45:00Z",
   "as_of": ""
  },
  {
-  "description": "Flash Flood Warning from NWS Phoenix AZ: Imperial, CA; Riverside, CA. In effect now, until 2027-01-01 20:15 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=33.2399&lon=-115.7377",
-  "latitude": 33.2399,
-  "longitude": -115.7377,
+  "description": "Flash Flood Warning from NWS Phoenix AZ: La Paz, AZ; Yuma, AZ; Imperial, CA; Riverside, CA. In effect now, until 2027-01-01 23:15 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=33.2361&lon=-114.9355",
+  "latitude": 33.2361,
+  "longitude": -114.9355,
   "category": "Flood",
   "priority": "High",
   "title": "Flash Flood Warning",
   "place": "NWS Phoenix AZ",
-  "details": "Imperial, CA; Riverside, CA",
+  "details": "La Paz, AZ; Yuma, AZ; Imperial, CA; Riverside, CA",
   "starts": "",
-  "ends": "2027-01-02T04:15:00Z",
+  "ends": "2027-01-02T06:15:00Z",
   "as_of": ""
  },
  {
@@ -39,6 +39,20 @@
   "details": "San Bernardino, CA",
   "starts": "",
   "ends": "2027-01-02T12:15:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "Flash Flood Warning from NWS Los Angeles/Oxnard CA: Los Angeles, CA. In effect now, until 2027-01-01 20:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.6107&lon=-117.9131",
+  "latitude": 34.6107,
+  "longitude": -117.9131,
+  "category": "Flood",
+  "priority": "High",
+  "title": "Flash Flood Warning",
+  "place": "NWS Los Angeles/Oxnard CA",
+  "details": "Los Angeles, CA",
+  "starts": "",
+  "ends": "2027-01-02T04:00:00Z",
   "as_of": ""
  },
  {
@@ -70,21 +84,21 @@
   "as_of": ""
  },
  {
-  "description": "Flash Flood Warning from NWS Hanford CA: Kern, CA. In effect now, until 2027-01-01 18:30 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.9833&lon=-118.2933",
-  "latitude": 34.9833,
-  "longitude": -118.2933,
-  "category": "Flood",
+  "description": "Ground stop, San Diego International Airport (SAN). Reason: wind. Expected to end 7:00 pm PST. As of 2027-01-02 02:26 UTC.",
+  "url": "https://nasstatus.faa.gov/",
+  "latitude": 32.7336,
+  "longitude": -117.1831,
+  "category": "Air travel",
   "priority": "High",
-  "title": "Flash Flood Warning",
-  "place": "NWS Hanford CA",
-  "details": "Kern, CA",
+  "title": "Ground stop",
+  "place": "San Diego International Airport (SAN)",
+  "details": "Reason: wind. Expected to end 7:00 pm PST.",
   "starts": "",
-  "ends": "2027-01-02T02:30:00Z",
-  "as_of": ""
+  "ends": "",
+  "as_of": "2027-01-02T02:26:56Z"
  },
  {
-  "description": "Ground stop, Fort Lauderdale/Hollywood International Airport (FLL). Reason: other. Expected to end 9:30 pm EST. As of 2027-01-02 01:25 UTC.",
+  "description": "Ground stop, Fort Lauderdale/Hollywood International Airport (FLL). Reason: other. Expected to end 10:30 pm EST. As of 2027-01-02 02:26 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 26.0787,
   "longitude": -80.1622,
@@ -92,10 +106,10 @@
   "priority": "High",
   "title": "Ground stop",
   "place": "Fort Lauderdale/Hollywood International Airport (FLL)",
-  "details": "Reason: other. Expected to end 9:30 pm EST.",
+  "details": "Reason: other. Expected to end 10:30 pm EST.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T01:25:44Z"
+  "as_of": "2027-01-02T02:26:56Z"
  },
  {
   "description": "Demonstrations and street closures near the Capitol, Washington, DC. Police plan to close Pennsylvania Avenue NW from 3rd Street to Constitution Avenue and ban parking nearby from 6 a.m. to 8 p.m. Constitution Avenue and 3rd Street may also close from 10 a.m. to 5 p.m. Times can change. As of 2026-12-29.",
@@ -126,21 +140,21 @@
   "as_of": "2026-12-31T23:55:00Z"
  },
  {
-  "description": "Evacuation warning for a burn scar area, Altadena, CA. The warning covers foothill zones near the Eaton Fire burn scar, not all of Altadena, from 6 p.m. Wednesday. The debris-flow forecast and orders for especially vulnerable properties run through 8 a.m. on January 2. As of 2026-12-29 21:14 UTC.",
-  "url": "https://pasadenanow.com/main/sheriffs-department-announces-eaton-fire-area-evacuation-warning-for-altadena-foothills-starting-wednesday-at-6-p-m",
+  "description": "Evacuation warning for a burn scar area, Altadena, CA. Evacuation warnings cover areas below the Eaton Fire burn scar, including parts of Altadena, Kinneloa Mesa and northeast Pasadena, through 8 a.m. Pacific on Saturday. As of 2027-01-02 02:23 UTC.",
+  "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 34.1897,
   "longitude": -118.1312,
   "category": "Evacuation",
   "priority": "High",
   "title": "Evacuation warning for a burn scar area",
   "place": "Altadena, CA",
-  "details": "The warning covers foothill zones near the Eaton Fire burn scar, not all of Altadena, from 6 p.m. Wednesday. The debris-flow forecast and orders for especially vulnerable properties run through 8 a.m. on January 2.",
+  "details": "Evacuation warnings cover areas below the Eaton Fire burn scar, including parts of Altadena, Kinneloa Mesa and northeast Pasadena, through 8 a.m. Pacific on Saturday.",
   "starts": "2026-12-31T02:00:00Z",
   "ends": "",
-  "as_of": "2026-12-29T21:14:00Z"
+  "as_of": "2027-01-02T02:23:00Z"
  },
  {
-  "description": "State of emergency over cyberattacks, Wyoming (statewide, shown at Cheyenne). The governor declared an emergency on December 28. The state said Friday morning that systems were still being restored in phases while security reviews and an investigation continue. As of 2027-01-01 17:20 UTC.",
+  "description": "State of emergency over cyberattacks, Wyoming (statewide, shown at Cheyenne). The governor declared an emergency on December 28. The state said on Friday evening that recovery continues steadily, with systems being restored in phases and National Guard cyber specialists helping. As of 2027-01-02 01:50 UTC.",
   "url": "https://ets.wyo.gov/cybersecurity/2026-cyber-incident-update",
   "latitude": 41.14,
   "longitude": -104.8203,
@@ -148,10 +162,10 @@
   "priority": "High",
   "title": "State of emergency over cyberattacks",
   "place": "Wyoming (statewide, shown at Cheyenne)",
-  "details": "The governor declared an emergency on December 28. The state said Friday morning that systems were still being restored in phases while security reviews and an investigation continue.",
+  "details": "The governor declared an emergency on December 28. The state said on Friday evening that recovery continues steadily, with systems being restored in phases and National Guard cyber specialists helping.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T17:20:00Z"
+  "as_of": "2027-01-02T01:50:00Z"
  },
  {
   "description": "Flight cancellations after US strikes, Havana, Cuba. Southwest has canceled its Havana flights through January 4. American planned to resume Cuba flights on January 2 if US regulators allow it. A US ban on flights over part of eastern Cuba was set to end at 2 p.m. Eastern on Friday, but regulators had not confirmed that by 3:45 p.m. As of 2027-01-01 20:50 UTC.",
@@ -196,21 +210,21 @@
   "as_of": "2026-12-31T23:55:00Z"
  },
  {
-  "description": "Evacuation warnings for foothill areas, Sierra Madre, CA. Warnings for canyon areas near the Eaton Fire burn scar run from 8 a.m. Wednesday to 8 a.m. on January 2. As of 2026-12-29 19:08 UTC.",
-  "url": "https://www.yahoo.com/news/weather-news/articles/evacuation-warnings-issued-near-eaton-190809792.html",
+  "description": "Evacuation warnings for foothill areas, Sierra Madre, CA. Evacuation warnings below the Eaton Fire burn scar run through 8 a.m. Pacific on Saturday. As of 2027-01-02 02:23 UTC.",
+  "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 34.1617,
   "longitude": -118.0529,
   "category": "Evacuation",
   "priority": "High",
   "title": "Evacuation warnings for foothill areas",
   "place": "Sierra Madre, CA",
-  "details": "Warnings for canyon areas near the Eaton Fire burn scar run from 8 a.m. Wednesday to 8 a.m. on January 2.",
+  "details": "Evacuation warnings below the Eaton Fire burn scar run through 8 a.m. Pacific on Saturday.",
   "starts": "2026-12-30T16:00:00Z",
   "ends": "2027-01-02T16:00:00Z",
-  "as_of": "2026-12-29T19:08:00Z"
+  "as_of": "2027-01-02T02:23:00Z"
  },
  {
-  "description": "Evacuation warnings for flooding, Monterey County, CA (shown at Carmel Valley). Evacuation warnings remain for the lower Carmel River and a small area below the Laureles Grade sinkhole. Warnings also remain in parts of Santa Cruz County, including parts of Capitola and areas near Watsonville. As of 2027-01-02 01:21 UTC.",
+  "description": "Evacuation warnings for flooding, Monterey County, CA (shown at Carmel Valley). Evacuation warnings remain for the lower Carmel River and a small area below the Laureles Grade sinkhole. Warnings also remain in parts of Santa Cruz County, including parts of Capitola and areas near Watsonville. As of 2027-01-02 02:23 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 36.5061,
   "longitude": -121.7659,
@@ -221,7 +235,7 @@
   "details": "Evacuation warnings remain for the lower Carmel River and a small area below the Laureles Grade sinkhole. Warnings also remain in parts of Santa Cruz County, including parts of Capitola and areas near Watsonville.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T01:21:00Z"
+  "as_of": "2027-01-02T02:23:00Z"
  },
  {
   "description": "Attack threat to Red Sea ports, Saudi Red Sea ports (shown at Jeddah). The Houthis called for the evacuation of seven Saudi Red Sea ports and warned ships that do not comply. On Wednesday they said they had attacked Jeddah and Jazan ports, a Riyadh power station and Abha airport. Saudi Arabia had not confirmed those claims. As of 2026-12-30.",
@@ -252,7 +266,7 @@
   "as_of": "2026-12-27"
  },
  {
-  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2027-01-01 22:24 UTC.",
+  "description": "Evacuation order for flooding, Uvas Road, near Morgan Hill, CA. Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town. As of 2027-01-02 02:23 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 37.1305,
   "longitude": -121.6544,
@@ -263,7 +277,7 @@
   "details": "Santa Clara County ordered evacuation of zone SCC-165-B on Wednesday, covering Thousand Trails RV park and Uvas Pines campground on Uvas Road. The marker is the town.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T22:24:00Z"
+  "as_of": "2027-01-02T02:23:00Z"
  },
  {
   "description": "Nor’easter power outages, West Virginia (shown at Charleston). FirstEnergy, which owns Mon Power, had about 21,000 West Virginia customers without power on Thursday, and Appalachian Power had about 2,600. FirstEnergy expected its work to continue over the next several days. As of 2026-12-31 22:40 UTC.",
@@ -294,7 +308,7 @@
   "as_of": "2027-01-01T04:04:00Z"
  },
  {
-  "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2027-01-01 22:24 UTC.",
+  "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2027-01-02 02:23 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 35.18,
   "longitude": -120.7318,
@@ -305,11 +319,11 @@
   "details": "San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T22:24:00Z"
+  "as_of": "2027-01-02T02:23:00Z"
  },
  {
   "description": "Avalanches hit villages, Gurez valley, Bandipora district, Indian-administered Kashmir. Officials said 72 people had been found dead and 10 were missing in the Gurez area, 47 of the dead in GG Sheikh village. Searches paused overnight and resume at first light on Saturday. The marker is the district’s main town, not the villages. As of 2027-01-01.",
-  "url": "https://www.nationpress.com/national/gurez-avalanche-toll-hits-72-10-still-missing",
+  "url": "https://telanganatoday.com/gurez-avalanche-toll-rises-to-72-search-operations-to-resume-on-saturday",
   "latitude": 34.4173,
   "longitude": 74.6431,
   "category": "Landslide",
@@ -322,7 +336,7 @@
   "as_of": "2027-01-01"
  },
  {
-  "description": "Evacuation order for a burn scar area, Trabuco Creek, Bell Canyon and Hot Springs Canyon, CA (shown at Trabuco Canyon). Orange County made evacuation mandatory at 3 p.m. Thursday for Trabuco Creek, Hot Springs Canyon and Bell Canyon, near the Airport Fire burn scar. A flood watch runs through 8 a.m. Saturday. As of 2027-01-01 22:24 UTC.",
+  "description": "Evacuation order for a burn scar area, Trabuco Creek, Bell Canyon and Hot Springs Canyon, CA (shown at Trabuco Canyon). Orange County made evacuation mandatory at 3 p.m. Thursday for Trabuco Creek, Hot Springs Canyon and Bell Canyon, near the Airport Fire burn scar. A flood watch runs through 8 a.m. Saturday. As of 2027-01-02 02:23 UTC.",
   "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 33.6625,
   "longitude": -117.5903,
@@ -333,18 +347,18 @@
   "details": "Orange County made evacuation mandatory at 3 p.m. Thursday for Trabuco Creek, Hot Springs Canyon and Bell Canyon, near the Airport Fire burn scar. A flood watch runs through 8 a.m. Saturday.",
   "starts": "2026-12-31T23:00:00Z",
   "ends": "",
-  "as_of": "2027-01-01T22:24:00Z"
+  "as_of": "2027-01-02T02:23:00Z"
  },
  {
-  "description": "Naval mines reported in shipping lanes, Southern Red Sea (shown at Hodeidah, Yemen). The Saudi-led coalition said on Thursday that the Houthis have begun laying drifting mines on international shipping routes, and that its navy removed 26. No independent confirmation or Houthi response was reported. The marker is a port city, not a mine location. As of 2026-12-31 14:50 UTC.",
-  "url": "https://cyprus-mail.com/2026/12/31/saudi-led-coalition-says-yemens-houthis-have-begun-laying-naval-mines-in-southern-red-sea",
+  "description": "Naval mines reported in shipping lanes, Southern Red Sea (shown at Hodeidah, Yemen). The Saudi-led coalition said its navy found and removed 26 mines that it says the Houthis planted along southern Red Sea shipping routes. The Houthis had not commented. The marker is a port city, not a mine location. As of 2026-12-31 14:50 UTC.",
+  "url": "https://english.news.cn/20270101/a1815251ee2a43148e19f91e1b87e0bb/c.html",
   "latitude": 14.7978,
   "longitude": 42.9545,
   "category": "Conflict",
   "priority": "High",
   "title": "Naval mines reported in shipping lanes",
   "place": "Southern Red Sea (shown at Hodeidah, Yemen)",
-  "details": "The Saudi-led coalition said on Thursday that the Houthis have begun laying drifting mines on international shipping routes, and that its navy removed 26. No independent confirmation or Houthi response was reported. The marker is a port city, not a mine location.",
+  "details": "The Saudi-led coalition said its navy found and removed 26 mines that it says the Houthis planted along southern Red Sea shipping routes. The Houthis had not commented. The marker is a port city, not a mine location.",
   "starts": "",
   "ends": "",
   "as_of": "2026-12-31T14:50:00Z"
@@ -434,7 +448,7 @@
   "as_of": "2027-01-01T15:15:00Z"
  },
  {
-  "description": "Truck explosion, East 10th Street, East Village, New York City (shown at the city). A propane tank exploded inside a parked box truck in Manhattan’s East Village at about 11:30 a.m. Friday, hurting eight people, two of them severely, and breaking windows in five buildings. Police said preliminary findings point to an accident. As of 2027-01-01 21:29 UTC.",
+  "description": "Truck explosion, East 10th Street, East Village, New York City (shown at the city). A box truck exploded in Manhattan’s East Village on Friday, hurting eight people, two of them severely. Law enforcement sources said it appeared accidental. The fire department said the cause was still under investigation. As of 2027-01-01 21:29 UTC.",
   "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
   "latitude": 40.7143,
   "longitude": -74.006,
@@ -442,7 +456,7 @@
   "priority": "High",
   "title": "Truck explosion",
   "place": "East 10th Street, East Village, New York City (shown at the city)",
-  "details": "A propane tank exploded inside a parked box truck in Manhattan’s East Village at about 11:30 a.m. Friday, hurting eight people, two of them severely, and breaking windows in five buildings. Police said preliminary findings point to an accident.",
+  "details": "A box truck exploded in Manhattan’s East Village on Friday, hurting eight people, two of them severely. Law enforcement sources said it appeared accidental. The fire department said the cause was still under investigation.",
   "starts": "",
   "ends": "",
   "as_of": "2027-01-01T21:29:00Z"
@@ -532,20 +546,6 @@
   "as_of": "2027-01-01T22:57:00Z"
  },
  {
-  "description": "Evacuation warning for flooding, Lake Sherwood, Ventura County, CA (shown at Ventura). An evacuation warning remains for the Carlisle Canyon area at Lake Sherwood. Other Ventura County evacuation orders and warnings have been lifted. As of 2027-01-01 22:27 UTC.",
-  "url": "https://www.yahoo.com/news/weather-news/articles/live-storm-coverage-latest-evacuation-135527124.html",
-  "latitude": 34.2783,
-  "longitude": -119.2932,
-  "category": "Evacuation",
-  "priority": "High",
-  "title": "Evacuation warning for flooding",
-  "place": "Lake Sherwood, Ventura County, CA (shown at Ventura)",
-  "details": "An evacuation warning remains for the Carlisle Canyon area at Lake Sherwood. Other Ventura County evacuation orders and warnings have been lifted.",
-  "starts": "",
-  "ends": "",
-  "as_of": "2027-01-01T22:27:00Z"
- },
- {
   "description": "Evacuation warnings for flooding, San Diego, CA. Police issued evacuation warnings on Friday afternoon for low-lying areas including Logan Heights, Shelltown and Otay Mesa. Close to 30 vehicle rescues were made in the city, with no major injuries reported. Power outages have eased. As of 2027-01-02 01:06 UTC.",
   "url": "https://www.kpbs.org/news/public-safety/2027/01/01/severe-thunderstorm-warning-issued-for-san-diego-county",
   "latitude": 32.7157,
@@ -588,21 +588,21 @@
   "as_of": "2027-01-02T01:05:00Z"
  },
  {
-  "description": "US and Israeli strikes, Iran (shown at Tehran). President Trump and Israel’s military confirmed joint strikes on Iran that began on Friday. US officials told CBS News that Supreme Leader Mojtaba Khamenei was targeted and that his status is unclear. No confirmed toll was given. As of 2027-01-02.",
-  "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+  "description": "US and Israeli strikes, Iran (shown at Tehran). The US and Israel began joint strikes on Iran on Friday. Iranian state media said Saeed Jalili, a senior adviser to the supreme leader, was killed with his family, which was not independently confirmed. US officials say the status of Supreme Leader Mojtaba Khamenei is unclear. As of 2027-01-02 02:24 UTC.",
+  "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
   "latitude": 35.6944,
   "longitude": 51.4215,
   "category": "Conflict",
   "priority": "High",
   "title": "US and Israeli strikes",
   "place": "Iran (shown at Tehran)",
-  "details": "President Trump and Israel’s military confirmed joint strikes on Iran that began on Friday. US officials told CBS News that Supreme Leader Mojtaba Khamenei was targeted and that his status is unclear. No confirmed toll was given.",
+  "details": "The US and Israel began joint strikes on Iran on Friday. Iranian state media said Saeed Jalili, a senior adviser to the supreme leader, was killed with his family, which was not independently confirmed. US officials say the status of Supreme Leader Mojtaba Khamenei is unclear.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02"
+  "as_of": "2027-01-02T02:24:00Z"
  },
  {
-  "description": "Missiles fired at Israel, airspace closed, Israel (shown at Jerusalem). Iran fired missiles at Israel early on Saturday, and interceptors were launched over Jerusalem. The US ambassador told Americans in Israel to shelter in place. All Israeli airports have suspended civilian flights until further notice. As of 2027-01-02.",
+  "description": "Missiles fired at Israel, airspace closed, Israel (shown at Jerusalem). Iran fired missiles at Israel early on Saturday, and interceptors were launched over Jerusalem. Israel barred non-essential gatherings and workplaces until 8 p.m. Sunday, and its airports have suspended civilian flights. As of 2027-01-02 02:21 UTC.",
   "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
   "latitude": 31.769,
   "longitude": 35.2163,
@@ -610,14 +610,14 @@
   "priority": "High",
   "title": "Missiles fired at Israel, airspace closed",
   "place": "Israel (shown at Jerusalem)",
-  "details": "Iran fired missiles at Israel early on Saturday, and interceptors were launched over Jerusalem. The US ambassador told Americans in Israel to shelter in place. All Israeli airports have suspended civilian flights until further notice.",
+  "details": "Iran fired missiles at Israel early on Saturday, and interceptors were launched over Jerusalem. Israel barred non-essential gatherings and workplaces until 8 p.m. Sunday, and its airports have suspended civilian flights.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02"
+  "as_of": "2027-01-02T02:21:00Z"
  },
  {
-  "description": "Evacuation order as river destroys homes, Santa Clarita, CA. Two homes were washed away at the Sand Canyon mobile home park beside the Santa Clara River on Friday. About 15 more were threatened, and about 50 people were evacuated. As of 2027-01-02 01:05 UTC.",
-  "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
+  "description": "Evacuation order as river destroys homes, Santa Clarita, CA. Two homes were washed away at the Sand Canyon mobile home park beside the Santa Clara River on Friday. About 15 more were threatened, and about 50 people were evacuated. As of 2027-01-02 02:23 UTC.",
+  "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 34.3917,
   "longitude": -118.5426,
   "category": "Evacuation",
@@ -627,10 +627,10 @@
   "details": "Two homes were washed away at the Sand Canyon mobile home park beside the Santa Clara River on Friday. About 15 more were threatened, and about 50 people were evacuated.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T01:05:00Z"
+  "as_of": "2027-01-02T02:23:00Z"
  },
  {
-  "description": "Airspace closed, Iraq (shown at Baghdad). Iraq closed its airspace for security reasons after the strikes on Iran. The notice lists an end time of 5:57 p.m. Eastern on Saturday. As of 2027-01-02 01:10 UTC.",
+  "description": "Airspace closed, Iraq (shown at Baghdad). Iraq closed its airspace for security reasons after the strikes on Iran. The notice lists an end time of 5:57 p.m. Eastern on Saturday. As of 2027-01-02 01:40 UTC.",
   "url": "https://www.thecontrail.org/israel-iran-iraq-airspace-passenger-flights-suspended-jan-2027/",
   "latitude": 33.3406,
   "longitude": 44.4009,
@@ -641,10 +641,10 @@
   "details": "Iraq closed its airspace for security reasons after the strikes on Iran. The notice lists an end time of 5:57 p.m. Eastern on Saturday.",
   "starts": "",
   "ends": "2027-01-02T22:57:00Z",
-  "as_of": "2027-01-02T01:10:00Z"
+  "as_of": "2027-01-02T01:40:00Z"
  },
  {
-  "description": "Airspace closed, Iran (shown at Tehran). Iran closed its airspace after the strikes. The notice estimates an end at 11:30 p.m. Eastern on Friday, which can change. As of 2027-01-02 01:10 UTC.",
+  "description": "Airspace closed, Iran (shown at Tehran). Iran closed its airspace after the strikes. The notice estimates an end at 11:30 p.m. Eastern on Friday, which can change. As of 2027-01-02 01:40 UTC.",
   "url": "https://www.thecontrail.org/israel-iran-iraq-airspace-passenger-flights-suspended-jan-2027/",
   "latitude": 35.6944,
   "longitude": 51.4215,
@@ -655,49 +655,49 @@
   "details": "Iran closed its airspace after the strikes. The notice estimates an end at 11:30 p.m. Eastern on Friday, which can change.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T01:10:00Z"
+  "as_of": "2027-01-02T01:40:00Z"
  },
  {
-  "description": "Homes flooded after levee failure, Old Town Victorville, CA. The Mojave River flooded homes in Old Town Victorville with about eight feet of water after levees failed, and at least one home collapsed. Helicopters lifted people to safety. A shelter is open at Hook Junior High School. Injuries were not known. As of 2027-01-02 00:47 UTC.",
-  "url": "https://www.vvng.com/rescue-operations-underway-after-mojave-river-crests-and-floods-homes-in-old-town-victorville/",
+  "description": "Homes flooded after levee failure, Old Town Victorville, CA. The Mojave River overtopped levees and flooded Old Town Victorville, where firefighters rescued trapped people, including children. The Weather Service emergency runs until 4:15 a.m. Pacific on Saturday. A shelter is open at Hook Junior High School. As of 2027-01-02 02:14 UTC.",
+  "url": "https://gsmglobalnews.com/article/d20270101-victorvillelevee1.html",
   "latitude": 34.5361,
   "longitude": -117.2912,
   "category": "Infrastructure",
   "priority": "High",
   "title": "Homes flooded after levee failure",
   "place": "Old Town Victorville, CA",
-  "details": "The Mojave River flooded homes in Old Town Victorville with about eight feet of water after levees failed, and at least one home collapsed. Helicopters lifted people to safety. A shelter is open at Hook Junior High School. Injuries were not known.",
+  "details": "The Mojave River overtopped levees and flooded Old Town Victorville, where firefighters rescued trapped people, including children. The Weather Service emergency runs until 4:15 a.m. Pacific on Saturday. A shelter is open at Hook Junior High School.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T00:47:00Z"
+  "as_of": "2027-01-02T02:14:00Z"
  },
  {
-  "description": "Missile threat alert, later cleared, United Arab Emirates (shown at Abu Dhabi). The UAE told residents to take shelter from a missile threat shortly after 4 a.m. on Saturday, and gave the all-clear about 10 minutes later. Officials did not say where the threat came from. As of 2027-01-02.",
-  "url": "https://gulfbusiness.com/en/2027/uae/uae-issues-missile-threat-alert-gives-all-clear-minutes-later-as-us-and-israel-strike-iran/",
+  "description": "Missile warnings, United Arab Emirates (shown at Abu Dhabi). The UAE warned of possible missile attacks and told people to shelter early on Saturday. Dubai residents reported hearing blasts. There were no immediate reports of damage in Dubai. As of 2027-01-02 01:54 UTC.",
+  "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
   "latitude": 24.4512,
   "longitude": 54.397,
   "category": "Security",
   "priority": "High",
-  "title": "Missile threat alert, later cleared",
+  "title": "Missile warnings",
   "place": "United Arab Emirates (shown at Abu Dhabi)",
-  "details": "The UAE told residents to take shelter from a missile threat shortly after 4 a.m. on Saturday, and gave the all-clear about 10 minutes later. Officials did not say where the threat came from.",
+  "details": "The UAE warned of possible missile attacks and told people to shelter early on Saturday. Dubai residents reported hearing blasts. There were no immediate reports of damage in Dubai.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02"
+  "as_of": "2027-01-02T01:54:00Z"
  },
  {
-  "description": "Flights diverted, Dubai, United Arab Emirates. Several flights bound for Dubai were diverted to Muscat or turned back on Saturday morning. No official airspace closure had been announced as of 8:10 p.m. Eastern on Friday. As of 2027-01-02 01:10 UTC.",
+  "description": "Flights disrupted by missile alerts, Dubai, United Arab Emirates. Flights were diverted or broke off landings at Dubai during missile alerts early on Saturday. Flights had started to move again by 8:40 p.m. Eastern on Friday, but the airport had not announced a full restart. As of 2027-01-02 01:40 UTC.",
   "url": "https://www.thecontrail.org/israel-iran-iraq-airspace-passenger-flights-suspended-jan-2027/",
   "latitude": 25.0772,
   "longitude": 55.3093,
   "category": "Air travel",
   "priority": "High",
-  "title": "Flights diverted",
+  "title": "Flights disrupted by missile alerts",
   "place": "Dubai, United Arab Emirates",
-  "details": "Several flights bound for Dubai were diverted to Muscat or turned back on Saturday morning. No official airspace closure had been announced as of 8:10 p.m. Eastern on Friday.",
+  "details": "Flights were diverted or broke off landings at Dubai during missile alerts early on Saturday. Flights had started to move again by 8:40 p.m. Eastern on Friday, but the airport had not announced a full restart.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T01:10:00Z"
+  "as_of": "2027-01-02T01:40:00Z"
  },
  {
   "description": "US warns against travel to five Gulf states, Saudi Arabia, UAE, Qatar, Kuwait and Bahrain (shown at Riyadh). The US State Department issued its highest warning, Do Not Travel, for Bahrain, Kuwait, Qatar, Saudi Arabia and the United Arab Emirates, citing terrorism and armed conflict. As of 2027-01-02 00:45 UTC.",
@@ -712,6 +712,62 @@
   "starts": "",
   "ends": "",
   "as_of": "2027-01-02T00:45:00Z"
+ },
+ {
+  "description": "Iranian missiles intercepted, Al Kharj, Saudi Arabia. Saudi Arabia said it intercepted five ballistic missiles that Iran launched toward Al-Kharj early on Saturday. The area hosts Prince Sultan Air Base, where US personnel are based. No damage or casualties were reported. As of 2027-01-02 02:18 UTC.",
+  "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-uae-and-kuwait-deal-with-missile-threats-after-us-israel-attack-iran-3018543",
+  "latitude": 24.1554,
+  "longitude": 47.3346,
+  "category": "Conflict",
+  "priority": "High",
+  "title": "Iranian missiles intercepted",
+  "place": "Al Kharj, Saudi Arabia",
+  "details": "Saudi Arabia said it intercepted five ballistic missiles that Iran launched toward Al-Kharj early on Saturday. The area hosts Prince Sultan Air Base, where US personnel are based. No damage or casualties were reported.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-02T02:18:00Z"
+ },
+ {
+  "description": "Airport flights suspended, Damascus, Syria. Syria closed its southern airspace and suspended flights to and from Damascus for 24 hours on Saturday. As of 2027-01-02 01:22 UTC.",
+  "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+  "latitude": 33.5102,
+  "longitude": 36.2913,
+  "category": "Air travel",
+  "priority": "High",
+  "title": "Airport flights suspended",
+  "place": "Damascus, Syria",
+  "details": "Syria closed its southern airspace and suspended flights to and from Damascus for 24 hours on Saturday.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-02T01:22:00Z"
+ },
+ {
+  "description": "Missile threat warnings, Kuwait City, Kuwait. Kuwait said early on Saturday that it was responding to missile threats. As of 2027-01-02 02:19 UTC.",
+  "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+  "latitude": 29.367,
+  "longitude": 47.9743,
+  "category": "Security",
+  "priority": "High",
+  "title": "Missile threat warnings",
+  "place": "Kuwait City, Kuwait",
+  "details": "Kuwait said early on Saturday that it was responding to missile threats.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-02T02:19:00Z"
+ },
+ {
+  "description": "Missiles entered airspace, Amman, Jordan. Jordan said early on Saturday that it was responding to missiles that breached its airspace. As of 2027-01-02 01:54 UTC.",
+  "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+  "latitude": 31.9552,
+  "longitude": 35.945,
+  "category": "Security",
+  "priority": "High",
+  "title": "Missiles entered airspace",
+  "place": "Amman, Jordan",
+  "details": "Jordan said early on Saturday that it was responding to missiles that breached its airspace.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-02T01:54:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2027-01-01 04:30 UTC.",
@@ -782,20 +838,6 @@
   "starts": "2027-01-01T16:00:00Z",
   "ends": "2027-01-02T16:00:00Z",
   "as_of": "2027-01-01T20:30:02Z"
- },
- {
-  "description": "Flash flood probability watch, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Bajo San Jorge - La Mojana, Río Guapi, Río Iscuandé, Río Mira, Río Naya - Yurumanguí, Río Patía Medio, Río San Juan del Micay, Río Telembí, Río Timbiquí. Extreme on the international warning scale. As of 2027-01-01 20:10 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2027/01/01/20/10/02-d4ba56cb8c46973332467f8a49a4c37d.xml",
-  "latitude": 8.742,
-  "longitude": -75.0769,
-  "category": "Flood",
-  "priority": "High",
-  "title": "Flash flood probability watch",
-  "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Bajo San Jorge - La Mojana, Río Guapi, Río Iscuandé, Río Mira, Río Naya - Yurumanguí, Río Patía Medio, Río San Juan del Micay, Río Telembí, Río Timbiquí. Extreme on the international warning scale.",
-  "starts": "2027-01-01T20:07:28Z",
-  "ends": "2027-01-02T02:07:28Z",
-  "as_of": "2027-01-01T20:10:02Z"
  },
  {
   "description": "Extreme rain-flood warning, France, Meteo-France. Landes; Gironde. Extreme on the international warning scale. As of 2027-01-01 23:02 UTC.",
@@ -910,7 +952,7 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Jacksonville FL: Pierce, GA; Ware, GA; Brantley, GA; Baker, FL; and 8 more areas. In effect now, until further notice.",
+  "description": "Flood Warning from NWS Jacksonville FL: Pierce, GA; Ware, GA; Brantley, GA; Baker, FL; and 7 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.4163&lon=-83.0111",
   "latitude": 30.4163,
   "longitude": -83.0111,
@@ -918,7 +960,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Jacksonville FL",
-  "details": "Pierce, GA; Ware, GA; Brantley, GA; Baker, FL; and 8 more areas",
+  "details": "Pierce, GA; Ware, GA; Brantley, GA; Baker, FL; and 7 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -935,20 +977,6 @@
   "details": "Tohono O'odham Nation including Sells; Baboquivari Mountains including Kitt Peak; Upper Santa Cruz River and Altar Valleys including Nogales; Tucson Metro Area including Tucson/Green Valley/Marana/Vail; and 6 more areas",
   "starts": "",
   "ends": "2027-01-02T14:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "Flood Warning from NWS Boston/Norton MA: Kent, RI; Providence, RI; Middlesex, MA; Bristol, MA; and 5 more areas. In effect now, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=42.2231&lon=-71.3061",
-  "latitude": 42.2231,
-  "longitude": -71.3061,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Boston/Norton MA",
-  "details": "Kent, RI; Providence, RI; Middlesex, MA; Bristol, MA; and 5 more areas",
-  "starts": "",
-  "ends": "",
   "as_of": ""
  },
  {
@@ -1022,6 +1050,20 @@
   "as_of": ""
  },
  {
+  "description": "Flood Warning from NWS Boston/Norton MA: Middlesex, MA; Bristol, MA; Plymouth, MA; Washington, RI; and 3 more areas. In effect now, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=42.2231&lon=-71.3061",
+  "latitude": 42.2231,
+  "longitude": -71.3061,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood Warning",
+  "place": "NWS Boston/Norton MA",
+  "details": "Middlesex, MA; Bristol, MA; Plymouth, MA; Washington, RI; and 3 more areas",
+  "starts": "",
+  "ends": "",
+  "as_of": ""
+ },
+ {
   "description": "Flood Warning from NWS Wakefield VA: Amelia, VA; Chesterfield, VA; Powhatan, VA; Charles City, VA; and 3 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=37.4225&lon=-77.0223",
   "latitude": 37.4225,
@@ -1078,6 +1120,20 @@
   "as_of": ""
  },
  {
+  "description": "Flood Warning from NWS Wilmington NC: Pender, NC; Robeson, NC; Florence, SC; Marion, SC. In effect now, until 2027-01-04 17:00 (UTC-05:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
+  "latitude": 34.6096,
+  "longitude": -79.0428,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood Warning",
+  "place": "NWS Wilmington NC",
+  "details": "Pender, NC; Robeson, NC; Florence, SC; Marion, SC",
+  "starts": "",
+  "ends": "2027-01-04T22:00:00Z",
+  "as_of": ""
+ },
+ {
   "description": "Flood Warning from NWS Newport/Morehead City NC: Jones, NC; Lenoir, NC; Greene, NC; Pitt, NC. In effect now, until 2027-01-04 19:00 (UTC-05:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=35.4838&lon=-77.6621",
   "latitude": 35.4838,
@@ -1106,20 +1162,6 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Wilmington NC: Florence, SC; Marion, SC; Robeson, NC; Pender, NC. In effect now, until 2027-01-04 22:00 (UTC-05:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.6096&lon=-79.0428",
-  "latitude": 34.6096,
-  "longitude": -79.0428,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Wilmington NC",
-  "details": "Florence, SC; Marion, SC; Robeson, NC; Pender, NC",
-  "starts": "",
-  "ends": "2027-01-05T03:00:00Z",
-  "as_of": ""
- },
- {
   "description": "Flood Warning from NWS Melbourne FL: Lake, FL; Volusia, FL; Seminole, FL; Brevard, FL. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=28.8249&lon=-81.2732",
   "latitude": 28.8249,
@@ -1131,6 +1173,34 @@
   "details": "Lake, FL; Volusia, FL; Seminole, FL; Brevard, FL",
   "starts": "",
   "ends": "",
+  "as_of": ""
+ },
+ {
+  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ. In effect now, until 2027-01-03 13:00 (UTC-05:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=40.9031&lon=-74.2866",
+  "latitude": 40.9031,
+  "longitude": -74.2866,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood Warning",
+  "place": "NWS Mount Holly NJ",
+  "details": "Essex, NJ; Morris, NJ; Passaic, NJ",
+  "starts": "",
+  "ends": "2027-01-03T18:00:00Z",
+  "as_of": ""
+ },
+ {
+  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Southern Ventura County Mountains; Northern Ventura County Mountains; Interstate 5 Corridor. In effect now, until 2027-01-02 10:00 (UTC-08:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.5430&lon=-119.0936",
+  "latitude": 34.543,
+  "longitude": -119.0936,
+  "category": "Wind",
+  "priority": "Medium",
+  "title": "High Wind Warning",
+  "place": "NWS Los Angeles/Oxnard CA",
+  "details": "Southern Ventura County Mountains; Northern Ventura County Mountains; Interstate 5 Corridor",
+  "starts": "",
+  "ends": "2027-01-02T18:00:00Z",
   "as_of": ""
  },
  {
@@ -1162,17 +1232,17 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Mount Holly NJ: Essex, NJ; Morris, NJ; Passaic, NJ. In effect now, until 2027-01-03 13:00 (UTC-05:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=40.9031&lon=-74.2866",
-  "latitude": 40.9031,
-  "longitude": -74.2866,
-  "category": "Flood",
+  "description": "Winter Storm Warning from NWS Salt Lake City UT: Southern Mountains; Bryce Canyon Country. Starts 2027-01-01 20:00 (UTC-07:00), until 2027-01-02 23:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=37.9584&lon=-112.2709",
+  "latitude": 37.9584,
+  "longitude": -112.2709,
+  "category": "Winter",
   "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Mount Holly NJ",
-  "details": "Essex, NJ; Morris, NJ; Passaic, NJ",
-  "starts": "",
-  "ends": "2027-01-03T18:00:00Z",
+  "title": "Winter Storm Warning",
+  "place": "NWS Salt Lake City UT",
+  "details": "Southern Mountains; Bryce Canyon Country",
+  "starts": "2027-01-02T03:00:00Z",
+  "ends": "2027-01-03T06:00:00Z",
   "as_of": ""
  },
  {
@@ -1260,20 +1330,6 @@
   "as_of": ""
  },
  {
-  "description": "Winter Storm Warning from NWS Salt Lake City UT: Bryce Canyon Country; Southern Mountains. Starts 2027-01-01 20:00 (UTC-07:00), until 2027-01-02 23:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=37.9584&lon=-112.2709",
-  "latitude": 37.9584,
-  "longitude": -112.2709,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Winter Storm Warning",
-  "place": "NWS Salt Lake City UT",
-  "details": "Bryce Canyon Country; Southern Mountains",
-  "starts": "2027-01-02T03:00:00Z",
-  "ends": "2027-01-03T06:00:00Z",
-  "as_of": ""
- },
- {
   "description": "Winter Storm Warning from NWS Los Angeles/Oxnard CA: Northern Ventura County Mountains; Eastern San Gabriel Mountains. In effect now, until 2027-01-02 10:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=34.7342&lon=-119.1611",
   "latitude": 34.7342,
@@ -1330,7 +1386,7 @@
   "as_of": ""
  },
  {
-  "description": "Ground delay program, San Diego International Airport (SAN). Arriving flights delayed 1 hour and 41 minutes on average, up to 13 hours and 38 minutes. Reason: thunderstorms. As of 2027-01-02 01:25 UTC.",
+  "description": "Ground delay program, San Diego International Airport (SAN). Arriving flights delayed 1 hour and 41 minutes on average, up to 13 hours and 38 minutes. Reason: thunderstorms. As of 2027-01-02 02:26 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 32.7336,
   "longitude": -117.1831,
@@ -1341,10 +1397,10 @@
   "details": "Arriving flights delayed 1 hour and 41 minutes on average, up to 13 hours and 38 minutes. Reason: thunderstorms.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T01:25:44Z"
+  "as_of": "2027-01-02T02:26:56Z"
  },
  {
-  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 4 hours and 34 minutes on average, up to 15 hours and 3 minutes. Reason: wind. As of 2027-01-02 01:25 UTC.",
+  "description": "Ground delay program, Harry Reid International Airport (LAS). Arriving flights delayed 4 hours and 34 minutes on average, up to 15 hours and 3 minutes. Reason: wind. As of 2027-01-02 02:26 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 36.0719,
   "longitude": -115.1634,
@@ -1355,7 +1411,7 @@
   "details": "Arriving flights delayed 4 hours and 34 minutes on average, up to 15 hours and 3 minutes. Reason: wind.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T01:25:44Z"
+  "as_of": "2027-01-02T02:26:56Z"
  },
  {
   "description": "Hospital network cyberattack, Orlando Health, Orlando, FL. Electronic health records came back across the network on Thursday morning, 11 days after systems were taken offline. Pharmacy, imaging and laboratory systems are being reconnected in phases. As of 2026-12-31.",
@@ -1428,21 +1484,21 @@
   "as_of": "2027-01-02T01:05:00Z"
  },
  {
-  "description": "Sinkhole with exposed gas line, Moorpark, CA. A sinkhole on Wicks Road affected seven homes and exposed a gas line. Residents were told to shelter in place, and the road is closed indefinitely. As of 2027-01-01 22:27 UTC.",
-  "url": "https://www.yahoo.com/news/weather-news/articles/live-storm-coverage-latest-evacuation-135527124.html",
+  "description": "Sinkhole with exposed gas line, Moorpark, CA. Residents near a sinkhole on Wicks Road remain under a shelter-in-place order. Ventura County has lifted its other evacuation orders and warnings. As of 2027-01-02 02:23 UTC.",
+  "url": "https://ryanhallyall.com/news/flooding-rain-possible-in-california-wednesday-dec-30-big-sur-to-ventura",
   "latitude": 34.2856,
   "longitude": -118.882,
   "category": "Infrastructure",
   "priority": "Medium",
   "title": "Sinkhole with exposed gas line",
   "place": "Moorpark, CA",
-  "details": "A sinkhole on Wicks Road affected seven homes and exposed a gas line. Residents were told to shelter in place, and the road is closed indefinitely.",
+  "details": "Residents near a sinkhole on Wicks Road remain under a shelter-in-place order. Ventura County has lifted its other evacuation orders and warnings.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-01T22:27:00Z"
+  "as_of": "2027-01-02T02:23:00Z"
  },
  {
-  "description": "Thunderstorms, Argentina, Servicio Meteorologico Nacional. MENDOZA: MALARGUE. LA PAMPA: PUELEN. NEUQUEN: PEHUENCHE.; MENDOZA: SAN CARLOS - SAN RAFAEL.; NEUQUEN: ANELO - LONCOPUE - PICUNCHES - ZAPALA.; MENDOZA: MALARGUE.; NEUQUEN: ANELO - CONFLUENCIA. RIO NEGRO: GRAL ROCA.; NEUQUEN: ANELO - …. Issued as “TORMENTAS FUERTES”. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 02:10 UTC.",
+  "description": "Thunderstorms, Argentina, Servicio Meteorologico Nacional. MENDOZA: MALARGUE. LA PAMPA: PUELEN. NEUQUEN: PEHUENCHE.; MENDOZA: SAN CARLOS - SAN RAFAEL.; NEUQUEN: ANELO - LONCOPUE - PICUNCHES - ZAPALA.; MENDOZA: MALARGUE.; NEUQUEN: ANELO - CONFLUENCIA. RIO NEGRO: GRAL ROCA. Issued as “TORMENTAS FUERTES”. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 02:10 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/ar-smn-es/2027/01/02/01/43/00-81183713de238c6f70495392ee25cc75.xml",
   "latitude": -37.2666,
   "longitude": -68.1422,
@@ -1450,24 +1506,10 @@
   "priority": "Medium",
   "title": "Thunderstorms",
   "place": "Argentina, Servicio Meteorologico Nacional",
-  "details": "MENDOZA: MALARGUE. LA PAMPA: PUELEN. NEUQUEN: PEHUENCHE.; MENDOZA: SAN CARLOS - SAN RAFAEL.; NEUQUEN: ANELO - LONCOPUE - PICUNCHES - ZAPALA.; MENDOZA: MALARGUE.; NEUQUEN: ANELO - CONFLUENCIA. RIO NEGRO: GRAL ROCA.; NEUQUEN: ANELO - …. Issued as “TORMENTAS FUERTES”. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-01T23:33:00Z",
+  "details": "MENDOZA: MALARGUE. LA PAMPA: PUELEN. NEUQUEN: PEHUENCHE.; MENDOZA: SAN CARLOS - SAN RAFAEL.; NEUQUEN: ANELO - LONCOPUE - PICUNCHES - ZAPALA.; MENDOZA: MALARGUE.; NEUQUEN: ANELO - CONFLUENCIA. RIO NEGRO: GRAL ROCA. Issued as “TORMENTAS FUERTES”. Severe on the international warning scale. 5 warnings of this kind within 500 km; the link opens the one for the marked area.",
+  "starts": "2027-01-02T01:28:00Z",
   "ends": "2027-01-02T04:10:00Z",
   "as_of": "2027-01-02T02:10:00Z"
- },
- {
-  "description": "Stormwarning, Austria, Zentralanstalt für Meteorologie und Geodynamik. Innsbruck (Land); Schwaz; Innsbruck (Stadt). Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 15:20 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/at-zamg-en/2027/01/01/15/20/56-14432a43c1a8974fdc7ba0fd9effbebe.xml",
-  "latitude": 47.201,
-  "longitude": 11.3437,
-  "category": "Storm",
-  "priority": "Medium",
-  "title": "Stormwarning",
-  "place": "Austria, Zentralanstalt für Meteorologie und Geodynamik",
-  "details": "Innsbruck (Land); Schwaz; Innsbruck (Stadt). Severe on the international warning scale. 3 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-01T14:00:00Z",
-  "ends": "2027-01-02T02:00:00Z",
-  "as_of": "2027-01-01T15:20:56Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Pilbara District. Severe on the international warning scale. As of 2027-01-01 04:30 UTC.",
@@ -1622,20 +1664,6 @@
   "starts": "2027-01-01T16:00:00Z",
   "ends": "2027-01-02T16:00:00Z",
   "as_of": "2027-01-01T20:30:02Z"
- },
- {
-  "description": "Flash flood probability watch, Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales. Alto Río Cauca, Dagua - Buenaventura - Bahía Málaga, Rio Salado y otros Directos Cauca, Río Anchicayá, Río Chagüi, Río Ovejas, Río Palacé, Río Patia Alto, Río Patía Bajo, Río Piendamo, Río Rosario, Río Saija, Río San Jorge, Río Tapaje …. Severe on the international warning scale. As of 2027-01-01 20:10 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/co-ideam-es/2027/01/01/20/10/02-cd976cd8ed7322c8f1153e2de85e97d7.xml",
-  "latitude": 2.2088,
-  "longitude": -78.3815,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flash flood probability watch",
-  "place": "Colombia, Instituto de Hidrología, Meteorología y Estudios Ambientales",
-  "details": "Alto Río Cauca, Dagua - Buenaventura - Bahía Málaga, Rio Salado y otros Directos Cauca, Río Anchicayá, Río Chagüi, Río Ovejas, Río Palacé, Río Patia Alto, Río Patía Bajo, Río Piendamo, Río Rosario, Río Saija, Río San Jorge, Río Tapaje …. Severe on the international warning scale.",
-  "starts": "2027-01-01T20:07:28Z",
-  "ends": "2027-01-02T02:07:28Z",
-  "as_of": "2027-01-01T20:10:02Z"
  },
  {
   "description": "Major Wind Related Impact, Czechia, Český hydrometeorologický ústav. Karlovarský kraj; Jihočeský kraj (Blatná, Český Krumlov, Kaplice, Prachatice, Strakonice, Vimperk); Plzeňský kraj; Středočeský kraj (Hořovice, Příbram, Rakovník); Olomoucký kraj (Jeseník); Moravskoslezský kraj (Bruntál, Frenštát pod …. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 09:54 UTC.",
@@ -2226,6 +2254,20 @@
   "as_of": "2027-01-02T00:26:10Z"
  },
  {
+  "description": "Coastal Event, Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring. South of Kamchatka Krai. Severe on the international warning scale. As of 2027-01-02 00:54 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/ru-roshydromet-en/2027/01/02/00/54/30-8fdc66c286f88427740d82f600ca382c.xml",
+  "latitude": 55.0253,
+  "longitude": 158.6755,
+  "category": "Coastal",
+  "priority": "Medium",
+  "title": "Coastal Event",
+  "place": "Russian Federation, Russian Federal Service for Hydrometeorology and Environmental Monitoring",
+  "details": "South of Kamchatka Krai. Severe on the international warning scale.",
+  "starts": "2027-01-02T15:00:00Z",
+  "ends": "2027-01-03T17:00:00Z",
+  "as_of": "2027-01-02T00:54:30Z"
+ },
+ {
   "description": "Raised dust, Saudi Arabia, National Center for Meteorology. Makkah region - Al Khurma : The entire governorate; Makkah region - Al Muwayh : The entire governorate; Makkah region - Turabah : The entire governorate; Makkah region - Ranyah : The entire governorate; Madinah region - Al Hinakiyah : The …. Severe on the international warning scale. 6 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 14:53 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/sa-ncm-en/2027/01/01/14/45/02-c690e3a9e2023aa397da7eec0ab08c6c.xml",
   "latitude": 22.7081,
@@ -2366,21 +2408,21 @@
   "as_of": "2027-01-01T18:30:05Z"
  },
  {
-  "description": "Thunderstorm, Coastal, Andean, Amazonian, and Galápagos Regions, Ecuador. Ecuador National Institute of Meteorology and Hydrology (INAMHI) has issued a Thunderstorm warning for December 28, 2026 21:00:00 UTC through January 02, 2027 01:33:22 UTC. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 01:18 UTC.",
-  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=28035ed1-aea4-4830-aba6-43fcbdad8af8",
-  "latitude": -0.2847,
-  "longitude": -90.6409,
-  "category": "Storm",
+  "description": "Volcanic activity, Nevados de Chillán, Chile. Volcanic activity has been reported for Nevados de Chillán in Chile, by the Buenos Aires Volcanic Ash Advisory Centre (VAAC) on January 02, 2027, 02:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 02:21 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=33fe3746-0214-4cd5-90b2-51326da22338",
+  "latitude": -36.863,
+  "longitude": -71.377,
+  "category": "Volcano",
   "priority": "Medium",
-  "title": "Thunderstorm",
-  "place": "Coastal, Andean, Amazonian, and Galápagos Regions, Ecuador",
-  "details": "Ecuador National Institute of Meteorology and Hydrology (INAMHI) has issued a Thunderstorm warning for December 28, 2026 21:00:00 UTC through January 02, 2027 01:33:22 UTC. Listed at Warning level by the Pacific Disaster Center.",
-  "starts": "2026-12-28T20:59:59Z",
-  "ends": "2027-01-02T01:33:21Z",
-  "as_of": "2027-01-02T01:18:27Z"
+  "title": "Volcanic activity",
+  "place": "Nevados de Chillán, Chile",
+  "details": "Volcanic activity has been reported for Nevados de Chillán in Chile, by the Buenos Aires Volcanic Ash Advisory Centre (VAAC) on January 02, 2027, 02:30:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-12-31T16:29:59Z",
+  "ends": "2027-01-07T02:21:25Z",
+  "as_of": "2027-01-02T02:21:52Z"
  },
  {
-  "description": "Flash Flood, Loiza, Puerto Rico. NWS San Juan PR has issued a FF Warning for January 02, 2027, 01:10:00 UTC through January 02, 2027, 02:15:00 UTC for Loiza, PR. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 01:17 UTC.",
+  "description": "Flash Flood, Loiza, Puerto Rico. NWS San Juan PR has issued a FF Warning for January 02, 2027, 01:10:00 UTC through January 02, 2027, 02:30:31 UTC for Loiza, PR. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 02:15 UTC.",
   "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=ad3d5e05-7583-415b-b2aa-f65f90be3720",
   "latitude": 18.4274,
   "longitude": -65.915,
@@ -2388,10 +2430,10 @@
   "priority": "Medium",
   "title": "Flash Flood",
   "place": "Loiza, Puerto Rico",
-  "details": "NWS San Juan PR has issued a FF Warning for January 02, 2027, 01:10:00 UTC through January 02, 2027, 02:15:00 UTC for Loiza, PR. Listed at Warning level by the Pacific Disaster Center.",
+  "details": "NWS San Juan PR has issued a FF Warning for January 02, 2027, 01:10:00 UTC through January 02, 2027, 02:30:31 UTC for Loiza, PR. Listed at Warning level by the Pacific Disaster Center.",
   "starts": "2027-01-02T01:09:59Z",
-  "ends": "2027-01-02T02:14:59Z",
-  "as_of": "2027-01-02T01:17:58Z"
+  "ends": "2027-01-02T02:30:30Z",
+  "as_of": "2027-01-02T02:15:31Z"
  },
  {
   "description": "Volcanic activity, Ibu, Indonesia. Volcanic activity has been reported for Ibu in Indonesia, by the Darwin Volcanic Ash Advisory Centre (VAAC) on January 02, 2027, 01:15:00 UTC. This volcanic activity is reported based on aerial, satellite and/or ground observations. Listed at Warning level by the Pacific Disaster Center. As of 2027-01-02 01:17 UTC.",
@@ -2896,6 +2938,20 @@
   "starts": "2026-12-22T23:14:39Z",
   "ends": "",
   "as_of": "2026-12-22T23:23:00Z"
+ },
+ {
+  "description": "Floods, Northwest Colombia. Flood warnings have been issued in Colombia by the Institute of Hydrology, Meteorology and Environmental Studies (IDEAM). Reports indicate that a Red Alert remains in effect due to continued flooding associated with water entering through breaches in the … Listed at Warning level by the Pacific Disaster Center. As of 2026-12-21 20:53 UTC.",
+  "url": "https://hazardbrief.pdc.org/PRODUCTION/ui/index.html?uuid=39ba17db-1b7e-4a69-9df9-2dd5febc162d",
+  "latitude": 9.101,
+  "longitude": -74.9586,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Floods",
+  "place": "Northwest Colombia",
+  "details": "Flood warnings have been issued in Colombia by the Institute of Hydrology, Meteorology and Environmental Studies (IDEAM). Reports indicate that a Red Alert remains in effect due to continued flooding associated with water entering through breaches in the … Listed at Warning level by the Pacific Disaster Center.",
+  "starts": "2026-07-13T20:03:27Z",
+  "ends": "",
+  "as_of": "2026-12-21T20:53:28Z"
  },
  {
   "description": "Middle East respiratory syndrome (MERS), China. On 18 December 2026, the National Disease Control and Prevention Administration of China notified the World Health Organization (WHO) of three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, in Urumqi … World Health Organization outbreak notice. The marker sits on the capital, Beijing. As of 2026-12-20 16:32 UTC.",
