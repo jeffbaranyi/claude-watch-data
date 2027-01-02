@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02T11:53:48Z",
- "rows": 248,
+ "updated": "2027-01-02T12:53:47Z",
+ "rows": 232,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
-   "incidents": 14,
-   "records_read": 155,
+   "incidents": 15,
+   "records_read": 156,
    "left_out": {
     "old": 7
    },
@@ -30,22 +30,22 @@
   "California": {
    "status": "full",
    "note": "California Highway Patrol incidents on every kind of road. Type, time and place only.",
-   "incidents": 160,
-   "records_read": 179,
+   "incidents": 133,
+   "records_read": 152,
    "left_out": {
-    "not a road incident": 14
+    "not a road incident": 15
    },
    "unplaced": []
   },
   "Colorado": {
    "status": "partial",
    "note": "The open feed rarely names crashes, and reports from Waze users are left out.",
-   "incidents": 1,
+   "incidents": 3,
    "records_read": 360,
    "left_out": {
     "reopened or planned work": 1,
     "planned work": 12,
-    "future": 3,
+    "future": 1,
     "old": 1,
     "rest area, size limit or standing notice": 1
    },
@@ -80,8 +80,8 @@
   "Georgia": {
    "status": "full",
    "note": "",
-   "incidents": 2,
-   "records_read": 50,
+   "incidents": 1,
+   "records_read": 47,
    "left_out": {
     "future": 4
    },
@@ -106,7 +106,7 @@
    "status": "full",
    "note": "",
    "incidents": 3,
-   "records_read": 21,
+   "records_read": 20,
    "left_out": {
     "rest area, size limit or standing notice": 3,
     "no incident or alert named": 2,
@@ -125,8 +125,8 @@
   "Kansas": {
    "status": "full",
    "note": "",
-   "incidents": 2,
-   "records_read": 3,
+   "incidents": 1,
+   "records_read": 2,
    "left_out": {
     "old": 1
    },
@@ -159,25 +159,26 @@
    "status": "full",
    "note": "",
    "incidents": 1,
-   "records_read": 10,
+   "records_read": 11,
    "left_out": {
-    "planned work": 9
+    "planned work": 9,
+    "no incident or alert named": 1
    },
    "unplaced": []
   },
   "Michigan": {
    "status": "full",
    "note": "",
-   "incidents": 0,
-   "records_read": 0,
+   "incidents": 1,
+   "records_read": 1,
    "left_out": {},
    "unplaced": []
   },
   "Minnesota": {
    "status": "full",
    "note": "",
-   "incidents": 5,
-   "records_read": 636,
+   "incidents": 7,
+   "records_read": 623,
    "left_out": {
     "rest area, size limit or standing notice": 142,
     "no usable coordinates": 1,
@@ -216,8 +217,8 @@
   "Nebraska": {
    "status": "partial",
    "note": "The open feed listed only closures when this was set up, so crashes may be missing.",
-   "incidents": 0,
-   "records_read": 7,
+   "incidents": 1,
+   "records_read": 8,
    "left_out": {
     "planned work": 5,
     "rest area, size limit or standing notice": 1,
@@ -238,8 +239,8 @@
   "New Jersey": {
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey incident.",
-   "incidents": 3,
-   "records_read": 499,
+   "incidents": 1,
+   "records_read": 495,
    "left_out": {
     "planned work": 4,
     "no incident or alert named": 1
@@ -263,11 +264,11 @@
   "New York": {
    "status": "full",
    "note": "",
-   "incidents": 1,
-   "records_read": 1139,
+   "incidents": 3,
+   "records_read": 1131,
    "left_out": {
-    "planned work": 18,
-    "no incident or alert named": 1
+    "planned work": 19,
+    "no incident or alert named": 2
    },
    "unplaced": []
   },
@@ -294,8 +295,8 @@
   "Oregon": {
    "status": "full",
    "note": "",
-   "incidents": 11,
-   "records_read": 30,
+   "incidents": 12,
+   "records_read": 31,
    "left_out": {
     "seasonal closure (in the closures table)": 2,
     "old": 6
@@ -328,8 +329,8 @@
   "Tennessee": {
    "status": "full",
    "note": "",
-   "incidents": 4,
-   "records_read": 64,
+   "incidents": 6,
+   "records_read": 66,
    "left_out": {},
    "unplaced": []
   },
@@ -359,8 +360,8 @@
   "Virginia": {
    "status": "full",
    "note": "The state gives the day an entry was made, not the time.",
-   "incidents": 16,
-   "records_read": 16,
+   "incidents": 19,
+   "records_read": 19,
    "left_out": {},
    "unplaced": []
   },

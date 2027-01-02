@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T11:53:41Z",
- "rows": 8646,
- "adverse": 1935,
+ "updated": "2027-01-02T12:53:40Z",
+ "rows": 8597,
+ "adverse": 1962,
  "states": {
   "Alabama": {
    "status": "none",
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 452,
-   "adverse": 140,
-   "records_read": 452,
+   "segments": 437,
+   "adverse": 120,
+   "records_read": 437,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -174,9 +174,9 @@
   "Nebraska": {
    "status": "full",
    "note": "",
-   "segments": 446,
+   "segments": 451,
    "adverse": 0,
-   "records_read": 446,
+   "records_read": 451,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 254,
-   "adverse": 208,
-   "records_read": 609,
+   "segments": 223,
+   "adverse": 173,
+   "records_read": 600,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 355
+    "no report given": 377
    },
    "no_line": []
   },
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 483,
+   "adverse": 473,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -246,23 +246,19 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 81,
-   "adverse": 74,
-   "records_read": 89,
-   "adverse_not_drawn": 8,
+   "segments": 73,
+   "adverse": 67,
+   "records_read": 83,
+   "adverse_not_drawn": 2,
    "left_out": {
-    "report expired": 24,
-    "no line could be drawn": 8,
-    "line did not match the report": 2
+    "report expired": 26,
+    "line did not match the report": 2,
+    "no line could be drawn": 3,
+    "no report given": 7
    },
    "no_line": [
-    "OR 3: Flora, milepost 15.72 to 15.72",
     "OR 35: Parkdale, milepost 68 to 83.55",
-    "OR 82: Minam Summit, milepost 33 to 33",
-    "OR 82: Enterprise, milepost 63.95 to 63.95",
     "OR 86: Halfway Hill, milepost 47.24 to 47.24",
-    "US 20: Burns, milepost 132.51 to 132.51",
-    "US 20: Drinkwater Summit, milepost 174.4 to 184.7",
     "US 395: Lakeview, milepost 142.64 to 142.64"
    ]
   },
@@ -282,7 +278,7 @@
    "status": "full",
    "note": "",
    "segments": 873,
-   "adverse": 509,
+   "adverse": 567,
    "records_read": 873,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -348,7 +344,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 145,
+   "adverse": 186,
    "records_read": 1270,
    "adverse_not_drawn": 1,
    "left_out": {
@@ -366,7 +362,7 @@
    "segments": 259,
    "adverse": 33,
    "records_read": 352,
-   "adverse_not_drawn": 24,
+   "adverse_not_drawn": 25,
    "left_out": {
     "no line could be drawn": 93,
     "same as a one-direction row": 1
