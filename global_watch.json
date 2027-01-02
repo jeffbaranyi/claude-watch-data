@@ -168,18 +168,18 @@
   "as_of": "2027-01-02T13:23:00Z"
  },
  {
-  "description": "Nor’easter power outages, West Virginia (shown at Charleston). FirstEnergy, which owns Mon Power, had about 21,000 West Virginia customers without power on Thursday, and Appalachian Power had about 2,600. FirstEnergy expected its work to continue over the next several days. As of 2026-12-31 22:40 UTC.",
-  "url": "https://woay.com/outage-update-thousands-still-in-the-dark-on-new-years-eve",
+  "description": "Windstorm power outages, West Virginia (shown at Charleston). Mon Power had 5,624 West Virginia customers without power on Saturday morning, mostly in Pocahontas, Greenbrier and Pendleton counties. Some may wait until Sunday night. Fifteen counties were placed under a state of emergency. The marker is the state capital. As of 2027-01-02 13:59 UTC.",
+  "url": "https://wvmetronews.com/2027/01/02/mon-power-zeroes-in-on-most-difficult-fixes-in-power-restoration-efforts/",
   "latitude": 38.3498,
   "longitude": -81.6326,
   "category": "Power",
   "priority": "High",
-  "title": "Nor’easter power outages",
+  "title": "Windstorm power outages",
   "place": "West Virginia (shown at Charleston)",
-  "details": "FirstEnergy, which owns Mon Power, had about 21,000 West Virginia customers without power on Thursday, and Appalachian Power had about 2,600. FirstEnergy expected its work to continue over the next several days.",
+  "details": "Mon Power had 5,624 West Virginia customers without power on Saturday morning, mostly in Pocahontas, Greenbrier and Pendleton counties. Some may wait until Sunday night. Fifteen counties were placed under a state of emergency. The marker is the state capital.",
   "starts": "",
   "ends": "",
-  "as_of": "2026-12-31T22:40:00Z"
+  "as_of": "2027-01-02T13:59:00Z"
  },
  {
   "description": "Evacuation order for flooding, Avila Beach, CA. San Luis Obispo County ordered evacuation of the Avila / Pismo RV Resort and Campground because of flooding. Avila Beach Drive is blocked at Ontario Road. As of 2027-01-02 13:23 UTC.",
@@ -196,18 +196,18 @@
   "as_of": "2027-01-02T13:23:00Z"
  },
  {
-  "description": "Avalanches hit villages, Gurez valley, Bandipora district, Indian-administered Kashmir. Avalanches in the Gurez area have killed at least 72 people, and the latest report says 73. Counts of the missing differ, from one to 25 in one village. The marker is the district’s main town, not the villages. As of 2027-01-02 05:19 UTC.",
-  "url": "https://newstodaynet.com/2027/01/02/kashmir-avalanche-tragedy-toll-increases-to-73/",
+  "description": "Avalanches hit villages, Gurez valley, Bandipora district, Indian-administered Kashmir. Avalanches in the Gurez area have killed 72 people, and 10 are missing. Civilians are being evacuated. The marker is the district’s main town, not the villages. As of 2027-01-02 12:50 UTC.",
+  "url": "https://www.ibtimes.co.in/gurez-avalanche-death-toll-rises-72-10-still-missing-rescue-operations-continue-909696",
   "latitude": 34.4173,
   "longitude": 74.6431,
   "category": "Landslide",
   "priority": "High",
   "title": "Avalanches hit villages",
   "place": "Gurez valley, Bandipora district, Indian-administered Kashmir",
-  "details": "Avalanches in the Gurez area have killed at least 72 people, and the latest report says 73. Counts of the missing differ, from one to 25 in one village. The marker is the district’s main town, not the villages.",
+  "details": "Avalanches in the Gurez area have killed 72 people, and 10 are missing. Civilians are being evacuated. The marker is the district’s main town, not the villages.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T05:19:00Z"
+  "as_of": "2027-01-02T12:50:00Z"
  },
  {
   "description": "Evacuation order for a burn scar area, Trabuco Creek, Bell Canyon and Hot Springs Canyon, CA (shown at Trabuco Canyon). Orange County made evacuation mandatory at 3 p.m. Thursday for Trabuco Creek, Hot Springs Canyon and Bell Canyon, near the Airport Fire burn scar. A flood watch runs through 8 a.m. Saturday. As of 2027-01-02 13:23 UTC.",
@@ -547,7 +547,7 @@
  },
  {
   "description": "Deadly strikes in Fars province, Fars province, Iran (shown at Shiraz). Iranian state media said at least 13 people were killed and more than 20 wounded in strikes in Fars province. The figures have not been independently verified. The marker is a city in the province, not the strike sites. As of 2027-01-02 06:38 UTC.",
-  "url": "https://www.channelstv.com/2027/01/02/13-killed-20-injured-as-us-israel-rekindle-against-iran/",
+  "url": "https://www.24newshd.tv/02-Jan-2027/iran-forces-retaliate-dozens-killed-new-us-israeli-air-attacks",
   "latitude": 29.6103,
   "longitude": 52.5311,
   "category": "Conflict",
@@ -560,18 +560,18 @@
   "as_of": "2027-01-02T06:38:00Z"
  },
  {
-  "description": "Iran bans tankers from Gulf oil terminals, Bandar Abbas, Iran. Iran’s Revolutionary Guards said oil tankers may not dock at terminals in the Gulf or Gulf of Oman from 5 p.m. Tehran time on Saturday, and that terminals that break the order would be treated as targets. The marker is an Iranian port, not a terminal. As of 2027-01-02 05:43 UTC.",
-  "url": "https://www.iranintl.com/en/202701024408",
+  "description": "Iran says Strait of Hormuz is closed, bans tankers, Bandar Abbas, Iran. Iran’s foreign minister said on Saturday that the Strait of Hormuz is closed. The Revolutionary Guards’ ban on tankers docking at Gulf oil terminals has taken effect, and tankers were told to stay 20 nautical miles from ports. The marker is an Iranian port near the strait. As of 2027-01-02 13:48 UTC.",
+  "url": "https://www.garoweonline.com/en/live/live-us-israel-war-on-iran-latest-updates",
   "latitude": 27.1865,
   "longitude": 56.2808,
   "category": "Conflict",
   "priority": "High",
-  "title": "Iran bans tankers from Gulf oil terminals",
+  "title": "Iran says Strait of Hormuz is closed, bans tankers",
   "place": "Bandar Abbas, Iran",
-  "details": "Iran’s Revolutionary Guards said oil tankers may not dock at terminals in the Gulf or Gulf of Oman from 5 p.m. Tehran time on Saturday, and that terminals that break the order would be treated as targets. The marker is an Iranian port, not a terminal.",
+  "details": "Iran’s foreign minister said on Saturday that the Strait of Hormuz is closed. The Revolutionary Guards’ ban on tankers docking at Gulf oil terminals has taken effect, and tankers were told to stay 20 nautical miles from ports. The marker is an Iranian port near the strait.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T05:43:00Z"
+  "as_of": "2027-01-02T13:48:00Z"
  },
  {
   "description": "Drone hits apartment building, Sumy, Ukraine. A Russian strike hit an apartment building in Sumy shortly after 1 a.m. on Saturday, injuring 13 people, including three children. Rescuers evacuated 54 people. As of 2027-01-02 11:18 UTC.",
@@ -589,7 +589,7 @@
  },
  {
   "description": "Deadly strike on homes, Bandar Abbas, Iran. Iranian state television said two women, a teenage boy and a one-year-old girl were killed in strikes on Bandar Abbas. The figures have not been independently verified. As of 2027-01-02 06:43 UTC.",
-  "url": "https://dailytimes.com.pk/1605454/iranian-tv-reports-four-killed-in-bandar-abbas-strikes/",
+  "url": "https://www.24newshd.tv/02-Jan-2027/iran-forces-retaliate-dozens-killed-new-us-israeli-air-attacks",
   "latitude": 27.1865,
   "longitude": 56.2808,
   "category": "Conflict",
@@ -658,18 +658,18 @@
   "as_of": "2027-01-02T11:24:00Z"
  },
  {
-  "description": "Strikes across Iraq kill 28, Karbala, Iraq. Iraq’s military command said 28 people were killed in strikes across the country on Saturday, including in Karbala, Baghdad and Anbar. It did not say who was responsible, and neither the US nor Israel has claimed the strikes. As of 2027-01-02 11:24 UTC.",
-  "url": "https://www.intellinews.com/israeli-and-american-airstrikes-across-iraq-kill-28/",
+  "description": "Strikes across Iraq kill 42, Karbala, Iraq. Iraq’s military said at least 42 people were killed and 165 wounded in attacks across the country on Saturday, including in Baghdad, Karbala and Anbar. It did not say who was responsible, and neither the US nor Israel has acknowledged striking Iraq. As of 2027-01-02 14:26 UTC.",
+  "url": "https://thedefensepost.com/2027/01/02/iraq-says-attacks-across-country-killed-42-without-naming-culprit/",
   "latitude": 32.616,
   "longitude": 44.0249,
   "category": "Conflict",
   "priority": "High",
-  "title": "Strikes across Iraq kill 28",
+  "title": "Strikes across Iraq kill 42",
   "place": "Karbala, Iraq",
-  "details": "Iraq’s military command said 28 people were killed in strikes across the country on Saturday, including in Karbala, Baghdad and Anbar. It did not say who was responsible, and neither the US nor Israel has claimed the strikes.",
+  "details": "Iraq’s military said at least 42 people were killed and 165 wounded in attacks across the country on Saturday, including in Baghdad, Karbala and Anbar. It did not say who was responsible, and neither the US nor Israel has acknowledged striking Iraq.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T11:24:00Z"
+  "as_of": "2027-01-02T14:26:25Z"
  },
  {
   "description": "Airstrikes on army base, Anbar province, Iraq (shown at Ramadi). Airstrikes on an army base at Al Rutba in Anbar province killed three soldiers and wounded 14. Iraq has not said who was responsible. The marker is a city in the province, not the base. As of 2027-01-02 11:24 UTC.",
@@ -726,6 +726,20 @@
   "starts": "",
   "ends": "",
   "as_of": "2027-01-02T10:45:00Z"
+ },
+ {
+  "description": "Iran claims strikes on refineries, Jubail and Ras Tanura, Saudi Arabia, and Ruwais, UAE (shown at Jubail). Iran’s Revolutionary Guards said they struck the Ras Tanura refinery and Jubail petrochemical plants in Saudi Arabia, and the Ruwais refinery in the UAE. The claim has not been independently verified, and any damage is unconfirmed. As of 2027-01-02 13:28 UTC.",
+  "url": "https://greekcitytimes.com/2027/01/03/iran-irgc-claims-strikes-saudi-uae-oil-facilities/",
+  "latitude": 27.0174,
+  "longitude": 49.6225,
+  "category": "Infrastructure",
+  "priority": "High",
+  "title": "Iran claims strikes on refineries",
+  "place": "Jubail and Ras Tanura, Saudi Arabia, and Ruwais, UAE (shown at Jubail)",
+  "details": "Iran’s Revolutionary Guards said they struck the Ras Tanura refinery and Jubail petrochemical plants in Saudi Arabia, and the Ruwais refinery in the UAE. The claim has not been independently verified, and any damage is unconfirmed.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-02T13:28:00Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Kimberley District. Extreme on the international warning scale. As of 2027-01-02 04:48 UTC.",
@@ -840,7 +854,7 @@
   "as_of": "2026-12-22T23:48:36Z"
  },
  {
-  "description": "Flood Warning from NWS Tallahassee FL: Jefferson, FL; Madison, FL; Taylor, FL; Dixie, FL; and 9 more areas. In effect now in some areas, later in others, until further notice.",
+  "description": "Flood Warning from NWS Tallahassee FL: Jefferson, FL; Madison, FL; Taylor, FL; Dixie, FL; and 7 more areas. In effect now in some areas, later in others, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.1811&lon=-83.2395",
   "latitude": 30.1811,
   "longitude": -83.2395,
@@ -848,7 +862,7 @@
   "priority": "Medium",
   "title": "Flood Warning",
   "place": "NWS Tallahassee FL",
-  "details": "Jefferson, FL; Madison, FL; Taylor, FL; Dixie, FL; and 9 more areas",
+  "details": "Jefferson, FL; Madison, FL; Taylor, FL; Dixie, FL; and 7 more areas",
   "starts": "",
   "ends": "",
   "as_of": ""
@@ -882,6 +896,20 @@
   "as_of": ""
  },
  {
+  "description": "Flood Warning from NWS Jacksonville FL: Gilchrist, FL; Suwannee, FL; Hamilton, FL; Columbia, FL; and 2 more areas. In effect now, until further notice.",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=30.4163&lon=-83.0111",
+  "latitude": 30.4163,
+  "longitude": -83.0111,
+  "category": "Flood",
+  "priority": "Medium",
+  "title": "Flood Warning",
+  "place": "NWS Jacksonville FL",
+  "details": "Gilchrist, FL; Suwannee, FL; Hamilton, FL; Columbia, FL; and 2 more areas",
+  "starts": "",
+  "ends": "",
+  "as_of": ""
+ },
+ {
   "description": "Flood Warning from NWS Boston/Norton MA: Bristol, MA; Plymouth, MA; Middlesex, MA; Norfolk, MA; and 2 more areas. In effect now, until further notice.",
   "url": "https://forecast.weather.gov/MapClick.php?lat=42.2231&lon=-71.3061",
   "latitude": 42.2231,
@@ -896,17 +924,17 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Jacksonville FL: Columbia, FL; Gilchrist, FL; Suwannee, FL; Echols, GA; and 2 more areas. In effect now, until further notice.",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=30.4163&lon=-83.0111",
-  "latitude": 30.4163,
-  "longitude": -83.0111,
-  "category": "Flood",
+  "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: East Slopes Sacramento Mountains Below 7500 Feet; Uplands of the Bootheel; West Central Tularosa Basin/White Sands; West Slopes Sacramento Mountains Below 7500 Feet; and 1 more area. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-03 17:00 (UTC-07:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=32.7419&lon=-106.4202",
+  "latitude": 32.7419,
+  "longitude": -106.4202,
+  "category": "Wind",
   "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Jacksonville FL",
-  "details": "Columbia, FL; Gilchrist, FL; Suwannee, FL; Echols, GA; and 2 more areas",
-  "starts": "",
-  "ends": "",
+  "title": "High Wind Warning",
+  "place": "NWS El Paso Tx/Santa Teresa NM",
+  "details": "East Slopes Sacramento Mountains Below 7500 Feet; Uplands of the Bootheel; West Central Tularosa Basin/White Sands; West Slopes Sacramento Mountains Below 7500 Feet; and 1 more area",
+  "starts": "2027-01-02T15:00:00Z",
+  "ends": "2027-01-04T00:00:00Z",
   "as_of": ""
  },
  {
@@ -924,17 +952,17 @@
   "as_of": ""
  },
  {
-  "description": "High Wind Warning from NWS El Paso Tx/Santa Teresa NM: West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; East Slopes Sacramento Mountains Below 7500 Feet; Uplands of the Bootheel; and 1 more area. Starts 2027-01-02 08:00 (UTC-07:00), until 2027-01-03 17:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=32.7419&lon=-106.4202",
-  "latitude": 32.7419,
-  "longitude": -106.4202,
-  "category": "Wind",
+  "description": "Flood Warning from NWS Newport/Morehead City NC: Pitt, NC; Greene, NC; Lenoir, NC; Jones, NC. In effect now, until 2027-01-04 16:00 (UTC-05:00).",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=35.4838&lon=-77.6621",
+  "latitude": 35.4838,
+  "longitude": -77.6621,
+  "category": "Flood",
   "priority": "Medium",
-  "title": "High Wind Warning",
-  "place": "NWS El Paso Tx/Santa Teresa NM",
-  "details": "West Slopes Sacramento Mountains Below 7500 Feet; Sacramento Mountains Above 7500 Feet; East Slopes Sacramento Mountains Below 7500 Feet; Uplands of the Bootheel; and 1 more area",
-  "starts": "2027-01-02T15:00:00Z",
-  "ends": "2027-01-04T00:00:00Z",
+  "title": "Flood Warning",
+  "place": "NWS Newport/Morehead City NC",
+  "details": "Pitt, NC; Greene, NC; Lenoir, NC; Jones, NC",
+  "starts": "",
+  "ends": "2027-01-04T21:00:00Z",
   "as_of": ""
  },
  {
@@ -994,20 +1022,6 @@
   "as_of": ""
  },
  {
-  "description": "Flood Warning from NWS Newport/Morehead City NC: Jones, NC; Lenoir, NC; Greene, NC; Pitt, NC. In effect now, until 2027-01-04 19:00 (UTC-05:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=35.4838&lon=-77.6621",
-  "latitude": 35.4838,
-  "longitude": -77.6621,
-  "category": "Flood",
-  "priority": "Medium",
-  "title": "Flood Warning",
-  "place": "NWS Newport/Morehead City NC",
-  "details": "Jones, NC; Lenoir, NC; Greene, NC; Pitt, NC",
-  "starts": "",
-  "ends": "2027-01-05T00:00:00Z",
-  "as_of": ""
- },
- {
   "description": "Winter Storm Warning from NWS Medford OR: Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County. Starts 2027-01-02 19:00 (UTC-08:00), until 2027-01-04 04:00 (UTC-08:00).",
   "url": "https://forecast.weather.gov/MapClick.php?lat=41.2704&lon=-122.1846",
   "latitude": 41.2704,
@@ -1019,20 +1033,6 @@
   "details": "Western Siskiyou County; South Central Siskiyou County; North Central and Southeast Siskiyou County",
   "starts": "2027-01-03T03:00:00Z",
   "ends": "2027-01-04T12:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "High Wind Warning from NWS Tucson AZ: Upper San Pedro River Valley including Sierra Vista/Benson; Eastern Cochise County Below 5000 Feet including Douglas/Willcox; Chiricahua Mountains including Chiricahua National Monument. In effect now, until 2027-01-02 07:00 (UTC-07:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=31.9073&lon=-109.5133",
-  "latitude": 31.9073,
-  "longitude": -109.5133,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "High Wind Warning",
-  "place": "NWS Tucson AZ",
-  "details": "Upper San Pedro River Valley including Sierra Vista/Benson; Eastern Cochise County Below 5000 Feet including Douglas/Willcox; Chiricahua Mountains including Chiricahua National Monument",
-  "starts": "",
-  "ends": "2027-01-02T14:00:00Z",
   "as_of": ""
  },
  {
@@ -1061,20 +1061,6 @@
   "details": "Southern Trinity; Northwestern and Central Trinity; Northeastern Trinity",
   "starts": "2027-01-03T00:00:00Z",
   "ends": "2027-01-04T06:00:00Z",
-  "as_of": ""
- },
- {
-  "description": "High Wind Warning from NWS Los Angeles/Oxnard CA: Southern Ventura County Mountains; Northern Ventura County Mountains; Interstate 5 Corridor. In effect now, until 2027-01-02 10:00 (UTC-08:00).",
-  "url": "https://forecast.weather.gov/MapClick.php?lat=34.5430&lon=-119.0936",
-  "latitude": 34.543,
-  "longitude": -119.0936,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "High Wind Warning",
-  "place": "NWS Los Angeles/Oxnard CA",
-  "details": "Southern Ventura County Mountains; Northern Ventura County Mountains; Interstate 5 Corridor",
-  "starts": "",
-  "ends": "2027-01-02T18:00:00Z",
   "as_of": ""
  },
  {
@@ -1218,7 +1204,7 @@
   "as_of": ""
  },
  {
-  "description": "Ground delay program, Garfield County Regional Airport (RIL). Arriving flights delayed 6 hours and 26 minutes on average, up to 11 hours and 45 minutes. Reason: airport volume. As of 2027-01-02 13:25 UTC.",
+  "description": "Ground delay program, Garfield County Regional Airport (RIL). Arriving flights delayed 6 hours and 26 minutes on average, up to 11 hours and 45 minutes. Reason: airport volume. As of 2027-01-02 14:25 UTC.",
   "url": "https://nasstatus.faa.gov/",
   "latitude": 39.5279,
   "longitude": -107.7196,
@@ -1229,11 +1215,39 @@
   "details": "Arriving flights delayed 6 hours and 26 minutes on average, up to 11 hours and 45 minutes. Reason: airport volume.",
   "starts": "",
   "ends": "",
-  "as_of": "2027-01-02T13:25:18Z"
+  "as_of": "2027-01-02T14:25:36Z"
  },
  {
-  "description": "easyJet cabin crew strike, Lisbon, Portugal. The strike affects easyJet flights to and from Portugal through January 3. The airline canceled 280 flights in advance and expects to operate about 61% of its schedule. As of 2026-12-30.",
-  "url": "https://english.news.cn/20261230/52ebf6927ab9445f95273dc82426491f/c.html",
+  "description": "Ground delay program, Hayden, Yampa Valley Airport (HDN). Arriving flights delayed 1 hour and 57 minutes on average, up to 3 hours and 53 minutes. Reason: airport volume. As of 2027-01-02 14:25 UTC.",
+  "url": "https://nasstatus.faa.gov/",
+  "latitude": 40.4833,
+  "longitude": -107.2167,
+  "category": "Air travel",
+  "priority": "Medium",
+  "title": "Ground delay program",
+  "place": "Hayden, Yampa Valley Airport (HDN)",
+  "details": "Arriving flights delayed 1 hour and 57 minutes on average, up to 3 hours and 53 minutes. Reason: airport volume.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-02T14:25:36Z"
+ },
+ {
+  "description": "Ground delay program, Eagle County Regional (EGE). Arriving flights delayed 1 hour and 43 minutes on average, up to 5 hours and 21 minutes. Reason: airport volume. As of 2027-01-02 14:25 UTC.",
+  "url": "https://nasstatus.faa.gov/",
+  "latitude": 39.65,
+  "longitude": -106.9167,
+  "category": "Air travel",
+  "priority": "Medium",
+  "title": "Ground delay program",
+  "place": "Eagle County Regional (EGE)",
+  "details": "Arriving flights delayed 1 hour and 43 minutes on average, up to 5 hours and 21 minutes. Reason: airport volume.",
+  "starts": "",
+  "ends": "",
+  "as_of": "2027-01-02T14:25:36Z"
+ },
+ {
+  "description": "easyJet cabin crew strike, Lisbon, Portugal. The strike affects easyJet flights to and from Portugal through January 3. The airline canceled 280 flights in advance and expects to operate about 61% of its schedule. As of 2027-01-02 09:35 UTC.",
+  "url": "https://www.gazetadopovo.com.br/mundo/greve-da-easyjet-em-portugal-chega-ao-4o-dia-e-ira-prorroga-fechamento-do-espaco-aereo/",
   "latitude": 38.7251,
   "longitude": -9.1498,
   "category": "Labor",
@@ -1243,18 +1257,18 @@
   "details": "The strike affects easyJet flights to and from Portugal through January 3. The airline canceled 280 flights in advance and expects to operate about 61% of its schedule.",
   "starts": "2026-12-30T00:00:00Z",
   "ends": "2027-01-03T23:59:00Z",
-  "as_of": "2026-12-30"
+  "as_of": "2027-01-02T09:35:00Z"
  },
  {
-  "description": "Rose Parade and Rose Bowl moved by storm, Pasadena, CA. The Rose Bowl game has been moved to 1 p.m. on Saturday, January 2, because of the weather. The Rose Parade was already moved to Saturday morning. As of 2027-01-02 01:05 UTC.",
-  "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
+  "description": "Rose Bowl moved by storm, Pasadena, CA. The Rose Bowl game was moved from Friday to Saturday, January 2, at 1 p.m. Pacific because of the weather. As of 2027-01-02 01:05 UTC.",
+  "url": "https://www.foxsports.com/stories/college-football/rose-bowl-postponed-weather-forecast-texas-longhorns-wake-forest-demon-deacons",
   "latitude": 34.1478,
   "longitude": -118.1445,
   "category": "Crowds",
   "priority": "Medium",
-  "title": "Rose Parade and Rose Bowl moved by storm",
+  "title": "Rose Bowl moved by storm",
   "place": "Pasadena, CA",
-  "details": "The Rose Bowl game has been moved to 1 p.m. on Saturday, January 2, because of the weather. The Rose Parade was already moved to Saturday morning.",
+  "details": "The Rose Bowl game was moved from Friday to Saturday, January 2, at 1 p.m. Pacific because of the weather.",
   "starts": "",
   "ends": "",
   "as_of": "2027-01-02T01:05:00Z"
@@ -1288,8 +1302,8 @@
   "as_of": "2027-01-02T04:12:00Z"
  },
  {
-  "description": "Snow-Icewarning, Austria, Zentralanstalt für Meteorologie und Geodynamik. Völkermarkt; Klagenfurt (Land); Villach (Stadt); Klagenfurt (Stadt). Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 13:04 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/at-zamg-en/2027/01/02/13/04/07-58e4d9804a94916660c1137b4d01191b.xml",
+  "description": "Snow-Icewarning, Austria, Zentralanstalt für Meteorologie und Geodynamik. Völkermarkt; Klagenfurt (Land); Villach (Stadt); Klagenfurt (Stadt). Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 13:20 UTC.",
+  "url": "https://severeweather.wmo.int/v2/cap-alerts/at-zamg-en/2027/01/02/13/20/44-1227320f0e531b81a9da2a10ee951a52.xml",
   "latitude": 46.5961,
   "longitude": 14.6567,
   "category": "Winter",
@@ -1299,7 +1313,7 @@
   "details": "Völkermarkt; Klagenfurt (Land); Villach (Stadt); Klagenfurt (Stadt). Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area.",
   "starts": "2027-01-02T13:00:00Z",
   "ends": "2027-01-03T02:00:00Z",
-  "as_of": "2027-01-02T13:04:07Z"
+  "as_of": "2027-01-02T13:20:44Z"
  },
  {
   "description": "Extreme Heat, Australia, Bureau of Meteorology. Western Australia: Pilbara District. Severe on the international warning scale. As of 2027-01-02 04:48 UTC.",
@@ -1428,20 +1442,6 @@
   "as_of": "2027-01-01T20:30:02Z"
  },
  {
-  "description": "Major Snow Related Impact, Czechia, Český hydrometeorologický ústav. Královéhradecký kraj (Trutnov, Vrchlabí); Liberecký kraj (Jilemnice, Tanvald). Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 09:16 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/cz-chmi-cs/2027/01/02/09/16/07-7351a8196bcbf9683480148ffa67dfc0.xml",
-  "latitude": 50.59,
-  "longitude": 15.8945,
-  "category": "Winter",
-  "priority": "Medium",
-  "title": "Major Snow Related Impact",
-  "place": "Czechia, Český hydrometeorologický ústav",
-  "details": "Královéhradecký kraj (Trutnov, Vrchlabí); Liberecký kraj (Jilemnice, Tanvald). Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-02T09:12:28Z",
-  "ends": "2027-01-02T13:59:59Z",
-  "as_of": "2027-01-02T09:16:07Z"
- },
- {
   "description": "Rain, Algeria, Office National de la Météorologie. Tiaret; Medea; Setif; Saida; Mascara; Relizane; Ain Defla; Bouira; Chlef; Bordj Bou Arreridj; Mila; Bejaia; Tissemsilt; Tizi Ouzou; Jijel; Constantine; Mostaganem; Tipaza; Blida; Boumerdes; Algiers. Severe on the international warning scale. 21 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 08:31 UTC.",
   "url": "https://severeweather.wmo.int/v2/cap-alerts/dz-onm-fr/2027/01/02/08/31/28-c7b7a9711edc251a06cf2639de7d7098.xml",
   "latitude": 34.9623,
@@ -1496,20 +1496,6 @@
   "starts": "2027-01-02T02:00:00Z",
   "ends": "2027-01-02T22:59:59Z",
   "as_of": "2027-01-01T17:27:27Z"
- },
- {
-  "description": "Severe rain warning, Spain, Agencia Estatal de Meteorología. Interior de A Coruña; Interior de Pontevedra. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 10:24 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/es-aemet-es/2027/01/01/10/24/01-11237e86ee578a18720933556f60f0dd.xml",
-  "latitude": 43.0625,
-  "longitude": -8.3061,
-  "category": "Storm",
-  "priority": "Medium",
-  "title": "Severe rain warning",
-  "place": "Spain, Agencia Estatal de Meteorología",
-  "details": "Interior de A Coruña; Interior de Pontevedra. Severe on the international warning scale. 2 warnings of this kind within 500 km; the link opens the one for the marked area.",
-  "starts": "2027-01-01T23:00:00Z",
-  "ends": "2027-01-02T13:59:59Z",
-  "as_of": "2027-01-01T10:24:01Z"
  },
  {
   "description": "Severe coastal event warning, Spain, Agencia Estatal de Meteorología. Costa - Menorca; Costa - Sur de Mallorca; Costa - Ampurdán. Severe on the international warning scale. 4 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-02 10:39 UTC.",
@@ -1972,20 +1958,6 @@
   "starts": "2027-01-02T02:00:00Z",
   "ends": "2027-01-02T16:00:00Z",
   "as_of": "2027-01-01T14:53:16Z"
- },
- {
-  "description": "Raised dust, Saudi Arabia, National Center for Meteorology. Tabuk region - Al Wajh : The entire governorate; Tabuk region - Umluj : The entire governorate. Severe on the international warning scale. As of 2027-01-01 14:57 UTC.",
-  "url": "https://severeweather.wmo.int/v2/cap-alerts/sa-ncm-en/2027/01/01/14/57/59-5a1cc6e7e8a95da21bf658dbbd9c1cb2.xml",
-  "latitude": 26.6622,
-  "longitude": 36.9492,
-  "category": "Wind",
-  "priority": "Medium",
-  "title": "Raised dust",
-  "place": "Saudi Arabia, National Center for Meteorology",
-  "details": "Tabuk region - Al Wajh : The entire governorate; Tabuk region - Umluj : The entire governorate. Severe on the international warning scale.",
-  "starts": "2027-01-01T22:00:00Z",
-  "ends": "2027-01-02T14:00:00Z",
-  "as_of": "2027-01-01T14:57:59Z"
  },
  {
   "description": "Moderate rains, Saudi Arabia, National Center for Meteorology. Riyadh region - Ad Duwadimi : The entire; Riyadh region - Al Rayn : The entire governorate; Riyadh region - Al Quwayiyah : The entire; Riyadh region - Afif : The entire governorate; Madinah region - Al Hinakiyah : The entire; Madinah …. Severe on the international warning scale. 7 warnings of this kind within 500 km; the link opens the one for the marked area. As of 2027-01-01 18:32 UTC.",
@@ -2490,6 +2462,20 @@
   "starts": "",
   "ends": "",
   "as_of": "2026-12-20T16:32:44Z"
+ },
+ {
+  "description": "Tropical cyclone NINE-27, New Caledonia. Tropical Storm (maximum wind speed of 167 km/h). Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (52304 in Tropical Storm). Green alert from the UN and European Commission disaster alert system (GDACS). As of 2027-01-02 14:05 UTC.",
+  "url": "https://www.gdacs.org/report.aspx?eventtype=TC&eventid=1001358",
+  "latitude": -12.0,
+  "longitude": 152.3,
+  "category": "Tropical",
+  "priority": "Medium",
+  "title": "Tropical cyclone NINE-27",
+  "place": "New Caledonia",
+  "details": "Tropical Storm (maximum wind speed of 167 km/h). Population affected by Category 1 (120 km/h) wind speeds or higher is 0 (52304 in Tropical Storm). Green alert from the UN and European Commission disaster alert system (GDACS).",
+  "starts": "2027-01-02T12:00:00Z",
+  "ends": "",
+  "as_of": "2027-01-02T14:05:14Z"
  },
  {
   "description": "Orange alert: drought, Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador. Medium impact for agricultural drought in 303811 km2. Orange alert from the UN and European Commission disaster alert system (GDACS). The marker is GDACS's own point for a wide area. As of 2027-01-02 05:57 UTC.",

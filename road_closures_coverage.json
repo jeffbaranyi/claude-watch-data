@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02T13:53:40Z",
- "rows": 116,
+ "updated": "2027-01-02T14:53:40Z",
+ "rows": 119,
  "states": {
   "Alabama": {
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 156,
+   "records_read": 152,
    "left_out": {
     "long-term": 1
    },
@@ -41,19 +41,19 @@
   "California": {
    "status": "full",
    "note": "",
-   "closures": 51,
-   "records_read": 7872,
+   "closures": 54,
+   "records_read": 7880,
    "left_out": {
     "long-term": 3,
-    "ended": 3
+    "ended": 2
    },
    "unplaced": []
   },
   "Colorado": {
    "status": "full",
    "note": "",
-   "closures": 8,
-   "records_read": 361,
+   "closures": 9,
+   "records_read": 375,
    "left_out": {
     "future": 1,
     "long-term": 1
@@ -63,8 +63,8 @@
   "Connecticut": {
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every Connecticut closure.",
-   "closures": 1,
-   "records_read": 110,
+   "closures": 0,
+   "records_read": 109,
    "left_out": {
     "long-term": 5
    },
@@ -92,7 +92,7 @@
    "status": "full",
    "note": "",
    "closures": 4,
-   "records_read": 50,
+   "records_read": 49,
    "left_out": {
     "long-term": 14,
     "ended": 1,
@@ -157,7 +157,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 105,
+   "records_read": 104,
    "left_out": {
     "long-term": 14,
     "future": 2
@@ -198,7 +198,7 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 72,
+   "records_read": 71,
    "left_out": {
     "long-term": 2
    },
@@ -217,8 +217,8 @@
   "Michigan": {
    "status": "full",
    "note": "",
-   "closures": 2,
-   "records_read": 96,
+   "closures": 0,
+   "records_read": 92,
    "left_out": {
     "no start date": 1,
     "long-term": 15,
@@ -229,7 +229,7 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "closures": 0,
+   "closures": 1,
    "records_read": 614,
    "left_out": {
     "long-term": 5,
@@ -253,9 +253,8 @@
    "closures": 1,
    "records_read": 551,
    "left_out": {
-    "long-term": 52,
-    "outside work hours": 40,
-    "future": 49
+    "long-term": 60,
+    "future": 81
    },
    "unplaced": []
   },
@@ -273,7 +272,7 @@
    "status": "full",
    "note": "",
    "closures": 0,
-   "records_read": 558,
+   "records_read": 559,
    "left_out": {
     "long-term": 3,
     "future": 1
@@ -302,7 +301,7 @@
    "status": "partial",
    "note": "State DOT events relayed through New York's 511 feed. It may not include every New Jersey closure.",
    "closures": 2,
-   "records_read": 490,
+   "records_read": 487,
    "left_out": {
     "future": 10,
     "long-term": 3
@@ -324,9 +323,9 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 1041,
+   "records_read": 1035,
    "left_out": {
-    "long-term": 28,
+    "long-term": 61,
     "future": 10,
     "ended": 1
    },
@@ -364,7 +363,7 @@
    "status": "full",
    "note": "",
    "closures": 1,
-   "records_read": 32,
+   "records_read": 31,
    "left_out": {
     "long-term": 1
    },
@@ -398,8 +397,8 @@
   "Tennessee": {
    "status": "full",
    "note": "",
-   "closures": 2,
-   "records_read": 68,
+   "closures": 1,
+   "records_read": 66,
    "left_out": {
     "long-term": 16,
     "ended": 1
@@ -415,7 +414,7 @@
    "status": "partial",
    "note": "Crashes, hazards and road work closures. Roads closed for the winter are not in the feed.",
    "closures": 2,
-   "records_read": 59,
+   "records_read": 60,
    "left_out": {
     "long-term": 3
    },
@@ -434,8 +433,8 @@
   "Virginia": {
    "status": "full",
    "note": "",
-   "closures": 12,
-   "records_read": 96,
+   "closures": 14,
+   "records_read": 92,
    "left_out": {
     "long-term": 18
    },
@@ -455,7 +454,7 @@
    "status": "full",
    "note": "",
    "closures": 2,
-   "records_read": 55,
+   "records_read": 53,
    "left_out": {
     "future": 3
    },
@@ -476,7 +475,7 @@
    "status": "full",
    "note": "",
    "closures": 9,
-   "records_read": 75,
+   "records_read": 74,
    "left_out": {},
    "unplaced": []
   }

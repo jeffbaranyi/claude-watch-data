@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T13:53:40Z",
- "rows": 8550,
- "adverse": 1846,
+ "updated": "2027-01-02T14:53:40Z",
+ "rows": 8536,
+ "adverse": 1798,
  "states": {
   "Alabama": {
    "status": "none",
@@ -22,9 +22,9 @@
   "California": {
    "status": "partial",
    "note": "Chain controls and the closures posted with them, from Caltrans checkpoints. Lines between checkpoints are approximate. Ice, snow and wind are not reported directly.",
-   "segments": 237,
-   "adverse": 237,
-   "records_read": 1248,
+   "segments": 239,
+   "adverse": 239,
+   "records_read": 1250,
    "adverse_not_drawn": 2,
    "left_out": {
     "status or route not readable": 8,
@@ -38,9 +38,9 @@
   "Colorado": {
    "status": "partial",
    "note": "Only segments with a condition worth reporting are listed.",
-   "segments": 7,
-   "adverse": 7,
-   "records_read": 7,
+   "segments": 11,
+   "adverse": 11,
+   "records_read": 11,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -146,9 +146,9 @@
   "Minnesota": {
    "status": "full",
    "note": "",
-   "segments": 425,
-   "adverse": 115,
-   "records_read": 425,
+   "segments": 422,
+   "adverse": 99,
+   "records_read": 422,
    "adverse_not_drawn": 0,
    "left_out": {},
    "no_line": []
@@ -206,12 +206,12 @@
   "New York": {
    "status": "partial",
    "note": "Many segments are marked \"No Active Reporting\" by the state and are left out.",
-   "segments": 187,
-   "adverse": 130,
-   "records_read": 596,
+   "segments": 166,
+   "adverse": 97,
+   "records_read": 594,
    "adverse_not_drawn": 0,
    "left_out": {
-    "no report given": 409
+    "no report given": 428
    },
    "no_line": []
   },
@@ -223,7 +223,7 @@
    "status": "full",
    "note": "",
    "segments": 749,
-   "adverse": 444,
+   "adverse": 443,
    "records_read": 749,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -246,20 +246,23 @@
   "Oregon": {
    "status": "partial",
    "note": "Mountain passes and problem spots only, as the state reports them.",
-   "segments": 70,
-   "adverse": 64,
-   "records_read": 81,
-   "adverse_not_drawn": 3,
+   "segments": 74,
+   "adverse": 67,
+   "records_read": 85,
+   "adverse_not_drawn": 6,
    "left_out": {
-    "report expired": 29,
+    "report expired": 27,
     "line did not match the report": 2,
-    "no line could be drawn": 4,
-    "no report given": 7
+    "no line could be drawn": 7,
+    "no report given": 4
    },
    "no_line": [
     "OR 35: Parkdale, milepost 68 to 83.55",
     "OR 82: Enterprise, milepost 63.95 to 63.95",
     "OR 86: Halfway Hill, milepost 47.24 to 47.24",
+    "US 197: The Dalles, milepost 3.6 to 3.6",
+    "US 197: Maupin, milepost 45.09 to 45.09",
+    "US 20: Drinkwater Summit, milepost 174.4 to 184.7",
     "US 395: Lakeview, milepost 142.64 to 142.64"
    ]
   },
@@ -279,7 +282,7 @@
    "status": "full",
    "note": "",
    "segments": 873,
-   "adverse": 581,
+   "adverse": 570,
    "records_read": 873,
    "adverse_not_drawn": 0,
    "left_out": {},
@@ -345,7 +348,7 @@
    "status": "full",
    "note": "",
    "segments": 1267,
-   "adverse": 99,
+   "adverse": 103,
    "records_read": 1270,
    "adverse_not_drawn": 1,
    "left_out": {
@@ -363,7 +366,7 @@
    "segments": 259,
    "adverse": 33,
    "records_read": 352,
-   "adverse_not_drawn": 25,
+   "adverse_not_drawn": 24,
    "left_out": {
     "no line could be drawn": 93,
     "same as a one-direction row": 1
